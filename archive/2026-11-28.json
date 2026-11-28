@@ -1,18 +1,51 @@
 {
   "status": "rss-only",
   "date": "2026-11-28",
-  "updatedAt": "2026-11-28T20:01+01:00",
+  "updatedAt": "2026-11-28T21:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
-    "category": "WIADOMOŚCI",
-    "title": "Snake idzie na nową misję. Metal Gear Solid zawita do świata Delta Force",
-    "summary": "Seria Metal Gear Solid wróciła do łask Konami i po raz kolejny udowadnia, że na rynku bardzo nam brakowało takich świetnych skradankowych wrażeń jak w dawnych MGS-ach. Teraz marka idzie na podbój całej naszej branży i innych gier.",
-    "sourceUrl": "https://www.ppe.pl/news/434888/snake-idzie-na-nowa-misje-metal-gear-solid-zawita-do-swiata-delta-force.html",
-    "articleSlug": "267180d1224e",
-    "imageUrl": "https://pliki.ppe.pl/storage/2b879529a7c58d823df5/2b879529a7c58d823df5.jpg"
+    "category": "PROMOCJE",
+    "title": "Pendrive Sandisk Ultra (64GB, 130 MB/s) już za 39,90 zł, a 128GB za 73 zł w Amazon PL",
+    "summary": "Jeśli często jesteście w podróży, albo regularnie przenosicie dane między swoimi urządzeniami, to ta oferta polskiego Amazona może Was zainteresować. Znajdziecie tam obecnie okazję na zakup pendrive’a Sandisk Ultra, oferującego prędkość odczytu na poziomie 130 MB/s, którego cena wynosi aktualnie 39,90 zł za wariant 64GB. Jeśli potrzeba Wam zaś więcej miejsca, to za wersję o pojemności 128GB zapłacicie obecnie 73 zł. Czytaj więcej »",
+    "sourceUrl": "https://lowcygier.pl/bez-kategorii/pendrive-sandisk-ultra-64gb-130-mb-s-juz-za-3990-zl-a-128gb-za-73-zl-w-amazon-pl/",
+    "articleSlug": "897975d9cc76",
+    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2024/12/Pendrive_Sandisk-Ultra-256GB-USB-3-0-miniatura-224x224.jpg"
   },
   "news": [
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Pendrive Sandisk Ultra (64GB, 130 MB/s) już za 39,90 zł, a 128GB za 73 zł w Amazon PL",
+      "sourceUrl": "https://lowcygier.pl/bez-kategorii/pendrive-sandisk-ultra-64gb-130-mb-s-juz-za-3990-zl-a-128gb-za-73-zl-w-amazon-pl/",
+      "publishedAt": "2026-11-28T20:59+01:00",
+      "summary": "Jeśli często jesteście w podróży, albo regularnie przenosicie dane między swoimi urządzeniami, to ta oferta polskiego Amazona może Was zainteresować. Znajdziecie tam obecnie okazję na zakup pendrive’a Sandisk Ultra, oferującego prędkość odczytu na poziomie 130 MB/s, którego cena wynosi aktualnie 39,90 zł za wariant 64GB. Jeśli potrzeba Wam zaś więcej miejsca, to za wersję o pojemności 128GB zapłacicie obecnie 73 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2024/12/Pendrive_Sandisk-Ultra-256GB-USB-3-0-miniatura-224x224.jpg",
+      "articleSlug": "897975d9cc76",
+      "articleBody": "Jeśli często jesteście w podróży, albo regularnie przenosicie dane między swoimi urządzeniami, to ta oferta polskiego Amazona może Was zainteresować. Znajdziecie tam obecnie okazję na zakup pendrive’a Sandisk Ultra, oferującego prędkość odczytu na poziomie 130 MB/s, którego cena wynosi aktualnie 39,90 zł za wariant 64GB. Jeśli potrzeba Wam zaś więcej miejsca, to za wersję o pojemności 128GB zapłacicie obecnie 73 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Wyprzedaż gier z serii Twierdza (Stronghold) na Steamie! Klasyczne odsłony już od 3,49 zł",
+      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/wyprzedaz-gier-z-serii-twierdza-stronghold-na-steamie-klasyczne-odslony-juz-od-349-zl/",
+      "publishedAt": "2026-11-28T20:30+01:00",
+      "summary": "Czas ponownie zadbać o zapasy w spichlerzu i obsadzić mury łucznikami! Na Steamie trwa wyprzedaż gier z serii Twierdza (Stronghold), w której obniżki sięgają 90%. Stronghold HD kupicie już za 3,49 zł, a kultowego Krzyżowca w wersji HD za 6,99 zł. Taniej dostępne są również inne odsłony oraz dodatki z nowymi kampaniami. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Wyprzedaz-gier-z-serii-Twierdza-Stronghold-na-Steamie-Klasyczne-odslony-juz-od-349-zl_miniaturka-224x224.jpg",
+      "articleSlug": "84796048add9",
+      "articleBody": "Czas ponownie zadbać o zapasy w spichlerzu i obsadzić mury łucznikami! Na Steamie trwa wyprzedaż gier z serii Twierdza (Stronghold), w której obniżki sięgają 90%. Stronghold HD kupicie już za 3,49 zł, a kultowego Krzyżowca w wersji HD za 6,99 zł. Taniej dostępne są również inne odsłony oraz dodatki z nowymi kampaniami. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Warhammer 40,000: Space Marine 2 z nową zawartością. Zwiastun zdradza szczegóły",
+      "sourceUrl": "https://www.ppe.pl/news/434889/warhammer-40-000-space-marine-2-z-nowa-zawartoscia-zwiastun-zdradza-szczegoly.html",
+      "publishedAt": "2026-11-28T20:16+01:00",
+      "summary": "Warhammer 40,000: Space Marine 2 zachwyciło całą naszą branże i przywróciło do życia markę, która w czasach PS3 i Xbox 360 stanowiła jeden z najlepszych przykładów produkcji widowiskowych gier akcji.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/44ae44d1908d7c00923c/44ae44d1908d7c00923c.jpg",
+      "articleSlug": "d48748febb6f",
+      "articleBody": "Warhammer 40,000: Space Marine 2 zachwyciło całą naszą branże i przywróciło do życia markę, która w czasach PS3 i Xbox 360 stanowiła jeden z najlepszych przykładów produkcji widowiskowych gier akcji."
+    },
     {
       "sourceName": "PPE",
       "title": "Snake idzie na nową misję. Metal Gear Solid zawita do świata Delta Force",
@@ -309,39 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/0f5866fc645afa06b337/0f5866fc645afa06b337.jpg",
       "articleSlug": "0b02d871e4ee",
       "articleBody": "Marka „Igrzyska śmierci” ponownie udowadnia, że nadal potrafi przyciągać do kin ogromną publiczność. „The Hunger Games: Sunrise on the Reaping” - choć nie było promowane z rozmachem charakterystycznym dla pierwszych odsłon tej adaptacj..."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "LEGO Speed Champions Lamborghini Revuelto i Huracan STO za 138,24 zł w polskich sklepach",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-speed-champions-lamborghini-revuelto-i-huracan-sto-za-13824-zl-w-polskich-sklepach/",
-      "publishedAt": "2026-11-28T14:29+01:00",
-      "summary": "Zestaw LEGO Speed Champions Lamborghini Revuelto i Huracan STO, z którego zbudujecie dwa pięknie prezentujące się sportowe auta, dostępny jest teraz taniej w ofercie polskich sklepów. Za set składający się z 607 elementów oraz dwóch minifigurek kierowców zapłacicie obecnie już 138,24 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/01/lego-speed-champions-lamborghini-revuelto-huracan-sto-2b-224x224.jpg",
-      "articleSlug": "6a8487a177f9",
-      "articleBody": "Zestaw LEGO Speed Champions Lamborghini Revuelto i Huracan STO, z którego zbudujecie dwa pięknie prezentujące się sportowe auta, dostępny jest teraz taniej w ofercie polskich sklepów. Za set składający się z 607 elementów oraz dwóch minifigurek kierowców zapłacicie obecnie już 138,24 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Uwielbiany smartfon Motorola z 256 GB, 5200 mAh, AMOLED 120 Hz - poniżej 770 zł",
-      "sourceUrl": "https://www.ppe.pl/promocje/tech/smartfony-1/434871/uwielbiany-smartfon-motorola-z-256-gb-5200-mah-amoled-120-hz-ponizej-770-zl.html",
-      "publishedAt": "2026-11-28T14:24+01:00",
-      "summary": "W sklepie internetowym X-Kom możemy nabyć wyjątkowo dobry smartfon firmy Motorola.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/119dac63293aeb955e10/119dac63293aeb955e10.webp",
-      "articleSlug": "9f1b8d717e09",
-      "articleBody": "W sklepie internetowym X-Kom możemy nabyć wyjątkowo dobry smartfon firmy Motorola."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Idealna gra na Mikołaja i coopu! LEGO Batman na PS5/XSX/NS2 poniżej 200 zł!",
-      "sourceUrl": "https://www.ppe.pl/promocje/gry/promocje/434870/idealna-gra-na-mikolaja-i-coopu-lego-batman-na-ps5-xsx-ns2-ponizej-200-zl.html",
-      "publishedAt": "2026-11-28T14:21+01:00",
-      "summary": "Jeśli szukacie fajnej gry na Mikołaja, a także takiej, która ma przyjemną fabułę czy możliwość grania na podzielonym ekranie w ramach coopu, to świetnie trafiliście.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/70f491b112c46ea33cde/70f491b112c46ea33cde.webp",
-      "articleSlug": "cf2ad4cc6399",
-      "articleBody": "Jeśli szukacie fajnej gry na Mikołaja, a także takiej, która ma przyjemną fabułę czy możliwość grania na podzielonym ekranie w ramach coopu, to świetnie trafiliście."
     }
   ],
   "indie": [
