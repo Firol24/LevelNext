@@ -1,18 +1,51 @@
 {
   "status": "rss-only",
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T19:29+01:00",
+  "updatedAt": "2026-11-29T20:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
-    "category": "PROMOCJE",
-    "title": "Pudełkowe Live a Live na Nintendo Switch za 109,99 zł na Allegro",
-    "summary": "Odnowiona wersja klasycznego jRPG, czyli LIVE A LIVE, czeka na Was w dobrej cenie na Allegro. Pudełkowe wydanie możecie dorwać już za 119 zł. Produkcja przyciąga wzrok oprawą HD-2D, łączącą pixelartowe postacie z trójwymiarowym otoczeniem, a także nietypową konstrukcją fabuły. Poznacie tu historie kilku bohaterów żyjących w różnych epokach – od prehistorii, przez Dziki Zachód, aż po odległą przyszłość – a każda z opowieści oferuje własny klimat i nieco inne podejście do rozgrywki. Czytaj więcej »",
-    "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-live-a-live-na-nintendo-switch-za-10999-zl-na-allegro/",
-    "articleSlug": "99c3fa1a6b0a",
-    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2023/08/live-a-live-switch-scaled.jpg"
+    "category": "WIADOMOŚCI",
+    "title": "Kroniki lasu. Wildwood (2026) - recenzja filmu [Monolith]. Szczytowe osiągnięcie animacji poklatkowej",
+    "summary": "Mieszkająca w Portland, nastoletnia Prue przeżywa koszmar, kiedy jej malutki braciszek zostaje porwany przez stado wron i zawleczony do lasu po drugiej stronie torów. Zdeterminowana aby uratować malucha, wspomagana przez kolegę ze szkoły, zapuszcz...",
+    "sourceUrl": "https://www.ppe.pl/recenzje/434928/kroniki-lasu-wildwood-2026-recenzja-filmu-monolith-szczytowe-osiagniecie-animacji-poklatkowej.html",
+    "articleSlug": "b6b084fd6ad3",
+    "imageUrl": "https://pliki.ppe.pl/storage/e1c56b2287205897917f/e1c56b2287205897917f.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Kroniki lasu. Wildwood (2026) - recenzja filmu [Monolith]. Szczytowe osiągnięcie animacji poklatkowej",
+      "sourceUrl": "https://www.ppe.pl/recenzje/434928/kroniki-lasu-wildwood-2026-recenzja-filmu-monolith-szczytowe-osiagniecie-animacji-poklatkowej.html",
+      "publishedAt": "2026-11-29T20:00+01:00",
+      "summary": "Mieszkająca w Portland, nastoletnia Prue przeżywa koszmar, kiedy jej malutki braciszek zostaje porwany przez stado wron i zawleczony do lasu po drugiej stronie torów. Zdeterminowana aby uratować malucha, wspomagana przez kolegę ze szkoły, zapuszcz...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/e1c56b2287205897917f/e1c56b2287205897917f.jpg",
+      "articleSlug": "b6b084fd6ad3",
+      "articleBody": "Mieszkająca w Portland, nastoletnia Prue przeżywa koszmar, kiedy jej malutki braciszek zostaje porwany przez stado wron i zawleczony do lasu po drugiej stronie torów. Zdeterminowana aby uratować malucha, wspomagana przez kolegę ze szkoły, zapuszcz..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Tygodniowe podsumowanie promocji Steam. Wyprzedaż Black Friday 2026 ruszyła! Najlepsze okazje z rabatami do -90%",
+      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/tygodniowe-podsumowanie-promocji-steam-wyprzedaz-black-friday-2026-ruszyla-najlepsze-okazje-z-rabatami-do-90/",
+      "publishedAt": "2026-11-29T19:54+01:00",
+      "summary": "Łowcy, ostatnie w tym miesiącu tygodniowe podsumowanie promocji na Steamie zbiegło się z kulminacją Czarnego Piątku 2026. Przygotowaliśmy dla Was z tej okazji przegląd ofert z rabatami sięgającymi 90% i cenami już od 4,97 zł, obejmujący zarówno głośne produkcje, jak i mniejsze gry niezależne. Wśród propozycji znajdziecie między innymi Cyberpunk 2077 za 59,70 zł, Warhammer 40,000: Space Marine 2 za 52,49 zł, Terminator: Resistance za 31,20 zł oraz Terra Nil za 28,74 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Tygodniowe-podsumowanie-promocji-Steam.-Wyprzedaz-Black-Friday-2026-ruszyla-Najlepsze-okazje-z-rabatami-do-90__miniaturka-224x224.jpg",
+      "articleSlug": "3242662ce6b3",
+      "articleBody": "Łowcy, ostatnie w tym miesiącu tygodniowe podsumowanie promocji na Steamie zbiegło się z kulminacją Czarnego Piątku 2026. Przygotowaliśmy dla Was z tej okazji przegląd ofert z rabatami sięgającymi 90% i cenami już od 4,97 zł, obejmujący zarówno głośne produkcje, jak i mniejsze gry niezależne. Wśród propozycji znajdziecie między innymi Cyberpunk 2077 za 59,70 zł, Warhammer 40,000: Space Marine 2 za 52,49 zł, Terminator: Resistance za 31,20 zł oraz Terra Nil za 28,74 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Xbox Game Development Kit wyciekł? Nowe narzędzia Microsoftu mogą pomóc w nieoficjalnym porcie GTA VI na PC",
+      "sourceUrl": "https://www.ppe.pl/news/434987/xbox-game-development-kit-wyciekl-nowe-narzedzia-microsoftu-moga-pomoc-w-nieoficjalnym-porcie-gta-vi-na-pc.html",
+      "publishedAt": "2026-11-29T19:47+01:00",
+      "summary": "Społeczność zajmująca się nieoficjalnymi portami gier może mieć kolejny powód do zadowolenia, ponieważ w sieci pojawiły się informacje o materiałach, które mogą znacząco ułatwić przenoszenie produkcji z konsol Xbox na PC.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/f5abbc7116dfc4f415e0/f5abbc7116dfc4f415e0.jpg",
+      "articleSlug": "667cc8cbf2b8",
+      "articleBody": "Społeczność zajmująca się nieoficjalnymi portami gier może mieć kolejny powód do zadowolenia, ponieważ w sieci pojawiły się informacje o materiałach, które mogą znacząco ułatwić przenoszenie produkcji z konsol Xbox na PC."
+    },
     {
       "sourceName": "Łowcy Gier",
       "title": "Pudełkowe Live a Live na Nintendo Switch za 109,99 zł na Allegro",
@@ -309,39 +342,6 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Wyprzedaz-gier-z-serii-Twierdza-Stronghold-na-Steamie-Klasyczne-odslony-juz-od-349-zl_miniaturka1-224x224.jpg",
       "articleSlug": "db19626984d2",
       "articleBody": "Czas ponownie wyruszyć na wiedźmiński szlak lub przemierzyć ulice Night City! Na Steamie trwa wyprzedaż produkcji CD PROJEKT RED, w której wybrane gry i dodatki polskiego studia przeceniono nawet o 85%. Cyberpunk 2077 kupicie za 59,70 zł, pierwszego Wiedźmina w Edycji Rozszerzonej za 4,49 zł, a Wiedźmina 2: Zabójcy Królów za 5,99 zł – taniej dostępne są również m.in. Widmo Wolności oraz Wojna Krwi: Wiedźmińskie Opowieści. Jeśli chcecie z kolei kupić Dziki Gon w wersji na platformę Valve, to jego cena wynosi aktualnie 59,99 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Nowy Assassin’s Creed nabiera kształtów. Twórca składa graczom ważną obietnicę",
-      "sourceUrl": "https://www.ppe.pl/news/434973/nowy-assassin-s-creed-nabiera-ksztaltow-tworca-sklada-graczom-wazna-obietnice.html",
-      "publishedAt": "2026-11-29T13:30+01:00",
-      "summary": "Po sześciu latach od pierwszej zapowiedzi aktorski „Assassin’s Creed” od Netfliksa wreszcie wykonał ważny krok w stronę premiery. Zdjęcia zakończono w listopadzie 2026 roku, a reżyser Stefan Schwartz zajmuje się obecnie montażem. Produkcj...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/0e425edbd407d8d97f0d/0e425edbd407d8d97f0d.jpg",
-      "articleSlug": "34f9d925206f",
-      "articleBody": "Po sześciu latach od pierwszej zapowiedzi aktorski „Assassin’s Creed” od Netfliksa wreszcie wykonał ważny krok w stronę premiery. Zdjęcia zakończono w listopadzie 2026 roku, a reżyser Stefan Schwartz zajmuje się obecnie montażem. Produkcj..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Najważniejsza impreza roku - tych 5 gier nie może zabraknąć",
-      "sourceUrl": "https://www.ppe.pl/publicystyka/434795/najwazniejsza-impreza-roku-tych-5-gier-nie-moze-zabraknac.html",
-      "publishedAt": "2026-11-29T13:00+01:00",
-      "summary": "Końcówka 2026 roku mija w branży gier w atmosferze, jakiej dawno nie było. Jeszcze dobrze nie ochłonęliśmy po premierze GTA 6, które właśnie wywróciło cały rynek do góry nogami, a przecież cały mijający rok zaserwował nam masę świetn...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/eb4444f2a871bacfea25/eb4444f2a871bacfea25.webp",
-      "articleSlug": "4d4963474f3a",
-      "articleBody": "Końcówka 2026 roku mija w branży gier w atmosferze, jakiej dawno nie było. Jeszcze dobrze nie ochłonęliśmy po premierze GTA 6, które właśnie wywróciło cały rynek do góry nogami, a przecież cały mijający rok zaserwował nam masę świetn..."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Promocje na podkładki pod myszkę w Media Markt! Przegląd ofert z cenami od 19,99 zł",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/promocje-na-podkladki-pod-myszke-w-media-markt-przeglad-ofert-z-cenami-od-1999-zl/",
-      "publishedAt": "2026-11-29T13:00+01:00",
-      "summary": "Dzięki ofercie sklepu internetowego Media Markt możecie teraz niewielkim kosztem odświeżyć swoje stanowisko do gier czy pracy. W naszym przeglądzie podkładek pod myszkę uwzględniliśmy m.in. podświetlaną KRÜGER & MATZ KM0764 za 19,99 zł, Logitech G240 za 29,90 zł oraz dużą matę Genesis Carbon 500 Ultra Wave za 49 zł. Coś dla siebie znajdą zarówno zwolennicy prostych, czarnych modeli, jak i miłośnicy podświetlenia oraz gamingowych motywów. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Promocje-na-podkladki-pod-myszke-w-Media-Markt-Przeglad-ofert-z-cenami-od-1999-zl_miniaturka-224x224.jpg",
-      "articleSlug": "a636bd481808",
-      "articleBody": "Dzięki ofercie sklepu internetowego Media Markt możecie teraz niewielkim kosztem odświeżyć swoje stanowisko do gier czy pracy. W naszym przeglądzie podkładek pod myszkę uwzględniliśmy m.in. podświetlaną KRÜGER & MATZ KM0764 za 19,99 zł, Logitech G240 za 29,90 zł oraz dużą matę Genesis Carbon 500 Ultra Wave za 49 zł. Coś dla siebie znajdą zarówno zwolennicy prostych, czarnych modeli, jak i miłośnicy podświetlenia oraz gamingowych motywów. Czytaj więcej »"
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -529,5 +529,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "16cbcb38e3d5882601872bb087d0eaaed24c06892eac5048a5e4291291c66eea"
+  "editorialHash": "1291a2ef5e567713f26fcfa05061f971d00afa0941bc73e3337c26a3d015cc8d"
 }
