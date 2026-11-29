@@ -1,18 +1,62 @@
 {
   "status": "rss-only",
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T12:01+01:00",
+  "updatedAt": "2026-11-29T13:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "9 dni wystarczyło, by pierwszy gracz ukończył GTA 6 w 100% i zdobył mityczne osiągnięcie na Xboxach",
-    "summary": "Dziewięć dni po premierze GTA 6 pojawił się pierwszy gracz, który ukończył produkcję w 100% na konsoli Xbox. Każdego dnia spędzał z nią niemal 17 godzin.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/9-dni-wystarczylo-by-pierwszy-gracz-ukonczyl-gta-6-w-100-i-zdobyl/z4324d7",
-    "articleSlug": "62b938b8786c",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/533646576.jpg"
+    "title": "Najważniejsza impreza roku - tych 5 gier nie może zabraknąć",
+    "summary": "Końcówka 2026 roku mija w branży gier w atmosferze, jakiej dawno nie było. Jeszcze dobrze nie ochłonęliśmy po premierze GTA 6, które właśnie wywróciło cały rynek do góry nogami, a przecież cały mijający rok zaserwował nam masę świetn...",
+    "sourceUrl": "https://www.ppe.pl/publicystyka/434795/najwazniejsza-impreza-roku-tych-5-gier-nie-moze-zabraknac.html",
+    "articleSlug": "4d4963474f3a",
+    "imageUrl": "https://pliki.ppe.pl/storage/eb4444f2a871bacfea25/eb4444f2a871bacfea25.webp"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Najważniejsza impreza roku - tych 5 gier nie może zabraknąć",
+      "sourceUrl": "https://www.ppe.pl/publicystyka/434795/najwazniejsza-impreza-roku-tych-5-gier-nie-moze-zabraknac.html",
+      "publishedAt": "2026-11-29T13:00+01:00",
+      "summary": "Końcówka 2026 roku mija w branży gier w atmosferze, jakiej dawno nie było. Jeszcze dobrze nie ochłonęliśmy po premierze GTA 6, które właśnie wywróciło cały rynek do góry nogami, a przecież cały mijający rok zaserwował nam masę świetn...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/eb4444f2a871bacfea25/eb4444f2a871bacfea25.webp",
+      "articleSlug": "4d4963474f3a",
+      "articleBody": "Końcówka 2026 roku mija w branży gier w atmosferze, jakiej dawno nie było. Jeszcze dobrze nie ochłonęliśmy po premierze GTA 6, które właśnie wywróciło cały rynek do góry nogami, a przecież cały mijający rok zaserwował nam masę świetn..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Promocje na podkładki pod myszkę w Media Markt! Przegląd ofert z cenami od 19,99 zł",
+      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/promocje-na-podkladki-pod-myszke-w-media-markt-przeglad-ofert-z-cenami-od-1999-zl/",
+      "publishedAt": "2026-11-29T13:00+01:00",
+      "summary": "Dzięki ofercie sklepu internetowego Media Markt możecie teraz niewielkim kosztem odświeżyć swoje stanowisko do gier czy pracy. W naszym przeglądzie podkładek pod myszkę uwzględniliśmy m.in. podświetlaną KRÜGER & MATZ KM0764 za 19,99 zł, Logitech G240 za 29,90 zł oraz dużą matę Genesis Carbon 500 Ultra Wave za 49 zł. Coś dla siebie znajdą zarówno zwolennicy prostych, czarnych modeli, jak i miłośnicy podświetlenia oraz gamingowych motywów. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Promocje-na-podkladki-pod-myszke-w-Media-Markt-Przeglad-ofert-z-cenami-od-1999-zl_miniaturka-224x224.jpg",
+      "articleSlug": "a636bd481808",
+      "articleBody": "Dzięki ofercie sklepu internetowego Media Markt możecie teraz niewielkim kosztem odświeżyć swoje stanowisko do gier czy pracy. W naszym przeglądzie podkładek pod myszkę uwzględniliśmy m.in. podświetlaną KRÜGER & MATZ KM0764 za 19,99 zł, Logitech G240 za 29,90 zł oraz dużą matę Genesis Carbon 500 Ultra Wave za 49 zł. Coś dla siebie znajdą zarówno zwolennicy prostych, czarnych modeli, jak i miłośnicy podświetlenia oraz gamingowych motywów. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Uncharted w świecie Star Wars? Wyciekła skasowana gra z uniwersum Gwiezdnych Wojen od EA",
+      "sourceUrl": "https://www.ppe.pl/news/434915/uncharted-w-swiecie-star-wars-wyciekla-skasowana-gra-z-uniwersum-gwiezdnych-wojen-od-ea.html",
+      "publishedAt": "2026-11-29T12:30+01:00",
+      "summary": "Do Internetu trafiło trzyminutowe nagranie prezentujące wczesną wersję Star Wars: Orca - skasowanej gry z otwartym światem rozwijanej przez EA Vancouver. Materiał ma charakter koncepcyjny, dlatego widać na nim głównie pozbawione tekstur modele,...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/dabda15d272d64714689/dabda15d272d64714689.jpg",
+      "articleSlug": "887c59b00690",
+      "articleBody": "Do Internetu trafiło trzyminutowe nagranie prezentujące wczesną wersję Star Wars: Orca - skasowanej gry z otwartym światem rozwijanej przez EA Vancouver. Materiał ma charakter koncepcyjny, dlatego widać na nim głównie pozbawione tekstur modele,..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Słuchawki bezprzewodowe Marshall Major V za 229 zł (240 zł taniej) w Media Markt",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/sluchawki-bezprzewodowe-marshall-major-v-za-229-zl-240-zl-taniej-w-media-markt/",
+      "publishedAt": "2026-11-29T12:27+01:00",
+      "summary": "Bardzo dobra okazja na zakup znanych i powszechnie lubianych słuchawek Marshall Major V jest teraz do dorwania za sprawą oferty Black Friday 2026 na stronie sklepu internetowego Media Markt. Model, który pozwala na pracę do 100 godzin na jednym ładowaniu, o kompaktowej, składanej konstrukcji i świetnym brzmieniu kupicie już za 229 zł. Mowa tutaj o niebieskim wariancie kolorystycznym urządzenia. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Sluchawki-bezprzewodowe-Marshall-Major-V-za-229-zl-146-zl-taniej-w-RTV-Euro-AGD_miniaturka-224x224.jpg",
+      "articleSlug": "b4155be88a3e",
+      "articleBody": "Bardzo dobra okazja na zakup znanych i powszechnie lubianych słuchawek Marshall Major V jest teraz do dorwania za sprawą oferty Black Friday 2026 na stronie sklepu internetowego Media Markt. Model, który pozwala na pracę do 100 godzin na jednym ładowaniu, o kompaktowej, składanej konstrukcji i świetnym brzmieniu kupicie już za 229 zł. Mowa tutaj o niebieskim wariancie kolorystycznym urządzenia. Czytaj więcej »"
+    },
     {
       "sourceName": "GRY-Online",
       "title": "9 dni wystarczyło, by pierwszy gracz ukończył GTA 6 w 100% i zdobył mityczne osiągnięcie na Xboxach",
@@ -45,6 +89,17 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533483984.jpg",
       "articleSlug": "7017e41fa714",
       "articleBody": "W tym roku nie brakuje polskich premier na Netflixie. Jeszcze w grudniu obejrzymy kolejną produkcję z rodzimymi gwiazdami. Zobaczcie, jak zapowiada się Bunt."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Dla tej gry złożyłem najwyższą ofiarę. 15 lat temu To the Moon wywołało we mnie katharsis",
+      "sourceUrl": "https://cdaction.pl/teksty/dla-tej-gry-zlozylem-najwyzsza-ofiare-15-lat-temu-to-the-moon-wywolalo-we-mnie-katharsis/",
+      "publishedAt": "2026-11-29T12:00+01:00",
+      "summary": "15 lat temu odkryłem, że samo granie już mi nie wystarcza. W moim umyśle pojawiła się abstrakcyjna potrzeba, którą nie do końca rozumiałem. I do dziś nie rozumiem.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/ss_23b844b452cacfaaef177f78f99793ae527bb273.1920x1080.jpg",
+      "articleSlug": "55abb23ee4de",
+      "articleBody": "15 lat temu odkryłem, że samo granie już mi nie wystarcza. W moim umyśle pojawiła się abstrakcyjna potrzeba, którą nie do końca rozumiałem. I do dziś nie rozumiem."
     },
     {
       "sourceName": "PPE",
@@ -287,61 +342,6 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533399176.jpg",
       "articleSlug": "10e15e3ce78d",
       "articleBody": "W Afryce pobito rekord najdłuższego składu kolejowego na świecie. Skład liczący prawie 700 wagonów wraz z lokomotywami mierzył ponad 7,5 kilometra."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Aktor głosowy Michaela z GTA 5 odpowiada graczom narzekającym na Lucię. „Czym w ogóle jest woke?”",
-      "sourceUrl": "https://cdaction.pl/newsy/aktor-glosowy-michaela-z-gta-5-odpowiada-graczom-narzekajacym-na-lucie-czym-w-ogole-jest-woke/",
-      "publishedAt": "2026-11-28T13:58+01:00",
-      "summary": "Wydaje się jednak, że krytyka graczy dotyczy czegoś innego.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/09/Zrzut-ekranu-2026-09-4-o-12.21.46-1260x662.jpg",
-      "articleSlug": "3c2e4d546f42",
-      "articleBody": "Wydaje się jednak, że krytyka graczy dotyczy czegoś innego."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Pudełkowe The Blood of Dawnwalker Launch Edition na PS5 + Steelbook za 174,11 zł na Allegro",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-the-blood-of-dawnwalker-launch-edition-na-ps5-steelbook-za-17411-zl-na-allegro/",
-      "publishedAt": "2026-11-28T13:24+01:00",
-      "summary": "Premiera The Blood of Dawnwalker miała miejsce już jakiś czas temu. Produkcja od studia Rebel Wolves, czyli zespołu założonego przez twórców Wiedźmina 3 i Cyberpunk 2077, pojawiła się na rynku 3 września. Jeśli recenzje, prezentacje oraz gameplaye was przekonały do chęci zakupu, to za pośrednictwem serwisu Allegro możecie zakupić tanio wydanie fizyczne na konsolę PlayStation 5 w wersji z limitowanym steelbookiem. Cena The Blood of Dawnwalker Launch Edition wynosi aktualnie 174,11 zł! Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/05/Promocja-na-The-Blood-of-Dawnwalker-ps5_miniaturka-224x224.jpg",
-      "articleSlug": "73f4f083ed58",
-      "articleBody": "Premiera The Blood of Dawnwalker miała miejsce już jakiś czas temu. Produkcja od studia Rebel Wolves, czyli zespołu założonego przez twórców Wiedźmina 3 i Cyberpunk 2077, pojawiła się na rynku 3 września. Jeśli recenzje, prezentacje oraz gameplaye was przekonały do chęci zakupu, to za pośrednictwem serwisu Allegro możecie zakupić tanio wydanie fizyczne na konsolę PlayStation 5 w wersji z limitowanym steelbookiem. Cena The Blood of Dawnwalker Launch Edition wynosi aktualnie 174,11 zł! Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Wyprzedaż Black Friday 2026 w Sklepie LEGO. Gigantyczny zestaw Titanic w rekordowej cenie!",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/wyprzedaz-black-friday-2026-w-sklepie-lego-gigantyczny-zestaw-titanic-w-rekordowej-cenie/",
-      "publishedAt": "2026-11-28T13:18+01:00",
-      "summary": "W oficjalnym Sklepie LEGO trwa wyprzedaż Black Friday 2026. W ramach promocji przygotowano wyjątkowe zniżki sięgające nawet 500 zł. To jednak nie koniec atrakcji – zamówienie za odpowiednią kwotę pozwala odebrać do dwóch upominków LEGO za darmo ! Akcja potrwa jedynie do 29 listopada, więc nie zwlekajcie z potencjalnymi zakupami, które mogą idealnie nadać się jako prezent dla fanów duńskich klocków. Na szczególną uwagę zasługuje tutaj gargantuicznych rozmiarów model LEGO Icons – Titanic. Składający się z imponującej liczby 9090 elementów zestaw dostepny jest w historycznie najniższej cenie 2464,99 zł! Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Wyprzedaz-Black-Friday-2026-w-Sklepie-LEGO.-Gigantyczny-zestaw-Titanic-w-rekordowej-cenie_miniaturka-224x224.jpg",
-      "articleSlug": "b813931be8eb",
-      "articleBody": "W oficjalnym Sklepie LEGO trwa wyprzedaż Black Friday 2026. W ramach promocji przygotowano wyjątkowe zniżki sięgające nawet 500 zł. To jednak nie koniec atrakcji – zamówienie za odpowiednią kwotę pozwala odebrać do dwóch upominków LEGO za darmo ! Akcja potrwa jedynie do 29 listopada, więc nie zwlekajcie z potencjalnymi zakupami, które mogą idealnie nadać się jako prezent dla fanów duńskich klocków. Na szczególną uwagę zasługuje tutaj gargantuicznych rozmiarów model LEGO Icons – Titanic. Składający się z imponującej liczby 9090 elementów zestaw dostepny jest w historycznie najniższej cenie 2464,99 zł! Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Grafika GTA 6 jest „prawie doskonała”. Jedna rzecz bardziej zachwycała byłego pracownika Rockstara w RDR2",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/grafika-gta-6-jest-prawie-doskonala-jedna-rzecz-bardziej-zachwyca/zf324d2",
-      "publishedAt": "2026-11-28T12:46+01:00",
-      "summary": "Artysta, który pracował zarówno przy Red Dead Redemption 2, jak i przy Grand Theft Auto VI, pokazał, jakie elementy były wykonane lepiej w starszej grze Rockstara.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533562367.jpg",
-      "articleSlug": "548ec857e8e0",
-      "articleBody": "Artysta, który pracował zarówno przy Red Dead Redemption 2, jak i przy Grand Theft Auto VI, pokazał, jakie elementy były wykonane lepiej w starszej grze Rockstara."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Największy sukces w karierze Nicolasa Cage’a wreszcie jest w streamingu. Film z 92% na Rotten Tomatoes przyniósł mu Oscara",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/po-latach-najwiekszy-sukces-w-karierze-nicolasa-cagea-ktory-przyn/zd324bb",
-      "publishedAt": "2026-11-28T12:00+01:00",
-      "summary": "Jeden z najważniejszych filmów Nicolasa Cage&apos;a od niedawna wreszcie dostępny jest w streamingu. Widzowie mogą przypomnieć sobie znakomitą rolę, która ponad 30 lat temu przyniosła artyście Oscara.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533475948.jpg",
-      "articleSlug": "c00d3e1c3a4e",
-      "articleBody": "Jeden z najważniejszych filmów Nicolasa Cage&apos;a od niedawna wreszcie dostępny jest w streamingu. Widzowie mogą przypomnieć sobie znakomitą rolę, która ponad 30 lat temu przyniosła artyście Oscara."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -529,5 +529,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "16cbcb38e3d5882601872bb087d0eaaed24c06892eac5048a5e4291291c66eea"
+  "editorialHash": "1291a2ef5e567713f26fcfa05061f971d00afa0941bc73e3337c26a3d015cc8d"
 }
