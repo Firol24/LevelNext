@@ -1,18 +1,73 @@
 {
   "status": "rss-only",
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T13:01+01:00",
+  "updatedAt": "2026-11-29T14:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Najważniejsza impreza roku - tych 5 gier nie może zabraknąć",
-    "summary": "Końcówka 2026 roku mija w branży gier w atmosferze, jakiej dawno nie było. Jeszcze dobrze nie ochłonęliśmy po premierze GTA 6, które właśnie wywróciło cały rynek do góry nogami, a przecież cały mijający rok zaserwował nam masę świetn...",
-    "sourceUrl": "https://www.ppe.pl/publicystyka/434795/najwazniejsza-impreza-roku-tych-5-gier-nie-moze-zabraknac.html",
-    "articleSlug": "4d4963474f3a",
-    "imageUrl": "https://pliki.ppe.pl/storage/eb4444f2a871bacfea25/eb4444f2a871bacfea25.webp"
+    "title": "Najważniejsze premiery grudnia na streamingach. Tych seriali nie możecie przegapić!",
+    "summary": "Grudzień ma wyjątkowy talent do robienia człowiekowi bałaganu w kalendarzu. Z jednej strony święta, zakupy, spotkania i nadrabianie wszystkiego, co odkładaliśmy przez poprzednie jedenaście miesięcy. Z drugiej platformy streamingowe najwyraźni...",
+    "sourceUrl": "https://www.ppe.pl/publicystyka/434280/najwazniejsze-premiery-grudnia-na-streamingach-tych-seriali-nie-mozecie-przegapic.html",
+    "articleSlug": "f8227f1e571e",
+    "imageUrl": "https://pliki.ppe.pl/storage/8afa79a2fcfed1d40af3/8afa79a2fcfed1d40af3.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Najważniejsze premiery grudnia na streamingach. Tych seriali nie możecie przegapić!",
+      "sourceUrl": "https://www.ppe.pl/publicystyka/434280/najwazniejsze-premiery-grudnia-na-streamingach-tych-seriali-nie-mozecie-przegapic.html",
+      "publishedAt": "2026-11-29T14:00+01:00",
+      "summary": "Grudzień ma wyjątkowy talent do robienia człowiekowi bałaganu w kalendarzu. Z jednej strony święta, zakupy, spotkania i nadrabianie wszystkiego, co odkładaliśmy przez poprzednie jedenaście miesięcy. Z drugiej platformy streamingowe najwyraźni...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/8afa79a2fcfed1d40af3/8afa79a2fcfed1d40af3.jpg",
+      "articleSlug": "f8227f1e571e",
+      "articleBody": "Grudzień ma wyjątkowy talent do robienia człowiekowi bałaganu w kalendarzu. Z jednej strony święta, zakupy, spotkania i nadrabianie wszystkiego, co odkładaliśmy przez poprzednie jedenaście miesięcy. Z drugiej platformy streamingowe najwyraźni..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Pudełkowe Pokemon Legends Z-A na Nintendo Switch za 138,89 zł w Empiku",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-pokemon-legends-z-a-na-nintendo-switch-za-13889-zl-w-empiku/",
+      "publishedAt": "2026-11-29T14:00+01:00",
+      "summary": "Bardzo dobra okazja na zakup Pokemon Legends Z-A w wersji na Nintendo Switch pojawiła się w ofercie sklepu internetowego Empik. Ekskluzywna gra na konsolę giganta z Kioto, która przeniesie Was do regionu Kalos, a dokładniej do miasta Lumiose, może być Wasza za 138,89 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/11/pokemon-legends-z-a-miniaturka-224x224.jpg",
+      "articleSlug": "51d883f945af",
+      "articleBody": "Bardzo dobra okazja na zakup Pokemon Legends Z-A w wersji na Nintendo Switch pojawiła się w ofercie sklepu internetowego Empik. Ekskluzywna gra na konsolę giganta z Kioto, która przeniesie Was do regionu Kalos, a dokładniej do miasta Lumiose, może być Wasza za 138,89 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Powrót do Śródziemia na PS5 i Xbox Series X|S coraz bliżej! Middle-earth: The Shadow Bundle z nowym ratingiem",
+      "sourceUrl": "https://www.ppe.pl/news/434976/powrot-do-srodziemia-na-ps5-i-xbox-series-x-s-coraz-blizej-middle-earth-the-shadow-bundle-z-nowym-ratingiem.html",
+      "publishedAt": "2026-11-29T13:45+01:00",
+      "summary": "Wygląda na to, że już wkrótce także posiadacze PlayStation 5 i Xbox Series X|S będą mogli powrócić do dwóch części Śródziemia.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/16f7e30c782d9fb45fde/16f7e30c782d9fb45fde.jpg",
+      "articleSlug": "cf89310bea57",
+      "articleBody": "Wygląda na to, że już wkrótce także posiadacze PlayStation 5 i Xbox Series X|S będą mogli powrócić do dwóch części Śródziemia."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Wyprzedaż gier CD PROJEKT RED na Steamie! Wiedźmin od 4,49 zł, Cyberpunk 2077 za 59,70 zł",
+      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/wyprzedaz-gier-cd-projekt-red-na-steamie-wiedzmin-od-449-zl-cyberpunk-2077-za-5970-zl/",
+      "publishedAt": "2026-11-29T13:30+01:00",
+      "summary": "Czas ponownie wyruszyć na wiedźmiński szlak lub przemierzyć ulice Night City! Na Steamie trwa wyprzedaż produkcji CD PROJEKT RED, w której wybrane gry i dodatki polskiego studia przeceniono nawet o 85%. Cyberpunk 2077 kupicie za 59,70 zł, pierwszego Wiedźmina w Edycji Rozszerzonej za 4,49 zł, a Wiedźmina 2: Zabójcy Królów za 5,99 zł – taniej dostępne są również m.in. Widmo Wolności oraz Wojna Krwi: Wiedźmińskie Opowieści. Jeśli chcecie z kolei kupić Dziki Gon w wersji na platformę Valve, to jego cena wynosi aktualnie 59,99 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Wyprzedaz-gier-z-serii-Twierdza-Stronghold-na-Steamie-Klasyczne-odslony-juz-od-349-zl_miniaturka1-224x224.jpg",
+      "articleSlug": "db19626984d2",
+      "articleBody": "Czas ponownie wyruszyć na wiedźmiński szlak lub przemierzyć ulice Night City! Na Steamie trwa wyprzedaż produkcji CD PROJEKT RED, w której wybrane gry i dodatki polskiego studia przeceniono nawet o 85%. Cyberpunk 2077 kupicie za 59,70 zł, pierwszego Wiedźmina w Edycji Rozszerzonej za 4,49 zł, a Wiedźmina 2: Zabójcy Królów za 5,99 zł – taniej dostępne są również m.in. Widmo Wolności oraz Wojna Krwi: Wiedźmińskie Opowieści. Jeśli chcecie z kolei kupić Dziki Gon w wersji na platformę Valve, to jego cena wynosi aktualnie 59,99 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nowy Assassin’s Creed nabiera kształtów. Twórca składa graczom ważną obietnicę",
+      "sourceUrl": "https://www.ppe.pl/news/434973/nowy-assassin-s-creed-nabiera-ksztaltow-tworca-sklada-graczom-wazna-obietnice.html",
+      "publishedAt": "2026-11-29T13:30+01:00",
+      "summary": "Po sześciu latach od pierwszej zapowiedzi aktorski „Assassin’s Creed” od Netfliksa wreszcie wykonał ważny krok w stronę premiery. Zdjęcia zakończono w listopadzie 2026 roku, a reżyser Stefan Schwartz zajmuje się obecnie montażem. Produkcj...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/0e425edbd407d8d97f0d/0e425edbd407d8d97f0d.jpg",
+      "articleSlug": "34f9d925206f",
+      "articleBody": "Po sześciu latach od pierwszej zapowiedzi aktorski „Assassin’s Creed” od Netfliksa wreszcie wykonał ważny krok w stronę premiery. Zdjęcia zakończono w listopadzie 2026 roku, a reżyser Stefan Schwartz zajmuje się obecnie montażem. Produkcj..."
+    },
     {
       "sourceName": "PPE",
       "title": "Najważniejsza impreza roku - tych 5 gier nie może zabraknąć",
@@ -287,61 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/70f491b112c46ea33cde/70f491b112c46ea33cde.webp",
       "articleSlug": "cf2ad4cc6399",
       "articleBody": "Jeśli szukacie fajnej gry na Mikołaja, a także takiej, która ma przyjemną fabułę czy możliwość grania na podzielonym ekranie w ramach coopu, to świetnie trafiliście."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Extra cena za lokalizator Samsung SmartTag 2 - za 49 zł zamiast 169 zł za sztukę",
-      "sourceUrl": "https://www.ppe.pl/promocje/tech/technologie-1/414625/extra-cena-za-lokalizator-samsung-smarttag-2-za-58-zl-za-sztuke.html",
-      "publishedAt": "2026-11-28T14:20+01:00",
-      "summary": "W sklepie Media Expert nabędziemy lokalizator przyszykowany przez firmę Samsung.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/736065fde43505aa5aba/736065fde43505aa5aba.jpg",
-      "articleSlug": "1e790f79f3fe",
-      "articleBody": "W sklepie Media Expert nabędziemy lokalizator przyszykowany przez firmę Samsung."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Spraw sobie Gearsy na PS5 - wersja Reloaded za 89 zł tylko do wyczerpania zapasów",
-      "sourceUrl": "https://www.ppe.pl/promocje/gry/promocje/415383/spraw-sobie-gearsy-na-ps5-wersja-reloaded-za-89-zl-tylko-do-wyczerpania-zapasow.html",
-      "publishedAt": "2026-11-28T14:19+01:00",
-      "summary": "W sklepie RTV Euro AGD wystartowała dzisiaj promocja na Gears of War Reloaded.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/411046352b2231fe03a1/411046352b2231fe03a1.jpg",
-      "articleSlug": "ff56cdd139e3",
-      "articleBody": "W sklepie RTV Euro AGD wystartowała dzisiaj promocja na Gears of War Reloaded."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Jak łatwo zarobić w GTA 6? Oto najprostsze sposoby na wzbogacenie się",
-      "sourceUrl": "https://cdaction.pl/teksty/jak-latwo-zarobic-w-gta-6-oto-najprostsze-sposoby-na-wzbogacenie-sie/",
-      "publishedAt": "2026-11-28T14:16+01:00",
-      "summary": "Nowy hit Rockstara zapewnia wiele możliwości powiększania majątku. Jest ich jednak tyle, że czasem nie wiadomo, za co się złapać. Postanowiłem więc podać wam pomocną dłoń i podpowiedzieć, jak najskuteczniej zarabiać w Grand Theft Auto 6.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Boobie-Ike-w-klubie-GTA-6-1260x709.webp",
-      "articleSlug": "ae4ae4c21d96",
-      "articleBody": "Nowy hit Rockstara zapewnia wiele możliwości powiększania majątku. Jest ich jednak tyle, że czasem nie wiadomo, za co się złapać. Postanowiłem więc podać wam pomocną dłoń i podpowiedzieć, jak najskuteczniej zarabiać w Grand Theft Auto 6."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Za darmo to uczciwa cena. Najlepsze darmowe gry na PC i konsole (28.11)",
-      "sourceUrl": "https://lowcygier.pl/darmowe/za-darmo-to-uczciwa-cena-najlepsze-darmowe-gry-na-pc-i-konsole-28-11/",
-      "publishedAt": "2026-11-28T14:05+01:00",
-      "summary": "Łowcy, czas na ostatnią w listopadzie odsłona wpisu omawiającego darmowe gry na PC i konsole, a także prezentującego tytuły, które w ciągu ostatniego tygodnia rozbudowały katalogi największych subskrypcji, takich jak Xbox Game Pass, PlayStation Plus czy Amazon Luna (wcześniej znanej jako Prime Gaming) . Nasz artykuł pozwoli Wam pozostać na bieżąco z nowościami, a także zgarnąć kilka fajnych gier za darmo. Życzymy udanego weekendu! 🙂 Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/08/Za-darmo-to-uczciwa-cena.-Najlepsze-darmowe-gry-na-PC-i-konsole-23.08_miniaturka3-224x224.jpg",
-      "articleSlug": "06557e33ae8f",
-      "articleBody": "Łowcy, czas na ostatnią w listopadzie odsłona wpisu omawiającego darmowe gry na PC i konsole, a także prezentującego tytuły, które w ciągu ostatniego tygodnia rozbudowały katalogi największych subskrypcji, takich jak Xbox Game Pass, PlayStation Plus czy Amazon Luna (wcześniej znanej jako Prime Gaming) . Nasz artykuł pozwoli Wam pozostać na bieżąco z nowościami, a także zgarnąć kilka fajnych gier za darmo. Życzymy udanego weekendu! 🙂 Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Uruchomili pociąg o długości 7,6 kilometra, składający się z 696 wagonów, i twierdzą, że pobili tym samym światowy rekord długości",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/uruchomili-pociag-o-dlugosci-76-kilometra-skladajacy-sie-z-696-wa/z53249c",
-      "publishedAt": "2026-11-28T14:00+01:00",
-      "summary": "W Afryce pobito rekord najdłuższego składu kolejowego na świecie. Skład liczący prawie 700 wagonów wraz z lokomotywami mierzył ponad 7,5 kilometra.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533399176.jpg",
-      "articleSlug": "10e15e3ce78d",
-      "articleBody": "W Afryce pobito rekord najdłuższego składu kolejowego na świecie. Skład liczący prawie 700 wagonów wraz z lokomotywami mierzył ponad 7,5 kilometra."
     }
   ],
   "indie": [
