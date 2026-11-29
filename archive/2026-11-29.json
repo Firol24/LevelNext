@@ -1,18 +1,51 @@
 {
   "status": "rss-only",
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T08:01+01:00",
+  "updatedAt": "2026-11-29T09:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "EA zamknęło BioWare, a teraz sprzedaje bluzę z Duncanem. Fani Dragon Age nie kryją oburzenia",
-    "summary": "Gracze są oburzeni.",
-    "sourceUrl": "https://cdaction.pl/newsy/ea-zamknelo-bioware-a-teraz-sprzedaje-bluze-z-duncanem-fani-dragon-age-nie-kryja-oburzenia/",
-    "articleSlug": "85f6b9c9d7f6",
-    "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/dao-news-1260x665.jpg"
+    "title": "GTA 6 może być najbardziej szkodliwą premierą w dziejach gier. 10 najgorszych posunięć Take-Two",
+    "summary": "Według części dziennikarzy (choćby z serwisu Kotaku), to co wyprawia obecnie Take-Two w kontekście GTA 6 jest zjawiskiem tak doskonałym, że ten, kto ma odwagę to krytykować, włącza się od razu do grona najgorszych gangsterów branży gier. C...",
+    "sourceUrl": "https://www.ppe.pl/publicystyka/434829/gta-6-moze-byc-najbardziej-szkodliwa-premiera-w-dziejach-gier-10-najgorszych-posuniec-take-two.html",
+    "articleSlug": "6ab2b9f9510d",
+    "imageUrl": "https://pliki.ppe.pl/storage/0a29cb76bc1623726215/0a29cb76bc1623726215.png"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "GTA 6 może być najbardziej szkodliwą premierą w dziejach gier. 10 najgorszych posunięć Take-Two",
+      "sourceUrl": "https://www.ppe.pl/publicystyka/434829/gta-6-moze-byc-najbardziej-szkodliwa-premiera-w-dziejach-gier-10-najgorszych-posuniec-take-two.html",
+      "publishedAt": "2026-11-29T09:00+01:00",
+      "summary": "Według części dziennikarzy (choćby z serwisu Kotaku), to co wyprawia obecnie Take-Two w kontekście GTA 6 jest zjawiskiem tak doskonałym, że ten, kto ma odwagę to krytykować, włącza się od razu do grona najgorszych gangsterów branży gier. C...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/0a29cb76bc1623726215/0a29cb76bc1623726215.png",
+      "articleSlug": "6ab2b9f9510d",
+      "articleBody": "Według części dziennikarzy (choćby z serwisu Kotaku), to co wyprawia obecnie Take-Two w kontekście GTA 6 jest zjawiskiem tak doskonałym, że ten, kto ma odwagę to krytykować, włącza się od razu do grona najgorszych gangsterów branży gier. C..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Zainteresowanie GTA 6 runęło o niemal 88%. Ogromny rekord nie trwał długo",
+      "sourceUrl": "https://www.ppe.pl/news/434907/zainteresowanie-gta-6-runelo-o-niemal-88-ogromny-rekord-nie-trwal-dlugo.html",
+      "publishedAt": "2026-11-29T08:30+01:00",
+      "summary": "Premiera GTA 6 była jednym z największych wydarzeń w historii internetowych transmisji. 18 listopada rozgrywkę śledziło jednocześnie około 7,1 miliona widzów, a sam dzień debiutu wygenerował imponujące 77,45 miliona obejrzanych godzin. Takic...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/588c18429cb6ebbdf4fb/588c18429cb6ebbdf4fb.webp",
+      "articleSlug": "319ac4c9a689",
+      "articleBody": "Premiera GTA 6 była jednym z największych wydarzeń w historii internetowych transmisji. 18 listopada rozgrywkę śledziło jednocześnie około 7,1 miliona widzów, a sam dzień debiutu wygenerował imponujące 77,45 miliona obejrzanych godzin. Takic..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Kup laptopa HyperX OMEN w x-kom i zgarnij monitor lub słuchawki za 1 zł!",
+      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/kup-laptopa-hyperx-omen-w-x-kom-i-zgarnij-monitor-lub-sluchawki-za-1-zl/",
+      "publishedAt": "2026-11-29T08:06+01:00",
+      "summary": "W sklepie x-kom wystartowała promocja, w ramach której, przy zakupie laptopa HyperX OMEN możecie zgarnąć atrakcyjny prezent za złotówkę! W zależności od wyboru urządzenia za tę symboliczną kwotę możecie otrzymać monitor lub słuchawki. Po więcej szczegółów zapraszamy do dalszej części wpisu! Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Laptopy-HyperX-OMEN-x-kom-logo-224x224.jpg",
+      "articleSlug": "b79179ede6d5",
+      "articleBody": "W sklepie x-kom wystartowała promocja, w ramach której, przy zakupie laptopa HyperX OMEN możecie zgarnąć atrakcyjny prezent za złotówkę! W zależności od wyboru urządzenia za tę symboliczną kwotę możecie otrzymać monitor lub słuchawki. Po więcej szczegółów zapraszamy do dalszej części wpisu! Czytaj więcej »"
+    },
     {
       "sourceName": "CD-Action",
       "title": "EA zamknęło BioWare, a teraz sprzedaje bluzę z Duncanem. Fani Dragon Age nie kryją oburzenia",
