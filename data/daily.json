@@ -1,18 +1,73 @@
 {
   "status": "rss-only",
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T18:01+01:00",
+  "updatedAt": "2026-11-29T19:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "PROMOCJE",
-    "title": "LEGO Ideas The X-Files za 695,99 zł (cena kat. 869,99 zł) w Oficjalnym Sklepie LEGO",
-    "summary": "Bardzo dobra okazja na zakup wyjątkowego, składającego się z aż 1478 elementów zestawu nawiązującego do serialu „Z Archiwum X”, jest teraz do dorwania na stronie Oficjalnego Sklepu LEGO. Ten potężny oraz imponujący set może być Wasz już za 695,99 zł, a w środku znajdziecie w nim między innymi minifigurki Muldera, Scully oraz kosmity. Czytaj więcej »",
-    "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-ideas-the-x-files-za-69599-zl-cena-kat-86999-zl-w-oficjalnym-sklepie-lego/",
-    "articleSlug": "a7ec02a30cdd",
-    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/07/lego-ideas-the-x-files-2b-224x224.jpg"
+    "title": "Słuchawki bezprzewodowe HyperX Cloud III S z Bluetooth za 329 zł w polskim Amazonie",
+    "summary": "Bezprzewodowe słuchawki gamingowe HyperX Cloud III S pojawiły się w dobrej cenie w polskim Amazonie. Model oferuje łączność 2,4 GHz i Bluetooth, 53-milimetrowe przetworniki oraz odpinany mikrofon, a deklarowany przez producenta czas pracy sięga 120 godzin przez odbiornik USB lub 200 godzin w trybie Bluetooth na jednym ładowaniu. Słuchawki mogą być Wasze za 329 zł. Czytaj więcej »",
+    "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/sluchawki-bezprzewodowe-hyperx-cloud-iii-s-z-bluetooth-za-329-zl-w-polskim-amazonie/",
+    "articleSlug": "4c3b5f89acc8",
+    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/03/Promocja-na-HyperX-Cloud-III-_miniaturka-224x224.jpg"
   },
   "news": [
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Słuchawki bezprzewodowe HyperX Cloud III S z Bluetooth za 329 zł w polskim Amazonie",
+      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/sluchawki-bezprzewodowe-hyperx-cloud-iii-s-z-bluetooth-za-329-zl-w-polskim-amazonie/",
+      "publishedAt": "2026-11-29T18:54+01:00",
+      "summary": "Bezprzewodowe słuchawki gamingowe HyperX Cloud III S pojawiły się w dobrej cenie w polskim Amazonie. Model oferuje łączność 2,4 GHz i Bluetooth, 53-milimetrowe przetworniki oraz odpinany mikrofon, a deklarowany przez producenta czas pracy sięga 120 godzin przez odbiornik USB lub 200 godzin w trybie Bluetooth na jednym ładowaniu. Słuchawki mogą być Wasze za 329 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/03/Promocja-na-HyperX-Cloud-III-_miniaturka-224x224.jpg",
+      "articleSlug": "4c3b5f89acc8",
+      "articleBody": "Bezprzewodowe słuchawki gamingowe HyperX Cloud III S pojawiły się w dobrej cenie w polskim Amazonie. Model oferuje łączność 2,4 GHz i Bluetooth, 53-milimetrowe przetworniki oraz odpinany mikrofon, a deklarowany przez producenta czas pracy sięga 120 godzin przez odbiornik USB lub 200 godzin w trybie Bluetooth na jednym ładowaniu. Słuchawki mogą być Wasze za 329 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Kto zaoferował lepsze gry? PS Plus vs. Xbox Game Pass w listopadzie",
+      "sourceUrl": "https://www.ppe.pl/publicystyka/434598/kto-zaoferowal-lepsze-gry-ps-plus-vs-xbox-game-pass-w-listopadzie.html",
+      "publishedAt": "2026-11-29T18:50+01:00",
+      "summary": "Listopad przyniósł kolejne interesujące starcie abonamentów, ale tym razem to Sony od początku miało mocne argumenty. PS Plus zaoferował kilka świetnych produkcji i prawdziwego giganta, podczas gdy Microsoft postawił na spokojniejszy zestaw now...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/49bd72a77c1c94636f33/49bd72a77c1c94636f33.png",
+      "articleSlug": "9754d3a055aa",
+      "articleBody": "Listopad przyniósł kolejne interesujące starcie abonamentów, ale tym razem to Sony od początku miało mocne argumenty. PS Plus zaoferował kilka świetnych produkcji i prawdziwego giganta, podczas gdy Microsoft postawił na spokojniejszy zestaw now..."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Jagex zmusił graczy RuneScape’a do zmiany kont dla bezpieczeństwa. Hakerzy włamali się do systemu niedługo później",
+      "sourceUrl": "https://cdaction.pl/newsy/jagex-zmusil-graczy-runescapea-do-zmiany-kont-dla-bezpieczenstwa-hakerzy-wlamali-sie-do-systemu-niedlugo-pozniej/",
+      "publishedAt": "2026-11-29T18:35+01:00",
+      "summary": "Ależ zgrywusy z tych hakierów.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/runescape-1260x709.jpg",
+      "articleSlug": "fe09a70dfae4",
+      "articleBody": "Ależ zgrywusy z tych hakierów."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Promocja na bezprzewodowe słuchawki gamingowe JBL Quantum 950 za 899 zł w Media Markt",
+      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/promocja-na-bezprzewodowe-sluchawki-gamingowe-jbl-quantum-950-za-899-zl-w-media-markt/",
+      "publishedAt": "2026-11-29T18:30+01:00",
+      "summary": "Łowcy, w sklepie internetowym Media Markt możecie kupić obecnie bezprzewodowe słuchawki gamingowe JBL Quantum 950 za 899 zł. Model oferuje 50-milimetrowe przetworniki, adaptacyjną redukcję hałasu ANC oraz łączność 2,4 GHz i Bluetooth, a także system wymiennych akumulatorów. W promocyjnej cenie dostępne jest czarny oraz biały wariant kolorystyczny. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Bezprzewodowe-sluchawki-gamingowe-JBL-Quantum-950_miniaturka-224x224.jpg",
+      "articleSlug": "76edfb788ca1",
+      "articleBody": "Łowcy, w sklepie internetowym Media Markt możecie kupić obecnie bezprzewodowe słuchawki gamingowe JBL Quantum 950 za 899 zł. Model oferuje 50-milimetrowe przetworniki, adaptacyjną redukcję hałasu ANC oraz łączność 2,4 GHz i Bluetooth, a także system wymiennych akumulatorów. W promocyjnej cenie dostępne jest czarny oraz biały wariant kolorystyczny. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Kino znów w kryzysie? Tak słabych wyników nie było od dawna",
+      "sourceUrl": "https://www.ppe.pl/news/434983/kino-znow-w-kryzysie-tak-slabych-wynikow-nie-bylo-od-dawna.html",
+      "publishedAt": "2026-11-29T18:26+01:00",
+      "summary": "Amerykańskie Święto Dziękczynienia jest jednym z najważniejszych okresów w kalendarzowym roku kinowych premiery i to właśnie w ten okres celują największe produkcje, które chcą zgarnąć uwagę widzów.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/e3c4142292882ca1bbd1/e3c4142292882ca1bbd1.jpg",
+      "articleSlug": "13f4c46bd204",
+      "articleBody": "Amerykańskie Święto Dziękczynienia jest jednym z najważniejszych okresów w kalendarzowym roku kinowych premiery i to właśnie w ten okres celują największe produkcje, które chcą zgarnąć uwagę widzów."
+    },
     {
       "sourceName": "Łowcy Gier",
       "title": "LEGO Ideas The X-Files za 695,99 zł (cena kat. 869,99 zł) w Oficjalnym Sklepie LEGO",
@@ -287,61 +342,6 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Sluchawki-bezprzewodowe-Marshall-Major-V-za-229-zl-146-zl-taniej-w-RTV-Euro-AGD_miniaturka-224x224.jpg",
       "articleSlug": "b4155be88a3e",
       "articleBody": "Bardzo dobra okazja na zakup znanych i powszechnie lubianych słuchawek Marshall Major V jest teraz do dorwania za sprawą oferty Black Friday 2026 na stronie sklepu internetowego Media Markt. Model, który pozwala na pracę do 100 godzin na jednym ładowaniu, o kompaktowej, składanej konstrukcji i świetnym brzmieniu kupicie już za 229 zł. Mowa tutaj o niebieskim wariancie kolorystycznym urządzenia. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "9 dni wystarczyło, by pierwszy gracz ukończył GTA 6 w 100% i zdobył mityczne osiągnięcie na Xboxach",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/9-dni-wystarczylo-by-pierwszy-gracz-ukonczyl-gta-6-w-100-i-zdobyl/z4324d7",
-      "publishedAt": "2026-11-29T12:12+01:00",
-      "summary": "Dziewięć dni po premierze GTA 6 pojawił się pierwszy gracz, który ukończył produkcję w 100% na konsoli Xbox. Każdego dnia spędzał z nią niemal 17 godzin.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533646576.jpg",
-      "articleSlug": "62b938b8786c",
-      "articleBody": "Dziewięć dni po premierze GTA 6 pojawił się pierwszy gracz, który ukończył produkcję w 100% na konsoli Xbox. Każdego dnia spędzał z nią niemal 17 godzin."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Akira Kurosawa i Ghost of Tsushima. Jeden z najlepszych filmów samurajskich XXI wieku",
-      "sourceUrl": "https://www.ppe.pl/publicystyka/434647/akira-kurosawa-i-ghost-of-tsushima-jeden-z-najlepszych-filmow-samurajskich-xxi-wieku.html",
-      "publishedAt": "2026-11-29T12:00+01:00",
-      "summary": "W tegorocznej sekcji jubileuszowej 20. festiwalu filmów azjatyckich Pieć Smaków pojawił się głośny film „13 zabójców“, zrealizowany przez Takashiego Miike, którego bez cienia przesady można nazwać reżyserskim kameleonem. Choć mowa zale...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/f92ea10a504ce0700966/f92ea10a504ce0700966.jpg",
-      "articleSlug": "529eaaa19223",
-      "articleBody": "W tegorocznej sekcji jubileuszowej 20. festiwalu filmów azjatyckich Pieć Smaków pojawił się głośny film „13 zabójców“, zrealizowany przez Takashiego Miike, którego bez cienia przesady można nazwać reżyserskim kameleonem. Choć mowa zale..."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Za 10 dni na Netflixie obejrzysz nowy polski serial. 6-odcinkowa produkcja z Borysem Szycem będzie hitem",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/za-10-dni-na-netflixie-obejrzysz-nowy-polski-serial-6-odcinkowa-p/z0324c4",
-      "publishedAt": "2026-11-29T12:00+01:00",
-      "summary": "W tym roku nie brakuje polskich premier na Netflixie. Jeszcze w grudniu obejrzymy kolejną produkcję z rodzimymi gwiazdami. Zobaczcie, jak zapowiada się Bunt.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533483984.jpg",
-      "articleSlug": "7017e41fa714",
-      "articleBody": "W tym roku nie brakuje polskich premier na Netflixie. Jeszcze w grudniu obejrzymy kolejną produkcję z rodzimymi gwiazdami. Zobaczcie, jak zapowiada się Bunt."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Dla tej gry złożyłem najwyższą ofiarę. 15 lat temu To the Moon wywołało we mnie katharsis",
-      "sourceUrl": "https://cdaction.pl/teksty/dla-tej-gry-zlozylem-najwyzsza-ofiare-15-lat-temu-to-the-moon-wywolalo-we-mnie-katharsis/",
-      "publishedAt": "2026-11-29T12:00+01:00",
-      "summary": "15 lat temu odkryłem, że samo granie już mi nie wystarcza. W moim umyśle pojawiła się abstrakcyjna potrzeba, którą nie do końca rozumiałem. I do dziś nie rozumiem.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/ss_23b844b452cacfaaef177f78f99793ae527bb273.1920x1080.jpg",
-      "articleSlug": "55abb23ee4de",
-      "articleBody": "15 lat temu odkryłem, że samo granie już mi nie wystarcza. W moim umyśle pojawiła się abstrakcyjna potrzeba, którą nie do końca rozumiałem. I do dziś nie rozumiem."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Sześć lat temu w grach wideo wszystko się zmieniło",
-      "sourceUrl": "https://www.ppe.pl/publicystyka/434972/szesc-lat-temu-w-grach-wideo-wszystko-sie-zmienil.html",
-      "publishedAt": "2026-11-29T11:38+01:00",
-      "summary": "W każdej takiej chwili rozpoczyna się otwarcie nowej ery. Cofnijmy się do 2020 roku, gdy przed branżą gier otwierały się bramy Edeny. Był to okres pandemicznych obostrzeń i społecznej izolacji - nagle pozamykaliśmy się w domach na cztery spu...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/c08d380b4687252d4496/c08d380b4687252d4496.png",
-      "articleSlug": "1caa169642e1",
-      "articleBody": "W każdej takiej chwili rozpoczyna się otwarcie nowej ery. Cofnijmy się do 2020 roku, gdy przed branżą gier otwierały się bramy Edeny. Był to okres pandemicznych obostrzeń i społecznej izolacji - nagle pozamykaliśmy się w domach na cztery spu..."
     }
   ],
   "indie": [
