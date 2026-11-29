@@ -1,18 +1,40 @@
 {
   "status": "rss-only",
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T09:01+01:00",
+  "updatedAt": "2026-11-29T10:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "GTA 6 może być najbardziej szkodliwą premierą w dziejach gier. 10 najgorszych posunięć Take-Two",
-    "summary": "Według części dziennikarzy (choćby z serwisu Kotaku), to co wyprawia obecnie Take-Two w kontekście GTA 6 jest zjawiskiem tak doskonałym, że ten, kto ma odwagę to krytykować, włącza się od razu do grona najgorszych gangsterów branży gier. C...",
-    "sourceUrl": "https://www.ppe.pl/publicystyka/434829/gta-6-moze-byc-najbardziej-szkodliwa-premiera-w-dziejach-gier-10-najgorszych-posuniec-take-two.html",
-    "articleSlug": "6ab2b9f9510d",
-    "imageUrl": "https://pliki.ppe.pl/storage/0a29cb76bc1623726215/0a29cb76bc1623726215.png"
+    "title": "Za gry płacimy coraz więcej. Gdzie jest granica? 500 złotych?",
+    "summary": "Kilka dni temu pół świata wzięło urlop na żądanie, żeby w końcu wjechać do Vice City. Grand Theft Auto VI zadebiutowało 19 listopada 2026 roku i z miejsca przebiło na Zachodzie barierę 79,99 dolarów za podstawkę, co u nas przełożyło si...",
+    "sourceUrl": "https://www.ppe.pl/publicystyka/434827/za-gry-placimy-coraz-wiecej-gdzie-jest-granica-500-zlotych.html",
+    "articleSlug": "619022560ad2",
+    "imageUrl": "https://pliki.ppe.pl/storage/a40202273d9b98028772/a40202273d9b98028772.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Za gry płacimy coraz więcej. Gdzie jest granica? 500 złotych?",
+      "sourceUrl": "https://www.ppe.pl/publicystyka/434827/za-gry-placimy-coraz-wiecej-gdzie-jest-granica-500-zlotych.html",
+      "publishedAt": "2026-11-29T10:00+01:00",
+      "summary": "Kilka dni temu pół świata wzięło urlop na żądanie, żeby w końcu wjechać do Vice City. Grand Theft Auto VI zadebiutowało 19 listopada 2026 roku i z miejsca przebiło na Zachodzie barierę 79,99 dolarów za podstawkę, co u nas przełożyło si...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/a40202273d9b98028772/a40202273d9b98028772.jpg",
+      "articleSlug": "619022560ad2",
+      "articleBody": "Kilka dni temu pół świata wzięło urlop na żądanie, żeby w końcu wjechać do Vice City. Grand Theft Auto VI zadebiutowało 19 listopada 2026 roku i z miejsca przebiło na Zachodzie barierę 79,99 dolarów za podstawkę, co u nas przełożyło si..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Strona BioWare nagle zniknęła z sieci. Społeczność Mass Effect dokonała czegoś wyjątkowego",
+      "sourceUrl": "https://www.ppe.pl/news/434908/strona-bioware-nagle-zniknela-z-sieci-spolecznosc-mass-effect-dokonala-czegos-wyjatkowego.html",
+      "publishedAt": "2026-11-29T09:30+01:00",
+      "summary": "Zamknięcie BioWare nie zakończyło walki fanów o zachowanie dorobku legendarnego studia. Gdy EA bez wcześniejszego ostrzeżenia wyłączyło jego oficjalną stronę internetową, wraz z nią zniknęły setki wpisów, grafik oraz materiałów dokumen...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/0e22ca9a69edf5eb65de/0e22ca9a69edf5eb65de.jpg",
+      "articleSlug": "9759fa0fd870",
+      "articleBody": "Zamknięcie BioWare nie zakończyło walki fanów o zachowanie dorobku legendarnego studia. Gdy EA bez wcześniejszego ostrzeżenia wyłączyło jego oficjalną stronę internetową, wraz z nią zniknęły setki wpisów, grafik oraz materiałów dokumen..."
+    },
     {
       "sourceName": "PPE",
       "title": "GTA 6 może być najbardziej szkodliwą premierą w dziejach gier. 10 najgorszych posunięć Take-Two",
