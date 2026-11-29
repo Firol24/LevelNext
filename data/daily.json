@@ -1,18 +1,51 @@
 {
   "status": "rss-only",
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T16:01+01:00",
+  "updatedAt": "2026-11-29T17:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "PROMOCJE",
-    "title": "Kroniki Myrtany: Archolos 2.0 z datą premiery! Darmowa aktualizacja jeszcze przed Świętami",
-    "summary": "Łowcy, twórcy Kronik Myrtany: Archolos nareszcie ujawnili datę premiery wyczekiwanej przez wielu fanów Edycji Moda Dekady. Rozbudowana wersja polskiej modyfikacji do Gothic II: Noc Kruka zadebiutuje 21 grudnia 2026 roku jako darmowa aktualizacja 2.0. Ogłoszeniu towarzyszy nowy zwiastun, który zachęca do ponownego odwiedzenia wyspy. Czytaj więcej »",
-    "sourceUrl": "https://lowcygier.pl/aktualnosci/kroniki-myrtany-archolos-2-0-z-data-premiery-darmowa-aktualizacja-jeszcze-przed-swietami/",
-    "articleSlug": "65b952d4a5b6",
-    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Kroniki-Myrtany_-Archolos-2.0-z-data-premiery-Darmowa-aktualizacja-jeszcze-przed-swietami_miniaturka-224x224.jpg"
+    "title": "Niedzielna dogrywka wyprzedaży w Nintendo eShop! Solidne promocje na gry indie do -90%",
+    "summary": "Do sklepu cyfrowego Nintendo eShop trafiły właśnie kolejne porcje promocji na ciekawe indyki. Z tej okazji przygotowaliśmy dla Was przegląd przecenionych gier na Nintendo Switch i Switch 2, z cenami od 4,80 zł i rabatami sięgającymi 90%. Wśród propozycji znajdziecie między innymi CONSCRIPT za 24,75 zł, SWORN za 28,74 zł i Blasphemous 2 za 34,74 zł, a także Celeste, Little Nightmares III oraz imprezowe Moving Out. Czytaj więcej »",
+    "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/niedzielna-dogrywka-wyprzedazy-w-nintendo-eshop-solidne-promocje-na-gry-indie-do-90/",
+    "articleSlug": "889ac2c0455d",
+    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Niedzielna-dogrywka-wyprzedazy-w-Nintendo-eShop-Solidne-promocje-na-gry-indie-do-90__miniaturka-224x224.jpg"
   },
   "news": [
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Niedzielna dogrywka wyprzedaży w Nintendo eShop! Solidne promocje na gry indie do -90%",
+      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/niedzielna-dogrywka-wyprzedazy-w-nintendo-eshop-solidne-promocje-na-gry-indie-do-90/",
+      "publishedAt": "2026-11-29T17:00+01:00",
+      "summary": "Do sklepu cyfrowego Nintendo eShop trafiły właśnie kolejne porcje promocji na ciekawe indyki. Z tej okazji przygotowaliśmy dla Was przegląd przecenionych gier na Nintendo Switch i Switch 2, z cenami od 4,80 zł i rabatami sięgającymi 90%. Wśród propozycji znajdziecie między innymi CONSCRIPT za 24,75 zł, SWORN za 28,74 zł i Blasphemous 2 za 34,74 zł, a także Celeste, Little Nightmares III oraz imprezowe Moving Out. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Niedzielna-dogrywka-wyprzedazy-w-Nintendo-eShop-Solidne-promocje-na-gry-indie-do-90__miniaturka-224x224.jpg",
+      "articleSlug": "889ac2c0455d",
+      "articleBody": "Do sklepu cyfrowego Nintendo eShop trafiły właśnie kolejne porcje promocji na ciekawe indyki. Z tej okazji przygotowaliśmy dla Was przegląd przecenionych gier na Nintendo Switch i Switch 2, z cenami od 4,80 zł i rabatami sięgającymi 90%. Wśród propozycji znajdziecie między innymi CONSCRIPT za 24,75 zł, SWORN za 28,74 zł i Blasphemous 2 za 34,74 zł, a także Celeste, Little Nightmares III oraz imprezowe Moving Out. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "To KONIEC Fortnite? Epic Games zapowiada wielki finał oraz jeszcze większe zmiany",
+      "sourceUrl": "https://www.ppe.pl/news/434981/to-koniec-fortnite-epic-games-zapowiada-wielki-final-oraz-jeszcze-wieksze-zmiany.html",
+      "publishedAt": "2026-11-29T16:45+01:00",
+      "summary": "Epic Games od lat rozwija Fortnite i pomimo przejściowych problemów, cały projekt nadal jest na topie jako jedna z największych gier sieciowych świata. To się może jednak zmienić.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/4b88a7833870a26b93d3/4b88a7833870a26b93d3.jpg",
+      "articleSlug": "baf0bbea1988",
+      "articleBody": "Epic Games od lat rozwija Fortnite i pomimo przejściowych problemów, cały projekt nadal jest na topie jako jedna z największych gier sieciowych świata. To się może jednak zmienić."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Klawiatura mechaniczna Redragon Wildslash LCD Pro RGB za 189 zł (zamiast 269 zł) w x-kom",
+      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/klawiatura-mechaniczna-redragon-wildslash-lcd-pro-rgb-za-189-zl-zamiast-269-zl-w-x-kom/",
+      "publishedAt": "2026-11-29T16:30+01:00",
+      "summary": "W dobrej cenie możecie teraz kupić klawiaturę mechaniczną, dzięki promocji na stronie x-kom. Mowa tu o działającym bezprzewodowo modelu Redragon Wildslash LCD Pro RGB z wymienialnymi przełącznikami Redragon RPC. Sprzęt ten kupicie aktualnie za 189 zł w ramach obniżki ze standardowej ceny wynoszącej 269 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/02/Klawiatura-mechaniczna-Redragon-Wildslash-LCD-Pro-RGB-za-199-zl-100-zl-taniej-w-x-kom_miniaturka-224x224.jpg",
+      "articleSlug": "ad76e8b1f0a6",
+      "articleBody": "W dobrej cenie możecie teraz kupić klawiaturę mechaniczną, dzięki promocji na stronie x-kom. Mowa tu o działającym bezprzewodowo modelu Redragon Wildslash LCD Pro RGB z wymienialnymi przełącznikami Redragon RPC. Sprzęt ten kupicie aktualnie za 189 zł w ramach obniżki ze standardowej ceny wynoszącej 269 zł. Czytaj więcej »"
+    },
     {
       "sourceName": "Łowcy Gier",
       "title": "Kroniki Myrtany: Archolos 2.0 z datą premiery! Darmowa aktualizacja jeszcze przed Świętami",
@@ -23,6 +56,17 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Kroniki-Myrtany_-Archolos-2.0-z-data-premiery-Darmowa-aktualizacja-jeszcze-przed-swietami_miniaturka-224x224.jpg",
       "articleSlug": "65b952d4a5b6",
       "articleBody": "Łowcy, twórcy Kronik Myrtany: Archolos nareszcie ujawnili datę premiery wyczekiwanej przez wielu fanów Edycji Moda Dekady. Rozbudowana wersja polskiej modyfikacji do Gothic II: Noc Kruka zadebiutuje 21 grudnia 2026 roku jako darmowa aktualizacja 2.0. Ogłoszeniu towarzyszy nowy zwiastun, który zachęca do ponownego odwiedzenia wyspy. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Twórcy MindsEye szukają winnych porażki i znaleźli YouTubera. Twórca może stracić dom, nawet jeśli wygra",
+      "sourceUrl": "https://cdaction.pl/newsy/tworcy-mindseye-szukaja-winnych-porazki-i-znalezli-youtubera-tworca-moze-stracic-dom-nawet-jesli-wygra/",
+      "publishedAt": "2026-11-29T15:59+01:00",
+      "summary": "Tonący brzydko się chwyta.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/mindseye-1260x709.jpg",
+      "articleSlug": "8c629ae44ea3",
+      "articleBody": "Tonący brzydko się chwyta."
     },
     {
       "sourceName": "Łowcy Gier",
@@ -298,50 +342,6 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533641929.jpg",
       "articleSlug": "a15f0731e850",
       "articleBody": "Już niedługo Subnautica 2 otrzyma dużą aktualizację, która wprowadzi zupełnie nowy obszar do eksploracji. Polskich graczy z pewnością ucieszy również dodanie rodzimej wersji językowej."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Xbox odsłania karty na następny tydzień. Nie wszyscy będą zachwyceni tą listą...",
-      "sourceUrl": "https://www.ppe.pl/news/434909/xbox-odslania-karty-na-nastepny-tydzien-nie-wszyscy-beda-zachwyceni-ta-lista-2.html",
-      "publishedAt": "2026-11-29T10:30+01:00",
-      "summary": "Końcówka roku to tradycyjnie jeden z intensywniejszych okresów w branży gier. Choć największe premiery sezonu są już za nami, kalendarz wciąż pozostaje szczelnie wypełniony, a każdego tygodnia na rynku pojawiają się kolejne produkcje. Nie ...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/e26491e7446adb873ba8/e26491e7446adb873ba8.jpg",
-      "articleSlug": "1e0b9e53dffa",
-      "articleBody": "Końcówka roku to tradycyjnie jeden z intensywniejszych okresów w branży gier. Choć największe premiery sezonu są już za nami, kalendarz wciąż pozostaje szczelnie wypełniony, a każdego tygodnia na rynku pojawiają się kolejne produkcje. Nie ..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Za gry płacimy coraz więcej. Gdzie jest granica? 500 złotych?",
-      "sourceUrl": "https://www.ppe.pl/publicystyka/434827/za-gry-placimy-coraz-wiecej-gdzie-jest-granica-500-zlotych.html",
-      "publishedAt": "2026-11-29T10:00+01:00",
-      "summary": "Kilka dni temu pół świata wzięło urlop na żądanie, żeby w końcu wjechać do Vice City. Grand Theft Auto VI zadebiutowało 19 listopada 2026 roku i z miejsca przebiło na Zachodzie barierę 79,99 dolarów za podstawkę, co u nas przełożyło si...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/a40202273d9b98028772/a40202273d9b98028772.jpg",
-      "articleSlug": "619022560ad2",
-      "articleBody": "Kilka dni temu pół świata wzięło urlop na żądanie, żeby w końcu wjechać do Vice City. Grand Theft Auto VI zadebiutowało 19 listopada 2026 roku i z miejsca przebiło na Zachodzie barierę 79,99 dolarów za podstawkę, co u nas przełożyło si..."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "„Nadciąga zima”, a Wiedźmin 4 daje znać o swoim istnieniu na 12 dni przed TGA 2026",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/nadciaga-zima-a-wiedzmin-4-daje-znac-o-swoim-istnieniu-na-12-dni/z2324d5",
-      "publishedAt": "2026-11-29T09:38+01:00",
-      "summary": "Nowy wpis reżysera Wiedźmina 4 rozbudził ekscytację fanów. Część z nich uważa, że może on zapowiadać prezentację nowych materiałów z gry podczas gali The Game Awards 2026.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533637219.jpg",
-      "articleSlug": "74dafb15e02a",
-      "articleBody": "Nowy wpis reżysera Wiedźmina 4 rozbudził ekscytację fanów. Część z nich uważa, że może on zapowiadać prezentację nowych materiałów z gry podczas gali The Game Awards 2026."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Strona BioWare nagle zniknęła z sieci. Społeczność Mass Effect dokonała czegoś wyjątkowego",
-      "sourceUrl": "https://www.ppe.pl/news/434908/strona-bioware-nagle-zniknela-z-sieci-spolecznosc-mass-effect-dokonala-czegos-wyjatkowego.html",
-      "publishedAt": "2026-11-29T09:30+01:00",
-      "summary": "Zamknięcie BioWare nie zakończyło walki fanów o zachowanie dorobku legendarnego studia. Gdy EA bez wcześniejszego ostrzeżenia wyłączyło jego oficjalną stronę internetową, wraz z nią zniknęły setki wpisów, grafik oraz materiałów dokumen...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/0e22ca9a69edf5eb65de/0e22ca9a69edf5eb65de.jpg",
-      "articleSlug": "9759fa0fd870",
-      "articleBody": "Zamknięcie BioWare nie zakończyło walki fanów o zachowanie dorobku legendarnego studia. Gdy EA bez wcześniejszego ostrzeżenia wyłączyło jego oficjalną stronę internetową, wraz z nią zniknęły setki wpisów, grafik oraz materiałów dokumen..."
     }
   ],
   "indie": [
