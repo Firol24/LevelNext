@@ -1,18 +1,29 @@
 {
   "status": "rss-only",
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T19:01+01:00",
+  "updatedAt": "2026-11-30T20:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Dawn of War 4 to najlepszy RTS ze świata Warhammera 40K od 17 lat. Kultowa seria zbyt mocno wróciła jednak do korzeni",
-    "summary": "Pierwsze recenzje Warhammera 40,000: Dawn of War 4 sugerują, że powrót do korzeni wyszedł kultowej serii RTS-ów na dobre. Nie wszyscy krytycy podzielają jednak ten entuzjazm.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/dawn-of-war-4-to-najlepszy-rts-ze-swiata-warhammera-40k-od-17-lat/z2324fc",
-    "articleSlug": "fd6fdd5e1055",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/533759296.jpg"
+    "title": "Disney+ w grudniu wytoczy ciężkie działa. Serwis stawia na oczekiwane nowości i trudne pożegnania",
+    "summary": "Przed nami ostatnie tygodnie w tym roku, ale widzowie Disney+ nie odczują, że zbliża się koniec 2026 r. Najnowsza oferta pęka od natłoku długo wyczekiwanych nowości.",
+    "sourceUrl": "https://www.ppe.pl/news/435055/disney-w-grudniu-wytoczy-ciezkie-dziala-serwis-stawia-na-oczekiwane-nowosci-i-trudne-pozegnania.html",
+    "articleSlug": "368bebbe89c5",
+    "imageUrl": "https://pliki.ppe.pl/storage/75724c99765826975ec2/75724c99765826975ec2.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Disney+ w grudniu wytoczy ciężkie działa. Serwis stawia na oczekiwane nowości i trudne pożegnania",
+      "sourceUrl": "https://www.ppe.pl/news/435055/disney-w-grudniu-wytoczy-ciezkie-dziala-serwis-stawia-na-oczekiwane-nowosci-i-trudne-pozegnania.html",
+      "publishedAt": "2026-11-30T20:00+01:00",
+      "summary": "Przed nami ostatnie tygodnie w tym roku, ale widzowie Disney+ nie odczują, że zbliża się koniec 2026 r. Najnowsza oferta pęka od natłoku długo wyczekiwanych nowości.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/75724c99765826975ec2/75724c99765826975ec2.jpg",
+      "articleSlug": "368bebbe89c5",
+      "articleBody": "Przed nami ostatnie tygodnie w tym roku, ale widzowie Disney+ nie odczują, że zbliża się koniec 2026 r. Najnowsza oferta pęka od natłoku długo wyczekiwanych nowości."
+    },
     {
       "sourceName": "GRY-Online",
       "title": "Dawn of War 4 to najlepszy RTS ze świata Warhammera 40K od 17 lat. Kultowa seria zbyt mocno wróciła jednak do korzeni",
@@ -23,6 +34,28 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533759296.jpg",
       "articleSlug": "fd6fdd5e1055",
       "articleBody": "Pierwsze recenzje Warhammera 40,000: Dawn of War 4 sugerują, że powrót do korzeni wyszedł kultowej serii RTS-ów na dobre. Nie wszyscy krytycy podzielają jednak ten entuzjazm."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Twórcy Spec Ops: The Line ogłaszają bankructwo. Co dalej ze studiem Yager?",
+      "sourceUrl": "https://www.ppe.pl/news/435033/tworcy-spec-ops-the-line-oglaszaja-bankructwo-co-dalej-ze-studiem-yager.html",
+      "publishedAt": "2026-11-30T19:23+01:00",
+      "summary": "Niemieckie studio Yager, znane przede wszystkim z cenionej strzelanki „Spec Ops: The Line”, złożyło wniosek o ogłoszenie upadłości.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/4310b5a51e442357fcda/4310b5a51e442357fcda.jpg",
+      "articleSlug": "5c8ae0580295",
+      "articleBody": "Niemieckie studio Yager, znane przede wszystkim z cenionej strzelanki „Spec Ops: The Line”, złożyło wniosek o ogłoszenie upadłości."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Zobaczcie pierwszy zwiastun „Star Wars: Starfighter”. Ryan Gosling w nowej galaktycznej przygodzie",
+      "sourceUrl": "https://cdaction.pl/kultura/zobaczcie-pierwszy-zwiastun-star-wars-starfighter-ryan-gosling-w-nowej-galaktycznej-przygodzie/",
+      "publishedAt": "2026-11-30T19:19+01:00",
+      "summary": "Gosling nie opuszcza kosmosu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Star-Wars.jpg",
+      "articleSlug": "cfbcd8f5c122",
+      "articleBody": "Gosling nie opuszcza kosmosu."
     },
     {
       "sourceName": "Łowcy Gier",
@@ -309,39 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/6e3cbf0be1973de7373c/6e3cbf0be1973de7373c.avif",
       "articleSlug": "e658a347f1dc",
       "articleBody": "Jak najlepiej świętować 40-lecie legendarnej serii? Oczywiście zapowiadając zupełnie nową grę… i jeszcze w tym samym roku oferując ją graczom! Zaledwie kilka miesięcy po oficjalnej prezentacji Dragon Quest Monsters: The Withered World trafi..."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "CONTROL Resonant taniej w Eneba na Cyber Monday. Klucz Steam za 138,16 zł",
-      "sourceUrl": "https://lowcygier.pl/keyshopy/control-resonant-taniej-w-eneba-na-cyber-monday-klucz-steam-za-13816-zl/",
-      "publishedAt": "2026-11-30T15:55+01:00",
-      "summary": "Jeśli lubicie gry Remedy Entertainment, to z pewnością czekaliście na CONTROL Resonant. Marzyła się Wam większa promocja? Być może oferta w sklepie internetowym Eneba z okazji Cyber Monday będzie dla Was trafiona. Pecetowe wydanie produkcji, w której wcielicie się w Dylana Fadena, brata Jesse, możecie bowiem nabyć za 138,16 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/08/Control-Resonant-logo-224x224.jpg",
-      "articleSlug": "021907a5f4bc",
-      "articleBody": "Jeśli lubicie gry Remedy Entertainment, to z pewnością czekaliście na CONTROL Resonant. Marzyła się Wam większa promocja? Być może oferta w sklepie internetowym Eneba z okazji Cyber Monday będzie dla Was trafiona. Pecetowe wydanie produkcji, w której wcielicie się w Dylana Fadena, brata Jesse, możecie bowiem nabyć za 138,16 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Jaki SSD do PS5? Rozszerzenie pamięci na gry w konsoli PlayStation 5",
-      "sourceUrl": "https://www.gry-online.pl/opinie/jaki-ssd-do-ps5-rozszerzenie-pamieci-na-gry-w-konsoli-playstation/z6494e",
-      "publishedAt": "2026-11-30T15:54+01:00",
-      "summary": "Do rozszerzenia pamięci w konsoli PS5 potrzeba szybkiego dysku SSD M.2 NVMe w standardzie PCIe Gen4x4 (co najmniej 5500 MB/s). Oto najbardziej aktualna lista rekomendowanych i polecanych dysków SSD 1 TB oraz 2 TB do PlayStation 5, grudzień 2026.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/521386311.jpg",
-      "articleSlug": "8faffc97de71",
-      "articleBody": "Do rozszerzenia pamięci w konsoli PS5 potrzeba szybkiego dysku SSD M.2 NVMe w standardzie PCIe Gen4x4 (co najmniej 5500 MB/s). Oto najbardziej aktualna lista rekomendowanych i polecanych dysków SSD 1 TB oraz 2 TB do PlayStation 5, grudzień 2026."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Clutch z fizycznym wydaniem także w Polsce. Znamy dystrybutora nowych wyścigów od byłych twórców Forzy Horizon",
-      "sourceUrl": "https://www.ppe.pl/news/435030/clutch-z-fizycznym-wydaniem-takze-w-polsce-znamy-dystrybutora-nowych-wyscigow-od-bylych-tworcow-forzy-horizon.html",
-      "publishedAt": "2026-11-30T15:46+01:00",
-      "summary": "Jeśli czekacie na nową grę wyścigową od byłych twórców serii Forza Horizon, to mamy dobre wieści. Clutch doczeka się fizycznej edycji, która zostanie wydana także w Polsce przez znanego dystrybutora.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/01bbd2a9fad979cf3d3d/01bbd2a9fad979cf3d3d.jpg",
-      "articleSlug": "62c3e030ec3a",
-      "articleBody": "Jeśli czekacie na nową grę wyścigową od byłych twórców serii Forza Horizon, to mamy dobre wieści. Clutch doczeka się fizycznej edycji, która zostanie wydana także w Polsce przez znanego dystrybutora."
     }
   ],
   "indie": [
