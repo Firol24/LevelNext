@@ -1,18 +1,40 @@
 {
   "status": "rss-only",
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T06:01+01:00",
+  "updatedAt": "2026-11-30T07:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Sony zwraca pieniądze za GTA 6! KATASTROFA Rockstar i problemy na PS5",
-    "summary": "GTA 6 miało być największym świętem graczy od wielu lat, ale dla części posiadaczy PlayStation 5 premiera produkcji Rockstar Games zamieniła się w prawdziwy koszmar. Od debiutu pojawiają się doniesienia o przegrzewających się konsolach, nag...",
-    "sourceUrl": "https://www.ppe.pl/news/434992/sony-zwraca-pieniadze-za-gta-6-katastrofa-rockstar-i-problemy-na-ps5.html",
-    "articleSlug": "c1e96673df39",
-    "imageUrl": "https://pliki.ppe.pl/storage/4e62cd43db9071268cf1/4e62cd43db9071268cf1.jpg"
+    "title": "Nowość Amazon Prime Video podbiła Polskę! Natychmiastowy TOP 1 i... bombardowanie recenzji?!",
+    "summary": "Amazon Prime Video ma kolejny wielki hit, który błyskawicznie przyciągnął uwagę polskich widzów. Najnowsza produkcja platformy zadebiutowała 25 listopada i niemal natychmiast wskoczyła na pierwsze miejsce rankingu popularności w naszym kraju. ...",
+    "sourceUrl": "https://www.ppe.pl/news/434990/nowosc-amazon-prime-video-podbila-polske-natychmiastowy-top-1-i-bombardowanie-recenzji.html",
+    "articleSlug": "62bb1b7f00ba",
+    "imageUrl": "https://pliki.ppe.pl/storage/16dbf7f37ddba3fda9ec/16dbf7f37ddba3fda9ec.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Nowość Amazon Prime Video podbiła Polskę! Natychmiastowy TOP 1 i... bombardowanie recenzji?!",
+      "sourceUrl": "https://www.ppe.pl/news/434990/nowosc-amazon-prime-video-podbila-polske-natychmiastowy-top-1-i-bombardowanie-recenzji.html",
+      "publishedAt": "2026-11-30T06:40+01:00",
+      "summary": "Amazon Prime Video ma kolejny wielki hit, który błyskawicznie przyciągnął uwagę polskich widzów. Najnowsza produkcja platformy zadebiutowała 25 listopada i niemal natychmiast wskoczyła na pierwsze miejsce rankingu popularności w naszym kraju. ...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/16dbf7f37ddba3fda9ec/16dbf7f37ddba3fda9ec.jpg",
+      "articleSlug": "62bb1b7f00ba",
+      "articleBody": "Amazon Prime Video ma kolejny wielki hit, który błyskawicznie przyciągnął uwagę polskich widzów. Najnowsza produkcja platformy zadebiutowała 25 listopada i niemal natychmiast wskoczyła na pierwsze miejsce rankingu popularności w naszym kraju. ..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "GTA 6 wykańcza nie tylko PS5? Nawet DualSense ma problem z grą Rockstar Games",
+      "sourceUrl": "https://www.ppe.pl/news/434986/gta-6-wykancza-nie-tylko-ps5-nawet-dualsense-ma-problem-z-gra-rockstar-games.html",
+      "publishedAt": "2026-11-30T06:10+01:00",
+      "summary": "Sony od miesięcy promowało PlayStation 5 jako „najlepsze miejsce do gry w GTA 6”, ale premiera najnowszej produkcji Rockstar Games przyniosła również kilka nieoczekiwanych problemów. W ostatnich dniach coraz częściej pojawiały się doniesie...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/fd08cd9413e87673c0a7/fd08cd9413e87673c0a7.webp",
+      "articleSlug": "49e6ce8c2eed",
+      "articleBody": "Sony od miesięcy promowało PlayStation 5 jako „najlepsze miejsce do gry w GTA 6”, ale premiera najnowszej produkcji Rockstar Games przyniosła również kilka nieoczekiwanych problemów. W ostatnich dniach coraz częściej pojawiały się doniesie..."
+    },
     {
       "sourceName": "PPE",
       "title": "Sony zwraca pieniądze za GTA 6! KATASTROFA Rockstar i problemy na PS5",
@@ -307,7 +329,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -315,7 +337,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -323,7 +345,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -331,7 +353,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -350,7 +372,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -360,7 +382,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -398,7 +420,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -485,5 +507,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "1291a2ef5e567713f26fcfa05061f971d00afa0941bc73e3337c26a3d015cc8d"
+  "editorialHash": "16cbcb38e3d5882601872bb087d0eaaed24c06892eac5048a5e4291291c66eea"
 }
