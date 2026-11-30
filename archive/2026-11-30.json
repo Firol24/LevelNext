@@ -1,18 +1,95 @@
 {
   "status": "rss-only",
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T15:01+01:00",
+  "updatedAt": "2026-11-30T16:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Nie możecie doczekać się powrotu do świata Cyberpunka 2077? Obejrzyjcie fanowski film, który miał dziś premierę",
-    "summary": "Gotowi na powrót do Night City?",
-    "sourceUrl": "https://cdaction.pl/newsy/nie-mozecie-doczekac-sie-powrotu-do-swiata-cyberpunka-2077-obejrzyjcie-fanowski-film-ktory-mial-dzis-premiere/",
-    "articleSlug": "f45e2cafad68",
-    "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Klatka_4-1260x652.jpg"
+    "title": "GTA 6 przeszło do historii! Rockstar dokonał czegoś, czego nie udało się żadnej grze",
+    "summary": "GTA 6 zalicza kolejny sukces, tym razem na rynku muzycznym. Oficjalny album „Grand Theft Auto VI: The Album”, przygotowany przez Rockstar Games we współpracy z Atlantic Records, zadebiutował na pierwszym miejscu amerykańskiej listy Billboard 200.",
+    "sourceUrl": "https://www.ppe.pl/news/435023/gta-6-przeszlo-do-historii-rockstar-dokonal-czegos-czego-nie-udalo-sie-zadnej-grze.html",
+    "articleSlug": "dfdabb680a14",
+    "imageUrl": "https://pliki.ppe.pl/storage/caa1ddb42a4a4f86cb2e/caa1ddb42a4a4f86cb2e.webp"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "GTA 6 przeszło do historii! Rockstar dokonał czegoś, czego nie udało się żadnej grze",
+      "sourceUrl": "https://www.ppe.pl/news/435023/gta-6-przeszlo-do-historii-rockstar-dokonal-czegos-czego-nie-udalo-sie-zadnej-grze.html",
+      "publishedAt": "2026-11-30T16:01+01:00",
+      "summary": "GTA 6 zalicza kolejny sukces, tym razem na rynku muzycznym. Oficjalny album „Grand Theft Auto VI: The Album”, przygotowany przez Rockstar Games we współpracy z Atlantic Records, zadebiutował na pierwszym miejscu amerykańskiej listy Billboard 200.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/caa1ddb42a4a4f86cb2e/caa1ddb42a4a4f86cb2e.webp",
+      "articleSlug": "dfdabb680a14",
+      "articleBody": "GTA 6 zalicza kolejny sukces, tym razem na rynku muzycznym. Oficjalny album „Grand Theft Auto VI: The Album”, przygotowany przez Rockstar Games we współpracy z Atlantic Records, zadebiutował na pierwszym miejscu amerykańskiej listy Billboard 200."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "CONTROL Resonant taniej w Eneba na Cyber Monday. Klucz Steam za 138,16 zł",
+      "sourceUrl": "https://lowcygier.pl/keyshopy/control-resonant-taniej-w-eneba-na-cyber-monday-klucz-steam-za-13816-zl/",
+      "publishedAt": "2026-11-30T15:55+01:00",
+      "summary": "Jeśli lubicie gry Remedy Entertainment, to z pewnością czekaliście na CONTROL Resonant. Marzyła się Wam większa promocja? Być może oferta w sklepie internetowym Eneba z okazji Cyber Monday będzie dla Was trafiona. Pecetowe wydanie produkcji, w której wcielicie się w Dylana Fadena, brata Jesse, możecie bowiem nabyć za 138,16 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/08/Control-Resonant-logo-224x224.jpg",
+      "articleSlug": "021907a5f4bc",
+      "articleBody": "Jeśli lubicie gry Remedy Entertainment, to z pewnością czekaliście na CONTROL Resonant. Marzyła się Wam większa promocja? Być może oferta w sklepie internetowym Eneba z okazji Cyber Monday będzie dla Was trafiona. Pecetowe wydanie produkcji, w której wcielicie się w Dylana Fadena, brata Jesse, możecie bowiem nabyć za 138,16 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Clutch z fizycznym wydaniem także w Polsce. Znamy dystrybutora nowych wyścigów od byłych twórców Forzy Horizon",
+      "sourceUrl": "https://www.ppe.pl/news/435030/clutch-z-fizycznym-wydaniem-takze-w-polsce-znamy-dystrybutora-nowych-wyscigow-od-bylych-tworcow-forzy-horizon.html",
+      "publishedAt": "2026-11-30T15:46+01:00",
+      "summary": "Jeśli czekacie na nową grę wyścigową od byłych twórców serii Forza Horizon, to mamy dobre wieści. Clutch doczeka się fizycznej edycji, która zostanie wydana także w Polsce przez znanego dystrybutora.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/01bbd2a9fad979cf3d3d/01bbd2a9fad979cf3d3d.jpg",
+      "articleSlug": "62c3e030ec3a",
+      "articleBody": "Jeśli czekacie na nową grę wyścigową od byłych twórców serii Forza Horizon, to mamy dobre wieści. Clutch doczeka się fizycznej edycji, która zostanie wydana także w Polsce przez znanego dystrybutora."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "RAVIAD zestaw 2 kabli USB-C 100W PD 1m za 14,99 zł w Amazon PL",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/raviad-zestaw-2-kabli-usb-c-100w-pd-1m-za-1499-zl-w-amazon-pl/",
+      "publishedAt": "2026-11-30T15:43+01:00",
+      "summary": "Kabli nigdy dość, zwłaszcza, gdy jest okazja na zakup dwupaku taniej. W polskim oddziale sklepu Amazon pojawiła się oferta na przewody firmy RAVIAD, wyposażone w złącze USB-C. Model o długości 1 metra, w nylonowym oplocie, a dodatkowo wspierający ładowanie o mocy 100W i technologię power delivery, kosztuje 11,99 zł za dwie sztuki. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/10/raviad-usb-c-kabel-2m-2b-224x224.jpg",
+      "articleSlug": "f9615790d47d",
+      "articleBody": "Kabli nigdy dość, zwłaszcza, gdy jest okazja na zakup dwupaku taniej. W polskim oddziale sklepu Amazon pojawiła się oferta na przewody firmy RAVIAD, wyposażone w złącze USB-C. Model o długości 1 metra, w nylonowym oplocie, a dodatkowo wspierający ładowanie o mocy 100W i technologię power delivery, kosztuje 11,99 zł za dwie sztuki. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Lepiej zmień hasło! Wyciekło aż 2 miliardy danych najpopularniejszych stron",
+      "sourceUrl": "https://www.ppe.pl/news/435022/lepiej-zmien-haslo-wycieklo-az-2-miliardy-danych-najpopularniejszych-stron.html",
+      "publishedAt": "2026-11-30T15:31+01:00",
+      "summary": "Badacz cyberbezpieczeństwa Jeremiah Fowler odkrył publicznie dostępną bazę zawierającą niemal 2 miliardy rekordów logowania do popularnych serwisów internetowych.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/0cc3260848c0e47818d4/0cc3260848c0e47818d4.jpg",
+      "articleSlug": "ade9dcf89a61",
+      "articleBody": "Badacz cyberbezpieczeństwa Jeremiah Fowler odkrył publicznie dostępną bazę zawierającą niemal 2 miliardy rekordów logowania do popularnych serwisów internetowych."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Bethesda przekonuje, że jej studia chcą produkować kolejne części wieloletnich serii. „Nikt nikogo nie zmusza do budowania czegoś, czego nie chce”",
+      "sourceUrl": "https://cdaction.pl/newsy/bethesda-przekonuje-ze-jej-studia-chca-produkowac-kolejne-czesci-wieloletnich-serii-nikt-nikogo-nie-zmusza-do-budowania-czegos-czego-nie-chce/",
+      "publishedAt": "2026-11-30T15:30+01:00",
+      "summary": "W najbliższych latach Obsidian czy MachineGames najpewniej nie zaprezentują nam żadnej nowej marki.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Bethesda.jpg",
+      "articleSlug": "a5df35abeebb",
+      "articleBody": "W najbliższych latach Obsidian czy MachineGames najpewniej nie zaprezentują nam żadnej nowej marki."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "To nagranie z GTA 6 na PC to podobno autentyk. Oprawa graficzna robi NIESAMOWITE wrażenie!",
+      "sourceUrl": "https://www.ppe.pl/news/435024/to-nagranie-z-gta-6-na-pc-to-podobno-autentyk-oprawa-graficzna-robi-niesamowite-wrazenie.html",
+      "publishedAt": "2026-11-30T15:12+01:00",
+      "summary": "Nieoficjalna wersja „GTA 6” na PC doczekała się kolejnych ulepszeń, mimo problemów ze wsparciem od AI. W ostatnich godzinach wprowadzono zmiany, które mają poprawić działanie gry na komputerach i przybliżyć projekt do możliwości oczekiwa...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/588c18429cb6ebbdf4fb/588c18429cb6ebbdf4fb.webp",
+      "articleSlug": "ec281377ecf4",
+      "articleBody": "Nieoficjalna wersja „GTA 6” na PC doczekała się kolejnych ulepszeń, mimo problemów ze wsparciem od AI. W ostatnich godzinach wprowadzono zmiany, które mają poprawić działanie gry na komputerach i przybliżyć projekt do możliwości oczekiwa..."
+    },
     {
       "sourceName": "CD-Action",
       "title": "Nie możecie doczekać się powrotu do świata Cyberpunka 2077? Obejrzyjcie fanowski film, który miał dziś premierę",
@@ -265,83 +342,6 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/09/lego-playstation-miniaturka-224x224.jpg",
       "articleSlug": "6b0e6f475dd9",
       "articleBody": "Mający swą premierę z początkiem grudnia zestaw LEGO Icons PlayStation, jest dostępny taniej poprzez serwis Allegro. Składający się z 1911 elementów set, z którego zbudujecie pierwszą konsolę firmy Sony, pełną smaczków schowanych wewnątrz, kosztuje 549,99 zł w przedsprzedaży. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "To już katastrofa. Polskie ceny PS5 Pro, PS5 i XSX przebiły granicę absurdu po premierze GTA 6",
-      "sourceUrl": "https://www.ppe.pl/news/435010/to-juz-katastrofa-polskie-ceny-ps5-pro-ps5-i-xsx-przebily-granice-absurdu-po-premierze-gta-6.html",
-      "publishedAt": "2026-11-30T12:09+01:00",
-      "summary": "Jak będzie wyglądać branża gier, w której prawie nikogo nie stać na nowy hardware?",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/9eca157ddd25d2979f33/9eca157ddd25d2979f33.png",
-      "articleSlug": "073ce3585f48",
-      "articleBody": "Jak będzie wyglądać branża gier, w której prawie nikogo nie stać na nowy hardware?"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Nowości na Steam. Jedna z najbardziej cenionych serii strategicznych powraca, a wraz z nią dwie legendy gamingu",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/nowosci-na-steam-jedna-z-najbardziej-cenionych-serii-strategiczny/z4324e6",
-      "publishedAt": "2026-11-30T12:08+01:00",
-      "summary": "W tym tygodniu na Steamie zadebiutują takie gry, jak Warhammer 40,000: Dawn of War 4, AetherCycle, Thief: The Dark Project Remastered, Rayman Legends Retold czy Dragon Quest Monsters: The Withered World.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533732353.jpg",
-      "articleSlug": "d58b2e3ede9c",
-      "articleBody": "W tym tygodniu na Steamie zadebiutują takie gry, jak Warhammer 40,000: Dawn of War 4, AetherCycle, Thief: The Dark Project Remastered, Rayman Legends Retold czy Dragon Quest Monsters: The Withered World."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "140-minutowy thriller z Chrisem Hemsworthem to najpopularniejszy film Prime Video tego roku. Pochłonął 90 mln dolarów",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/140-minutowy-thriller-z-chrisem-hemsworthem-to-najpopularniejszy/z2324de",
-      "publishedAt": "2026-11-30T12:00+01:00",
-      "summary": "Thriller kryminalny z Chrisem Hemsworthem i Markiem Ruffalo był najchętniej oglądanym filmem Prime Video tego roku. Co ciekawe, ta pozytywnie oceniana produkcja nie cieszyła się popularnością w kinach.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533728127.jpg",
-      "articleSlug": "6d06e6bc8d12",
-      "articleBody": "Thriller kryminalny z Chrisem Hemsworthem i Markiem Ruffalo był najchętniej oglądanym filmem Prime Video tego roku. Co ciekawe, ta pozytywnie oceniana produkcja nie cieszyła się popularnością w kinach."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Pudełkowe Tales of Arise Beyond the Dawn Edition na Nintendo Switch 2 za 119,99 zł w RTV Euro AGD",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-tales-of-arise-beyond-the-dawn-edition-na-nintendo-switch-2-za-11999-zl-w-rtv-euro-agd/",
-      "publishedAt": "2026-11-30T11:53+01:00",
-      "summary": "Zawierające dodatek wydanie Tales of Arise: Beyond the Dawn Edition, dzięki czemu poznacie pełną historię Alphena i Shionne, pojawiło się w RTV Euro AGD w niższej cenie. Pudełko z grą studia Bandai Namco Entertainment, będzie Was kosztować 119,99 zł, w wersji na konsole Nintendo Switch 2. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/04/tales-of-arise-beyond-the-dawn-edition-miniaturka-224x224.jpg",
-      "articleSlug": "3ade54d37794",
-      "articleBody": "Zawierające dodatek wydanie Tales of Arise: Beyond the Dawn Edition, dzięki czemu poznacie pełną historię Alphena i Shionne, pojawiło się w RTV Euro AGD w niższej cenie. Pudełko z grą studia Bandai Namco Entertainment, będzie Was kosztować 119,99 zł, w wersji na konsole Nintendo Switch 2. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Zendaya główną bohaterką „Diuny 3”? Denis Villeneuve przyznaje, że mocno zmienił książkowy pierwowzór",
-      "sourceUrl": "https://cdaction.pl/kultura/zendaya-glowna-bohaterka-diuny-3-denis-villeneuve-przyznaje-ze-mocno-zmienil-ksiazkowy-pierwowzor/",
-      "publishedAt": "2026-11-30T11:45+01:00",
-      "summary": "Książkowi puryści mogą się znowu wkurzyć.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Diuna.jpg",
-      "articleSlug": "f1ffb8849f84",
-      "articleBody": "Książkowi puryści mogą się znowu wkurzyć."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "GTA 6 uruchomiono nawet na 7-letnim GeForce GTX 1650. Moderzy osiągnęli 16 FPS na karcie, która nie ma nawet sprzętowego ray tracingu",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/gta-6-uruchomiono-nawet-na-7-letnim-geforce-gtx-1650-moderzy-osia/z0324e2",
-      "publishedAt": "2026-11-30T11:25+01:00",
-      "summary": "Gracze starają się uruchomić GTA 6 na komputerach, które nie zostały przystosowane do ray tracingu. Grę udało się uruchomić na GTX-ie 1650, ale na wysoką wydajność nie można liczyć.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533730176.jpg",
-      "articleSlug": "3ea0442ccf65",
-      "articleBody": "Gracze starają się uruchomić GTA 6 na komputerach, które nie zostały przystosowane do ray tracingu. Grę udało się uruchomić na GTX-ie 1650, ale na wysoką wydajność nie można liczyć."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Wygląda jak futurystyczne Uncharted, a animacje są wręcz „za dobre”. Wyciekło nagranie ze skasowanych Gwiezdnych wojen od EA",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/wyglada-jak-futurystyczne-uncharted-a-animacje-sa-wrecz-za-dobre/zf324e1",
-      "publishedAt": "2026-11-30T11:23+01:00",
-      "summary": "EA dwukrotnie skasowało projekt w uniwersum Gwiezdnych wojen, który rozpoczął żywot jako przygoda w stylu Uncharted.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533729981.jpg",
-      "articleSlug": "48ee272e9c17",
-      "articleBody": "EA dwukrotnie skasowało projekt w uniwersum Gwiezdnych wojen, który rozpoczął żywot jako przygoda w stylu Uncharted."
     }
   ],
   "indie": [
@@ -450,7 +450,8 @@
       "platform": "PC, PlayStation 5, Xbox Series X|S, Nintendo Switch 2",
       "status": "confirmed",
       "note": "Przygodówka z otwartym światem inspirowanym północną Szwecją. Wydawca Knights Peak i studio Windup potwierdzają 1 grudnia; gra zaoferuje tryb solo i kooperację.",
-      "sourceUrl": "https://www.gamespress.com/pt/Hela-of-Mice-Magic-will-enchant-players-worldwide-on-December-1st-2026"
+      "sourceUrl": "https://www.gamespress.com/pt/Hela-of-Mice-Magic-will-enchant-players-worldwide-on-December-1st-2026",
+      "summary": "Press releases and assets from across the games industry - screenshots, videos, logos, packshots, artwork, PR contacts, release dates"
     }
   ],
   "cinema": [
@@ -529,5 +530,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "16cbcb38e3d5882601872bb087d0eaaed24c06892eac5048a5e4291291c66eea"
+  "editorialHash": "b4099a79c004b087fa6d87a598c4c82589daf213e7f6a776c831344399c03230"
 }
