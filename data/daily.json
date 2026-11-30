@@ -1,18 +1,84 @@
 {
   "status": "rss-only",
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T17:01+01:00",
+  "updatedAt": "2026-11-30T18:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Krytykował grę, bo była totalną porażką. Teraz może stracić dom. Dramat youtubera, który miał sabotować MindsEye",
-    "summary": "Upadające studio Build a Rocket Boy najwyraźniej szuka ratunku na sali sądowej. Brytyjski youtuber twierdzi, że twórcy MindsEye domagają się od niego ogromnej sumy pieniędzy za rzekomy sabotaż gry.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/krytykowal-gre-bo-byla-totalna-porazka-teraz-moze-stracic-dom-dra/z0324fa",
-    "articleSlug": "b3ca864786dc",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/533752844.jpg"
+    "title": "Nadchodzi ważny dzień dla „wielkiej nadziei RPG”. Do No Rest for the Wicked trafi zupełnie nowy system rozwoju postaci",
+    "summary": "Poznaliśmy datę rozpoczęcia otwartych beta-testów No Rest for the Wicked. Fani gry od Moon Studios będą mieli co robić w nadchodzącym okresie świąteczno-noworocznym.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/nadchodzi-wazny-dzien-dla-wielkiej-nadziei-rpg-do-no-rest-for-the/z1324fb",
+    "articleSlug": "f225cb9f49c3",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/533755820.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "Nadchodzi ważny dzień dla „wielkiej nadziei RPG”. Do No Rest for the Wicked trafi zupełnie nowy system rozwoju postaci",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/nadchodzi-wazny-dzien-dla-wielkiej-nadziei-rpg-do-no-rest-for-the/z1324fb",
+      "publishedAt": "2026-11-30T18:35+01:00",
+      "summary": "Poznaliśmy datę rozpoczęcia otwartych beta-testów No Rest for the Wicked. Fani gry od Moon Studios będą mieli co robić w nadchodzącym okresie świąteczno-noworocznym.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533755820.jpg",
+      "articleSlug": "f225cb9f49c3",
+      "articleBody": "Poznaliśmy datę rozpoczęcia otwartych beta-testów No Rest for the Wicked. Fani gry od Moon Studios będą mieli co robić w nadchodzącym okresie świąteczno-noworocznym."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Jurassic World Evolution 3 otrzyma duży dodatek. Znamy datę premiery DLC",
+      "sourceUrl": "https://www.ppe.pl/news/435031/jurassic-world-evolution-3-otrzyma-duzy-dodatek-znamy-date-premiery-dlc.html",
+      "publishedAt": "2026-11-30T18:01+01:00",
+      "summary": "Frontier Developments zapowiedziało kolejne rozszerzenie do „Jurassic World Evolution 3”. Dodatek Sanctuary Expansion zadebiutuje 8 grudnia 2026 roku na PlayStation 5, Xboksach Series X|S oraz PC.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/82a4efc57fe2cded0d49/82a4efc57fe2cded0d49.webp",
+      "articleSlug": "5b4a77c37950",
+      "articleBody": "Frontier Developments zapowiedziało kolejne rozszerzenie do „Jurassic World Evolution 3”. Dodatek Sanctuary Expansion zadebiutuje 8 grudnia 2026 roku na PlayStation 5, Xboksach Series X|S oraz PC."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Recenzja Dawn of War 4. Ta gra kocha Warhammera 40K, ale ma zaskakująco mało do zaoferowania fanom dobrych strategii",
+      "sourceUrl": "https://www.gry-online.pl/recenzje/recenzja-dawn-of-war-4-legendarna-seria-rts-powrocila-ale-po-kilk/z549e3",
+      "publishedAt": "2026-11-30T18:00+01:00",
+      "summary": "Warhammer 40 000: Dawn of War 4 nie jest udanym powrotem serii. W trakcie rozgrywki gra co chwilę przypomina o swoich niedociągnięciach, a jej najmocniejszą cechą jest wierność kanonowi uniwersum.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533745898.jpg",
+      "articleSlug": "5f91fbb2c9b3",
+      "articleBody": "Warhammer 40 000: Dawn of War 4 nie jest udanym powrotem serii. W trakcie rozgrywki gra co chwilę przypomina o swoich niedociągnięciach, a jej najmocniejszą cechą jest wierność kanonowi uniwersum."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Najnowsza gra Double Fine aż 75% taniej miesiąc po premierze! Thank You Bus Driver kupicie za 4,49 zł na Steam",
+      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/najnowsza-gra-double-fine-az-75-taniej-miesiac-po-premierze-thank-you-bus-driver-kupicie-za-449-zl-na-steam/",
+      "publishedAt": "2026-11-30T17:49+01:00",
+      "summary": "Studio Double Fine Productions niedawno odłączyło się od Microsoftu i ruszyło w samodzielną podróż po świecie gamedevu. Ich ostatnia produkcja, Thank You Bus Driver, trafiła na rynek 14 października. Mimo bardzo wysokich ocen (aż 94% recenzji na Steam jest pozytywnych) gra nie została hitem sprzedażowym. Zapewne w celu pozyskania szybkiego zastrzyku gotówki na dalsze funkcjonowanie, Tim Shafer zdecydował się obniżyć jej cenę aż o 75% na kilkanaście godzin. Tylko do jutra, do 9:00, Thank You Bus Driver zakupicie za 4,49 zł! Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Thank-You-Bus-Driver-logo-224x224.jpg",
+      "articleSlug": "55fdc7faecd5",
+      "articleBody": "Studio Double Fine Productions niedawno odłączyło się od Microsoftu i ruszyło w samodzielną podróż po świecie gamedevu. Ich ostatnia produkcja, Thank You Bus Driver, trafiła na rynek 14 października. Mimo bardzo wysokich ocen (aż 94% recenzji na Steam jest pozytywnych) gra nie została hitem sprzedażowym. Zapewne w celu pozyskania szybkiego zastrzyku gotówki na dalsze funkcjonowanie, Tim Shafer zdecydował się obniżyć jej cenę aż o 75% na kilkanaście godzin. Tylko do jutra, do 9:00, Thank You Bus Driver zakupicie za 4,49 zł! Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "GTA 6 dominuje na PS5. Nawet Fortnite nie przyciąga tylu osób",
+      "sourceUrl": "https://www.ppe.pl/news/435032/gta-6-dominuje-na-ps5-nawet-fortnite-nie-przyciaga-tylu-osob.html",
+      "publishedAt": "2026-11-30T17:45+01:00",
+      "summary": "Minął już tydzień od premiery GTA 6, a chętnych do poznania historii Jasona i Lucii nie ubywa. Nowy tytuł od Rockstar Games wyraźnie pochłonął posiadaczy PS5 i zostawił konkurencję daleko z tyłu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/bcdf26eef85e3af8edcc/bcdf26eef85e3af8edcc.webp",
+      "articleSlug": "0df3bcc6eb55",
+      "articleBody": "Minął już tydzień od premiery GTA 6, a chętnych do poznania historii Jasona i Lucii nie ubywa. Nowy tytuł od Rockstar Games wyraźnie pochłonął posiadaczy PS5 i zostawił konkurencję daleko z tyłu."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Promocje na czytniki Kindle w ramach Black Friday w Amazon PL. Ceny rozpoczynają się od 605,99 zł",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/promocje-na-czytniki-kindle-w-ramach-black-friday-w-amazon-pl-ceny-rozpoczynaja-sie-od-60599-zl/",
+      "publishedAt": "2026-11-30T17:44+01:00",
+      "summary": "Również polski oddział Amazon przygotowuje się na szturm podczas Czarnego Piątku, więc kilka promocji jest dostępnych nieco wcześniej. Obniżek cen doczekały się wybrane modele Kindle, więc postanowiliśmy przygotować dla Was krótki wpis. Sześciocalowy, podstawowy czytnik e-book, kosztuje 605,99 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/09/amazon-kindle-colorsoft-1b-224x224.jpg",
+      "articleSlug": "d42c506dced4",
+      "articleBody": "Również polski oddział Amazon przygotowuje się na szturm podczas Czarnego Piątku, więc kilka promocji jest dostępnych nieco wcześniej. Obniżek cen doczekały się wybrane modele Kindle, więc postanowiliśmy przygotować dla Was krótki wpis. Sześciocalowy, podstawowy czytnik e-book, kosztuje 605,99 zł. Czytaj więcej »"
+    },
     {
       "sourceName": "GRY-Online",
       "title": "Krytykował grę, bo była totalną porażką. Teraz może stracić dom. Dramat youtubera, który miał sabotować MindsEye",
@@ -37,6 +103,28 @@
     },
     {
       "sourceName": "PPE",
+      "title": "Bethesda zmusza pracowników Obsidiana do pracy nad nowym Falloutem? Jest odpowiedź",
+      "sourceUrl": "https://www.ppe.pl/news/435029/bethesda-zmusza-pracownikow-obsidiana-do-pracy-nad-nowym-falloutem-jest-odpowiedz.html",
+      "publishedAt": "2026-11-30T17:31+01:00",
+      "summary": "Obsidian Entertainment może pracować nad nową odsłoną „Fallouta”, ale okoliczności, w jakich studio otrzymało to zadanie, wzbudziły sporo pytań.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/07f982c2e45f62e72ddf/07f982c2e45f62e72ddf.webp",
+      "articleSlug": "234a1e7038bd",
+      "articleBody": "Obsidian Entertainment może pracować nad nową odsłoną „Fallouta”, ale okoliczności, w jakich studio otrzymało to zadanie, wzbudziły sporo pytań."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Ruszyły preordery Shrek 2 Remastered na PS5, XSX oraz Switcha 1 i 2. W sprzedaży wersja Deluxe i kolekcjonerka",
+      "sourceUrl": "https://lowcygier.pl/preordery/ruszyly-preordery-shrek-2-remastered-na-ps5-xsx-oraz-switcha-1-i-2-w-sprzedazy-wersja-deluxe-i-kolekcjonerka/",
+      "publishedAt": "2026-11-30T17:27+01:00",
+      "summary": "W sprzedaży pojawiły się właśnie pudełkowe wydania Shrek 2 Remastered na PS5, XSX oraz Nintendo Switch 1 i 2. Do wyboru macie edycję Deluxe, w której czeka na Was kilka drobnych fizycznych gadżetów, a także kolekcjonerkę. W niej znajdziecie m.in. dużą figurkę naszego ukochanego zielonego ogra oraz Osła. Dokładna data premiery obu wersji nie jest jeszcze znana. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/10/Nadchodzi-godny-konkurent-GTA-VI.-Premiera-Shrek-2-Remastered-oficjalnie-potwierdzona_miniaturka-224x224.jpg",
+      "articleSlug": "351749b01d28",
+      "articleBody": "W sprzedaży pojawiły się właśnie pudełkowe wydania Shrek 2 Remastered na PS5, XSX oraz Nintendo Switch 1 i 2. Do wyboru macie edycję Deluxe, w której czeka na Was kilka drobnych fizycznych gadżetów, a także kolekcjonerkę. W niej znajdziecie m.in. dużą figurkę naszego ukochanego zielonego ogra oraz Osła. Dokładna data premiery obu wersji nie jest jeszcze znana. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
       "title": "GENESIS świętuje 15-lecie! Dwa nowe urządzenia dla graczy z zaawansowaną technologią",
       "sourceUrl": "https://www.ppe.pl/news/435028/genesis-swietuje-15-lecie-dwa-nowe-urzadzenia-dla-graczy-z-zaawansowana-technologia.html",
       "publishedAt": "2026-11-30T17:01+01:00",
@@ -45,6 +133,28 @@
       "imageUrl": "https://pliki.ppe.pl/storage/02d3ccbf62baa0d0256d/02d3ccbf62baa0d0256d.jpg",
       "articleSlug": "c725b70059ff",
       "articleBody": "GENESIS uczcił 15-lecie marki premierą dwóch jubileuszowych urządzeń dla graczy."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Papers, Please, ale to system kaucyjny. Polskie Accepted: Deposit Return Inspector to nowe spojrzenie na uwielbianą formułę",
+      "sourceUrl": "https://cdaction.pl/newsy/papers-please-ale-to-system-kaucyjny-polskie-accepted-deposit-return-inspector-to-nowe-spojrzenie-na-uwielbiana-formule/",
+      "publishedAt": "2026-11-30T17:00+01:00",
+      "summary": "Zapowiada się kolejny ciekawy Papers, Please-like i w dodatku bez AI!",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Accepted-Deposit-Return-Inspector.jpg",
+      "articleSlug": "55970b11a4e9",
+      "articleBody": "Zapowiada się kolejny ciekawy Papers, Please-like i w dodatku bez AI!"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Warhammer 40,000: Dawn of War 4 nie jest kolejną klęską. Na takie strategie ta seria zasługuje [RECENZJA]",
+      "sourceUrl": "https://cdaction.pl/recenzje/warhammer-40000-dawn-of-war-4-nie-jest-kolejna-kleska-na-takie-strategie-ta-seria-zasluguje-recenzja/",
+      "publishedAt": "2026-11-30T17:00+01:00",
+      "summary": "40 godzin na hardzie, zaliczona kampania i kilkanaście starć na Kronusie. Czy odkryłem już każdy sekret Dawn of War 4? Zdecydowanie nie, ale już teraz wiem, że KING Art Games dowiozło godnego następcę serii.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/warhammer-40k-dawn-of-war-4-headline-cover-art-1260x709.webp",
+      "articleSlug": "1fba0fc749b2",
+      "articleBody": "40 godzin na hardzie, zaliczona kampania i kilkanaście starć na Kronusie. Czy odkryłem już każdy sekret Dawn of War 4? Zdecydowanie nie, ale już teraz wiem, że KING Art Games dowiozło godnego następcę serii."
     },
     {
       "sourceName": "Łowcy Gier",
@@ -232,116 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/dc3e927af249d60b066f/dc3e927af249d60b066f.jpg",
       "articleSlug": "22b009b4a165",
       "articleBody": "Przed nami długie, mroźne wieczory, więc SkyShowtime ujawnił swoją najnowszą ofertę, która rozgrzeje nadchodzącą zimę."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "LEGO ICONS Kosmiczny Teleskop Hubble’a za 360 zł (cena katalogowa 559,99 zł) w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-icons-kosmiczny-teleskop-hubblea-za-360-zl-cena-katalogowa-55999-zl-w-amazon-pl/",
-      "publishedAt": "2026-11-30T14:59+01:00",
-      "summary": "Składający się z 1252 elementów LEGO Icons Kosmiczny Teleskop Hubble’a, jest teraz dostępny w rewelacyjnej cenie w polskim oddziale sklepu Amazon. Klocki, z których będziecie mogli zbudować replikę aparatury i przyrządów do badania kosmosu, kosztuje 360 złotych. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/lego-icons-kosmiczny-teleskop-hubblea-2b-224x224.jpg",
-      "articleSlug": "2f7ecff28453",
-      "articleBody": "Składający się z 1252 elementów LEGO Icons Kosmiczny Teleskop Hubble’a, jest teraz dostępny w rewelacyjnej cenie w polskim oddziale sklepu Amazon. Klocki, z których będziecie mogli zbudować replikę aparatury i przyrządów do badania kosmosu, kosztuje 360 złotych. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Godzilla Minus Zero przechodzi do historii kina! Żaden japoński film aktorski jeszcze tyle nie zarobił",
-      "sourceUrl": "https://www.ppe.pl/news/435020/godzilla-minus-zero-przechodzi-do-historii-kina-zaden-japonski-film-aktorski-jeszcze-tyle-nie-zarobil.html",
-      "publishedAt": "2026-11-30T14:47+01:00",
-      "summary": "Godzilla Minus Zero osiągnęła kolejny ważny sukces finansowy.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/115b23786ffffe83cabb/115b23786ffffe83cabb.webp",
-      "articleSlug": "b0ca029276d2",
-      "articleBody": "Godzilla Minus Zero osiągnęła kolejny ważny sukces finansowy."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Rockstar dopracował pogodę w GTA 6? Prawdziwy łowca burz ocenił huragany w grze",
-      "sourceUrl": "https://www.ppe.pl/news/435019/rockstar-dopracowal-pogode-w-gta-6-prawdziwy-lowca-burz-ocenil-huragany-w-grze.html",
-      "publishedAt": "2026-11-30T14:32+01:00",
-      "summary": "GTA 6 może pochwalić się jednym z najbardziej zaawansowanych systemów pogodowych w historii Rockstar Games.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/75fdc4920d9588856373/75fdc4920d9588856373.webp",
-      "articleSlug": "be97af179f85",
-      "articleBody": "GTA 6 może pochwalić się jednym z najbardziej zaawansowanych systemów pogodowych w historii Rockstar Games."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Nowy wielki patch do GTA 6 usuwa błędy oraz sposoby na tryb FPP i więcej fps-ów. Lista zmian nie spodoba się wielu graczom",
-      "sourceUrl": "https://cdaction.pl/newsy/nowy-wielki-patch-do-gta-6-usuwa-bledy-oraz-sposoby-na-tryb-fpp-i-wiecej-fps-ow-lista-zmian-nie-spodoba-sie-wielu-graczom/",
-      "publishedAt": "2026-11-30T14:30+01:00",
-      "summary": "Niby poprawki, ale jednak budzą spore wątpliwości.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/GTA-6-2.jpg",
-      "articleSlug": "7671c8fd9776",
-      "articleBody": "Niby poprawki, ale jednak budzą spore wątpliwości."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Pudełkowe Pokemon Legends Z-A Nintendo Switch 2 Edition za 138,89 zł na Allegro",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-pokemon-legends-z-a-nintendo-switch-2-edition-za-13889-zl-na-allegro/",
-      "publishedAt": "2026-11-30T14:23+01:00",
-      "summary": "Podwójne wydanie pobocznej odsłony Pokemon Legends: Z-A, jest możliwe do kupienia taniej poprzez serwis Allegro. Ekskluzywna dla konsol Nintendo Switch 2 i 1 produkcja, w której traficie do Lumiose City, kosztuje 138,89 zł. Ważny szczegół – gra posiada hiszpańską okładkę. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/12/pokemon-legends-z-a-nintendo-switch-2-edition-miniaturka-224x224.jpg",
-      "articleSlug": "0dc60ad4fc8c",
-      "articleBody": "Podwójne wydanie pobocznej odsłony Pokemon Legends: Z-A, jest możliwe do kupienia taniej poprzez serwis Allegro. Ekskluzywna dla konsol Nintendo Switch 2 i 1 produkcja, w której traficie do Lumiose City, kosztuje 138,89 zł. Ważny szczegół – gra posiada hiszpańską okładkę. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Gothic 2 otrzyma WIELKĄ AKTUALIZACJĘ od hitu Polaków! Twórcy podali datę premiery",
-      "sourceUrl": "https://www.ppe.pl/news/435015/gothic-2-otrzyma-wielka-aktualizacje-od-hitu-polakow-tworcy-podali-date-premiery.html",
-      "publishedAt": "2026-11-30T14:16+01:00",
-      "summary": "Polska ekipa The Chronicles Of Myrtana Team ujawniła datę premiery jednej z najważniejszych aktualizacji do swojego projektu. Kroniki Myrtany: Archolos – Edycja Moda Dekady (The Chronicles of Myrtana: Archolos - Mod of the Decade Edition) zadebiutu...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/8823c0c59597b042561a/8823c0c59597b042561a.jpg",
-      "articleSlug": "22dc086b5462",
-      "articleBody": "Polska ekipa The Chronicles Of Myrtana Team ujawniła datę premiery jednej z najważniejszych aktualizacji do swojego projektu. Kroniki Myrtany: Archolos – Edycja Moda Dekady (The Chronicles of Myrtana: Archolos - Mod of the Decade Edition) zadebiutu..."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "GTA 6 napędza popularność Red Dead Redemption 2. Western Rockstara bije rekordy na Steamie",
-      "sourceUrl": "https://cdaction.pl/newsy/gta-6-napedza-popularnosc-red-dead-redemption-2-western-rockstara-bije-rekordy-na-steamie/",
-      "publishedAt": "2026-11-30T14:00+01:00",
-      "summary": "W miniony weekend Red Dead Redemption 2 przyciągnęło ponad 105 tys. graczy jednocześnie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Zrzut-ekranu-2026-11-30-o-09.27.48-1260x662.jpg",
-      "articleSlug": "a30b774aad48",
-      "articleBody": "W miniony weekend Red Dead Redemption 2 przyciągnęło ponad 105 tys. graczy jednocześnie."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Planszówka D.E.I. Divide et Impera (7.5 BGG) za 199,99 zł w RTV Euro AGD",
-      "sourceUrl": "https://lowcygier.pl/gry-planszowe/planszowka-d-e-i-divide-et-impera-7-5-bgg-za-19999-zl-w-rtv-euro-agd/",
-      "publishedAt": "2026-11-30T13:47+01:00",
-      "summary": "Strategiczna i ekonomiczna gra planszowa D.E.I: Divide et Impera, jest możliwa do kupienia taniej w RTV Euro AGD. Tytuł przeznaczony dla 2 do 4 graczy, w którym poprowadzicie do boju jedną z 4 frakcji, planując ruchy i działania, kosztuje 199,99 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/divide-et-impera-3b-224x224.jpg",
-      "articleSlug": "386a1b7bbf77",
-      "articleBody": "Strategiczna i ekonomiczna gra planszowa D.E.I: Divide et Impera, jest możliwa do kupienia taniej w RTV Euro AGD. Tytuł przeznaczony dla 2 do 4 graczy, w którym poprowadzicie do boju jedną z 4 frakcji, planując ruchy i działania, kosztuje 199,99 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "The Sims 4 rozdaje 13 płatnych dodatków za darmo! Trzeba się jednak spieszyć",
-      "sourceUrl": "https://www.ppe.pl/news/435014/the-sims-4-rozdaje-13-platnych-dodatkow-za-darmo-trzeba-sie-jednak-spieszyc.html",
-      "publishedAt": "2026-11-30T13:45+01:00",
-      "summary": "EA wystartowało ze świąteczną akcją dla fanów The Sims 4. Do 14 stycznia gracze będą mogli odebrać aż 13 płatnych Maker Packs, przygotowanych przez niezależnych twórców zaakceptowanych przez wydawcę.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/a20d24fc86a6f22f8317/a20d24fc86a6f22f8317.webp",
-      "articleSlug": "664dfc2b8d42",
-      "articleBody": "EA wystartowało ze świąteczną akcją dla fanów The Sims 4. Do 14 stycznia gracze będą mogli odebrać aż 13 płatnych Maker Packs, przygotowanych przez niezależnych twórców zaakceptowanych przez wydawcę."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "John Romero sugeruje id Software stworzenie nowego Quake’a. „Nie chcecie tego wyrzucać do kosza”",
-      "sourceUrl": "https://cdaction.pl/newsy/john-romero-sugeruje-id-software-stworzenie-nowego-quakea-nie-chcecie-tego-wyrzucac-do-kosza/",
-      "publishedAt": "2026-11-30T13:30+01:00",
-      "summary": "Pytanie tylko, czy developerzy posłuchają tej rady.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/06/quake__1996__wallpaper__5040x2160__by_acidicvoid_ddv8616-fullview.jpg",
-      "articleSlug": "429d46cd30be",
-      "articleBody": "Pytanie tylko, czy developerzy posłuchają tej rady."
     }
   ],
   "indie": [
