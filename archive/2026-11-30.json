@@ -1,18 +1,29 @@
 {
   "status": "rss-only",
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T05:01+01:00",
+  "updatedAt": "2026-11-30T06:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Powrót do Śródziemia na PS5 i Xbox Series X|S coraz bliżej! Middle-earth: The Shadow Bundle z nowym ratingiem",
-    "summary": "Wygląda na to, że już wkrótce także posiadacze PlayStation 5 i Xbox Series X|S będą mogli powrócić do dwóch części Śródziemia.",
-    "sourceUrl": "https://www.ppe.pl/news/434976/powrot-do-srodziemia-na-ps5-i-xbox-series-x-s-coraz-blizej-middle-earth-the-shadow-bundle-z-nowym-ratingiem.html",
-    "articleSlug": "cf89310bea57",
-    "imageUrl": "https://pliki.ppe.pl/storage/16f7e30c782d9fb45fde/16f7e30c782d9fb45fde.jpg"
+    "title": "Sony zwraca pieniądze za GTA 6! KATASTROFA Rockstar i problemy na PS5",
+    "summary": "GTA 6 miało być największym świętem graczy od wielu lat, ale dla części posiadaczy PlayStation 5 premiera produkcji Rockstar Games zamieniła się w prawdziwy koszmar. Od debiutu pojawiają się doniesienia o przegrzewających się konsolach, nag...",
+    "sourceUrl": "https://www.ppe.pl/news/434992/sony-zwraca-pieniadze-za-gta-6-katastrofa-rockstar-i-problemy-na-ps5.html",
+    "articleSlug": "c1e96673df39",
+    "imageUrl": "https://pliki.ppe.pl/storage/4e62cd43db9071268cf1/4e62cd43db9071268cf1.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Sony zwraca pieniądze za GTA 6! KATASTROFA Rockstar i problemy na PS5",
+      "sourceUrl": "https://www.ppe.pl/news/434992/sony-zwraca-pieniadze-za-gta-6-katastrofa-rockstar-i-problemy-na-ps5.html",
+      "publishedAt": "2026-11-30T05:44+01:00",
+      "summary": "GTA 6 miało być największym świętem graczy od wielu lat, ale dla części posiadaczy PlayStation 5 premiera produkcji Rockstar Games zamieniła się w prawdziwy koszmar. Od debiutu pojawiają się doniesienia o przegrzewających się konsolach, nag...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/4e62cd43db9071268cf1/4e62cd43db9071268cf1.jpg",
+      "articleSlug": "c1e96673df39",
+      "articleBody": "GTA 6 miało być największym świętem graczy od wielu lat, ale dla części posiadaczy PlayStation 5 premiera produkcji Rockstar Games zamieniła się w prawdziwy koszmar. Od debiutu pojawiają się doniesienia o przegrzewających się konsolach, nag..."
+    },
     {
       "sourceName": "PPE",
       "title": "Powrót do Śródziemia na PS5 i Xbox Series X|S coraz bliżej! Middle-earth: The Shadow Bundle z nowym ratingiem",
