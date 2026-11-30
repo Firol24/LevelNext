@@ -1,18 +1,40 @@
 {
   "status": "rss-only",
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T21:01+01:00",
+  "updatedAt": "2026-11-30T22:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Po 27 latach twórcy uwielbianej strzelanki Spec Ops: The Line mogą przestać istnieć. Niedawno przejął ich chiński Tencent",
-    "summary": "Studio Yager złożyło wniosek o upadłość. Deweloper znany jest przede wszystkim ze strzelanki Spec Ops: The Line.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/po-27-latach-tworcy-uwielbianej-strzelanki-spec-ops-the-line-moga/z5324ff",
-    "articleSlug": "357932396eae",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/533766326.jpg"
+    "title": "Jak zdobyć na stałe czołg w GTA 6? Odkryj tajemnice bunkru prezydenta",
+    "summary": "GTA 6 wciąż zaskakuje kolejnymi sekretami, a Rockstar Games przygotowało mnóstwo atrakcji dla graczy, którzy nie ograniczają się wyłącznie do poznawania głównej historii. Tym razem mamy dla Was coś naprawdę wyjątkowego! Możecie zdobyć cz...",
+    "sourceUrl": "https://www.ppe.pl/news/435056/jak-zdobyc-na-stale-czolg-w-gta-6-odkryj-tajemnice-bunkru-prezydenta.html",
+    "articleSlug": "f109ac2994e9",
+    "imageUrl": "https://pliki.ppe.pl/storage/3301b101e0b7e23abac4/3301b101e0b7e23abac4.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Jak zdobyć na stałe czołg w GTA 6? Odkryj tajemnice bunkru prezydenta",
+      "sourceUrl": "https://www.ppe.pl/news/435056/jak-zdobyc-na-stale-czolg-w-gta-6-odkryj-tajemnice-bunkru-prezydenta.html",
+      "publishedAt": "2026-11-30T21:54+01:00",
+      "summary": "GTA 6 wciąż zaskakuje kolejnymi sekretami, a Rockstar Games przygotowało mnóstwo atrakcji dla graczy, którzy nie ograniczają się wyłącznie do poznawania głównej historii. Tym razem mamy dla Was coś naprawdę wyjątkowego! Możecie zdobyć cz...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/3301b101e0b7e23abac4/3301b101e0b7e23abac4.jpg",
+      "articleSlug": "f109ac2994e9",
+      "articleBody": "GTA 6 wciąż zaskakuje kolejnymi sekretami, a Rockstar Games przygotowało mnóstwo atrakcji dla graczy, którzy nie ograniczają się wyłącznie do poznawania głównej historii. Tym razem mamy dla Was coś naprawdę wyjątkowego! Możecie zdobyć cz..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Miłość ma różne oblicza. Powrót zestawu Yuri in Luck Waifus for Laifus w Humble Bundle. 11 kluczy Steam za 46 zł",
+      "sourceUrl": "https://lowcygier.pl/bundle/milosc-ma-rozne-oblicza-powrot-zestawu-yuri-in-luck-waifus-for-laifus-w-humble-bundle-11-kluczy-steam-za-46-zl/",
+      "publishedAt": "2026-11-30T21:54+01:00",
+      "summary": "Mało Wam paczek z grami? Wczoraj, w ramach akcji Holiday Encore 2026 otrzymaliśmy paczkę z 11 produkcjami dla nieco starszych graczy. W ramach paczki Yuri in Luck: Waifus for Laifus możecie otrzymać maksymalnie aż 11 gier z gatunku Visual Novel oraz jeden dodatek DLC. Całość dostępna jest w dwóch progach cenowych, a zakup najdroższego z nich to wydatek w granicach 46 zł. Oferowane w pakiecie pozycje zawierają treści 18+ oraz (ze względu na specyfikę gatunku Yuri) mnóstwo wątków LGBTQ+. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/06/Zestaw-Waifus-for-Laifus-od-Humble-Bundle.-Az-10-gier-Steam-pelnych-kobiecej-milosci-za-55-zl_miniaturka-224x224.jpg",
+      "articleSlug": "236f6e0fe187",
+      "articleBody": "Mało Wam paczek z grami? Wczoraj, w ramach akcji Holiday Encore 2026 otrzymaliśmy paczkę z 11 produkcjami dla nieco starszych graczy. W ramach paczki Yuri in Luck: Waifus for Laifus możecie otrzymać maksymalnie aż 11 gier z gatunku Visual Novel oraz jeden dodatek DLC. Całość dostępna jest w dwóch progach cenowych, a zakup najdroższego z nich to wydatek w granicach 46 zł. Oferowane w pakiecie pozycje zawierają treści 18+ oraz (ze względu na specyfikę gatunku Yuri) mnóstwo wątków LGBTQ+. Czytaj więcej »"
+    },
     {
       "sourceName": "GRY-Online",
       "title": "Po 27 latach twórcy uwielbianej strzelanki Spec Ops: The Line mogą przestać istnieć. Niedawno przejął ich chiński Tencent",
@@ -25,6 +47,28 @@
       "articleBody": "Studio Yager złożyło wniosek o upadłość. Deweloper znany jest przede wszystkim ze strzelanki Spec Ops: The Line."
     },
     {
+      "sourceName": "Łowcy Gier",
+      "title": "Pudełkowe Diablo IV na Nintendo Switch 2 za 189,98 zł (80 zł taniej) w Empiku",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-diablo-iv-na-nintendo-switch-2-za-18998-zl-80-zl-taniej-w-empiku/",
+      "publishedAt": "2026-11-30T21:25+01:00",
+      "summary": "Fizyczne wydanie Diablo IV Age of Hatred Collection na Nintendo Switch 2 zawiera w sobie podstawkę hack’n’slasha od studia Blizzard, a także dwa wydane po jej premierze dodatki. W pudełku znajdziecie kod aktywujący grę w eShopie. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/09/diablo-iv-age-of-hatred-collection-switch-2-miniaturka-224x224.jpg",
+      "articleSlug": "81b1c2519eeb",
+      "articleBody": "Fizyczne wydanie Diablo IV Age of Hatred Collection na Nintendo Switch 2 zawiera w sobie podstawkę hack’n’slasha od studia Blizzard, a także dwa wydane po jej premierze dodatki. W pudełku znajdziecie kod aktywujący grę w eShopie. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "OD będzie tak przerażające, że do gry będzie potrzebny pampers? Hideo Kojima wspomina o oczekiwanej grze",
+      "sourceUrl": "https://www.ppe.pl/news/435050/od-bedzie-tak-przerazajace-ze-do-gry-bedzie-potrzebny-pampers-hideo-kojima-wspomina-o-oczekiwanej-grze.html",
+      "publishedAt": "2026-11-30T21:19+01:00",
+      "summary": "Pamiętacie jeszcze o OD? Hideo Kojima postanowił przypomnieć graczom o swojej tajemniczej produkcji i potwierdził ważny szczegół - to będzie niezwykle przerażająca gra.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/1d927c7895b5156ace87/1d927c7895b5156ace87.jpg",
+      "articleSlug": "74d568908a19",
+      "articleBody": "Pamiętacie jeszcze o OD? Hideo Kojima postanowił przypomnieć graczom o swojej tajemniczej produkcji i potwierdził ważny szczegół - to będzie niezwykle przerażająca gra."
+    },
+    {
       "sourceName": "GRY-Online",
       "title": "Zwycięstwo GTA 6 nie jest tu oczywiste. Głosowanie na najbardziej zaskakującą nagrodę The Game Awards 2026 rozpoczęło się",
       "sourceUrl": "https://www.gry-online.pl/newsroom/zwyciestwo-gta-6-nie-jest-tu-oczywiste-glosowanie-na-najbardziej/z4324fe",
@@ -34,6 +78,17 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533765683.jpg",
       "articleSlug": "9d8a741958f0",
       "articleBody": "Gracze mogą już głosować na swoje ulubione gry w ramach The Game Awards 2026. W walce o statuetkę Players’ Voice GTA 6 mierzy się m.in. z polskim The Blood of Dawnwalker."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Cyber Monday z Humble Bundle. Kod rabatowy obniża cenę listopadowego Choice do 38,66 zł!",
+      "sourceUrl": "https://lowcygier.pl/bundle/cyber-monday-z-humble-bundle-kod-rabatowy-obniza-cene-listopadowego-choice-do-3866-zl/",
+      "publishedAt": "2026-11-30T21:01+01:00",
+      "summary": "Z okazji Cyber Monday w Humble Bundle pojawił się kod rabatowy, dzięki któremu osoby nieposiadające w tym momencie subskrypcji mogą zakupić Humble Choice taniej. Wystarczy wpisać CYBER26 podczas zakupu, aby obniżyć cenę miesiąca z 12,99 € do 8,66 € (ok. 38 zł). W tej kwocie otrzymacie paczkę 8 gier na Steam, w tym Mafia: The Old Country, The Outer Worlds 2 i SHINOBI: Art of Vengeance. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Humble-Choice-Listopad-kod-rabatowy-224x224.jpg",
+      "articleSlug": "fb39c008b583",
+      "articleBody": "Z okazji Cyber Monday w Humble Bundle pojawił się kod rabatowy, dzięki któremu osoby nieposiadające w tym momencie subskrypcji mogą zakupić Humble Choice taniej. Wystarczy wpisać CYBER26 podczas zakupu, aby obniżyć cenę miesiąca z 12,99 € do 8,66 € (ok. 38 zł). W tej kwocie otrzymacie paczkę 8 gier na Steam, w tym Mafia: The Old Country, The Outer Worlds 2 i SHINOBI: Art of Vengeance. Czytaj więcej »"
     },
     {
       "sourceName": "PPE",
@@ -287,61 +342,6 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533752241.jpg",
       "articleSlug": "f0fffa1cc088",
       "articleBody": "LEGO może pochwalić się całą masą ciekawych i pięknych zestawów, ale co z tymi na drugiej stronie spektrum? Ten z 2011 roku ma duże szanse, by wygrać tę rywalizację."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Bethesda zmusza pracowników Obsidiana do pracy nad nowym Falloutem? Jest odpowiedź",
-      "sourceUrl": "https://www.ppe.pl/news/435029/bethesda-zmusza-pracownikow-obsidiana-do-pracy-nad-nowym-falloutem-jest-odpowiedz.html",
-      "publishedAt": "2026-11-30T17:31+01:00",
-      "summary": "Obsidian Entertainment może pracować nad nową odsłoną „Fallouta”, ale okoliczności, w jakich studio otrzymało to zadanie, wzbudziły sporo pytań.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/07f982c2e45f62e72ddf/07f982c2e45f62e72ddf.webp",
-      "articleSlug": "234a1e7038bd",
-      "articleBody": "Obsidian Entertainment może pracować nad nową odsłoną „Fallouta”, ale okoliczności, w jakich studio otrzymało to zadanie, wzbudziły sporo pytań."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Ruszyły preordery Shrek 2 Remastered na PS5, XSX oraz Switcha 1 i 2. W sprzedaży wersja Deluxe i kolekcjonerka",
-      "sourceUrl": "https://lowcygier.pl/preordery/ruszyly-preordery-shrek-2-remastered-na-ps5-xsx-oraz-switcha-1-i-2-w-sprzedazy-wersja-deluxe-i-kolekcjonerka/",
-      "publishedAt": "2026-11-30T17:27+01:00",
-      "summary": "W sprzedaży pojawiły się właśnie pudełkowe wydania Shrek 2 Remastered na PS5, XSX oraz Nintendo Switch 1 i 2. Do wyboru macie edycję Deluxe, w której czeka na Was kilka drobnych fizycznych gadżetów, a także kolekcjonerkę. W niej znajdziecie m.in. dużą figurkę naszego ukochanego zielonego ogra oraz Osła. Dokładna data premiery obu wersji nie jest jeszcze znana. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/10/Nadchodzi-godny-konkurent-GTA-VI.-Premiera-Shrek-2-Remastered-oficjalnie-potwierdzona_miniaturka-224x224.jpg",
-      "articleSlug": "351749b01d28",
-      "articleBody": "W sprzedaży pojawiły się właśnie pudełkowe wydania Shrek 2 Remastered na PS5, XSX oraz Nintendo Switch 1 i 2. Do wyboru macie edycję Deluxe, w której czeka na Was kilka drobnych fizycznych gadżetów, a także kolekcjonerkę. W niej znajdziecie m.in. dużą figurkę naszego ukochanego zielonego ogra oraz Osła. Dokładna data premiery obu wersji nie jest jeszcze znana. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "GENESIS świętuje 15-lecie! Dwa nowe urządzenia dla graczy z zaawansowaną technologią",
-      "sourceUrl": "https://www.ppe.pl/news/435028/genesis-swietuje-15-lecie-dwa-nowe-urzadzenia-dla-graczy-z-zaawansowana-technologia.html",
-      "publishedAt": "2026-11-30T17:01+01:00",
-      "summary": "GENESIS uczcił 15-lecie marki premierą dwóch jubileuszowych urządzeń dla graczy.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/02d3ccbf62baa0d0256d/02d3ccbf62baa0d0256d.jpg",
-      "articleSlug": "c725b70059ff",
-      "articleBody": "GENESIS uczcił 15-lecie marki premierą dwóch jubileuszowych urządzeń dla graczy."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Papers, Please, ale to system kaucyjny. Polskie Accepted: Deposit Return Inspector to nowe spojrzenie na uwielbianą formułę",
-      "sourceUrl": "https://cdaction.pl/newsy/papers-please-ale-to-system-kaucyjny-polskie-accepted-deposit-return-inspector-to-nowe-spojrzenie-na-uwielbiana-formule/",
-      "publishedAt": "2026-11-30T17:00+01:00",
-      "summary": "Zapowiada się kolejny ciekawy Papers, Please-like i w dodatku bez AI!",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Accepted-Deposit-Return-Inspector.jpg",
-      "articleSlug": "55970b11a4e9",
-      "articleBody": "Zapowiada się kolejny ciekawy Papers, Please-like i w dodatku bez AI!"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Warhammer 40,000: Dawn of War 4 nie jest kolejną klęską. Na takie strategie ta seria zasługuje [RECENZJA]",
-      "sourceUrl": "https://cdaction.pl/recenzje/warhammer-40000-dawn-of-war-4-nie-jest-kolejna-kleska-na-takie-strategie-ta-seria-zasluguje-recenzja/",
-      "publishedAt": "2026-11-30T17:00+01:00",
-      "summary": "40 godzin na hardzie, zaliczona kampania i kilkanaście starć na Kronusie. Czy odkryłem już każdy sekret Dawn of War 4? Zdecydowanie nie, ale już teraz wiem, że KING Art Games dowiozło godnego następcę serii.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/warhammer-40k-dawn-of-war-4-headline-cover-art-1260x709.webp",
-      "articleSlug": "1fba0fc749b2",
-      "articleBody": "40 godzin na hardzie, zaliczona kampania i kilkanaście starć na Kronusie. Czy odkryłem już każdy sekret Dawn of War 4? Zdecydowanie nie, ale już teraz wiem, że KING Art Games dowiozło godnego następcę serii."
     }
   ],
   "indie": [
