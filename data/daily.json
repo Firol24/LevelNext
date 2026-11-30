@@ -1,18 +1,40 @@
 {
   "status": "rss-only",
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T22:01+01:00",
+  "updatedAt": "2026-11-30T23:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Jak zdobyć na stałe czołg w GTA 6? Odkryj tajemnice bunkru prezydenta",
-    "summary": "GTA 6 wciąż zaskakuje kolejnymi sekretami, a Rockstar Games przygotowało mnóstwo atrakcji dla graczy, którzy nie ograniczają się wyłącznie do poznawania głównej historii. Tym razem mamy dla Was coś naprawdę wyjątkowego! Możecie zdobyć cz...",
-    "sourceUrl": "https://www.ppe.pl/news/435056/jak-zdobyc-na-stale-czolg-w-gta-6-odkryj-tajemnice-bunkru-prezydenta.html",
-    "articleSlug": "f109ac2994e9",
-    "imageUrl": "https://pliki.ppe.pl/storage/3301b101e0b7e23abac4/3301b101e0b7e23abac4.jpg"
+    "title": "Poznaj swojego teścia (2026) - recenzja filmu [UIP]. Greg, co oni ci zrobili?!",
+    "summary": "Dwadzieścia sześć lat po premierze oryginalnego filmu, Greg Pieprz/Fajfus/Focker powraca raz jeszcze, by spędzić trochę czasu ze swoim teściem, Jackiem Byrnesem. Tym razem jego własne dzieci też są już dorosłe i to najstarsze z nich, Henry, ...",
+    "sourceUrl": "https://www.ppe.pl/recenzje/435064/poznaj-swojego-tescia-2026-recenzja-filmu-uip-greg-co-oni-ci-zrobili.html",
+    "articleSlug": "ac66b536e503",
+    "imageUrl": "https://pliki.ppe.pl/storage/b79b484c532544570153/b79b484c532544570153.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Poznaj swojego teścia (2026) - recenzja filmu [UIP]. Greg, co oni ci zrobili?!",
+      "sourceUrl": "https://www.ppe.pl/recenzje/435064/poznaj-swojego-tescia-2026-recenzja-filmu-uip-greg-co-oni-ci-zrobili.html",
+      "publishedAt": "2026-11-30T23:00+01:00",
+      "summary": "Dwadzieścia sześć lat po premierze oryginalnego filmu, Greg Pieprz/Fajfus/Focker powraca raz jeszcze, by spędzić trochę czasu ze swoim teściem, Jackiem Byrnesem. Tym razem jego własne dzieci też są już dorosłe i to najstarsze z nich, Henry, ...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/b79b484c532544570153/b79b484c532544570153.jpg",
+      "articleSlug": "ac66b536e503",
+      "articleBody": "Dwadzieścia sześć lat po premierze oryginalnego filmu, Greg Pieprz/Fajfus/Focker powraca raz jeszcze, by spędzić trochę czasu ze swoim teściem, Jackiem Byrnesem. Tym razem jego własne dzieci też są już dorosłe i to najstarsze z nich, Henry, ..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Netflix, Disney+, Prime Video, SkyShowtime, HBO Max i Apple TV w grudniu. Co warto zobaczyć?",
+      "sourceUrl": "https://www.ppe.pl/publicystyka/434914/netflix-disney-prime-video-skyshowtime-hbo-max-i-apple-tv-w-grudniu-co-warto-zobaczyc.html",
+      "publishedAt": "2026-11-30T22:20+01:00",
+      "summary": "Grudzień to czas świątecznych przygotowań, rodzinnych spotkań i zasłużonego odpoczynku, ale największe platformy streamingowe zadbają o to, by nie zabrakło nam również powodów do spędzenia kilku wieczorów przed telewizorem. Netflix, Disne...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/5bab9185ae9e8cd336f0/5bab9185ae9e8cd336f0.png",
+      "articleSlug": "eed917a67812",
+      "articleBody": "Grudzień to czas świątecznych przygotowań, rodzinnych spotkań i zasłużonego odpoczynku, ale największe platformy streamingowe zadbają o to, by nie zabrakło nam również powodów do spędzenia kilku wieczorów przed telewizorem. Netflix, Disne..."
+    },
     {
       "sourceName": "PPE",
       "title": "Jak zdobyć na stałe czołg w GTA 6? Odkryj tajemnice bunkru prezydenta",
@@ -320,28 +342,6 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/09/amazon-kindle-colorsoft-1b-224x224.jpg",
       "articleSlug": "d42c506dced4",
       "articleBody": "Również polski oddział Amazon przygotowuje się na szturm podczas Czarnego Piątku, więc kilka promocji jest dostępnych nieco wcześniej. Obniżek cen doczekały się wybrane modele Kindle, więc postanowiliśmy przygotować dla Was krótki wpis. Sześciocalowy, podstawowy czytnik e-book, kosztuje 605,99 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Krytykował grę, bo była totalną porażką. Teraz może stracić dom. Dramat youtubera, który miał sabotować MindsEye",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/krytykowal-gre-bo-byla-totalna-porazka-teraz-moze-stracic-dom-dra/z0324fa",
-      "publishedAt": "2026-11-30T17:42+01:00",
-      "summary": "Upadające studio Build a Rocket Boy najwyraźniej szuka ratunku na sali sądowej. Brytyjski youtuber twierdzi, że twórcy MindsEye domagają się od niego ogromnej sumy pieniędzy za rzekomy sabotaż gry.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533752844.jpg",
-      "articleSlug": "b3ca864786dc",
-      "articleBody": "Upadające studio Build a Rocket Boy najwyraźniej szuka ratunku na sali sądowej. Brytyjski youtuber twierdzi, że twórcy MindsEye domagają się od niego ogromnej sumy pieniędzy za rzekomy sabotaż gry."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Czy to najgorszy zestaw w historii LEGO? Fani klocków wracają do modelu, który słusznie zapomniano",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/czy-to-najgorszy-zestaw-w-historii-lego-fani-klockow-wracaja-do-m/z8324f9",
-      "publishedAt": "2026-11-30T17:31+01:00",
-      "summary": "LEGO może pochwalić się całą masą ciekawych i pięknych zestawów, ale co z tymi na drugiej stronie spektrum? Ten z 2011 roku ma duże szanse, by wygrać tę rywalizację.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533752241.jpg",
-      "articleSlug": "f0fffa1cc088",
-      "articleBody": "LEGO może pochwalić się całą masą ciekawych i pięknych zestawów, ale co z tymi na drugiej stronie spektrum? Ten z 2011 roku ma duże szanse, by wygrać tę rywalizację."
     }
   ],
   "indie": [
