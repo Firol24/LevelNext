@@ -1,18 +1,51 @@
 {
   "status": "rss-only",
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T12:01+01:00",
+  "updatedAt": "2026-11-30T13:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
-    "category": "WIADOMOŚCI",
-    "title": "21 ekspertów od szyfrowania przygotowuje się na ważne ogłoszenie. W tle doniesienia o przełomie dokonanym przez AI",
-    "summary": "Badacze studzą spekulacje związane z Anthropikiem i niezależną grupą oceniającą incydenty kryptograficzne. Podejrzewano, że złamano między innymi zabezpieczenia sieci Bitcoina.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/21-ekspertow-od-szyfrowania-przygotowuje-sie-na-wazne-ogloszenie/zf324ea",
-    "articleSlug": "51c3972931d3",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/533734368.jpg"
+    "category": "PROMOCJE",
+    "title": "Pad Amazon Luna do PC, Mac, Android i iOS za 169,99 zł (40 zł taniej) w Amazon PL",
+    "summary": "Dedykowany platformie do streamingu gier pad bezprzewodowy Amazon Luna, pojawił się w promocyjnej cenie w polskim oddziale sklepu podczas kończących się już okazji na Black Friday 2026. Sprzęt zasilany dwoma akumulatorami AA, umożliwiający łączność przewodową i bezprzewodową Bluetooth, kosztuje 169,99 zł. Czytaj więcej »",
+    "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/pad-amazon-luna-do-pc-mac-android-i-ios-za-16999-zl-40-zl-taniej-w-amazon-pl/",
+    "articleSlug": "9ff8dcf8692a",
+    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2024/08/kontroler-amazon-luna-3b-224x224.jpg"
   },
   "news": [
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Pad Amazon Luna do PC, Mac, Android i iOS za 169,99 zł (40 zł taniej) w Amazon PL",
+      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/pad-amazon-luna-do-pc-mac-android-i-ios-za-16999-zl-40-zl-taniej-w-amazon-pl/",
+      "publishedAt": "2026-11-30T12:50+01:00",
+      "summary": "Dedykowany platformie do streamingu gier pad bezprzewodowy Amazon Luna, pojawił się w promocyjnej cenie w polskim oddziale sklepu podczas kończących się już okazji na Black Friday 2026. Sprzęt zasilany dwoma akumulatorami AA, umożliwiający łączność przewodową i bezprzewodową Bluetooth, kosztuje 169,99 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2024/08/kontroler-amazon-luna-3b-224x224.jpg",
+      "articleSlug": "9ff8dcf8692a",
+      "articleBody": "Dedykowany platformie do streamingu gier pad bezprzewodowy Amazon Luna, pojawił się w promocyjnej cenie w polskim oddziale sklepu podczas kończących się już okazji na Black Friday 2026. Sprzęt zasilany dwoma akumulatorami AA, umożliwiający łączność przewodową i bezprzewodową Bluetooth, kosztuje 169,99 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Uważajcie na nowy patch GTA 6! Take-Two zablokowało tryby, które pewnie sprzeda nam później",
+      "sourceUrl": "https://www.ppe.pl/news/435017/uwazajcie-na-nowy-patch-gta-6-take-two-zablokowalo-tryby-ktore-pewnie-sprzeda-nam-pozniej.html",
+      "publishedAt": "2026-11-30T12:46+01:00",
+      "summary": "Take-Two stało się niestety jednym z gorszych wydawców w branży gier, a kolejne działania korporacji odpowiedzialnej za GTA 6 podpowiadają, że nieprędko firmie uda się podreperować swoją reputację.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/f58b6e646a3366e64400/f58b6e646a3366e64400.png",
+      "articleSlug": "2c945e313c59",
+      "articleBody": "Take-Two stało się niestety jednym z gorszych wydawców w branży gier, a kolejne działania korporacji odpowiedzialnej za GTA 6 podpowiadają, że nieprędko firmie uda się podreperować swoją reputację."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Xbox Elite Series 3 wyciekł do sieci! Ekran, dwie baterie i wymienne analogi",
+      "sourceUrl": "https://www.ppe.pl/news/435012/xbox-elite-series-3-wyciekl-do-sieci-ekran-dwie-baterie-i-wymienne-analogi.html",
+      "publishedAt": "2026-11-30T12:41+01:00",
+      "summary": "Microsoft wciąż nie zapowiedział oficjalnie kontrolera Xbox Elite Series 3, ale kolejne przecieki sprawiają, że coraz trudniej utrzymać urządzenie w tajemnicy.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/15d38bf6a55d946a2c16/15d38bf6a55d946a2c16.jpg",
+      "articleSlug": "54751a5055e3",
+      "articleBody": "Microsoft wciąż nie zapowiedział oficjalnie kontrolera Xbox Elite Series 3, ale kolejne przecieki sprawiają, że coraz trudniej utrzymać urządzenie w tajemnicy."
+    },
     {
       "sourceName": "GRY-Online",
       "title": "21 ekspertów od szyfrowania przygotowuje się na ważne ogłoszenie. W tle doniesienia o przełomie dokonanym przez AI",
@@ -36,6 +69,17 @@
       "articleBody": "Ubisoft mógł szybko porzucić kolejny remake serii Assassin&apos;s Creed."
     },
     {
+      "sourceName": "CD-Action",
+      "title": "Pierwszy zwiastun Marvel’s Iron Man zobaczymy na The Game Awards? Tak wskazują przecieki oraz ostatnie działania studia",
+      "sourceUrl": "https://cdaction.pl/newsy/pierwszy-zwiastun-marvels-iron-man-zobaczymy-na-the-game-awards-tak-wskazuja-przecieki-oraz-ostatnie-dzialania-studia/",
+      "publishedAt": "2026-11-30T12:30+01:00",
+      "summary": "Ewidentnie coś dzieje się z produkcją Motive Studio.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/08/iron-man-2912.jpg",
+      "articleSlug": "6649438a60fc",
+      "articleBody": "Ewidentnie coś dzieje się z produkcją Motive Studio."
+    },
+    {
       "sourceName": "GRY-Online",
       "title": "Ubisoft ma wielki plan na Raymana. Najpierw jednak ważny test 3 grudnia",
       "sourceUrl": "https://www.gry-online.pl/newsroom/ubisoft-ma-wielki-plan-na-raymana-najpierw-jednak-wazny-test-3-gr/z5324e7",
@@ -45,6 +89,28 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533733212.jpg",
       "articleSlug": "e1f6bd108a6c",
       "articleBody": "Tuż przed premierą Rayman Legends Retold firma Ubisoft odsłania karty dotyczące długofalowej strategii rozwoju swojej kultowej platformówki."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Preorder LEGO Icons PlayStation za 549,99 zł (cena katalogowa 689,99 zł) na Allegro",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/preorder-lego-icons-playstation-za-54999-zl-cena-katalogowa-68999-zl-na-allegro/",
+      "publishedAt": "2026-11-30T12:15+01:00",
+      "summary": "Mający swą premierę z początkiem grudnia zestaw LEGO Icons PlayStation, jest dostępny taniej poprzez serwis Allegro. Składający się z 1911 elementów set, z którego zbudujecie pierwszą konsolę firmy Sony, pełną smaczków schowanych wewnątrz, kosztuje 549,99 zł w przedsprzedaży. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/09/lego-playstation-miniaturka-224x224.jpg",
+      "articleSlug": "6b0e6f475dd9",
+      "articleBody": "Mający swą premierę z początkiem grudnia zestaw LEGO Icons PlayStation, jest dostępny taniej poprzez serwis Allegro. Składający się z 1911 elementów set, z którego zbudujecie pierwszą konsolę firmy Sony, pełną smaczków schowanych wewnątrz, kosztuje 549,99 zł w przedsprzedaży. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "To już katastrofa. Polskie ceny PS5 Pro, PS5 i XSX przebiły granicę absurdu po premierze GTA 6",
+      "sourceUrl": "https://www.ppe.pl/news/435010/to-juz-katastrofa-polskie-ceny-ps5-pro-ps5-i-xsx-przebily-granice-absurdu-po-premierze-gta-6.html",
+      "publishedAt": "2026-11-30T12:09+01:00",
+      "summary": "Jak będzie wyglądać branża gier, w której prawie nikogo nie stać na nowy hardware?",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/9eca157ddd25d2979f33/9eca157ddd25d2979f33.png",
+      "articleSlug": "073ce3585f48",
+      "articleBody": "Jak będzie wyglądać branża gier, w której prawie nikogo nie stać na nowy hardware?"
     },
     {
       "sourceName": "GRY-Online",
@@ -276,72 +342,6 @@
       "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/05/Directive-8020-recenzja-1260x709.jpg",
       "articleSlug": "22ebfac43f35",
       "articleBody": "Całe szczęście brytyjska ekipa nie składa jeszcze broni."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Wyprzedaż Okazje na Koniec Roku w PlayStation Store. Aż 3400 gier PS4 i PS5 z rabatami do -92%!",
-      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/wyprzedaz-okazje-na-koniec-roku-w-playstation-store-az-3400-gier-ps4-i-ps5-z-rabatami-do-92/",
-      "publishedAt": "2026-11-30T09:53+01:00",
-      "summary": "Wystartowała prawdopodobnie ostatnia już w 2026 wyprzedaż Okazje na Koniec Roku w PlayStation Store. Wśród gier, które możecie tym razem kupić taniej, znalazły się m.in. Dying Light 2, Final Fantasy VII Rebirth, Yakuza Kiwami 3 & The Dark Ties, Sand Land, czy też Detroit: Become Human. Czas rozpoczęcia idealnie się nałożył z dzisiejszym Cyber Monday. Jednocześnie, warto zwrócić uwagę na okres trwania promocji, bowiem część gier będzie w obniżonej cenie do 15 grudnia, a część do aż 22.12. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/end-of-year-discounts-okazje-na-koniec-roku-playstation-store-miniaturka-224x224.jpg",
-      "articleSlug": "01fc26a5d1e9",
-      "articleBody": "Wystartowała prawdopodobnie ostatnia już w 2026 wyprzedaż Okazje na Koniec Roku w PlayStation Store. Wśród gier, które możecie tym razem kupić taniej, znalazły się m.in. Dying Light 2, Final Fantasy VII Rebirth, Yakuza Kiwami 3 & The Dark Ties, Sand Land, czy też Detroit: Become Human. Czas rozpoczęcia idealnie się nałożył z dzisiejszym Cyber Monday. Jednocześnie, warto zwrócić uwagę na okres trwania promocji, bowiem część gier będzie w obniżonej cenie do 15 grudnia, a część do aż 22.12. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Dysk zewnętrzny Seagate 4TB Expansion z USB-C za 659,99 zł w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/dysk-zewnetrzny-seagate-4tb-expansion-z-usb-c-za-65999-zl-w-amazon-pl/",
-      "publishedAt": "2026-11-30T09:31+01:00",
-      "summary": "W polskim oddziale sklepu Amazon pojawiła się dobra oferta na Seagate Expansion. Dysk zewnętrzny o pojemności 4TB, z możliwością podłączenia przez USB-C, kosztuje 659,99 zł. W zestawie otrzymacie także dostęp do usługi Rescue Data Recovery Services. Sprzęt jest kompatybilny z urządzeniami z systemem operacyjnym Windows oraz macOS. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/seagate-expansion-usb-c-3b-224x224.jpg",
-      "articleSlug": "06cf6b6edea6",
-      "articleBody": "W polskim oddziale sklepu Amazon pojawiła się dobra oferta na Seagate Expansion. Dysk zewnętrzny o pojemności 4TB, z możliwością podłączenia przez USB-C, kosztuje 659,99 zł. W zestawie otrzymacie także dostęp do usługi Rescue Data Recovery Services. Sprzęt jest kompatybilny z urządzeniami z systemem operacyjnym Windows oraz macOS. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Myśleliście, że pierwszy zwiastun „Shreka 5” był straszny? To zobaczcie, co zrobili z Trzema Świnkami",
-      "sourceUrl": "https://cdaction.pl/kultura/mysleliscie-ze-pierwszy-zwiastun-shreka-5-byl-straszny-to-zobaczcie-co-zrobili-z-trzema-swinkami/",
-      "publishedAt": "2026-11-30T09:30+01:00",
-      "summary": "DreamWorks nie ma litości dla fanów.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/06/Shrek-5.jpg",
-      "articleSlug": "196fa5f9f088",
-      "articleBody": "DreamWorks nie ma litości dla fanów."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Blisko 44 miliony graczy GTA 6 na samym PS5. Twórcy mówią, na jakie szalone detale poszły lata prac",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/blisko-44-miliony-graczy-gta-6-na-samym-ps5-tworcy-mowia-na-jakie/z6324d9",
-      "publishedAt": "2026-11-30T09:03+01:00",
-      "summary": "Grand Theft Auto VI nie tylko bije rekordy na PlayStation 5, ale też zachwyca szczegółowością, o czym nieco szerzej opowiedzieli twórcy.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533721562.jpg",
-      "articleSlug": "ef9a7770e2ce",
-      "articleBody": "Grand Theft Auto VI nie tylko bije rekordy na PlayStation 5, ale też zachwyca szczegółowością, o czym nieco szerzej opowiedzieli twórcy."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Pudełkowe LEGO Horizon Adventures na Nintendo Switch za 49,90 zł na Allegro",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-lego-horizon-adventures-na-nintendo-switch-za-4990-zl-na-allegro/",
-      "publishedAt": "2026-11-30T08:59+01:00",
-      "summary": "Niezła okazja na zakup gry LEGO Horizon Adventures na konsolę Nintendo Switch, jest teraz do dorwania na stronie serwisu Allegro. Fizyczna wersja produkcji jest tam dostępna aktualnie już za 49,90 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/05/LEGO_Horizon_Adventures_Switch-miniatura-224x224.jpg",
-      "articleSlug": "d324d0e536d9",
-      "articleBody": "Niezła okazja na zakup gry LEGO Horizon Adventures na konsolę Nintendo Switch, jest teraz do dorwania na stronie serwisu Allegro. Fizyczna wersja produkcji jest tam dostępna aktualnie już za 49,90 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "The Elder Scrolls 6: Sentinel jest już w pełnej produkcji. Todd Howard potwierdził to, co fani wiedzieli od dawna",
-      "sourceUrl": "https://cdaction.pl/newsy/the-elder-scrolls-6-sentinel-jest-juz-w-pelnej-produkcji-todd-howard-potwierdzil-to-co-fani-wiedzieli-od-dawna/",
-      "publishedAt": "2026-11-30T08:56+01:00",
-      "summary": "Ma dla nas dobre wieści jak pewien polski polityk.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/sentinel2-1260x631.jpg",
-      "articleSlug": "d80bd4688bc5",
-      "articleBody": "Ma dla nas dobre wieści jak pewien polski polityk."
     }
   ],
   "indie": [
