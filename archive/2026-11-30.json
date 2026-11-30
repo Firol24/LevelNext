@@ -1,18 +1,117 @@
 {
   "status": "rss-only",
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T14:01+01:00",
+  "updatedAt": "2026-11-30T15:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
-    "category": "PROMOCJE",
-    "title": "Planszówka D.E.I. Divide et Impera (7.5 BGG) za 199,99 zł w RTV Euro AGD",
-    "summary": "Strategiczna i ekonomiczna gra planszowa D.E.I: Divide et Impera, jest możliwa do kupienia taniej w RTV Euro AGD. Tytuł przeznaczony dla 2 do 4 graczy, w którym poprowadzicie do boju jedną z 4 frakcji, planując ruchy i działania, kosztuje 199,99 zł. Czytaj więcej »",
-    "sourceUrl": "https://lowcygier.pl/gry-planszowe/planszowka-d-e-i-divide-et-impera-7-5-bgg-za-19999-zl-w-rtv-euro-agd/",
-    "articleSlug": "386a1b7bbf77",
-    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/divide-et-impera-3b-224x224.jpg"
+    "category": "WIADOMOŚCI",
+    "title": "Nie możecie doczekać się powrotu do świata Cyberpunka 2077? Obejrzyjcie fanowski film, który miał dziś premierę",
+    "summary": "Gotowi na powrót do Night City?",
+    "sourceUrl": "https://cdaction.pl/newsy/nie-mozecie-doczekac-sie-powrotu-do-swiata-cyberpunka-2077-obejrzyjcie-fanowski-film-ktory-mial-dzis-premiere/",
+    "articleSlug": "f45e2cafad68",
+    "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Klatka_4-1260x652.jpg"
   },
   "news": [
+    {
+      "sourceName": "CD-Action",
+      "title": "Nie możecie doczekać się powrotu do świata Cyberpunka 2077? Obejrzyjcie fanowski film, który miał dziś premierę",
+      "sourceUrl": "https://cdaction.pl/newsy/nie-mozecie-doczekac-sie-powrotu-do-swiata-cyberpunka-2077-obejrzyjcie-fanowski-film-ktory-mial-dzis-premiere/",
+      "publishedAt": "2026-11-30T15:00+01:00",
+      "summary": "Gotowi na powrót do Night City?",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Klatka_4-1260x652.jpg",
+      "articleSlug": "f45e2cafad68",
+      "articleBody": "Gotowi na powrót do Night City?"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Zimowa ofensywa w SkyShowtime. Nadciągają nowości m.in. dla fanów Spielberga, Sheridana i rodzimych produkcji",
+      "sourceUrl": "https://www.ppe.pl/news/435025/zimowa-ofensywa-w-skyshowtime-nadciagaja-nowosci-m-in-dla-fanow-spielberga-sheridana-i-rodzimych-produkcji.html",
+      "publishedAt": "2026-11-30T15:00+01:00",
+      "summary": "Przed nami długie, mroźne wieczory, więc SkyShowtime ujawnił swoją najnowszą ofertę, która rozgrzeje nadchodzącą zimę.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/dc3e927af249d60b066f/dc3e927af249d60b066f.jpg",
+      "articleSlug": "22b009b4a165",
+      "articleBody": "Przed nami długie, mroźne wieczory, więc SkyShowtime ujawnił swoją najnowszą ofertę, która rozgrzeje nadchodzącą zimę."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "LEGO ICONS Kosmiczny Teleskop Hubble’a za 360 zł (cena katalogowa 559,99 zł) w Amazon PL",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-icons-kosmiczny-teleskop-hubblea-za-360-zl-cena-katalogowa-55999-zl-w-amazon-pl/",
+      "publishedAt": "2026-11-30T14:59+01:00",
+      "summary": "Składający się z 1252 elementów LEGO Icons Kosmiczny Teleskop Hubble’a, jest teraz dostępny w rewelacyjnej cenie w polskim oddziale sklepu Amazon. Klocki, z których będziecie mogli zbudować replikę aparatury i przyrządów do badania kosmosu, kosztuje 360 złotych. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/lego-icons-kosmiczny-teleskop-hubblea-2b-224x224.jpg",
+      "articleSlug": "2f7ecff28453",
+      "articleBody": "Składający się z 1252 elementów LEGO Icons Kosmiczny Teleskop Hubble’a, jest teraz dostępny w rewelacyjnej cenie w polskim oddziale sklepu Amazon. Klocki, z których będziecie mogli zbudować replikę aparatury i przyrządów do badania kosmosu, kosztuje 360 złotych. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Godzilla Minus Zero przechodzi do historii kina! Żaden japoński film aktorski jeszcze tyle nie zarobił",
+      "sourceUrl": "https://www.ppe.pl/news/435020/godzilla-minus-zero-przechodzi-do-historii-kina-zaden-japonski-film-aktorski-jeszcze-tyle-nie-zarobil.html",
+      "publishedAt": "2026-11-30T14:47+01:00",
+      "summary": "Godzilla Minus Zero osiągnęła kolejny ważny sukces finansowy.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/115b23786ffffe83cabb/115b23786ffffe83cabb.webp",
+      "articleSlug": "b0ca029276d2",
+      "articleBody": "Godzilla Minus Zero osiągnęła kolejny ważny sukces finansowy."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Rockstar dopracował pogodę w GTA 6? Prawdziwy łowca burz ocenił huragany w grze",
+      "sourceUrl": "https://www.ppe.pl/news/435019/rockstar-dopracowal-pogode-w-gta-6-prawdziwy-lowca-burz-ocenil-huragany-w-grze.html",
+      "publishedAt": "2026-11-30T14:32+01:00",
+      "summary": "GTA 6 może pochwalić się jednym z najbardziej zaawansowanych systemów pogodowych w historii Rockstar Games.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/75fdc4920d9588856373/75fdc4920d9588856373.webp",
+      "articleSlug": "be97af179f85",
+      "articleBody": "GTA 6 może pochwalić się jednym z najbardziej zaawansowanych systemów pogodowych w historii Rockstar Games."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Nowy wielki patch do GTA 6 usuwa błędy oraz sposoby na tryb FPP i więcej fps-ów. Lista zmian nie spodoba się wielu graczom",
+      "sourceUrl": "https://cdaction.pl/newsy/nowy-wielki-patch-do-gta-6-usuwa-bledy-oraz-sposoby-na-tryb-fpp-i-wiecej-fps-ow-lista-zmian-nie-spodoba-sie-wielu-graczom/",
+      "publishedAt": "2026-11-30T14:30+01:00",
+      "summary": "Niby poprawki, ale jednak budzą spore wątpliwości.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/GTA-6-2.jpg",
+      "articleSlug": "7671c8fd9776",
+      "articleBody": "Niby poprawki, ale jednak budzą spore wątpliwości."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Pudełkowe Pokemon Legends Z-A Nintendo Switch 2 Edition za 138,89 zł na Allegro",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-pokemon-legends-z-a-nintendo-switch-2-edition-za-13889-zl-na-allegro/",
+      "publishedAt": "2026-11-30T14:23+01:00",
+      "summary": "Podwójne wydanie pobocznej odsłony Pokemon Legends: Z-A, jest możliwe do kupienia taniej poprzez serwis Allegro. Ekskluzywna dla konsol Nintendo Switch 2 i 1 produkcja, w której traficie do Lumiose City, kosztuje 138,89 zł. Ważny szczegół – gra posiada hiszpańską okładkę. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/12/pokemon-legends-z-a-nintendo-switch-2-edition-miniaturka-224x224.jpg",
+      "articleSlug": "0dc60ad4fc8c",
+      "articleBody": "Podwójne wydanie pobocznej odsłony Pokemon Legends: Z-A, jest możliwe do kupienia taniej poprzez serwis Allegro. Ekskluzywna dla konsol Nintendo Switch 2 i 1 produkcja, w której traficie do Lumiose City, kosztuje 138,89 zł. Ważny szczegół – gra posiada hiszpańską okładkę. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Gothic 2 otrzyma WIELKĄ AKTUALIZACJĘ od hitu Polaków! Twórcy podali datę premiery",
+      "sourceUrl": "https://www.ppe.pl/news/435015/gothic-2-otrzyma-wielka-aktualizacje-od-hitu-polakow-tworcy-podali-date-premiery.html",
+      "publishedAt": "2026-11-30T14:16+01:00",
+      "summary": "Polska ekipa The Chronicles Of Myrtana Team ujawniła datę premiery jednej z najważniejszych aktualizacji do swojego projektu. Kroniki Myrtany: Archolos – Edycja Moda Dekady (The Chronicles of Myrtana: Archolos - Mod of the Decade Edition) zadebiutu...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/8823c0c59597b042561a/8823c0c59597b042561a.jpg",
+      "articleSlug": "22dc086b5462",
+      "articleBody": "Polska ekipa The Chronicles Of Myrtana Team ujawniła datę premiery jednej z najważniejszych aktualizacji do swojego projektu. Kroniki Myrtany: Archolos – Edycja Moda Dekady (The Chronicles of Myrtana: Archolos - Mod of the Decade Edition) zadebiutu..."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "GTA 6 napędza popularność Red Dead Redemption 2. Western Rockstara bije rekordy na Steamie",
+      "sourceUrl": "https://cdaction.pl/newsy/gta-6-napedza-popularnosc-red-dead-redemption-2-western-rockstara-bije-rekordy-na-steamie/",
+      "publishedAt": "2026-11-30T14:00+01:00",
+      "summary": "W miniony weekend Red Dead Redemption 2 przyciągnęło ponad 105 tys. graczy jednocześnie.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Zrzut-ekranu-2026-11-30-o-09.27.48-1260x662.jpg",
+      "articleSlug": "a30b774aad48",
+      "articleBody": "W miniony weekend Red Dead Redemption 2 przyciągnęło ponad 105 tys. graczy jednocześnie."
+    },
     {
       "sourceName": "Łowcy Gier",
       "title": "Planszówka D.E.I. Divide et Impera (7.5 BGG) za 199,99 zł w RTV Euro AGD",
@@ -243,105 +342,6 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533729981.jpg",
       "articleSlug": "48ee272e9c17",
       "articleBody": "EA dwukrotnie skasowało projekt w uniwersum Gwiezdnych wojen, który rozpoczął żywot jako przygoda w stylu Uncharted."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Rockstar naprawia błędy w GTA 6. Gracze otrzymują dziś nowy patch 1.03.0",
-      "sourceUrl": "https://www.ppe.pl/news/435011/rockstar-naprawia-bledy-w-gta-6-gracze-otrzymuja-dzis-nowy-patch-1-03-0.html",
-      "publishedAt": "2026-11-30T11:23+01:00",
-      "summary": "Już w najbliższych godzinach gracze na całym świecie otrzymają nową aktualizację dla Grand Theft Auto VI (GTA 6).",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/7823a0677c470f9f0670/7823a0677c470f9f0670.jpg",
-      "articleSlug": "0f2dc1411a81",
-      "articleBody": "Już w najbliższych godzinach gracze na całym świecie otrzymają nową aktualizację dla Grand Theft Auto VI (GTA 6)."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Mysz bezprzewodowa Silver Monkey Office Plus Bluetooth, USB-C za 54,99 zł w x-kom",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/mysz-bezprzewodowa-silver-monkey-office-plus-bluetooth-usb-c-za-5499-zl-w-x-kom/",
-      "publishedAt": "2026-11-30T11:04+01:00",
-      "summary": "W Gorącym Strzale możecie dziś trafić Silver Monkey Office Plus. Myszka bezprzewodowa, posiadająca możliwość sparowania z trzema urządzeniami jednocześnie, dzięki połączeniu Bluetooth, poprzez nanoodbiornik lub kablowo przez USB-C, kosztuje 54,99 zł. Urządzenie wyposażono także w sensor optyczny o rozdzielczości do 4800 dpi, z pięciostopniową regulacją. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/silver-monkey-office-plus-2b-224x224.jpg",
-      "articleSlug": "7ed83df93f83",
-      "articleBody": "W Gorącym Strzale możecie dziś trafić Silver Monkey Office Plus. Myszka bezprzewodowa, posiadająca możliwość sparowania z trzema urządzeniami jednocześnie, dzięki połączeniu Bluetooth, poprzez nanoodbiornik lub kablowo przez USB-C, kosztuje 54,99 zł. Urządzenie wyposażono także w sensor optyczny o rozdzielczości do 4800 dpi, z pięciostopniową regulacją. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Wyciekł fragment skasowanej gry ze świata Star Wars. EA szykowało produkcję w stylu Uncharted",
-      "sourceUrl": "https://cdaction.pl/newsy/wyciekl-fragment-skasowanej-gry-ze-swiata-star-wars-ea-szykowalo-produkcje-w-stylu-uncharted/",
-      "publishedAt": "2026-11-30T11:00+01:00",
-      "summary": "Ech, nie zliczę już, która to ubita gwiezdnowojenna gra.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/star-wars-project-Orca-1260x708.jpg",
-      "articleSlug": "a05a5031a5e8",
-      "articleBody": "Ech, nie zliczę już, która to ubita gwiezdnowojenna gra."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Konsola Nintendo Switch 2 z wymienną baterią za 2098,89 zł (100 zł taniej) w Empiku",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/konsola-nintendo-switch-2-z-wymienna-bateria-za-209889-zl-100-zl-taniej-w-empiku/",
-      "publishedAt": "2026-11-30T10:55+01:00",
-      "summary": "W internetowym sklepie Empik.com, możecie kupić taniej Nintendo Switch 2 z możliwością wymiany baterii. Jeśli interesuje Was ten odświeżony model, z łatwym dostępem do akumulatorów by w razie potrzeby je wymienić, zapłacicie za niego mniej niż 2100 złotych. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/01/Promocje-na-Nintendo-Switch-2-w-x-kom.-Konsola-bez-dodatkow-dostepna-za-jedyne-1799-zl_miniaturka-224x224.jpg",
-      "articleSlug": "a07484953d5b",
-      "articleBody": "W internetowym sklepie Empik.com, możecie kupić taniej Nintendo Switch 2 z możliwością wymiany baterii. Jeśli interesuje Was ten odświeżony model, z łatwym dostępem do akumulatorów by w razie potrzeby je wymienić, zapłacicie za niego mniej niż 2100 złotych. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Cyberpunk 2077 za niecałe 60 zł i RDR2 za 62 zł podbijają Steama. Kosmiczny weekend pełen rekordów",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/cyberpunk-2077-za-niecale-60-zl-i-rdr2-za-62-zl-podbijaja-steama/ze324e0",
-      "publishedAt": "2026-11-30T10:55+01:00",
-      "summary": "Z braku pecetowej wersji GTA 6 gracze skierowali swoją uwagę na Red Dead Redemption 2, które osiągnęło nowy rekord aktywności na Steamie. Powód do radości mają także twórcy Cyberpunka 2077.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533728338.jpg",
-      "articleSlug": "7574aafbcec3",
-      "articleBody": "Z braku pecetowej wersji GTA 6 gracze skierowali swoją uwagę na Red Dead Redemption 2, które osiągnęło nowy rekord aktywności na Steamie. Powód do radości mają także twórcy Cyberpunka 2077."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Te dwa tytuły rządziły na Netflixie. Jedno z najlepszych sci-fi platformy oraz ubiegłoroczny fenomen fantasy na szczycie pierwszego takiego zestawienia",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/te-dwa-tytuly-rzadzily-na-netflixie-jedno-z-najlepszych-sci-fi-pl/z3324df",
-      "publishedAt": "2026-11-30T10:52+01:00",
-      "summary": "Netflix po raz pierwszy przygotował zestawienie najpopularniejszych anime na platformie. Wśród królujących tytułów powrót przebojowego science fiction oraz kinowy fenomen z ubiegłego roku.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533728209.jpg",
-      "articleSlug": "82160594a5ec",
-      "articleBody": "Netflix po raz pierwszy przygotował zestawienie najpopularniejszych anime na platformie. Wśród królujących tytułów powrót przebojowego science fiction oraz kinowy fenomen z ubiegłego roku."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "To zamach na dziennikarstwo? YouTuber może stracić majątek za krytykę nowej gry twórcy GTA",
-      "sourceUrl": "https://www.ppe.pl/news/435009/to-zamach-na-dziennikarstwo-youtuber-moze-stracic-majatek-za-krytyke-nowej-gry-tworcy-gta.html",
-      "publishedAt": "2026-11-30T10:49+01:00",
-      "summary": "O zarzutach YouTubera Cyber Boi pod adresem Lesliego Benziesa, piszemy od wielu miesięcy. Teraz sprawa nabiera tempa.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/69e7c29dbe13db0ebacb/69e7c29dbe13db0ebacb.jpg",
-      "articleSlug": "b63f1de8c866",
-      "articleBody": "O zarzutach YouTubera Cyber Boi pod adresem Lesliego Benziesa, piszemy od wielu miesięcy. Teraz sprawa nabiera tempa."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Odbierz dodatek do Skull and Bones za darmo w Xbox Store! To pakiet Doładowanie legendarnego magnata wart 69,99 zł",
-      "sourceUrl": "https://lowcygier.pl/darmowe/odbierz-dodatek-do-skull-and-bones-za-darmo-w-xbox-store-to-pakiet-doladowanie-legendarnego-magnata-wart-6999-zl/",
-      "publishedAt": "2026-11-30T10:40+01:00",
-      "summary": "Być może w ramach Cyber Monday Ubisoft postanowił podzielić się małym dodatkiem do gry Skull and Bones za darmo. Niestety, posiadacze PC oraz konsol PlayStation 5 muszą obejść się smakiem, gdyż DLC przypisać mogą bez dodatkowych kosztów gracze Xbox Series X|S. Pakiet Doładowanie legendarnego magnata pozwoli wam odblokować trzy statki, materiały oraz zasoby. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/skull-and-bones-pakiet-doladowanie-magnata-miniaturka-224x224.jpg",
-      "articleSlug": "23bc0a8109b3",
-      "articleBody": "Być może w ramach Cyber Monday Ubisoft postanowił podzielić się małym dodatkiem do gry Skull and Bones za darmo. Niestety, posiadacze PC oraz konsol PlayStation 5 muszą obejść się smakiem, gdyż DLC przypisać mogą bez dodatkowych kosztów gracze Xbox Series X|S. Pakiet Doładowanie legendarnego magnata pozwoli wam odblokować trzy statki, materiały oraz zasoby. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "„W dobre gry się gra, a nie je robi” - Todd Howard chwali postępy nad The Elder Scrolls 6",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/w-dobre-gry-sie-gra-a-nie-je-robi-todd-howard-chwali-postepy-nad/z1324dd",
-      "publishedAt": "2026-11-30T10:40+01:00",
-      "summary": "Todd Howard chwali tempo prac twórców The Elder Scrolls 6 i podkreśla, na czym skupiają się deweloperzy Bethesdy.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533726986.jpg",
-      "articleSlug": "6da524674cee",
-      "articleBody": "Todd Howard chwali tempo prac twórców The Elder Scrolls 6 i podkreśla, na czym skupiają się deweloperzy Bethesdy."
     }
   ],
   "indie": [
