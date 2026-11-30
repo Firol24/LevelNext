@@ -1,18 +1,95 @@
 {
   "status": "rss-only",
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T11:01+01:00",
+  "updatedAt": "2026-11-30T11:59+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "GTA 6 uruchomiono nawet na 7-letnim GeForce GTX 1650. Moderzy osiągnęli 16 FPS na karcie, która nie ma nawet sprzętowego ray tracingu",
-    "summary": "Gracze starają się uruchomić GTA 6 na komputerach, które nie zostały przystosowane do ray tracingu. Grę udało się uruchomić na GTX-ie 1650, ale na wysoką wydajność nie można liczyć.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/gta-6-uruchomiono-nawet-na-7-letnim-geforce-gtx-1650-moderzy-osia/z0324e2",
-    "articleSlug": "3ea0442ccf65",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/533730176.jpg"
+    "title": "21 ekspertów od szyfrowania przygotowuje się na ważne ogłoszenie. W tle doniesienia o przełomie dokonanym przez AI",
+    "summary": "Badacze studzą spekulacje związane z Anthropikiem i niezależną grupą oceniającą incydenty kryptograficzne. Podejrzewano, że złamano między innymi zabezpieczenia sieci Bitcoina.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/21-ekspertow-od-szyfrowania-przygotowuje-sie-na-wazne-ogloszenie/zf324ea",
+    "articleSlug": "51c3972931d3",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/533734368.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "21 ekspertów od szyfrowania przygotowuje się na ważne ogłoszenie. W tle doniesienia o przełomie dokonanym przez AI",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/21-ekspertow-od-szyfrowania-przygotowuje-sie-na-wazne-ogloszenie/zf324ea",
+      "publishedAt": "2026-11-30T12:35+01:00",
+      "summary": "Badacze studzą spekulacje związane z Anthropikiem i niezależną grupą oceniającą incydenty kryptograficzne. Podejrzewano, że złamano między innymi zabezpieczenia sieci Bitcoina.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533734368.jpg",
+      "articleSlug": "51c3972931d3",
+      "articleBody": "Badacze studzą spekulacje związane z Anthropikiem i niezależną grupą oceniającą incydenty kryptograficzne. Podejrzewano, że złamano między innymi zabezpieczenia sieci Bitcoina."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Złe wieści dla fanów Assassin’s Creed. Kolejny remake gry z serii miał trafić do kosza",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/zle-wiesci-dla-fanow-assassins-creed-kolejny-remake-gry-z-serii-m/z7324e9",
+      "publishedAt": "2026-11-30T12:30+01:00",
+      "summary": "Ubisoft mógł szybko porzucić kolejny remake serii Assassin&apos;s Creed.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533734030.jpg",
+      "articleSlug": "14c7e58ea0e9",
+      "articleBody": "Ubisoft mógł szybko porzucić kolejny remake serii Assassin&apos;s Creed."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Ubisoft ma wielki plan na Raymana. Najpierw jednak ważny test 3 grudnia",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/ubisoft-ma-wielki-plan-na-raymana-najpierw-jednak-wazny-test-3-gr/z5324e7",
+      "publishedAt": "2026-11-30T12:20+01:00",
+      "summary": "Tuż przed premierą Rayman Legends Retold firma Ubisoft odsłania karty dotyczące długofalowej strategii rozwoju swojej kultowej platformówki.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533733212.jpg",
+      "articleSlug": "e1f6bd108a6c",
+      "articleBody": "Tuż przed premierą Rayman Legends Retold firma Ubisoft odsłania karty dotyczące długofalowej strategii rozwoju swojej kultowej platformówki."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Nowości na Steam. Jedna z najbardziej cenionych serii strategicznych powraca, a wraz z nią dwie legendy gamingu",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/nowosci-na-steam-jedna-z-najbardziej-cenionych-serii-strategiczny/z4324e6",
+      "publishedAt": "2026-11-30T12:08+01:00",
+      "summary": "W tym tygodniu na Steamie zadebiutują takie gry, jak Warhammer 40,000: Dawn of War 4, AetherCycle, Thief: The Dark Project Remastered, Rayman Legends Retold czy Dragon Quest Monsters: The Withered World.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533732353.jpg",
+      "articleSlug": "d58b2e3ede9c",
+      "articleBody": "W tym tygodniu na Steamie zadebiutują takie gry, jak Warhammer 40,000: Dawn of War 4, AetherCycle, Thief: The Dark Project Remastered, Rayman Legends Retold czy Dragon Quest Monsters: The Withered World."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "140-minutowy thriller z Chrisem Hemsworthem to najpopularniejszy film Prime Video tego roku. Pochłonął 90 mln dolarów",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/140-minutowy-thriller-z-chrisem-hemsworthem-to-najpopularniejszy/z2324de",
+      "publishedAt": "2026-11-30T12:00+01:00",
+      "summary": "Thriller kryminalny z Chrisem Hemsworthem i Markiem Ruffalo był najchętniej oglądanym filmem Prime Video tego roku. Co ciekawe, ta pozytywnie oceniana produkcja nie cieszyła się popularnością w kinach.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533728127.jpg",
+      "articleSlug": "6d06e6bc8d12",
+      "articleBody": "Thriller kryminalny z Chrisem Hemsworthem i Markiem Ruffalo był najchętniej oglądanym filmem Prime Video tego roku. Co ciekawe, ta pozytywnie oceniana produkcja nie cieszyła się popularnością w kinach."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Pudełkowe Tales of Arise Beyond the Dawn Edition na Nintendo Switch 2 za 119,99 zł w RTV Euro AGD",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-tales-of-arise-beyond-the-dawn-edition-na-nintendo-switch-2-za-11999-zl-w-rtv-euro-agd/",
+      "publishedAt": "2026-11-30T11:53+01:00",
+      "summary": "Zawierające dodatek wydanie Tales of Arise: Beyond the Dawn Edition, dzięki czemu poznacie pełną historię Alphena i Shionne, pojawiło się w RTV Euro AGD w niższej cenie. Pudełko z grą studia Bandai Namco Entertainment, będzie Was kosztować 119,99 zł, w wersji na konsole Nintendo Switch 2. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/04/tales-of-arise-beyond-the-dawn-edition-miniaturka-224x224.jpg",
+      "articleSlug": "3ade54d37794",
+      "articleBody": "Zawierające dodatek wydanie Tales of Arise: Beyond the Dawn Edition, dzięki czemu poznacie pełną historię Alphena i Shionne, pojawiło się w RTV Euro AGD w niższej cenie. Pudełko z grą studia Bandai Namco Entertainment, będzie Was kosztować 119,99 zł, w wersji na konsole Nintendo Switch 2. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Zendaya główną bohaterką „Diuny 3”? Denis Villeneuve przyznaje, że mocno zmienił książkowy pierwowzór",
+      "sourceUrl": "https://cdaction.pl/kultura/zendaya-glowna-bohaterka-diuny-3-denis-villeneuve-przyznaje-ze-mocno-zmienil-ksiazkowy-pierwowzor/",
+      "publishedAt": "2026-11-30T11:45+01:00",
+      "summary": "Książkowi puryści mogą się znowu wkurzyć.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Diuna.jpg",
+      "articleSlug": "f1ffb8849f84",
+      "articleBody": "Książkowi puryści mogą się znowu wkurzyć."
+    },
     {
       "sourceName": "GRY-Online",
       "title": "GTA 6 uruchomiono nawet na 7-letnim GeForce GTX 1650. Moderzy osiągnęli 16 FPS na karcie, która nie ma nawet sprzętowego ray tracingu",
@@ -34,6 +111,39 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533729981.jpg",
       "articleSlug": "48ee272e9c17",
       "articleBody": "EA dwukrotnie skasowało projekt w uniwersum Gwiezdnych wojen, który rozpoczął żywot jako przygoda w stylu Uncharted."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Rockstar naprawia błędy w GTA 6. Gracze otrzymują dziś nowy patch 1.03.0",
+      "sourceUrl": "https://www.ppe.pl/news/435011/rockstar-naprawia-bledy-w-gta-6-gracze-otrzymuja-dzis-nowy-patch-1-03-0.html",
+      "publishedAt": "2026-11-30T11:23+01:00",
+      "summary": "Już w najbliższych godzinach gracze na całym świecie otrzymają nową aktualizację dla Grand Theft Auto VI (GTA 6).",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/7823a0677c470f9f0670/7823a0677c470f9f0670.jpg",
+      "articleSlug": "0f2dc1411a81",
+      "articleBody": "Już w najbliższych godzinach gracze na całym świecie otrzymają nową aktualizację dla Grand Theft Auto VI (GTA 6)."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Mysz bezprzewodowa Silver Monkey Office Plus Bluetooth, USB-C za 54,99 zł w x-kom",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/mysz-bezprzewodowa-silver-monkey-office-plus-bluetooth-usb-c-za-5499-zl-w-x-kom/",
+      "publishedAt": "2026-11-30T11:04+01:00",
+      "summary": "W Gorącym Strzale możecie dziś trafić Silver Monkey Office Plus. Myszka bezprzewodowa, posiadająca możliwość sparowania z trzema urządzeniami jednocześnie, dzięki połączeniu Bluetooth, poprzez nanoodbiornik lub kablowo przez USB-C, kosztuje 54,99 zł. Urządzenie wyposażono także w sensor optyczny o rozdzielczości do 4800 dpi, z pięciostopniową regulacją. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/silver-monkey-office-plus-2b-224x224.jpg",
+      "articleSlug": "7ed83df93f83",
+      "articleBody": "W Gorącym Strzale możecie dziś trafić Silver Monkey Office Plus. Myszka bezprzewodowa, posiadająca możliwość sparowania z trzema urządzeniami jednocześnie, dzięki połączeniu Bluetooth, poprzez nanoodbiornik lub kablowo przez USB-C, kosztuje 54,99 zł. Urządzenie wyposażono także w sensor optyczny o rozdzielczości do 4800 dpi, z pięciostopniową regulacją. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Wyciekł fragment skasowanej gry ze świata Star Wars. EA szykowało produkcję w stylu Uncharted",
+      "sourceUrl": "https://cdaction.pl/newsy/wyciekl-fragment-skasowanej-gry-ze-swiata-star-wars-ea-szykowalo-produkcje-w-stylu-uncharted/",
+      "publishedAt": "2026-11-30T11:00+01:00",
+      "summary": "Ech, nie zliczę już, która to ubita gwiezdnowojenna gra.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/star-wars-project-Orca-1260x708.jpg",
+      "articleSlug": "a05a5031a5e8",
+      "articleBody": "Ech, nie zliczę już, która to ubita gwiezdnowojenna gra."
     },
     {
       "sourceName": "Łowcy Gier",
@@ -232,116 +342,6 @@
       "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/sentinel2-1260x631.jpg",
       "articleSlug": "d80bd4688bc5",
       "articleBody": "Ma dla nas dobre wieści jak pewien polski polityk."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Monitor Gigabyte GO27Q24G 27″ WOLED 240 Hz HDMI 2.1 za 1349 zł (200 zł taniej) w Media Expert",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/monitor-gigabyte-go27q24g-27-woled-240-hz-hdmi-2-1-za-1349-zl-200-zl-taniej-w-media-expert/",
-      "publishedAt": "2026-11-30T08:52+01:00",
-      "summary": "Wyposażony w matrycę typu WOLED monitor Gigabyte GO27Q24G, pojawił się w niższej cenie na Cyber Monday 2026 w Media Expert. Model z 27-calowym panelem o częstotliwości odświeżania 240 Hz, rozdzielczości 2560 x 1440 pikseli, może być wasz za 1349 złotych. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/gigabyte-GO27Q24G-2b-224x224.jpg",
-      "articleSlug": "8a2fb7582809",
-      "articleBody": "Wyposażony w matrycę typu WOLED monitor Gigabyte GO27Q24G, pojawił się w niższej cenie na Cyber Monday 2026 w Media Expert. Model z 27-calowym panelem o częstotliwości odświeżania 240 Hz, rozdzielczości 2560 x 1440 pikseli, może być wasz za 1349 złotych. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Kiedy premiera The Elder Scrolls 6? Todd Howard zabrał głos i rozczarował fanów",
-      "sourceUrl": "https://www.ppe.pl/news/434985/kiedy-premiera-the-elder-scrolls-6-todd-howard-zabral-glos-i-rozczarowal-fanow.html",
-      "publishedAt": "2026-11-30T08:40+01:00",
-      "summary": "Bethesda w końcu zaczęła odkrywać karty związane z The Elder Scrolls 6, ale gracze wciąż nie otrzymali odpowiedzi na najważniejsze pytanie. Kiedy zagramy w długo wyczekiwaną produkcję?",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/84286ec7bdbea092b3bd/84286ec7bdbea092b3bd.avif",
-      "articleSlug": "7f62aaac9a9c",
-      "articleBody": "Bethesda w końcu zaczęła odkrywać karty związane z The Elder Scrolls 6, ale gracze wciąż nie otrzymali odpowiedzi na najważniejsze pytanie. Kiedy zagramy w długo wyczekiwaną produkcję?"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "GTA 6 wygląda gorzej po aktualizacji? Gracze odkryli prosty sposób na przywrócenie grafiki na PS5",
-      "sourceUrl": "https://www.ppe.pl/news/434984/gta-6-wyglada-gorzej-po-aktualizacji-gracze-odkryli-prosty-sposob-na-przywrocenie-grafiki-na-ps5.html",
-      "publishedAt": "2026-11-30T08:20+01:00",
-      "summary": "Rockstar Games znalazło się w ogniu krytyki po pierwszej aktualizacji GTA 6. Część graczy zaczęła zgłaszać, że produkcja wygląda gorzej niż w dniu premiery, a największe zastrzeżenia dotyczą oświetlenia, tekstur i efektów pogodowych. Te...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/8a631effb7ff5b794e27/8a631effb7ff5b794e27.png",
-      "articleSlug": "b850a2d84d0a",
-      "articleBody": "Rockstar Games znalazło się w ogniu krytyki po pierwszej aktualizacji GTA 6. Część graczy zaczęła zgłaszać, że produkcja wygląda gorzej niż w dniu premiery, a największe zastrzeżenia dotyczą oświetlenia, tekstur i efektów pogodowych. Te..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Masz Netflix... to możesz w przyszłości płacić za TVP. W pierwszym kraju opłata wyniesie prawie 1000 zł",
-      "sourceUrl": "https://www.ppe.pl/news/434988/masz-netflix-to-mozesz-w-przyszlosci-placic-za-tvp-w-pierwszym-kraju-oplata-wyniesie-prawie-1000-zl.html",
-      "publishedAt": "2026-11-30T07:50+01:00",
-      "summary": "Coraz więcej widzów rezygnuje z tradycyjnej telewizji i wybiera wyłącznie platformy streamingowe. Netflix, Disney+ czy Amazon Prime Video pozwalają oglądać ulubione produkcje bez konieczności korzystania z klasycznych kanałów, ale taka zmiana ...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/19ffa6b3358be9a3f72b/19ffa6b3358be9a3f72b.jpg",
-      "articleSlug": "c094bd8ed970",
-      "articleBody": "Coraz więcej widzów rezygnuje z tradycyjnej telewizji i wybiera wyłącznie platformy streamingowe. Netflix, Disney+ czy Amazon Prime Video pozwalają oglądać ulubione produkcje bez konieczności korzystania z klasycznych kanałów, ale taka zmiana ..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "7 lat po premierze i taki wynik. Rockstar Games znów zachwyca popularnością swojej gry",
-      "sourceUrl": "https://www.ppe.pl/news/434994/7-lat-po-premierze-i-taki-wynik-rockstar-games-znow-zachwyca-popularnoscia-swojej-gry.html",
-      "publishedAt": "2026-11-30T07:30+01:00",
-      "summary": "GTA 6 zadebiutowało na PlayStation 5 i Xboksach Series X|S, ale gracze na PC wciąż muszą czekać na swoją kolej. Rockstar Games nie przedstawiło jeszcze oficjalnej daty premiery wersji na komputery, więc część fanów postanowiła wrócić do j...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/38bf64288c3a3dfa16f1/38bf64288c3a3dfa16f1.webp",
-      "articleSlug": "4547d99c279f",
-      "articleBody": "GTA 6 zadebiutowało na PlayStation 5 i Xboksach Series X|S, ale gracze na PC wciąż muszą czekać na swoją kolej. Rockstar Games nie przedstawiło jeszcze oficjalnej daty premiery wersji na komputery, więc część fanów postanowiła wrócić do j..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "PlayStation rozdaje pieniądze graczom PS5! Nowa promocja w PS Store pozwala zgarnąć dodatkowy bonus",
-      "sourceUrl": "https://www.ppe.pl/news/434993/playstation-rozdaje-pieniadze-graczom-ps5-nowa-promocja-w-ps-store-pozwala-zgarnac-dodatkowy-bonus.html",
-      "publishedAt": "2026-11-30T07:05+01:00",
-      "summary": "Sony przygotowało kolejną niespodziankę dla posiadaczy PlayStation 5, którzy zamierzają skorzystać z tegorocznych promocji z okazji Black Friday. W PlayStation Store trwa wielka wyprzedaż obejmująca tysiące gier, ale okazuje się, że część ...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/552263c396ad4ef8497d/552263c396ad4ef8497d.jpg",
-      "articleSlug": "28186d79bd3f",
-      "articleBody": "Sony przygotowało kolejną niespodziankę dla posiadaczy PlayStation 5, którzy zamierzają skorzystać z tegorocznych promocji z okazji Black Friday. W PlayStation Store trwa wielka wyprzedaż obejmująca tysiące gier, ale okazuje się, że część ..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Nowość Amazon Prime Video podbiła Polskę! Natychmiastowy TOP 1 i... bombardowanie recenzji?!",
-      "sourceUrl": "https://www.ppe.pl/news/434990/nowosc-amazon-prime-video-podbila-polske-natychmiastowy-top-1-i-bombardowanie-recenzji.html",
-      "publishedAt": "2026-11-30T06:40+01:00",
-      "summary": "Amazon Prime Video ma kolejny wielki hit, który błyskawicznie przyciągnął uwagę polskich widzów. Najnowsza produkcja platformy zadebiutowała 25 listopada i niemal natychmiast wskoczyła na pierwsze miejsce rankingu popularności w naszym kraju. ...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/16dbf7f37ddba3fda9ec/16dbf7f37ddba3fda9ec.jpg",
-      "articleSlug": "62bb1b7f00ba",
-      "articleBody": "Amazon Prime Video ma kolejny wielki hit, który błyskawicznie przyciągnął uwagę polskich widzów. Najnowsza produkcja platformy zadebiutowała 25 listopada i niemal natychmiast wskoczyła na pierwsze miejsce rankingu popularności w naszym kraju. ..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "GTA 6 wykańcza nie tylko PS5? Nawet DualSense ma problem z grą Rockstar Games",
-      "sourceUrl": "https://www.ppe.pl/news/434986/gta-6-wykancza-nie-tylko-ps5-nawet-dualsense-ma-problem-z-gra-rockstar-games.html",
-      "publishedAt": "2026-11-30T06:10+01:00",
-      "summary": "Sony od miesięcy promowało PlayStation 5 jako „najlepsze miejsce do gry w GTA 6”, ale premiera najnowszej produkcji Rockstar Games przyniosła również kilka nieoczekiwanych problemów. W ostatnich dniach coraz częściej pojawiały się doniesie...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/fd08cd9413e87673c0a7/fd08cd9413e87673c0a7.webp",
-      "articleSlug": "49e6ce8c2eed",
-      "articleBody": "Sony od miesięcy promowało PlayStation 5 jako „najlepsze miejsce do gry w GTA 6”, ale premiera najnowszej produkcji Rockstar Games przyniosła również kilka nieoczekiwanych problemów. W ostatnich dniach coraz częściej pojawiały się doniesie..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Sony zwraca pieniądze za GTA 6! KATASTROFA Rockstar i problemy na PS5",
-      "sourceUrl": "https://www.ppe.pl/news/434992/sony-zwraca-pieniadze-za-gta-6-katastrofa-rockstar-i-problemy-na-ps5.html",
-      "publishedAt": "2026-11-30T05:44+01:00",
-      "summary": "GTA 6 miało być największym świętem graczy od wielu lat, ale dla części posiadaczy PlayStation 5 premiera produkcji Rockstar Games zamieniła się w prawdziwy koszmar. Od debiutu pojawiają się doniesienia o przegrzewających się konsolach, nag...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/4e62cd43db9071268cf1/4e62cd43db9071268cf1.jpg",
-      "articleSlug": "c1e96673df39",
-      "articleBody": "GTA 6 miało być największym świętem graczy od wielu lat, ale dla części posiadaczy PlayStation 5 premiera produkcji Rockstar Games zamieniła się w prawdziwy koszmar. Od debiutu pojawiają się doniesienia o przegrzewających się konsolach, nag..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Powrót do Śródziemia na PS5 i Xbox Series X|S coraz bliżej! Middle-earth: The Shadow Bundle z nowym ratingiem",
-      "sourceUrl": "https://www.ppe.pl/news/434976/powrot-do-srodziemia-na-ps5-i-xbox-series-x-s-coraz-blizej-middle-earth-the-shadow-bundle-z-nowym-ratingiem.html",
-      "publishedAt": "2026-11-29T13:45+01:00",
-      "summary": "Wygląda na to, że już wkrótce także posiadacze PlayStation 5 i Xbox Series X|S będą mogli powrócić do dwóch części Śródziemia.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/16f7e30c782d9fb45fde/16f7e30c782d9fb45fde.jpg",
-      "articleSlug": "cf89310bea57",
-      "articleBody": "Wygląda na to, że już wkrótce także posiadacze PlayStation 5 i Xbox Series X|S będą mogli powrócić do dwóch części Śródziemia."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -529,5 +529,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "16cbcb38e3d5882601872bb087d0eaaed24c06892eac5048a5e4291291c66eea"
+  "editorialHash": "1291a2ef5e567713f26fcfa05061f971d00afa0941bc73e3337c26a3d015cc8d"
 }
