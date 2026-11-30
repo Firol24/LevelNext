@@ -1,18 +1,84 @@
 {
   "status": "rss-only",
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T13:01+01:00",
+  "updatedAt": "2026-11-30T14:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "PROMOCJE",
-    "title": "Pad Amazon Luna do PC, Mac, Android i iOS za 169,99 zł (40 zł taniej) w Amazon PL",
-    "summary": "Dedykowany platformie do streamingu gier pad bezprzewodowy Amazon Luna, pojawił się w promocyjnej cenie w polskim oddziale sklepu podczas kończących się już okazji na Black Friday 2026. Sprzęt zasilany dwoma akumulatorami AA, umożliwiający łączność przewodową i bezprzewodową Bluetooth, kosztuje 169,99 zł. Czytaj więcej »",
-    "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/pad-amazon-luna-do-pc-mac-android-i-ios-za-16999-zl-40-zl-taniej-w-amazon-pl/",
-    "articleSlug": "9ff8dcf8692a",
-    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2024/08/kontroler-amazon-luna-3b-224x224.jpg"
+    "title": "Planszówka D.E.I. Divide et Impera (7.5 BGG) za 199,99 zł w RTV Euro AGD",
+    "summary": "Strategiczna i ekonomiczna gra planszowa D.E.I: Divide et Impera, jest możliwa do kupienia taniej w RTV Euro AGD. Tytuł przeznaczony dla 2 do 4 graczy, w którym poprowadzicie do boju jedną z 4 frakcji, planując ruchy i działania, kosztuje 199,99 zł. Czytaj więcej »",
+    "sourceUrl": "https://lowcygier.pl/gry-planszowe/planszowka-d-e-i-divide-et-impera-7-5-bgg-za-19999-zl-w-rtv-euro-agd/",
+    "articleSlug": "386a1b7bbf77",
+    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/divide-et-impera-3b-224x224.jpg"
   },
   "news": [
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Planszówka D.E.I. Divide et Impera (7.5 BGG) za 199,99 zł w RTV Euro AGD",
+      "sourceUrl": "https://lowcygier.pl/gry-planszowe/planszowka-d-e-i-divide-et-impera-7-5-bgg-za-19999-zl-w-rtv-euro-agd/",
+      "publishedAt": "2026-11-30T13:47+01:00",
+      "summary": "Strategiczna i ekonomiczna gra planszowa D.E.I: Divide et Impera, jest możliwa do kupienia taniej w RTV Euro AGD. Tytuł przeznaczony dla 2 do 4 graczy, w którym poprowadzicie do boju jedną z 4 frakcji, planując ruchy i działania, kosztuje 199,99 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/divide-et-impera-3b-224x224.jpg",
+      "articleSlug": "386a1b7bbf77",
+      "articleBody": "Strategiczna i ekonomiczna gra planszowa D.E.I: Divide et Impera, jest możliwa do kupienia taniej w RTV Euro AGD. Tytuł przeznaczony dla 2 do 4 graczy, w którym poprowadzicie do boju jedną z 4 frakcji, planując ruchy i działania, kosztuje 199,99 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "The Sims 4 rozdaje 13 płatnych dodatków za darmo! Trzeba się jednak spieszyć",
+      "sourceUrl": "https://www.ppe.pl/news/435014/the-sims-4-rozdaje-13-platnych-dodatkow-za-darmo-trzeba-sie-jednak-spieszyc.html",
+      "publishedAt": "2026-11-30T13:45+01:00",
+      "summary": "EA wystartowało ze świąteczną akcją dla fanów The Sims 4. Do 14 stycznia gracze będą mogli odebrać aż 13 płatnych Maker Packs, przygotowanych przez niezależnych twórców zaakceptowanych przez wydawcę.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/a20d24fc86a6f22f8317/a20d24fc86a6f22f8317.webp",
+      "articleSlug": "664dfc2b8d42",
+      "articleBody": "EA wystartowało ze świąteczną akcją dla fanów The Sims 4. Do 14 stycznia gracze będą mogli odebrać aż 13 płatnych Maker Packs, przygotowanych przez niezależnych twórców zaakceptowanych przez wydawcę."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "John Romero sugeruje id Software stworzenie nowego Quake’a. „Nie chcecie tego wyrzucać do kosza”",
+      "sourceUrl": "https://cdaction.pl/newsy/john-romero-sugeruje-id-software-stworzenie-nowego-quakea-nie-chcecie-tego-wyrzucac-do-kosza/",
+      "publishedAt": "2026-11-30T13:30+01:00",
+      "summary": "Pytanie tylko, czy developerzy posłuchają tej rady.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/06/quake__1996__wallpaper__5040x2160__by_acidicvoid_ddv8616-fullview.jpg",
+      "articleSlug": "429d46cd30be",
+      "articleBody": "Pytanie tylko, czy developerzy posłuchają tej rady."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Twórcy nieoficjalnego portu GTA 6 na PC mają problem. AI przestało im pomagać",
+      "sourceUrl": "https://www.ppe.pl/news/435016/tworcy-nieoficjalnego-portu-gta-6-na-pc-maja-problem-ai-przestalo-im-pomagac.html",
+      "publishedAt": "2026-11-30T13:20+01:00",
+      "summary": "Prace nad nieoficjalnym portem GTA 6 na PC napotkały kolejną przeszkodę. Jak informuje jeden z użytkowników X, Anthropic zaczęło blokować próby wykorzystywania Claude AI do tworzenia fanowskiej wersji gry.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/cb25b45cef276b732b6d/cb25b45cef276b732b6d.webp",
+      "articleSlug": "276841a9389d",
+      "articleBody": "Prace nad nieoficjalnym portem GTA 6 na PC napotkały kolejną przeszkodę. Jak informuje jeden z użytkowników X, Anthropic zaczęło blokować próby wykorzystywania Claude AI do tworzenia fanowskiej wersji gry."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Ubisoft skasował kolejny remake Assassin’s Creed? Nieoficjalny projekt miał zostać anulowany",
+      "sourceUrl": "https://www.ppe.pl/news/435013/ubisoft-skasowal-kolejny-remake-assassin-s-creed-nieoficjalny-projekt-mial-zostac-anulowany.html",
+      "publishedAt": "2026-11-30T13:01+01:00",
+      "summary": "Ubisoft miał anulować kolejny remake z serii Assassin’s Creed, o którym nigdy oficjalnie nie poinformował. Taką informację przekazał Tom Henderson, jednak dziennikarz nie ujawnił, której odsłony dotyczył projekt.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/7b0726134e3a62899780/7b0726134e3a62899780.jpg",
+      "articleSlug": "cb094ca9bb52",
+      "articleBody": "Ubisoft miał anulować kolejny remake z serii Assassin’s Creed, o którym nigdy oficjalnie nie poinformował. Taką informację przekazał Tom Henderson, jednak dziennikarz nie ujawnił, której odsłony dotyczył projekt."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Nie czekajcie na kolejny remake z serii Assassin’s Creed. Ubisoft podobno go „zapuszkował”",
+      "sourceUrl": "https://cdaction.pl/newsy/nie-czekajcie-na-kolejny-remake-z-serii-assassins-creed-ubisoft-podobno-go-zapuszkowal/",
+      "publishedAt": "2026-11-30T13:00+01:00",
+      "summary": "Choć remake Black Flaga był sukcesem, to nie zachęcił Ubisoftu – przynajmniej na razie – do produkcji kolejnych gier tego typu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Assassins-Creed-Remake-1260x680.jpg",
+      "articleSlug": "8314880173d1",
+      "articleBody": "Choć remake Black Flaga był sukcesem, to nie zachęcił Ubisoftu – przynajmniej na razie – do produkcji kolejnych gier tego typu."
+    },
     {
       "sourceName": "Łowcy Gier",
       "title": "Pad Amazon Luna do PC, Mac, Android i iOS za 169,99 zł (40 zł taniej) w Amazon PL",
@@ -276,72 +342,6 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533726986.jpg",
       "articleSlug": "6da524674cee",
       "articleBody": "Todd Howard chwali tempo prac twórców The Elder Scrolls 6 i podkreśla, na czym skupiają się deweloperzy Bethesdy."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "GTA 6 z kolejnym historycznym rekordem. Soundtrack gry zdobył szczyt listy Billboard 200 i pobił wynik Clair Obscur: Expedition 33",
-      "sourceUrl": "https://cdaction.pl/newsy/gta-6-z-kolejnym-historycznym-rekordem-soundtrack-gry-zdobyl-szczyt-listy-billboard-200-i-pobil-wynik-clair-obscur-expedition-33/",
-      "publishedAt": "2026-11-30T10:30+01:00",
-      "summary": "Jak się okazuje, GTA 6 zdobywa posłuch nie tylko w świecie gier, ale też muzyki.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Jason_and_Lucia_14.jpg",
-      "articleSlug": "055426bbb2e1",
-      "articleBody": "Jak się okazuje, GTA 6 zdobywa posłuch nie tylko w świecie gier, ale też muzyki."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "LEGO Disney Kalendarz adwentowy na 2026 rok za 79 zł w Media Expert",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-disney-kalendarz-adwentowy-na-2026-rok-za-79-zl-w-media-expert/",
-      "publishedAt": "2026-11-30T10:17+01:00",
-      "summary": "W rekordowo niskiej cenie możecie w Media Expert kupić teraz LEGO Disney Kalendarz adwentowy na 2026 rok. Składający się z 290 elementów zestaw, który w sam raz się sprawdzi na przyjemne odliczanie dni do Gwiazdki, kosztuje 79 złotych. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/lego-disney-kalendarz-adwentowy-2026-rok-1b-224x224.jpg",
-      "articleSlug": "d39a85059bda",
-      "articleBody": "W rekordowo niskiej cenie możecie w Media Expert kupić teraz LEGO Disney Kalendarz adwentowy na 2026 rok. Składający się z 290 elementów zestaw, który w sam raz się sprawdzi na przyjemne odliczanie dni do Gwiazdki, kosztuje 79 złotych. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Znamy mistrzów AMBERBORN Kalisz 2. Gracze dopisali swoją historię na wielkim ekranie",
-      "sourceUrl": "https://cdaction.pl/newsy/znamy-mistrzow-amberborn-kalisz-2-gracze-dopisali-swoja-historie-na-wielkim-ekranie/",
-      "publishedAt": "2026-11-30T10:06+01:00",
-      "summary": "W dniach 26-27 listopada w sali Kina Helios w Galerii Amber odbyły się Wielkie Finały międzyszkolnego turnieju esportowego AMBERBORN Kalisz 2.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/10/845459222_122147864073095168_3315276969170124861_n.jpg",
-      "articleSlug": "aa48e5576ea1",
-      "articleBody": "W dniach 26-27 listopada w sali Kina Helios w Galerii Amber odbyły się Wielkie Finały międzyszkolnego turnieju esportowego AMBERBORN Kalisz 2."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Gracze twierdzą, że patch pogorszył grafikę w GTA 6. Mamy test z definitywną odpowiedzią na zarzuty",
-      "sourceUrl": "https://www.ppe.pl/news/435007/gracze-twierdza-ze-patch-pogorszyl-grafike-w-gta-6-mamy-test-z-definitywna-odpowiedzia-na-zarzuty.html",
-      "publishedAt": "2026-11-30T10:04+01:00",
-      "summary": "W sieci zawrzało od zarzutów na temat tego, że Rockstar pogorszył jakość graficzną w GTA 6 patchu 01.002.002. Rzekomo po, to by odciążyć PS5, tak by konsola przestała się tak często przegrzewać.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/b5a90aefbacdcd4045db/b5a90aefbacdcd4045db.png",
-      "articleSlug": "bf6f94157f52",
-      "articleBody": "W sieci zawrzało od zarzutów na temat tego, że Rockstar pogorszył jakość graficzną w GTA 6 patchu 01.002.002. Rzekomo po, to by odciążyć PS5, tak by konsola przestała się tak często przegrzewać."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Listwa zasilająca Brennenstuhl Super Solid Line z 8 gniazdami dostępna już za 77 zł w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/listwa-zasilajaca-brennenstuhl-super-solid-line-z-8-gniazdami-dostepna-juz-za-77-zl-w-amazon-pl/",
-      "publishedAt": "2026-11-30T10:04+01:00",
-      "summary": "Bardzo dobra oferta na listwę zasilającą Brennenstuhl Super Solid Line pojawiła się, z okazji Black Friday 2026, w polskim oddziale sklepu Amazon. Model posiadający aż osiem gniazd do podłączenia sprzętów może być Wasz za nieco ponad 77 zł. Urządzenie wyposażone jest w kabel zasilający o długości 2,5 m, ochronę przeciwprzepięciową do 13 500 A oraz dodatkowy bezpiecznik 16 A. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Listwa-zasilajaca-Brennenstuhl-Super-Solid-Line-z-8-gniazdami-dostepna-juz-za-77-zl-w-Amazon-PL_miniaturka-224x224.jpg",
-      "articleSlug": "1aa582f4cbc2",
-      "articleBody": "Bardzo dobra oferta na listwę zasilającą Brennenstuhl Super Solid Line pojawiła się, z okazji Black Friday 2026, w polskim oddziale sklepu Amazon. Model posiadający aż osiem gniazd do podłączenia sprzętów może być Wasz za nieco ponad 77 zł. Urządzenie wyposażone jest w kabel zasilający o długości 2,5 m, ochronę przeciwprzepięciową do 13 500 A oraz dodatkowy bezpiecznik 16 A. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Twórcy Until Dawn tworzą nowy horror psychologiczny. Oferta pracy rzuca nieco światła na kolejny projekt Supermassive Games",
-      "sourceUrl": "https://cdaction.pl/newsy/tworcy-until-dawn-tworza-nowy-horror-psychologiczny-oferta-pracy-rzuca-nieco-swiatla-na-kolejny-projekt-supermassive-games/",
-      "publishedAt": "2026-11-30T10:00+01:00",
-      "summary": "Całe szczęście brytyjska ekipa nie składa jeszcze broni.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/05/Directive-8020-recenzja-1260x709.jpg",
-      "articleSlug": "22ebfac43f35",
-      "articleBody": "Całe szczęście brytyjska ekipa nie składa jeszcze broni."
     }
   ],
   "indie": [
