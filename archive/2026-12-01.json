@@ -1,18 +1,150 @@
 {
   "status": "rss-only",
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T14:01+01:00",
+  "updatedAt": "2026-12-01T15:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
-    "category": "PROMOCJE",
-    "title": "MOZA Racing R5 Bundle RS20 do PC za 1240,40 zł na Allegro",
-    "summary": "W serwisie Allegro pojawiła się niezła oferta na Moza Racing R5. Zestaw dla miłośników symulatorów samochodowych i Direct Drive, w skład którego wchodzą baza, obręcz, hamulec z gazem oraz pakiet mocowań do blatu, kosztuje 1240,40 zł. Sprzęt jest kompatybilny z PC. Czytaj więcej »",
-    "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/moza-racing-r5-bundle-rs20-do-pc-za-124040-zl-na-allegro/",
-    "articleSlug": "e4070ee1cf37",
-    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/09/moza-racing-r5-bundle-1b-224x224.jpg"
+    "category": "WIADOMOŚCI",
+    "title": "„Filmom uchodzi na sucho znacznie więcej.” Postrzeganie GTA od dawna irytowało twórców, w tym samego Sama Housera",
+    "summary": "W sieci pojawił się wywiad z byłym dyrektorem serii GTA, podczas którego odniesiono się do tworzenia gier w przeszłości. Czasy się zmieniają, ale jeden problem ciągle pozostaje aktualny.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/filmom-uchodzi-na-sucho-znacznie-wiecej-postrzeganie-gta-od-dawna/zd32521",
+    "articleSlug": "3a30deb7f789",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/533830442.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "„Filmom uchodzi na sucho znacznie więcej.” Postrzeganie GTA od dawna irytowało twórców, w tym samego Sama Housera",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/filmom-uchodzi-na-sucho-znacznie-wiecej-postrzeganie-gta-od-dawna/zd32521",
+      "publishedAt": "2026-12-01T15:23+01:00",
+      "summary": "W sieci pojawił się wywiad z byłym dyrektorem serii GTA, podczas którego odniesiono się do tworzenia gier w przeszłości. Czasy się zmieniają, ale jeden problem ciągle pozostaje aktualny.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533830442.jpg",
+      "articleSlug": "3a30deb7f789",
+      "articleBody": "W sieci pojawił się wywiad z byłym dyrektorem serii GTA, podczas którego odniesiono się do tworzenia gier w przeszłości. Czasy się zmieniają, ale jeden problem ciągle pozostaje aktualny."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Prawie 43 tysiące graczy w jednym momencie, a to dopiero wczesny start. Dawn of War 4 podbija Steama",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/prawie-43-tysiace-graczy-w-jednym-momencie-a-to-dopiero-wczesny-s/z13251f",
+      "publishedAt": "2026-12-01T15:10+01:00",
+      "summary": "Warhammer 40,000: Dawn of War 4 zaliczyło imponujący wczesny start na Steamie, zarówno pod względem wyników aktywności, jak i opinii graczy.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533829349.jpg",
+      "articleSlug": "843bb0fce569",
+      "articleBody": "Warhammer 40,000: Dawn of War 4 zaliczyło imponujący wczesny start na Steamie, zarówno pod względem wyników aktywności, jak i opinii graczy."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Netflix będzie miał u siebie kultową serię science fiction. Za 2 tygodnie obejrzymy tam aż 4 filmy",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/netflix-bedzie-mial-u-siebie-kultowa-serie-science-fiction-za-2-t/z132516",
+      "publishedAt": "2026-12-01T15:02+01:00",
+      "summary": "Niedługo na Netfliksie będzie można obejrzeć w całości legendarną serię science fiction, na którą składają się cztery filmy.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533822864.jpg",
+      "articleSlug": "a46081cc78ff",
+      "articleBody": "Niedługo na Netfliksie będzie można obejrzeć w całości legendarną serię science fiction, na którą składają się cztery filmy."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Dune Awakening staje się jeszcze większe! Gracze otrzymali 35 godzin darmowej i nowej zawartości",
+      "sourceUrl": "https://www.ppe.pl/news/435169/dune-awakening-staje-sie-jeszcze-wieksze-gracze-otrzymali-35-godzin-darmowej-i-nowej-zawartosci.html",
+      "publishedAt": "2026-12-01T14:59+01:00",
+      "summary": "„Dune: Awakening” otrzymało kolejną dużą porcję zawartości. Funcom udostępnił bezpłatne rozszerzenie „Blood and Ice” (Krew i lód), które według zapowiedzi zapewnia około 35 godzin rozgrywki.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/abe3a5da3f468b5bf459/abe3a5da3f468b5bf459.jpg",
+      "articleSlug": "8b202c405731",
+      "articleBody": "„Dune: Awakening” otrzymało kolejną dużą porcję zawartości. Funcom udostępnił bezpłatne rozszerzenie „Blood and Ice” (Krew i lód), które według zapowiedzi zapewnia około 35 godzin rozgrywki."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "11 gier Nintendo Switch za darmo w ramach Switchmas Giveaway 2026! No Gravity Games rozda gry już 7 grudnia",
+      "sourceUrl": "https://lowcygier.pl/darmowe/11-gier-nintendo-switch-za-darmo-w-ramach-switchmas-giveaway-2026-no-gravity-games-rozda-gry-juz-7-grudnia/",
+      "publishedAt": "2026-12-01T14:57+01:00",
+      "summary": "Może i nie mamy kalendarza adwentowego giganta z Kioto, ale studio No Gravity Games ponownie nie zawodzi, startując z kolejną edycją Switchmas Giveaway. W tym roku przygotowano dla Was aż 11 gier, które odbierzecie na amerykańskich kontach Nintendo. Jeśli do tej pory korzystaliście z akcji, nie będziecie mieli problemu z wystartowaniem łańcuszka. Zasady pozostają niezmienne. Co więcej, zapisując się do newslettera, otrzymacie kod na grę Pirates: All Aboard! za darmo. Pamiętajcie o wybraniu USA jako lokalizację waszego konta. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/switchmas-giveaway-2026-miniaturka-224x224.jpg",
+      "articleSlug": "214d7dc580f0",
+      "articleBody": "Może i nie mamy kalendarza adwentowego giganta z Kioto, ale studio No Gravity Games ponownie nie zawodzi, startując z kolejną edycją Switchmas Giveaway. W tym roku przygotowano dla Was aż 11 gier, które odbierzecie na amerykańskich kontach Nintendo. Jeśli do tej pory korzystaliście z akcji, nie będziecie mieli problemu z wystartowaniem łańcuszka. Zasady pozostają niezmienne. Co więcej, zapisując się do newslettera, otrzymacie kod na grę Pirates: All Aboard! za darmo. Pamiętajcie o wybraniu USA jako lokalizację waszego konta. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Czarne chmury nad Star Wars Eclipse. W studiu ruszyły bolesne cięcia",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/czarne-chmury-nad-star-wars-eclipse-w-studiu-ruszyly-bolesne-ciec/zc32502",
+      "publishedAt": "2026-12-01T14:53+01:00",
+      "summary": "Paryskie studio Quantic Dream przechodzi kolejną falę zawirowań, która bezpośrednio dotyka wyczekiwanego projektu Star Wars Eclipse.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533807679.jpg",
+      "articleSlug": "238dfb1bbf4e",
+      "articleBody": "Paryskie studio Quantic Dream przechodzi kolejną falę zawirowań, która bezpośrednio dotyka wyczekiwanego projektu Star Wars Eclipse."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Polska strategia Systemic War zaprasza na wielkie testy na Steamie. Wcześniej grę pokażą na żywo Jacek Bartosiak i Piotr Zychowicz",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/polska-strategia-systemic-war-zaprasza-na-wielkie-testy-na-steami/ze3251c",
+      "publishedAt": "2026-12-01T14:45+01:00",
+      "summary": "W grudniu odbędą się testy Systemic War poprzedzone wydarzeniem na żywo w Warszawie. Twórcy podzielili się również listopadowymi postępami prac.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533827183.jpg",
+      "articleSlug": "0d54d5c0b8f6",
+      "articleBody": "W grudniu odbędą się testy Systemic War poprzedzone wydarzeniem na żywo w Warszawie. Twórcy podzielili się również listopadowymi postępami prac."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Tom Hardy wróci do hitowego serialu? Po niemal 10 latach aktor przekazał nowe informacje o 2. sezonie",
+      "sourceUrl": "https://www.ppe.pl/news/435168/tom-hardy-wroci-do-hitowego-serialu-po-niemal-10-latach-aktor-przekazal-nowe-informacje-o-2-sezonie.html",
+      "publishedAt": "2026-12-01T14:41+01:00",
+      "summary": "Na drugi sezon „Taboo” widzowie czekają już niemal dekadę. Niemniej projekt wciąż nie został porzucony.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/724a8f5f40a3bfed16c5/724a8f5f40a3bfed16c5.jpg",
+      "articleSlug": "08545073d169",
+      "articleBody": "Na drugi sezon „Taboo” widzowie czekają już niemal dekadę. Niemniej projekt wciąż nie został porzucony."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Płyta winylowa Linkin Park – Hybrid Theory za 73,80 zł w Amazon PL",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/plyta-winylowa-linkin-park-hybrid-theory-za-7380-zl-w-amazon-pl/",
+      "publishedAt": "2026-12-01T14:41+01:00",
+      "summary": "W polskim oddziale sklepu Amazon możecie kupić taniej debiutancki album Linkin Park taniej. Płyta winylowa Hybrid Theory, z takimi hitami jak In The End, czy też Crawling, kosztuje teraz 73,80 zł. Jeśli jesteście w trakcie uzupełniania swojej kolekcji winyli bądź też chcecie komuś sprawić fajny prezent, oferta naszym zdaniem jest warta rozważenia. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/linkin-park-hybrid-theory-2b-224x224.jpg",
+      "articleSlug": "986aa614dd4e",
+      "articleBody": "W polskim oddziale sklepu Amazon możecie kupić taniej debiutancki album Linkin Park taniej. Płyta winylowa Hybrid Theory, z takimi hitami jak In The End, czy też Crawling, kosztuje teraz 73,80 zł. Jeśli jesteście w trakcie uzupełniania swojej kolekcji winyli bądź też chcecie komuś sprawić fajny prezent, oferta naszym zdaniem jest warta rozważenia. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Forza Horizon 6 z potężną aktualizacją! Ponad 90 samochodów z nowymi silnikami",
+      "sourceUrl": "https://www.ppe.pl/news/435163/forza-horizon-6-z-potezna-aktualizacja-ponad-90-samochodow-z-nowymi-silnikami.html",
+      "publishedAt": "2026-12-01T14:25+01:00",
+      "summary": "Playground Games udostępniło dużą aktualizację do Forza Horizon 6, która wprowadza nowe możliwości modyfikowania samochodów, dodatkowe wyścigi i poprawki techniczne.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/db76c82372157d23fc5f/db76c82372157d23fc5f.jpg",
+      "articleSlug": "b7d0453a9958",
+      "articleBody": "Playground Games udostępniło dużą aktualizację do Forza Horizon 6, która wprowadza nowe możliwości modyfikowania samochodów, dodatkowe wyścigi i poprawki techniczne."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Twórcy Jurassic World Evolution 3 znowu rozpieszczają fanów dinozaurów. Nadchodzi Sanctuary Expansion i darmowa aktualizacja",
+      "sourceUrl": "https://cdaction.pl/newsy/fani-jurassic-world-evolution-3-maja-powody-do-zadowolenia-nadchodza-sanctuary-expansion-i-darmowa-aktualizacja-a-wraz-z-nimi-zatrzesienie-nowosci/",
+      "publishedAt": "2026-12-01T14:15+01:00",
+      "summary": "Jurassic World Evolution 3: Sanctuary Expansion oraz darmowa aktualizacja zadebiutują już 8 grudnia na pecetach, PlayStation 5 oraz Xboksach Series X/S.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Zrzut-ekranu-2026-12-1-o-12.31.12-1260x662.jpg",
+      "articleSlug": "9210bb494855",
+      "articleBody": "Jurassic World Evolution 3: Sanctuary Expansion oraz darmowa aktualizacja zadebiutują już 8 grudnia na pecetach, PlayStation 5 oraz Xboksach Series X/S."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nowy Warhammer szybko padł ofiarą piratów. Gra wyciekła do sieci bez Denuvo",
+      "sourceUrl": "https://www.ppe.pl/news/435164/nowy-warhammer-szybko-padl-ofiara-piratow-gra-wyciekla-do-sieci-bez-denuvo.html",
+      "publishedAt": "2026-12-01T14:05+01:00",
+      "summary": "Warhammer 40,000: Dawn of War 4 padło ofiarą piractwa niemal natychmiast po premierze. Hakerzy złamali zabezpieczenia produkcji.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/ffb3f4d35ac1b75ba23c/ffb3f4d35ac1b75ba23c.jpg",
+      "articleSlug": "73c7690a0520",
+      "articleBody": "Warhammer 40,000: Dawn of War 4 padło ofiarą piractwa niemal natychmiast po premierze. Hakerzy złamali zabezpieczenia produkcji."
+    },
     {
       "sourceName": "Łowcy Gier",
       "title": "MOZA Racing R5 Bundle RS20 do PC za 1240,40 zł na Allegro",
@@ -210,138 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/a222a6c6dde618d55a45/a222a6c6dde618d55a45.jpg",
       "articleSlug": "dd17a5213b65",
       "articleBody": "Większość z nas wciąż na spokojnie zwiedza Leonidę, podziwia widoki i dopiero rozkręca główną fabułę, a tymczasem jeden z graczy na Xboksie zdążył już wycisnąć z Grand Theft Auto 6 absolutne sto procent."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Licencjonowany pad przewodowy PDP Rock Candy Pineapple Pop do Nintendo Switch za 26 zł w Empiku!",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/licencjonowany-pad-przewodowy-pdp-rock-candy-pineapple-pop-do-nintendo-switch-za-26-zl-w-empiku/",
-      "publishedAt": "2026-12-01T11:49+01:00",
-      "summary": "Niewielkich rozmiarów przezroczysty kontroler PDP Rock Candy, jest możliwy do kupienia taniej w sklepie internetowym Empik.com. Akcesorium na licencji Nintendo, kompatybilne ze Switchem, kosztuje tylko 25,89 zł. Oferta dotyczy karmelkowo wyglądającego odcienia Pineapple Pop. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/pdp-rock-candy-pinapple-pop-3b-224x224.jpg",
-      "articleSlug": "8390a118bc09",
-      "articleBody": "Niewielkich rozmiarów przezroczysty kontroler PDP Rock Candy, jest możliwy do kupienia taniej w sklepie internetowym Empik.com. Akcesorium na licencji Nintendo, kompatybilne ze Switchem, kosztuje tylko 25,89 zł. Oferta dotyczy karmelkowo wyglądającego odcienia Pineapple Pop. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Twórcy Phantom Blade Zero zapowiadają nową zawartość! Chwalą się przy tym niesamowitym sukcesem gry",
-      "sourceUrl": "https://cdaction.pl/newsy/tworcy-phantom-blade-zero-zapowiadaja-nowa-zawartosc-chwala-sie-przy-tym-niesamowitym-sukcesem-gry/",
-      "publishedAt": "2026-12-01T11:45+01:00",
-      "summary": "Nic tylko pogratulować.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Phantom-Blade-Zero.jpg",
-      "articleSlug": "1078a980840c",
-      "articleBody": "Nic tylko pogratulować."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Kosmiczni Marines nie boją się GTA 6. Nowa gra z kultowego uniwersum science fiction już rozbija bank",
-      "sourceUrl": "https://www.ppe.pl/news/435150/kosmiczni-marines-nie-boja-sie-gta-6-nowa-gra-z-kultowego-uniwersum-science-fiction-juz-rozbija-bank.html",
-      "publishedAt": "2026-12-01T11:43+01:00",
-      "summary": "Uniwersum Warhammer 40,000 znów pokazuje swoją siłę i nie ugina się przed efektem premiery GTA 6 (Grand Theft Auto VI).",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/9fbd39e1ea094b8b7f5f/9fbd39e1ea094b8b7f5f.jpg",
-      "articleSlug": "fe36395141d9",
-      "articleBody": "Uniwersum Warhammer 40,000 znów pokazuje swoją siłę i nie ugina się przed efektem premiery GTA 6 (Grand Theft Auto VI)."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Po 14 latach twórcy fanowskiego remake'u Obliviona wreszcie podali ostateczne okno premiery. Tak naprawdę to kolejne opóźnienie, ale fani i tak czekają",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/po-14-latach-tworcy-fanowskiego-remakeu-obliviona-wreszcie-podali/z03250f",
-      "publishedAt": "2026-12-01T11:30+01:00",
-      "summary": "Wiemy wreszcie, w jakim terminie zadebiutuje Skyblivion, czyli fanowski remake The Elder Scrolls IV: Oblivion.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533817011.jpg",
-      "articleSlug": "e5b138dcf867",
-      "articleBody": "Wiemy wreszcie, w jakim terminie zadebiutuje Skyblivion, czyli fanowski remake The Elder Scrolls IV: Oblivion."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Oferta PlayStation Plus Essential na grudzień 2026 już dostępna. Możecie ogrywać Tony Hawk’s Pro Skater 3+4",
-      "sourceUrl": "https://lowcygier.pl/subskrypcje/oferta-playstation-plus-essential-na-grudzien-2026-juz-dostepna-mozecie-ogrywac-tony-hawks-pro-skater-34/",
-      "publishedAt": "2026-12-01T11:27+01:00",
-      "summary": "Zgodnie ze wcześniejszą zapowiedzią, rozpoczął się grudzień, wypadając akurat w pierwszy wtorek miesiąca. Tym samym gry z tego miesiąca są już dostępne. Posiadacze abonamentu PS+ Essential (Extra i Premium oczywiście też!), mogą do swoich kont przypisać Tony Hawk’s Pro Skater 3+4, Dragon Ball: Xenoverse 2 oraz Amnesia: The Bunker. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Grudzien-2026-w-ofercie-PlayStation-Plus-Essential.-Tony-Hawk-wjezdza-do-oferty-PS_miniaturka-224x224.jpg",
-      "articleSlug": "e9aa133c2948",
-      "articleBody": "Zgodnie ze wcześniejszą zapowiedzią, rozpoczął się grudzień, wypadając akurat w pierwszy wtorek miesiąca. Tym samym gry z tego miesiąca są już dostępne. Posiadacze abonamentu PS+ Essential (Extra i Premium oczywiście też!), mogą do swoich kont przypisać Tony Hawk’s Pro Skater 3+4, Dragon Ball: Xenoverse 2 oraz Amnesia: The Bunker. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Ubisoft odgrzewa po raz drugi starego kotleta. Firma ratuje się jak może",
-      "sourceUrl": "https://www.ppe.pl/news/435147/ubisoft-odgrzewa-po-raz-drugi-starego-kotleta-firma-ratuje-sie-jak-moze.html",
-      "publishedAt": "2026-12-01T11:27+01:00",
-      "summary": "Wygląda na to, że Ubisoft naprawdę szuka dziś pieniędzy, gdzie tylko się da, i znowu zamierza podreperować budżet starą, sprawdzoną nostalgią. Skoro nowe gry nie zawsze gwarantują łatwy zarobek, Francuzi najprawdopodobniej sięgają po swoj...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/fe8c3b6c2cb9c5b9df5c/fe8c3b6c2cb9c5b9df5c.jpg",
-      "articleSlug": "3a97b24a99e4",
-      "articleBody": "Wygląda na to, że Ubisoft naprawdę szuka dziś pieniędzy, gdzie tylko się da, i znowu zamierza podreperować budżet starą, sprawdzoną nostalgią. Skoro nowe gry nie zawsze gwarantują łatwy zarobek, Francuzi najprawdopodobniej sięgają po swoj..."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Jutro wraca jeden z najlepszych seriali kryminalnych Apple TV, a serwis już teraz podjął decyzję o kontynuacji polecanego przez 92% krytyków „uzależniającego” widowiska",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/jutro-na-apple-tv-wraca-malpi-biznes-apple-tv-wlasnie-zamowilo-3/z332509",
-      "publishedAt": "2026-12-01T11:20+01:00",
-      "summary": "Apple TV nie trzymało fanów długo w niepewności i jeszcze przed premierą drugiego sezonu lubianego serialu kryminalno-komediowego, Małpiego biznesu, podjęło decyzję w sprawie przyszłości tego tytułu.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533813590.jpg",
-      "articleSlug": "bb727be50f93",
-      "articleBody": "Apple TV nie trzymało fanów długo w niepewności i jeszcze przed premierą drugiego sezonu lubianego serialu kryminalno-komediowego, Małpiego biznesu, podjęło decyzję w sprawie przyszłości tego tytułu."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "„Byłbym zaskoczony, gdyby było to RDR 3”. Weteran Rockstar Games ma kiepskie przeczucia co do przyszłości firmy po GTA 6",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/bylbym-zaskoczony-gdyby-bylo-to-rdr-3-weteran-rockstar-games-ma-k/zc3250b",
-      "publishedAt": "2026-12-01T11:20+01:00",
-      "summary": "Były pracownik Rockstar Games uważa, że studio wie już, nad jaką grą będzie pracować po GTA 6. Nie wydaje mu się jednak, żeby było to Red Dead Redemption 3.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533815129.jpg",
-      "articleSlug": "1b8cf5ca8ac0",
-      "articleBody": "Były pracownik Rockstar Games uważa, że studio wie już, nad jaką grą będzie pracować po GTA 6. Nie wydaje mu się jednak, żeby było to Red Dead Redemption 3."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Kinowa porażka zmusiła twórców do szybkiej premiery na VOD. Nowy „Street Fighter” można już obejrzeć online",
-      "sourceUrl": "https://cdaction.pl/kultura/kinowa-porazka-zmusila-tworcow-do-szybkiej-premiery-na-vod-nowy-street-fighter-mozna-juz-obejrzec-online/",
-      "publishedAt": "2026-12-01T11:15+01:00",
-      "summary": "Koniec kinowej przygody.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/09/Street-Fighter.jpg",
-      "articleSlug": "090be2126c19",
-      "articleBody": "Koniec kinowej przygody."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Właśnie dlatego CD Projekt RED to mistrzowie w świecie gier. Ten wynik mówi wszystko",
-      "sourceUrl": "https://www.ppe.pl/news/435133/wlasnie-dlatego-cd-projekt-red-to-mistrzowie-w-swiecie-gier-ten-wynik-mowi-wszystko.html",
-      "publishedAt": "2026-12-01T11:09+01:00",
-      "summary": "Cały świat żyje teraz premierą GTA 6, ale polskie studio właśnie po cichu przypomniało wszystkim, dlaczego CD Projekt RED to absolutne kozaki w świecie gier wideo. Choć od głośnej i mocno wyboistej premiery Cyberpunka 2077 mija już prawie sz...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/7c2e60eeda4d9eede878/7c2e60eeda4d9eede878.jpg",
-      "articleSlug": "25ed7d4bd4a8",
-      "articleBody": "Cały świat żyje teraz premierą GTA 6, ale polskie studio właśnie po cichu przypomniało wszystkim, dlaczego CD Projekt RED to absolutne kozaki w świecie gier wideo. Choć od głośnej i mocno wyboistej premiery Cyberpunka 2077 mija już prawie sz..."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Twórca Stardew Valley wrzucił do sieci jeden obrazek. Fani oszaleli, bo najbardziej znienawidzony NPC może mieć poważne kłopoty",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/tworca-stardew-valley-wrzucil-do-sieci-jeden-obrazek-fani-oszalel/zd3250c",
-      "publishedAt": "2026-12-01T11:08+01:00",
-      "summary": "Stardew Valley może nieco popsuć nastrój (i sklep) jednego z bohaterów tej popularnej gry.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533815369.jpg",
-      "articleSlug": "962165ae9109",
-      "articleBody": "Stardew Valley może nieco popsuć nastrój (i sklep) jednego z bohaterów tej popularnej gry."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Ruszyło głosowanie na najlepszą grę 2026 roku. W komentarzach wbrew pozorom nie dominuje GTA 6",
-      "sourceUrl": "https://www.ppe.pl/news/435128/ruszylo-glosowanie-na-najlepsza-gre-2026-roku-w-komentarzach-wbrew-pozorom-nie-dominuje-gta-6.html",
-      "publishedAt": "2026-12-01T10:56+01:00",
-      "summary": "Jedną z najważniejszych kategorii gali The Game Awards jest \"Player's Voice\". Bo tutaj o wszystkim decydują gracze.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/bfe38437ca2f76924408/bfe38437ca2f76924408.jpg",
-      "articleSlug": "24f69d769d30",
-      "articleBody": "Jedną z najważniejszych kategorii gali The Game Awards jest \"Player's Voice\". Bo tutaj o wszystkim decydują gracze."
     }
   ],
   "indie": [
