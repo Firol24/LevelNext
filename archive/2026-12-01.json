@@ -1,18 +1,29 @@
 {
   "status": "rss-only",
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T22:01+01:00",
+  "updatedAt": "2026-12-01T23:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Na 2 miesiące przed premierą - Metro 2039 w złocie! Szykujcie się na podróż w nieznane",
-    "summary": "Fani Metro mogą już odliczać dni do kolejnej wyprawy w postapokaliptyczny świat. 4A Games przekazało znakomitą wiadomość – Metro 2039 oficjalnie osiągnęło złoty status.",
-    "sourceUrl": "https://www.ppe.pl/news/435196/na-2-miesiace-przed-premiera-metro-2039-w-zlocie-szykujcie-sie-na-podroz-w-nieznane.html",
-    "articleSlug": "3211338ff437",
-    "imageUrl": "https://pliki.ppe.pl/storage/f4a946999ad9018d9b7f/f4a946999ad9018d9b7f.jpg"
+    "title": "Marvel’s Blade uratowane?! Arkane Lyon może przetrwać, a Microsoft szykuje niespodziankę dla graczy",
+    "summary": "Jeszcze niedawno przyszłość Arkane Lyon stała pod ogromnym znakiem zapytania, a gracze obawiali się, że Marvel’s Blade może podzielić los innych anulowanych projektów Microsoftu. Teraz pojawiły się jednak znacznie bardziej optymistyczne inf...",
+    "sourceUrl": "https://www.ppe.pl/news/435199/marvel-s-blade-uratowane-arkane-lyon-moze-przetrwac-a-microsoft-szykuje-niespodzianke-dla-graczy.html",
+    "articleSlug": "2c52577e7b74",
+    "imageUrl": "https://pliki.ppe.pl/storage/96fb6373b3ea552928a5/96fb6373b3ea552928a5.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Marvel’s Blade uratowane?! Arkane Lyon może przetrwać, a Microsoft szykuje niespodziankę dla graczy",
+      "sourceUrl": "https://www.ppe.pl/news/435199/marvel-s-blade-uratowane-arkane-lyon-moze-przetrwac-a-microsoft-szykuje-niespodzianke-dla-graczy.html",
+      "publishedAt": "2026-12-01T22:16+01:00",
+      "summary": "Jeszcze niedawno przyszłość Arkane Lyon stała pod ogromnym znakiem zapytania, a gracze obawiali się, że Marvel’s Blade może podzielić los innych anulowanych projektów Microsoftu. Teraz pojawiły się jednak znacznie bardziej optymistyczne inf...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/96fb6373b3ea552928a5/96fb6373b3ea552928a5.jpg",
+      "articleSlug": "2c52577e7b74",
+      "articleBody": "Jeszcze niedawno przyszłość Arkane Lyon stała pod ogromnym znakiem zapytania, a gracze obawiali się, że Marvel’s Blade może podzielić los innych anulowanych projektów Microsoftu. Teraz pojawiły się jednak znacznie bardziej optymistyczne inf..."
+    },
     {
       "sourceName": "PPE",
       "title": "Na 2 miesiące przed premierą - Metro 2039 w złocie! Szykujcie się na podróż w nieznane",
@@ -331,17 +342,6 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533841020.jpg",
       "articleSlug": "f1eb221ebb17",
       "articleBody": "Twórcy Cyberpunka 2077: Widma wolności nie bali się eksperymentować z gameplayem, nawet jeśli oznaczało to odebranie graczom narzędzi, do których zdążyli się przyzwyczaić. Paweł Sasko opowiedział o kulisach jednej z najbardziej nietypowych misji dodatku i stojącym za nią pomyśle."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "GTA 6 sprzedaje się jak żadna inna gra w 2026 roku. Wynik przebił ŁĄCZNE osiągnięcia konkurencji!",
-      "sourceUrl": "https://www.ppe.pl/news/435192/gta-6-sprzedaje-sie-jak-zadna-inna-gra-w-2026-roku-wynik-przebil-laczne-osiagniecia-konkurencji.html",
-      "publishedAt": "2026-12-01T18:04+01:00",
-      "summary": "Grand Theft Auto 6 zdominowało tegoroczny rynek gier premium. Według szacunków firmy analitycznej Alinea Analytics produkcja Rockstar Games sprzedała się w 2026 roku w liczbie około 57 milionów egzemplarzy na Steamie, PlayStation i Xboksie. To wy...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/7823a0677c470f9f0670/7823a0677c470f9f0670.jpg",
-      "articleSlug": "730f0bce8c02",
-      "articleBody": "Grand Theft Auto 6 zdominowało tegoroczny rynek gier premium. Według szacunków firmy analitycznej Alinea Analytics produkcja Rockstar Games sprzedała się w 2026 roku w liczbie około 57 milionów egzemplarzy na Steamie, PlayStation i Xboksie. To wy..."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -530,5 +530,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "91569687512a1d22e020e4f98ef3aec0cd642cd808901cb1a705b36bfe8bc8e7"
+  "editorialHash": "75a83a1cc9585127dee4ca36b2041fc703d3785c80a5338e2e09399723b58a3a"
 }
