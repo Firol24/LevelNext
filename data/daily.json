@@ -1,18 +1,51 @@
 {
   "status": "rss-only",
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T07:01+01:00",
+  "updatedAt": "2026-12-01T08:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Rockstar odebrało graczom GTA 6 nowy tryb. Wystarczyło kilka godzin, by fani go odblokowali",
-    "summary": "Gracze GTA 6 znaleźli sposób na odblokowanie trybu pierwszoosobowego, choć Rockstar Games oficjalnie nie udostępniło takiej możliwości. Deweloperzy postanowili jednak szybko zareagować i we wczorajszej aktualizacji zablokowali błąd pozwalając...",
-    "sourceUrl": "https://www.ppe.pl/news/435070/rockstar-odebralo-graczom-gta-6-nowy-tryb-wystarczylo-kilka-godzin-by-fani-go-odblokowali.html",
-    "articleSlug": "d7917b2da2ba",
-    "imageUrl": "https://pliki.ppe.pl/storage/e123b9e027e5bd096949/e123b9e027e5bd096949.jpg"
+    "title": "Kolejna gra Rockstar Games potwierdzona przez napisy końcowe GTA 6? Gracze mają zaskakującą teorię",
+    "summary": "Fani Rockstar Games nie przestają tworzyć ciekawych teorii… nawet po premierze GTA 6. Najnowsza jest związana z napisami końcowymi i kolejnym projektem studia.",
+    "sourceUrl": "https://www.ppe.pl/news/435073/kolejna-gra-rockstar-games-potwierdzona-przez-napisy-koncowe-gta-6-gracze-maja-zaskakujaca-teorie.html",
+    "articleSlug": "6c96a4e295e4",
+    "imageUrl": "https://pliki.ppe.pl/storage/b8569acd8077120aa26b/b8569acd8077120aa26b.webp"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Kolejna gra Rockstar Games potwierdzona przez napisy końcowe GTA 6? Gracze mają zaskakującą teorię",
+      "sourceUrl": "https://www.ppe.pl/news/435073/kolejna-gra-rockstar-games-potwierdzona-przez-napisy-koncowe-gta-6-gracze-maja-zaskakujaca-teorie.html",
+      "publishedAt": "2026-12-01T07:50+01:00",
+      "summary": "Fani Rockstar Games nie przestają tworzyć ciekawych teorii… nawet po premierze GTA 6. Najnowsza jest związana z napisami końcowymi i kolejnym projektem studia.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/b8569acd8077120aa26b/b8569acd8077120aa26b.webp",
+      "articleSlug": "6c96a4e295e4",
+      "articleBody": "Fani Rockstar Games nie przestają tworzyć ciekawych teorii… nawet po premierze GTA 6. Najnowsza jest związana z napisami końcowymi i kolejnym projektem studia."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "PS5 i Xboksy masowo trafiają do naprawy po GTA 6. Polski specjalista bije na alarm",
+      "sourceUrl": "https://www.ppe.pl/news/435072/ps5-i-xboksy-masowo-trafiaja-do-naprawy-po-gta-6-polski-specjalista-bije-na-alarm.html",
+      "publishedAt": "2026-12-01T07:25+01:00",
+      "summary": "Kolejni gracze nie mogą cieszyć się rozgrywką w GTA 6, ponieważ po premierze najnowszej produkcji Rockstar Games pojawia się coraz więcej doniesień o poważnych problemach z konsolami. Przegrzewanie, nagłe wyłączanie sprzętu, a nawet całkow...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/18734f130a0d035d2ad6/18734f130a0d035d2ad6.jpg",
+      "articleSlug": "e217f9e43984",
+      "articleBody": "Kolejni gracze nie mogą cieszyć się rozgrywką w GTA 6, ponieważ po premierze najnowszej produkcji Rockstar Games pojawia się coraz więcej doniesień o poważnych problemach z konsolami. Przegrzewanie, nagłe wyłączanie sprzętu, a nawet całkow..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Masz tę aplikację? USUŃ JĄ JAK NAJSZYBCIEJ! Wykrada zdjęcia i filmy",
+      "sourceUrl": "https://www.ppe.pl/news/435071/masz-te-aplikacje-usun-ja-jak-najszybciej-wykrada-zdjecia-i-filmy.html",
+      "publishedAt": "2026-12-01T07:05+01:00",
+      "summary": "Przez pół roku w oficjalnym sklepie Apple można było pobrać aplikację, która zamiast pomagać użytkownikom, potajemnie zbierała ich prywatne dane. Program miał służyć do diagnostyki sieci komórkowej, ale w rzeczywistości pozwalał między...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/200621fdb570f55fcd6a/200621fdb570f55fcd6a.webp",
+      "articleSlug": "2d3a68b40660",
+      "articleBody": "Przez pół roku w oficjalnym sklepie Apple można było pobrać aplikację, która zamiast pomagać użytkownikom, potajemnie zbierała ich prywatne dane. Program miał służyć do diagnostyki sieci komórkowej, ale w rzeczywistości pozwalał między..."
+    },
     {
       "sourceName": "PPE",
       "title": "Rockstar odebrało graczom GTA 6 nowy tryb. Wystarczyło kilka godzin, by fani go odblokowali",
@@ -309,17 +342,6 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533228048.jpg",
       "articleSlug": "d98c9ef97495",
       "articleBody": "Zanim CDP RED podbił świat trzecim Wiedźminem, studio stało na krawędzi bankructwa, a kontynuację przygód Geralta ratowano z udziałem firmy Optimus. Odpaliłem ten zapomniany klasyk po latach i sprawdziłem, jak broni się dziś - i to na nietypowym sprzęcie. 15 lat temu Wiedźmin 2 uratował CD Projekt RED przed upadkiem. Wróciłem do gry, bez której moglibyśmy nigdy nie zobaczyć Wiedźmina 3 i 4 został opublikowany przez gry-online.pl 24 listopada 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "Wielu graczy nienawidzi otwartego PvP w World of Warcraft. Ja uważam, że bez niego tracimy jedną z najlepszych rzeczy, jakie oferują gry MMO",
-      "sourceUrl": "https://www.gry-online.pl/opinie/w-world-of-warcraft-forever-chcialem-tylko-dotrzec-do-lochu-ale-u/z549dd",
-      "publishedAt": "2026-11-23T16:01+01:00",
-      "summary": "Otwarte PvP sprawia, że świat MMO żyje własnym życiem, a inni gracze przestają być jedynie uczestnikami podróży, tylko stają się częścią nieprzewidywalnej przygody. Dlatego warto dać szansę takiej rywalizacji! Wielu graczy nienawidzi otwartego PvP w World of Warcraft. Ja uważam, że bez niego tracimy jedną z najlepszych rzeczy, jakie oferują gry MMO został opublikowany przez gry-online.pl 23 listopada 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533141593.jpg",
-      "articleSlug": "2edcc80bb270",
-      "articleBody": "Otwarte PvP sprawia, że świat MMO żyje własnym życiem, a inni gracze przestają być jedynie uczestnikami podróży, tylko stają się częścią nieprzewidywalnej przygody. Dlatego warto dać szansę takiej rywalizacji! Wielu graczy nienawidzi otwartego PvP w World of Warcraft. Ja uważam, że bez niego tracimy jedną z najlepszych rzeczy, jakie oferują gry MMO został opublikowany przez gry-online.pl 23 listopada 2026. Zobacz zasady korzystania z naszych treści ."
     }
   ],
   "indie": [
