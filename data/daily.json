@@ -1,18 +1,95 @@
 {
   "status": "rss-only",
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T15:01+01:00",
+  "updatedAt": "2026-12-01T16:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "„Filmom uchodzi na sucho znacznie więcej.” Postrzeganie GTA od dawna irytowało twórców, w tym samego Sama Housera",
-    "summary": "W sieci pojawił się wywiad z byłym dyrektorem serii GTA, podczas którego odniesiono się do tworzenia gier w przeszłości. Czasy się zmieniają, ale jeden problem ciągle pozostaje aktualny.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/filmom-uchodzi-na-sucho-znacznie-wiecej-postrzeganie-gta-od-dawna/zd32521",
-    "articleSlug": "3a30deb7f789",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/533830442.jpg"
+    "title": "Helldivers 2 eksperymentuje z obligacjami wojennymi. Flagowy live-service Sony otrzyma nietypowe nowości",
+    "summary": "Helldivers 2 na dniach otrzyma kolejną obligację wojenną. Nie będzie to jednak typowa kolekcja nowych broni i gadżetów, ponieważ twórcy zdecydowali się poeksperymentować z zawartością.",
+    "sourceUrl": "https://www.ppe.pl/news/435179/helldivers-2-eksperymentuje-z-obligacjami-wojennymi-flagowy-live-service-sony-otrzyma-nietypowe-nowosci.html",
+    "articleSlug": "d3f396f087ca",
+    "imageUrl": "https://pliki.ppe.pl/storage/fb6c386eb00c69b8dfbd/fb6c386eb00c69b8dfbd.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Helldivers 2 eksperymentuje z obligacjami wojennymi. Flagowy live-service Sony otrzyma nietypowe nowości",
+      "sourceUrl": "https://www.ppe.pl/news/435179/helldivers-2-eksperymentuje-z-obligacjami-wojennymi-flagowy-live-service-sony-otrzyma-nietypowe-nowosci.html",
+      "publishedAt": "2026-12-01T16:00+01:00",
+      "summary": "Helldivers 2 na dniach otrzyma kolejną obligację wojenną. Nie będzie to jednak typowa kolekcja nowych broni i gadżetów, ponieważ twórcy zdecydowali się poeksperymentować z zawartością.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/fb6c386eb00c69b8dfbd/fb6c386eb00c69b8dfbd.jpg",
+      "articleSlug": "d3f396f087ca",
+      "articleBody": "Helldivers 2 na dniach otrzyma kolejną obligację wojenną. Nie będzie to jednak typowa kolekcja nowych broni i gadżetów, ponieważ twórcy zdecydowali się poeksperymentować z zawartością."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Pudełkowe Nine Sols na PS5 za 139 zł w RTV Euro AGD",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-nine-sols-na-ps5-za-139-zl-w-rtv-euro-agd/",
+      "publishedAt": "2026-12-01T15:52+01:00",
+      "summary": "Nine Sols, czyli platformówka z elementami metroidvanii, utrzymana w klimacie cyberpunkowym z nawiązaniami do mitologii Dalekiego Wschodu, jest dostępna w dobrej cenie w sklepie RTV Euro AGD. Pudełko z grą przeznaczoną na konsole Sony PlayStation 5, może być wasze za 139 złotych. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/nine-sols-miniaturka-224x224.jpg",
+      "articleSlug": "06b85fe2fb2b",
+      "articleBody": "Nine Sols, czyli platformówka z elementami metroidvanii, utrzymana w klimacie cyberpunkowym z nawiązaniami do mitologii Dalekiego Wschodu, jest dostępna w dobrej cenie w sklepie RTV Euro AGD. Pudełko z grą przeznaczoną na konsole Sony PlayStation 5, może być wasze za 139 złotych. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Half-Life 2: Episode 3 znów na językach. Wyciek z Portal 2 ujawnił plany Valve",
+      "sourceUrl": "https://www.ppe.pl/news/435173/half-life-2-episode-3-znow-na-jezykach-wyciek-z-portal-2-ujawnil-plany-valve.html",
+      "publishedAt": "2026-12-01T15:46+01:00",
+      "summary": "Fani Valve ponownie zaczęli szukać śladów po jednej z najbardziej wyczekiwanych, a zarazem anulowanych gier studia.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/170fe47cf2e0a96ab662/170fe47cf2e0a96ab662.jpg",
+      "articleSlug": "010bb0fd9d7e",
+      "articleBody": "Fani Valve ponownie zaczęli szukać śladów po jednej z najbardziej wyczekiwanych, a zarazem anulowanych gier studia."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Hideo Kojima mógł przejść samego siebie. Chciał dodać… pieluchy do specjalnej edycji OD",
+      "sourceUrl": "https://cdaction.pl/newsy/hideo-kojima-mogl-przejsc-samego-siebie-chcial-dodac-pieluchy-do-specjalnej-edycji-od/",
+      "publishedAt": "2026-12-01T15:45+01:00",
+      "summary": "Strach się bać tej gry, naprawdę.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/OD-Hideo-Kojimy.jpg",
+      "articleSlug": "e69f63b5927f",
+      "articleBody": "Strach się bać tej gry, naprawdę."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Warhammer 40,000: Dawn of War IV - recenzja gry. Właśnie o taką strategię chodziło!",
+      "sourceUrl": "https://www.ppe.pl/recenzje/435130/warhammer-40-000-dawn-of-war-iv-recenzja-gry-wlasnie-o-taka-strategie-chodzilo.html",
+      "publishedAt": "2026-12-01T15:45+01:00",
+      "summary": "Kolejne odsłony Dawn of War tak mocno różniły się od siebie, że trudno było zadowolić wszystkich fanów jednym pomysłem na kontynuację. Jedni chcieli rozbudowywać bazy i dowodzić dużymi armiami, inni znacznie lepiej wspominali kameralną ka...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/654e0d281a214be8e4f7/654e0d281a214be8e4f7.jpg",
+      "articleSlug": "54f39efc9503",
+      "articleBody": "Kolejne odsłony Dawn of War tak mocno różniły się od siebie, że trudno było zadowolić wszystkich fanów jednym pomysłem na kontynuację. Jedni chcieli rozbudowywać bazy i dowodzić dużymi armiami, inni znacznie lepiej wspominali kameralną ka..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nintendo zapowiedziało różowe Joy-Cony 2. Kontrolery Kirby Edition trafią na rynek razem z nową grą",
+      "sourceUrl": "https://www.ppe.pl/news/435177/nintendo-zapowiedzialo-rozowe-joy-cony-2-kontrolery-kirby-edition-trafia-na-rynek-razem-z-nowa-gra.html",
+      "publishedAt": "2026-12-01T15:30+01:00",
+      "summary": "Nintendo przygotowuje kolejną niespodziankę dla posiadaczy Switcha 2. Firma zapowiedziała specjalną edycję kontrolerów Joy-Con 2 inspirowaną Kirby’m.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/dfdc4161bf5223832703/dfdc4161bf5223832703.jpg",
+      "articleSlug": "8184c39015c7",
+      "articleBody": "Nintendo przygotowuje kolejną niespodziankę dla posiadaczy Switcha 2. Firma zapowiedziała specjalną edycję kontrolerów Joy-Con 2 inspirowaną Kirby’m."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Henry Cavill i gigantyczne robotyczne lwy. Zobaczcie pierwszy zwiastun aktorskiego „Voltrona”",
+      "sourceUrl": "https://cdaction.pl/kultura/henry-cavill-i-gigantyczne-robotyczne-lwy-zobaczcie-pierwszy-zwiastun-aktorskiego-voltrona/",
+      "publishedAt": "2026-12-01T15:25+01:00",
+      "summary": "Kultowe science fiction z lat 80. powraca w wersji aktorskiej.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Voltron.jpg",
+      "articleSlug": "87c575895840",
+      "articleBody": "Kultowe science fiction z lat 80. powraca w wersji aktorskiej."
+    },
     {
       "sourceName": "GRY-Online",
       "title": "„Filmom uchodzi na sucho znacznie więcej.” Postrzeganie GTA od dawna irytowało twórców, w tym samego Sama Housera",
@@ -23,6 +100,28 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533830442.jpg",
       "articleSlug": "3a30deb7f789",
       "articleBody": "W sieci pojawił się wywiad z byłym dyrektorem serii GTA, podczas którego odniesiono się do tworzenia gier w przeszłości. Czasy się zmieniają, ale jeden problem ciągle pozostaje aktualny."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Lucia krytykowana przez graczy? Nie wszystkim podoba się bohaterka GTA 6",
+      "sourceUrl": "https://www.ppe.pl/news/435166/lucia-krytykowana-przez-graczy-nie-wszystkim-podoba-sie-bohaterka-gta-6.html",
+      "publishedAt": "2026-12-01T15:20+01:00",
+      "summary": "Ned Luke, aktor wcielający się w Michaela De Santę w GTA 5, postanowił stanąć w obronie Lucii, jednej z głównych bohaterek GTA 6.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/4f9c6b7284f116094bbe/4f9c6b7284f116094bbe.webp",
+      "articleSlug": "7c5155e54352",
+      "articleBody": "Ned Luke, aktor wcielający się w Michaela De Santę w GTA 5, postanowił stanąć w obronie Lucii, jednej z głównych bohaterek GTA 6."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Licencjonowany strój The Legend of Zelda Link (rozmiar XL) za 130,85 zł w Amazon PL",
+      "sourceUrl": "https://lowcygier.pl/gadzety-dla-graczy/licencjonowany-stroj-the-legend-of-zelda-link-rozmiar-xl-za-13085-zl-w-amazon-pl/",
+      "publishedAt": "2026-12-01T15:14+01:00",
+      "summary": "Lubicie cosplay, chcecie rozpocząć z nim swoją przygodę, bądź też po prostu mieć przebranie na karnawał? Polski oddział sklepu Amazon posiada w swojej ofercie licencjonowane stroje firmy Disguise, dzięki którym poczujecie się jak postać z The Legend of Zelda. Przykładowo, zestaw z tuniką, paskiem i czapką Linka kosztuje 130,85 zł za rozmiar XL. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/stroj-link-zelda-3b-224x224.jpg",
+      "articleSlug": "98f1586c487c",
+      "articleBody": "Lubicie cosplay, chcecie rozpocząć z nim swoją przygodę, bądź też po prostu mieć przebranie na karnawał? Polski oddział sklepu Amazon posiada w swojej ofercie licencjonowane stroje firmy Disguise, dzięki którym poczujecie się jak postać z The Legend of Zelda. Przykładowo, zestaw z tuniką, paskiem i czapką Linka kosztuje 130,85 zł za rozmiar XL. Czytaj więcej »"
     },
     {
       "sourceName": "GRY-Online",
@@ -45,6 +144,17 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533822864.jpg",
       "articleSlug": "a46081cc78ff",
       "articleBody": "Niedługo na Netfliksie będzie można obejrzeć w całości legendarną serię science fiction, na którą składają się cztery filmy."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Skyblivion dostał przybliżoną datę premiery! Czy to będzie już ostateczne okienko debiutu?",
+      "sourceUrl": "https://cdaction.pl/newsy/skyblivion-dostal-przyblizona-date-premiery-czy-to-bedzie-juz-ostateczne-okienko-debiutu/",
+      "publishedAt": "2026-12-01T15:00+01:00",
+      "summary": "Obyśmy nie widzieli już więcej opóźnień.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Skyblivion.jpg",
+      "articleSlug": "be1009489d9b",
+      "articleBody": "Obyśmy nie widzieli już więcej opóźnień."
     },
     {
       "sourceName": "PPE",
@@ -232,116 +342,6 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/09/ikea-sjoss-ladowarka-usb-c-65W-2b-224x224.jpg",
       "articleSlug": "cfda6341c9bf",
       "articleBody": "Jednoportowa ładowarka USB-C IKEA SJOSS, jest możliwa do kupienia taniej poprzez serwis Allegro. Sprzęt oferujący moc ładowania na poziomie 65W, dodatkowo ze wsparciem dla technologii Quick Charge oraz Power Delivery, kosztuje aktualnie 38,50 zł. Pojawił się również model z dwoma portami USB-C, oferujący moc 45W. To z kolei otrzymacie w cenie 33,24 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Fan GTA 6 stracił rozum. Ukradł samochód, wkradł się do domu, bo \"jest Jasonem Duvalem\"",
-      "sourceUrl": "https://www.ppe.pl/news/435158/fan-gta-6-stracil-rozum-ukradl-samochod-wkradl-sie-do-domu-bo-jest-jasonem-duvalem.html",
-      "publishedAt": "2026-12-01T12:53+01:00",
-      "summary": "Jeszcze przed premierą Grand Theft Auto 6 różne komisariaty policji w Stanach Zjednoczonych ostrzegały graczy z przymrużeniem oka, żeby nie przenosili szaleństw z ekranu na prawdziwe ulice i potrafili odróżnić grę od rzeczywistości.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/c1cf31422d45a39041bd/c1cf31422d45a39041bd.webp",
-      "articleSlug": "a4bd026e0ae3",
-      "articleBody": "Jeszcze przed premierą Grand Theft Auto 6 różne komisariaty policji w Stanach Zjednoczonych ostrzegały graczy z przymrużeniem oka, żeby nie przenosili szaleństw z ekranu na prawdziwe ulice i potrafili odróżnić grę od rzeczywistości."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "No Rest for the Wicked rusza z wielką otwartą betą. Moon Studios rzuca wyzwanie Path of Exile 2?",
-      "sourceUrl": "https://cdaction.pl/newsy/no-rest-for-the-wicked-rusza-z-wielka-otwarta-beta-moon-studios-rzuca-wyzwanie-path-of-exile-2/",
-      "publishedAt": "2026-12-01T12:45+01:00",
-      "summary": "Planujecie sprawdzić, cóż to jest?",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/01/No-Rest-for-the-Wicked.jpg",
-      "articleSlug": "b2eeb7217575",
-      "articleBody": "Planujecie sprawdzić, cóż to jest?"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Dave Bautista ukrywał się w nowym Star Wars! Zdradził swoją rolę po premierze zwiastuna",
-      "sourceUrl": "https://www.ppe.pl/news/435157/dave-bautista-ukrywal-sie-w-nowym-star-wars-zdradzil-swoja-role-po-premierze-zwiastuna.html",
-      "publishedAt": "2026-12-01T12:41+01:00",
-      "summary": "Dave Bautista dołączył do obsady filmu Star Wars: Starfighter, ale jego udział w produkcji udało się potwierdzić dopiero po premierze pierwszego zwiastuna.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/07a6ec84fd351b83c4b6/07a6ec84fd351b83c4b6.jpg",
-      "articleSlug": "e137de46c5c9",
-      "articleBody": "Dave Bautista dołączył do obsady filmu Star Wars: Starfighter, ale jego udział w produkcji udało się potwierdzić dopiero po premierze pierwszego zwiastuna."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Teenage Mutant Ninja Turtles Splintered Fate na PC (klucz Steam) za jedyne 7,63 zł w Kinguinie",
-      "sourceUrl": "https://lowcygier.pl/keyshopy/teenage-mutant-ninja-turtles-splintered-fate-na-pc-klucz-steam-za-jedyne-763-zl-w-kinguinie/",
-      "publishedAt": "2026-12-01T12:41+01:00",
-      "summary": "Przygoda wojowniczych żółwi ninja z roguelike’owym zacięciem, czyli Teenage Mutant Ninja Turtles: Splintered Fate, dostępne jest w świetnej cenie w sklepie Kinguin. Pecetowe wydanie produkcji, którą ogracie w pojedynkę, lokalnym co-opie lub po sieci, kosztuje 7,63 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/02/tmnt-splintered-fate-kwadrat-224x224.jpg",
-      "articleSlug": "dad9bd7535fc",
-      "articleBody": "Przygoda wojowniczych żółwi ninja z roguelike’owym zacięciem, czyli Teenage Mutant Ninja Turtles: Splintered Fate, dostępne jest w świetnej cenie w sklepie Kinguin. Pecetowe wydanie produkcji, którą ogracie w pojedynkę, lokalnym co-opie lub po sieci, kosztuje 7,63 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Właśnie na to czekały miliony graczy. Najlepsza strzelanka 2025 roku wraca z radykalną zmianą rozgrywki",
-      "sourceUrl": "https://www.ppe.pl/news/435154/wlasnie-na-to-czekaly-miliony-graczy-najlepsza-strzelanka-2025-roku-wraca-z-radykalna-zmiana-rozgrywki.html",
-      "publishedAt": "2026-12-01T12:26+01:00",
-      "summary": "Studio Embark wsłuchuje się w krytykę, starając się udoskonalić shootera, który przyciągał do siebie na konsolach i PC miliony osób w 2025 roku.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/57c0381e1bc997422252/57c0381e1bc997422252.png",
-      "articleSlug": "582dfb6406fd",
-      "articleBody": "Studio Embark wsłuchuje się w krytykę, starając się udoskonalić shootera, który przyciągał do siebie na konsolach i PC miliony osób w 2025 roku."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Gdzie kupić najtaniej GTA VI? Polska cena pudełkowych wydań gry na PS5 i XSX to 349 zł!",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/gdzie-kupic-najtaniej-gta-vi-polska-cena-pudelkowych-wydan-gry-na-ps5-i-xsx-to-349-zl/",
-      "publishedAt": "2026-12-01T12:17+01:00",
-      "summary": "Wiele lat musieliśmy czekać na zapowiedź GTA VI. Później premiera gry była dwukrotnie przekładana, niektórzy zdążyli już nawet stracić nadzieję, ale w końcu się doczekaliśmy. Od pewnego czasu gra jest już na rynku, a dokładnie od 19 listopada. Za pudełkowe wydanie gry Rockstar na PS5 i XSX przyjdzie nam trochę zapłacić. Co gorsza, w środku nie znajdziemy płyty, a jedynie kod aktywacyjny . Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/06/Preorder-GTA-VI-PS5-XS-logo-224x224.jpg",
-      "articleSlug": "d4c859f6c156",
-      "articleBody": "Wiele lat musieliśmy czekać na zapowiedź GTA VI. Później premiera gry była dwukrotnie przekładana, niektórzy zdążyli już nawet stracić nadzieję, ale w końcu się doczekaliśmy. Od pewnego czasu gra jest już na rynku, a dokładnie od 19 listopada. Za pudełkowe wydanie gry Rockstar na PS5 i XSX przyjdzie nam trochę zapłacić. Co gorsza, w środku nie znajdziemy płyty, a jedynie kod aktywacyjny . Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Pompki za złe zaimki i przymus do postaci niebinarnych. Oto prawda o Dragon Age The Veilguard",
-      "sourceUrl": "https://www.ppe.pl/news/435151/pompki-za-zle-zaimki-i-przymus-do-postaci-niebinarnych-oto-prawda-o-dragon-age-the-veilguard.html",
-      "publishedAt": "2026-12-01T12:16+01:00",
-      "summary": "O tym, że Dragon Age: The Veilguard z 2024 roku przechodziło przed premierą prawdziwy koszmar, gracze wiedzieli od dawna - gra przecież przez dekadę skakała od klasycznego RPG-a dla jednego gracza, przez sieciową grę-usługę, aż z powrotem do ...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/59114181972dfdbc2a56/59114181972dfdbc2a56.jpg",
-      "articleSlug": "6165e8d33435",
-      "articleBody": "O tym, że Dragon Age: The Veilguard z 2024 roku przechodziło przed premierą prawdziwy koszmar, gracze wiedzieli od dawna - gra przecież przez dekadę skakała od klasycznego RPG-a dla jednego gracza, przez sieciową grę-usługę, aż z powrotem do ..."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Twórcy cenionej strzelanki ogłaszają upadłość. Spec Ops: The Line porywało zaskakującą fabułą",
-      "sourceUrl": "https://cdaction.pl/newsy/tworcy-cenionej-strzelanki-oglaszaja-upadlosc-spec-ops-the-line-porywalo-zaskakujaca-fabula/",
-      "publishedAt": "2026-12-01T12:15+01:00",
-      "summary": "Nie dość, że Spec Ops: The Line od dłuższego czasu nie jest dostępne w sprzedaży, to na dodatek odpowiedzialne za niego studio może przestać istnieć.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Spec-Ops-The-Line-1260x665.jpg",
-      "articleSlug": "e8a419e7ffb4",
-      "articleBody": "Nie dość, że Spec Ops: The Line od dłuższego czasu nie jest dostępne w sprzedaży, to na dodatek odpowiedzialne za niego studio może przestać istnieć."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Prezenty dla gracza 2026. Jak kupić gamerowi coś praktycznego?",
-      "sourceUrl": "https://cdaction.pl/teksty/prezenty-dla-gracza-2026-jak-kupic-gamerowi-cos-praktycznego/",
-      "publishedAt": "2026-12-01T12:00+01:00",
-      "summary": "Co roku w grudniu w setkach polskich domów rozgrywa się ten sam dramat w trzech aktach. W akcie pierwszym ktoś bliski graczowi wchodzi do znanego elektromarketu z żarliwym postanowieniem, że dorwie coś wyjątkowego. W akcie drugim dociera do klocków, kubków i figurek, absolutnych mistrzów zbierania kurzu. Akt trzeci ma miejsce w mikołajki albo Wigilię Bożego Narodzenia, kiedy uradowany gracz rozpakowuje prezent, uśmiecha się i dziękuje, a w głowie już ma plan, gdzie to położyć i o tym zapomnieć.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/2026-1-1260x709.jpg",
-      "articleSlug": "f2b5a18104cc",
-      "articleBody": "Co roku w grudniu w setkach polskich domów rozgrywa się ten sam dramat w trzech aktach. W akcie pierwszym ktoś bliski graczowi wchodzi do znanego elektromarketu z żarliwym postanowieniem, że dorwie coś wyjątkowego. W akcie drugim dociera do klocków, kubków i figurek, absolutnych mistrzów zbierania kurzu. Akt trzeci ma miejsce w mikołajki albo Wigilię Bożego Narodzenia, kiedy uradowany gracz rozpakowuje prezent, uśmiecha się i dziękuje, a w głowie już ma plan, gdzie to położyć i o tym zapomnieć."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Pierwszy szczęśliwiec z Xbox Series X|S! Ukończył GTA 6 na 100% i odebrał nową nagrodę",
-      "sourceUrl": "https://www.ppe.pl/news/435148/pierwszy-szczesliwiec-z-xbox-series-x-s-ukonczyl-gta-6-na-100-i-odebral-nowa-nagrode.html",
-      "publishedAt": "2026-12-01T11:50+01:00",
-      "summary": "Większość z nas wciąż na spokojnie zwiedza Leonidę, podziwia widoki i dopiero rozkręca główną fabułę, a tymczasem jeden z graczy na Xboksie zdążył już wycisnąć z Grand Theft Auto 6 absolutne sto procent.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/a222a6c6dde618d55a45/a222a6c6dde618d55a45.jpg",
-      "articleSlug": "dd17a5213b65",
-      "articleBody": "Większość z nas wciąż na spokojnie zwiedza Leonidę, podziwia widoki i dopiero rozkręca główną fabułę, a tymczasem jeden z graczy na Xboksie zdążył już wycisnąć z Grand Theft Auto 6 absolutne sto procent."
     }
   ],
   "indie": [
