@@ -1,18 +1,117 @@
 {
   "status": "rss-only",
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T08:01+01:00",
+  "updatedAt": "2026-12-01T09:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Kolejna gra Rockstar Games potwierdzona przez napisy końcowe GTA 6? Gracze mają zaskakującą teorię",
-    "summary": "Fani Rockstar Games nie przestają tworzyć ciekawych teorii… nawet po premierze GTA 6. Najnowsza jest związana z napisami końcowymi i kolejnym projektem studia.",
-    "sourceUrl": "https://www.ppe.pl/news/435073/kolejna-gra-rockstar-games-potwierdzona-przez-napisy-koncowe-gta-6-gracze-maja-zaskakujaca-teorie.html",
-    "articleSlug": "6c96a4e295e4",
-    "imageUrl": "https://pliki.ppe.pl/storage/b8569acd8077120aa26b/b8569acd8077120aa26b.webp"
+    "title": "Szefowa World of Warcraft odchodzi od gry, ale nie z Blizzarda. Jej nowe zadanie ucieszy fanów Diablo i StarCrafta",
+    "summary": "Zmiana warty.",
+    "sourceUrl": "https://cdaction.pl/newsy/szefowa-world-of-warcraft-odchodzi-od-gry-ale-nie-z-blizzarda-jej-nowe-zadanie-ucieszy-fanow-diablo-i-starcrafta/",
+    "articleSlug": "2936cc1d111d",
+    "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/world-of-warcraft-1260x522.jpg"
   },
   "news": [
+    {
+      "sourceName": "CD-Action",
+      "title": "Szefowa World of Warcraft odchodzi od gry, ale nie z Blizzarda. Jej nowe zadanie ucieszy fanów Diablo i StarCrafta",
+      "sourceUrl": "https://cdaction.pl/newsy/szefowa-world-of-warcraft-odchodzi-od-gry-ale-nie-z-blizzarda-jej-nowe-zadanie-ucieszy-fanow-diablo-i-starcrafta/",
+      "publishedAt": "2026-12-01T09:00+01:00",
+      "summary": "Zmiana warty.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/world-of-warcraft-1260x522.jpg",
+      "articleSlug": "2936cc1d111d",
+      "articleBody": "Zmiana warty."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Valve nie radzi sobie z zalewem gier na Steam! Gigant odwołuje wielkie wydarzenie",
+      "sourceUrl": "https://www.ppe.pl/news/435074/valve-nie-radzi-sobie-z-zalewem-gier-na-steam-gigant-odwoluje-wielkie-wydarzenie.html",
+      "publishedAt": "2026-12-01T09:00+01:00",
+      "summary": "Steam od lat pozostaje najważniejszą platformą dla graczy PC, ale jego gigantyczna popularność zaczyna sprawiać Valve coraz większe problemy. Liczba nowych produkcji rośnie w zastraszającym tempie, a firma nie nadąża już z weryfikowaniem kol...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/51475a0a2117bb4ca046/51475a0a2117bb4ca046.webp",
+      "articleSlug": "868b20125b04",
+      "articleBody": "Steam od lat pozostaje najważniejszą platformą dla graczy PC, ale jego gigantyczna popularność zaczyna sprawiać Valve coraz większe problemy. Liczba nowych produkcji rośnie w zastraszającym tempie, a firma nie nadąża już z weryfikowaniem kol..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nowa wersja Nintendo Switch 2 + wymienna bateria - za lekko ponad 2000 zł",
+      "sourceUrl": "https://www.ppe.pl/promocje/tech/technologie-1/435124/nowa-wersja-nintendo-switch-2-wymienna-bateria-za-lekko-ponad-2000-zl.html",
+      "publishedAt": "2026-12-01T08:59+01:00",
+      "summary": "W ramach Black Weeks w sklepach Empik oraz Media Expert nabędziemy taniej konsolę Nintendo Switch 2.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/2e1faf481f7fad2c81e2/2e1faf481f7fad2c81e2.jpg",
+      "articleSlug": "32c771190013",
+      "articleBody": "W ramach Black Weeks w sklepach Empik oraz Media Expert nabędziemy taniej konsolę Nintendo Switch 2."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Smartfon Motorola Edge 70 Fusion z baterią na 2/3 dni użytkowania + 256 GB 144 Hz za 1399 zł",
+      "sourceUrl": "https://www.ppe.pl/promocje/tech/smartfony-1/435123/smartfon-motorola-edge-70-fusion-z-bateria-na-2-3-dni-uzytkowania-256-gb-144-hz-za-1399-zl.html",
+      "publishedAt": "2026-12-01T08:56+01:00",
+      "summary": "W sklepie internetowym X-Kom niezwykle tanio kupimy bardzo dobry telefon firmy Motorola.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/1eed4e6764e1ef948c53/1eed4e6764e1ef948c53.jpg",
+      "articleSlug": "9a809bcb1b94",
+      "articleBody": "W sklepie internetowym X-Kom niezwykle tanio kupimy bardzo dobry telefon firmy Motorola."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Promocja na powerbank Baseus Star-Lord 20 000 mAh o mocy 22.5 W - za 79 zł (rabat 60 zł) + darmowa dostawa",
+      "sourceUrl": "https://www.ppe.pl/promocje/tech/technologie-1/337408/promocja-na-powerbank-baseus-star-lord-20-000-mah-o-mocy-22-5-w-za-79-zl-rabat-50-zl.html",
+      "publishedAt": "2026-12-01T08:55+01:00",
+      "summary": "W ramach nowej promocji w sklepie internetowym RTV Euro AGD możemy kupić taniej o 50 zł powerbanka firmy Baseus.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/1260732720edcc1d9908/1260732720edcc1d9908.jpg",
+      "articleSlug": "50b8770f9bb4",
+      "articleBody": "W ramach nowej promocji w sklepie internetowym RTV Euro AGD możemy kupić taniej o 50 zł powerbanka firmy Baseus."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Gothic 1 Remake na PS5/XSX/PC od 109 zł zamiast 189 zł",
+      "sourceUrl": "https://www.ppe.pl/promocje/gry/promocje/435122/gothic-1-remake-na-ps5-xsx-pc-od-109-zl-zamiast-189-zl.html",
+      "publishedAt": "2026-12-01T08:53+01:00",
+      "summary": "Zauważyliśmy, że wydawca gry Gothic 1 Remake postanowił świętować premierę GTA 6... zniżką na Gothic 1 Remake.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/cc576757ab799e7a54cc/cc576757ab799e7a54cc.png",
+      "articleSlug": "2db8ef725bed",
+      "articleBody": "Zauważyliśmy, że wydawca gry Gothic 1 Remake postanowił świętować premierę GTA 6... zniżką na Gothic 1 Remake."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Promocja na Apple iPhone 18 Pro na Allegro. Model 256GB już za 5954 zł!",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/promocja-na-apple-iphone-18-pro-na-allegro-model-256gb-juz-za-5954-zl/",
+      "publishedAt": "2026-12-01T08:40+01:00",
+      "summary": "Bezpośrednio na Allegro pojawiła się promocja na najnowszy smartfon z logo Apple. W ramach oferty cena iPhone 18 Pro z 256GB pamięci, w wersji kolorystycznej Burgund, została obniżona do 5954,13 zł. Urządzenie zostało wyposażone w aparat główny Fusion 48 MP, 6‑rdzeniowy procesor A20 Pro oraz wyświetlacz Super Retina XDR o przekątnej 6.3″. Pojawił się także model w kolorze czarnym, kosztujący 5991,01 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Promocja-na-Apple-iPhone-18-Pro-na-Allegro.-Model-256GB-Burgund-juz-za-607948-zl_miniaturka-224x224.jpg",
+      "articleSlug": "a858a3dbcff4",
+      "articleBody": "Bezpośrednio na Allegro pojawiła się promocja na najnowszy smartfon z logo Apple. W ramach oferty cena iPhone 18 Pro z 256GB pamięci, w wersji kolorystycznej Burgund, została obniżona do 5954,13 zł. Urządzenie zostało wyposażone w aparat główny Fusion 48 MP, 6‑rdzeniowy procesor A20 Pro oraz wyświetlacz Super Retina XDR o przekątnej 6.3″. Pojawił się także model w kolorze czarnym, kosztujący 5991,01 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "PvE wraca do ARC Raiders. Embark Studios ujawniło konkretną datę dodania nowego trybu",
+      "sourceUrl": "https://cdaction.pl/newsy/pve-wraca-do-arc-raiders-embark-studios-ujawnilo-konkretna-date-dodania-nowego-trybu/",
+      "publishedAt": "2026-12-01T08:30+01:00",
+      "summary": "Developerzy zdecydowali się posłuchać społeczności.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/arc-raiders-9437.jpg",
+      "articleSlug": "bb887c7f2918",
+      "articleBody": "Developerzy zdecydowali się posłuchać społeczności."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Czekacie na kolejny Steam Next Fest? To przestańcie, bo Valve właśnie go odwołało",
+      "sourceUrl": "https://cdaction.pl/newsy/czekacie-na-kolejny-steam-next-fest-to-przestancie-bo-valve-wlasnie-go-odwolalo/",
+      "publishedAt": "2026-12-01T08:05+01:00",
+      "summary": "Spieszmy się kochać Festiwal Dem, tak szybko odchodzi. Zostaje po nich AI slop i nie jeden smutny chłop.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/steam-next-fest-3922.jpg",
+      "articleSlug": "cf67dffd37e4",
+      "articleBody": "Spieszmy się kochać Festiwal Dem, tak szybko odchodzi. Zostaje po nich AI slop i nie jeden smutny chłop."
+    },
     {
       "sourceName": "PPE",
       "title": "Kolejna gra Rockstar Games potwierdzona przez napisy końcowe GTA 6? Gracze mają zaskakującą teorię",
@@ -243,105 +342,6 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/08/Control-Resonant-logo-224x224.jpg",
       "articleSlug": "021907a5f4bc",
       "articleBody": "Jeśli lubicie gry Remedy Entertainment, to z pewnością czekaliście na CONTROL Resonant. Marzyła się Wam większa promocja? Być może oferta w sklepie internetowym Eneba z okazji Cyber Monday będzie dla Was trafiona. Pecetowe wydanie produkcji, w której wcielicie się w Dylana Fadena, brata Jesse, możecie bowiem nabyć za 138,16 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Jaki SSD do PS5? Rozszerzenie pamięci na gry w konsoli PlayStation 5",
-      "sourceUrl": "https://www.gry-online.pl/opinie/jaki-ssd-do-ps5-rozszerzenie-pamieci-na-gry-w-konsoli-playstation/z6494e",
-      "publishedAt": "2026-11-30T15:54+01:00",
-      "summary": "Do rozszerzenia pamięci w konsoli PS5 potrzeba szybkiego dysku SSD M.2 NVMe w standardzie PCIe Gen4x4 (co najmniej 5500 MB/s). Oto najbardziej aktualna lista rekomendowanych i polecanych dysków SSD 1 TB oraz 2 TB do PlayStation 5, grudzień 2026.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/521386311.jpg",
-      "articleSlug": "8faffc97de71",
-      "articleBody": "Do rozszerzenia pamięci w konsoli PS5 potrzeba szybkiego dysku SSD M.2 NVMe w standardzie PCIe Gen4x4 (co najmniej 5500 MB/s). Oto najbardziej aktualna lista rekomendowanych i polecanych dysków SSD 1 TB oraz 2 TB do PlayStation 5, grudzień 2026."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "RAVIAD zestaw 2 kabli USB-C 100W PD 1m za 14,99 zł w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/raviad-zestaw-2-kabli-usb-c-100w-pd-1m-za-1499-zl-w-amazon-pl/",
-      "publishedAt": "2026-11-30T15:43+01:00",
-      "summary": "Kabli nigdy dość, zwłaszcza, gdy jest okazja na zakup dwupaku taniej. W polskim oddziale sklepu Amazon pojawiła się oferta na przewody firmy RAVIAD, wyposażone w złącze USB-C. Model o długości 1 metra, w nylonowym oplocie, a dodatkowo wspierający ładowanie o mocy 100W i technologię power delivery, kosztuje 11,99 zł za dwie sztuki. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/10/raviad-usb-c-kabel-2m-2b-224x224.jpg",
-      "articleSlug": "f9615790d47d",
-      "articleBody": "Kabli nigdy dość, zwłaszcza, gdy jest okazja na zakup dwupaku taniej. W polskim oddziale sklepu Amazon pojawiła się oferta na przewody firmy RAVIAD, wyposażone w złącze USB-C. Model o długości 1 metra, w nylonowym oplocie, a dodatkowo wspierający ładowanie o mocy 100W i technologię power delivery, kosztuje 11,99 zł za dwie sztuki. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "GTA 6 rozładowuje pada od PS5 w zaledwie 4,5 godziny. DualSense traci energię ponad 2 razy szybciej niż w innych grach",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/gta-6-rozladowuje-pada-od-ps5-w-zaledwie-45-godziny-dualsense-tra/z6324f7",
-      "publishedAt": "2026-11-30T15:35+01:00",
-      "summary": "GTA 6 ma wyjątkowo szybko rozładowywać akumulator DualSense&apos;a, jeśli gracz chce mieć aktywne wszystkie funkcje kontrolera, w tym haptykę.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533745199.jpg",
-      "articleSlug": "5320844f6fc1",
-      "articleBody": "GTA 6 ma wyjątkowo szybko rozładowywać akumulator DualSense&apos;a, jeśli gracz chce mieć aktywne wszystkie funkcje kontrolera, w tym haptykę."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Bethesda przekonuje, że jej studia chcą produkować kolejne części wieloletnich serii. „Nikt nikogo nie zmusza do budowania czegoś, czego nie chce”",
-      "sourceUrl": "https://cdaction.pl/newsy/bethesda-przekonuje-ze-jej-studia-chca-produkowac-kolejne-czesci-wieloletnich-serii-nikt-nikogo-nie-zmusza-do-budowania-czegos-czego-nie-chce/",
-      "publishedAt": "2026-11-30T15:30+01:00",
-      "summary": "W najbliższych latach Obsidian czy MachineGames najpewniej nie zaprezentują nam żadnej nowej marki.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Bethesda.jpg",
-      "articleSlug": "a5df35abeebb",
-      "articleBody": "W najbliższych latach Obsidian czy MachineGames najpewniej nie zaprezentują nam żadnej nowej marki."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Nie możecie doczekać się powrotu do świata Cyberpunka 2077? Obejrzyjcie fanowski film, który miał dziś premierę",
-      "sourceUrl": "https://cdaction.pl/newsy/nie-mozecie-doczekac-sie-powrotu-do-swiata-cyberpunka-2077-obejrzyjcie-fanowski-film-ktory-mial-dzis-premiere/",
-      "publishedAt": "2026-11-30T15:00+01:00",
-      "summary": "Gotowi na powrót do Night City?",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Klatka_4-1260x652.jpg",
-      "articleSlug": "f45e2cafad68",
-      "articleBody": "Gotowi na powrót do Night City?"
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "Po 4 latach wróciłem do Hearthstone'a i nie mogłem przestać grać. Mimo to nie polecam nikomu powrotu",
-      "sourceUrl": "https://www.gry-online.pl/opinie/po-4-latach-wrocilem-do-hearthstonea-i-nie-moglem-przestac-grac-g/z449e2",
-      "publishedAt": "2026-11-29T09:00+01:00",
-      "summary": "Na przekór własnej poradzie – wróciłem do Hearthstone’a. Karcianka Blizzarda znów zapewniła mi kilkadziesiąt godzin dobrej zabawy, a jednocześnie nie potrafię pozbyć się poczucia zmarnowanego czasu. Po 4 latach wróciłem do Hearthstone&apos;a i nie mogłem przestać grać. Mimo to nie polecam nikomu powrotu został opublikowany przez gry-online.pl 29 listopada 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533492425.jpg",
-      "articleSlug": "fef6dcfce11d",
-      "articleBody": "Na przekór własnej poradzie – wróciłem do Hearthstone’a. Karcianka Blizzarda znów zapewniła mi kilkadziesiąt godzin dobrej zabawy, a jednocześnie nie potrafię pozbyć się poczucia zmarnowanego czasu. Po 4 latach wróciłem do Hearthstone&apos;a i nie mogłem przestać grać. Mimo to nie polecam nikomu powrotu został opublikowany przez gry-online.pl 29 listopada 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "Zawsze kradłem samochody w GTA bez zastanowienia. W GTA 6 Rockstar dał mi kilka powodów, by wreszcie traktować auto jak swoje",
-      "sourceUrl": "https://www.gry-online.pl/opinie/w-gta-6-zaczalem-zachowywac-sie-jak-odpowiedzialny-kierowca-wszys/z349e1",
-      "publishedAt": "2026-11-27T14:46+01:00",
-      "summary": "Kradzieże samochodów to wizytówka serii GTA, jednak szósta część sprawiła, że musiałem zmienić nawyki. „Pożyczanie” cudzych fur stało się biznesem, a do jazdy zacząłem używać swoich własnych – bo w końcu mogę je naprawdę mieć! Zawsze kradłem samochody w GTA bez zastanowienia. W GTA 6 Rockstar dał mi kilka powodów, by wreszcie traktować auto jak swoje został opublikowany przez gry-online.pl 27 listopada 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533482725.jpg",
-      "articleSlug": "af31f8ca1b67",
-      "articleBody": "Kradzieże samochodów to wizytówka serii GTA, jednak szósta część sprawiła, że musiałem zmienić nawyki. „Pożyczanie” cudzych fur stało się biznesem, a do jazdy zacząłem używać swoich własnych – bo w końcu mogę je naprawdę mieć! Zawsze kradłem samochody w GTA bez zastanowienia. W GTA 6 Rockstar dał mi kilka powodów, by wreszcie traktować auto jak swoje został opublikowany przez gry-online.pl 27 listopada 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "Sprawdziłem GTA 6 na PS5 i PS5 Pro. Droższa konsola oferuje lepszą grafikę, ale zdecydowanie odradzam przesiadkę",
-      "sourceUrl": "https://www.gry-online.pl/opinie/chcesz-wydac-kilka-tysiecy-zlotych-by-gta-6-wygladalo-lepiej-spra/z749df",
-      "publishedAt": "2026-11-25T16:30+01:00",
-      "summary": "GTA 6 zachwyca grafiką już na podstawowym PS5, ale wersja na PS5 Pro potrafi dorzucić kilka wizualnych usprawnień. Czy różnice są warte dopłaty do mocniejszej konsoli? Sprawdziłem obie wersje i wiem, w co lepiej zainwestować. Sprawdziłem GTA 6 na PS5 i PS5 Pro. Droższa konsola oferuje lepszą grafikę, ale zdecydowanie odradzam przesiadkę został opublikowany przez gry-online.pl 25 listopada 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533393707.jpg",
-      "articleSlug": "7b780d789f46",
-      "articleBody": "GTA 6 zachwyca grafiką już na podstawowym PS5, ale wersja na PS5 Pro potrafi dorzucić kilka wizualnych usprawnień. Czy różnice są warte dopłaty do mocniejszej konsoli? Sprawdziłem obie wersje i wiem, w co lepiej zainwestować. Sprawdziłem GTA 6 na PS5 i PS5 Pro. Droższa konsola oferuje lepszą grafikę, ale zdecydowanie odradzam przesiadkę został opublikowany przez gry-online.pl 25 listopada 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "15 lat temu Wiedźmin 2 uratował CD Projekt RED przed upadkiem. Wróciłem do gry, bez której moglibyśmy nigdy nie zobaczyć Wiedźmina 3 i 4",
-      "sourceUrl": "https://www.gry-online.pl/opinie/wiedzmin-2-ma-15-lat-i-wciaz-zyje-w-cieniu-trojki-a-przeciez-to-w/z649de",
-      "publishedAt": "2026-11-24T16:20+01:00",
-      "summary": "Zanim CDP RED podbił świat trzecim Wiedźminem, studio stało na krawędzi bankructwa, a kontynuację przygód Geralta ratowano z udziałem firmy Optimus. Odpaliłem ten zapomniany klasyk po latach i sprawdziłem, jak broni się dziś - i to na nietypowym sprzęcie. 15 lat temu Wiedźmin 2 uratował CD Projekt RED przed upadkiem. Wróciłem do gry, bez której moglibyśmy nigdy nie zobaczyć Wiedźmina 3 i 4 został opublikowany przez gry-online.pl 24 listopada 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533228048.jpg",
-      "articleSlug": "d98c9ef97495",
-      "articleBody": "Zanim CDP RED podbił świat trzecim Wiedźminem, studio stało na krawędzi bankructwa, a kontynuację przygód Geralta ratowano z udziałem firmy Optimus. Odpaliłem ten zapomniany klasyk po latach i sprawdziłem, jak broni się dziś - i to na nietypowym sprzęcie. 15 lat temu Wiedźmin 2 uratował CD Projekt RED przed upadkiem. Wróciłem do gry, bez której moglibyśmy nigdy nie zobaczyć Wiedźmina 3 i 4 został opublikowany przez gry-online.pl 24 listopada 2026. Zobacz zasady korzystania z naszych treści ."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -530,5 +530,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "91569687512a1d22e020e4f98ef3aec0cd642cd808901cb1a705b36bfe8bc8e7"
+  "editorialHash": "75a83a1cc9585127dee4ca36b2041fc703d3785c80a5338e2e09399723b58a3a"
 }
