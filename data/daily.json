@@ -1,18 +1,117 @@
 {
   "status": "rss-only",
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T16:01+01:00",
+  "updatedAt": "2026-12-01T16:49+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Helldivers 2 eksperymentuje z obligacjami wojennymi. Flagowy live-service Sony otrzyma nietypowe nowości",
-    "summary": "Helldivers 2 na dniach otrzyma kolejną obligację wojenną. Nie będzie to jednak typowa kolekcja nowych broni i gadżetów, ponieważ twórcy zdecydowali się poeksperymentować z zawartością.",
-    "sourceUrl": "https://www.ppe.pl/news/435179/helldivers-2-eksperymentuje-z-obligacjami-wojennymi-flagowy-live-service-sony-otrzyma-nietypowe-nowosci.html",
-    "articleSlug": "d3f396f087ca",
-    "imageUrl": "https://pliki.ppe.pl/storage/fb6c386eb00c69b8dfbd/fb6c386eb00c69b8dfbd.jpg"
+    "title": "Twórca strategii Manor Lords mówi „nie” głosom AI. Grzegorz Styczeń poleca inną, lepszą i w pełni „ludzką” metodę",
+    "summary": "Mniejsi deweloperzy nie są skazani jedynie na głosy wygenerowane przez AI w swoich grach. Twórca Manor Lords przypomniał o prostej alternatywie dla udźwiękowienia bohaterów niezależnej produkcji.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/tworca-strategii-manor-lords-mowi-nie-glosom-ai-grzegorz-styczen/z232526",
+    "articleSlug": "b0670ddd9587",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/533837885.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "Twórca strategii Manor Lords mówi „nie” głosom AI. Grzegorz Styczeń poleca inną, lepszą i w pełni „ludzką” metodę",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/tworca-strategii-manor-lords-mowi-nie-glosom-ai-grzegorz-styczen/z232526",
+      "publishedAt": "2026-12-01T17:18+01:00",
+      "summary": "Mniejsi deweloperzy nie są skazani jedynie na głosy wygenerowane przez AI w swoich grach. Twórca Manor Lords przypomniał o prostej alternatywie dla udźwiękowienia bohaterów niezależnej produkcji.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533837885.jpg",
+      "articleSlug": "b0670ddd9587",
+      "articleBody": "Mniejsi deweloperzy nie są skazani jedynie na głosy wygenerowane przez AI w swoich grach. Twórca Manor Lords przypomniał o prostej alternatywie dla udźwiękowienia bohaterów niezależnej produkcji."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Projektant Skyrima zdradził po co w RPG-ach złe ścieżki, których prawie nikt nie używa",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/projektant-skyrima-zdradzil-po-co-w-rpg-ach-zle-sciezki-ktorych-p/z132525",
+      "publishedAt": "2026-12-01T16:58+01:00",
+      "summary": "Wywiad z deweloperem Bethesdy rzuca nieco światła na popularny sposób podejmowania decyzji w RPG. Granie złolem wcale nie jest tak powszechne, ale już sama możliwość wyboru wpływa korzystnie na odbiór gry.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533836617.jpg",
+      "articleSlug": "20dc0106a2b4",
+      "articleBody": "Wywiad z deweloperem Bethesdy rzuca nieco światła na popularny sposób podejmowania decyzji w RPG. Granie złolem wcale nie jest tak powszechne, ale już sama możliwość wyboru wpływa korzystnie na odbiór gry."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Cyberpunk 2077 wrócił na szczyt! Gracze domagają się kolejnego dodatku, a CD Projekt RED odpowiada",
+      "sourceUrl": "https://www.ppe.pl/news/435175/cyberpunk-2077-wrocil-na-szczyt-gracze-domagaja-sie-kolejnego-dodatku-a-cd-projekt-red-odpowiada.html",
+      "publishedAt": "2026-12-01T16:44+01:00",
+      "summary": "„Cyberpunk 2077” ponownie znalazł się na szczycie globalnej listy bestsellerów Steam. Powrót gry na pierwsze miejsce wywołał kolejną falę dyskusji wśród fanów, którzy w komentarzach apelują do CD Projekt RED o przygotowanie jeszcze jedn...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/63c78ee9cd9cc3b8d27c/63c78ee9cd9cc3b8d27c.jpg",
+      "articleSlug": "e30784076afa",
+      "articleBody": "„Cyberpunk 2077” ponownie znalazł się na szczycie globalnej listy bestsellerów Steam. Powrót gry na pierwsze miejsce wywołał kolejną falę dyskusji wśród fanów, którzy w komentarzach apelują do CD Projekt RED o przygotowanie jeszcze jedn..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nowy James Bond w akcji! Zobacz widowiskowy zwiastun filmy The Take Netflixa",
+      "sourceUrl": "https://www.ppe.pl/news/435183/nowy-james-bond-w-akcji-zobacz-widowiskowy-zwiastun-filmy-the-take-netflixa.html",
+      "publishedAt": "2026-12-01T16:29+01:00",
+      "summary": "Netflix zaprezentował pierwszy zwiastun thrillera „The Take”, w którym Robert Pattinson wciela się w byłego żołnierza wciągniętego w świat przestępczości przez doświadczonego złodzieja granego przez Denzela Washingtona.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/f537a55e041fe8f2af90/f537a55e041fe8f2af90.jpg",
+      "articleSlug": "e833ad400dc3",
+      "articleBody": "Netflix zaprezentował pierwszy zwiastun thrillera „The Take”, w którym Robert Pattinson wciela się w byłego żołnierza wciągniętego w świat przestępczości przez doświadczonego złodzieja granego przez Denzela Washingtona."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "LEGO Star Wars Myśliwiec N-1 Mandalorianina za 819 zł (30 zł taniej) w Media Expert",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-star-wars-mysliwiec-n-1-mandalorianina-za-819-zl-30-zl-taniej-w-media-expert/",
+      "publishedAt": "2026-12-01T16:25+01:00",
+      "summary": "Korzystając z kodu rabatowego w Media Expert, macie możliwość nabycia zestawu LEGO Star Wars Myśliwiec N-1 Mandalorianina w niższej cenie. Składający się z 1809 klocków set, z którego możecie zbudować pełen szczegółów model pojazdu kosmicznego, kosztuje aktualnie 819 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/05/lego-star-wars-mysliwiec-n1-mandalorianina-kwadrat-224x224.jpg",
+      "articleSlug": "b3dff677968e",
+      "articleBody": "Korzystając z kodu rabatowego w Media Expert, macie możliwość nabycia zestawu LEGO Star Wars Myśliwiec N-1 Mandalorianina w niższej cenie. Składający się z 1809 klocków set, z którego możecie zbudować pełen szczegółów model pojazdu kosmicznego, kosztuje aktualnie 819 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "25 tys. dolarów za zdjęcie palmy z GTA 6. Ogłoszono niecodzienny konkurs dla graczy",
+      "sourceUrl": "https://cdaction.pl/newsy/25-tys-dolarow-za-zdjecie-palmy-z-gta-6-ogloszono-niecodzienny-konkurs-dla-graczy/",
+      "publishedAt": "2026-12-01T16:15+01:00",
+      "summary": "Kto by pomyślał, że za zrzuty ekranu z GTA 6 będzie można dostać realną gotówkę.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/GTA-6.jpg",
+      "articleSlug": "1ea7fd97b906",
+      "articleBody": "Kto by pomyślał, że za zrzuty ekranu z GTA 6 będzie można dostać realną gotówkę."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Trzy gry od dziś w Xbox Game Pass. Premiera Hela Of Mice and Magic i Arkheron w usłudze",
+      "sourceUrl": "https://lowcygier.pl/subskrypcje/trzy-gry-od-dzis-w-xbox-game-pass-premiera-hela-of-mice-and-magic-i-arkheron-w-usludze/",
+      "publishedAt": "2026-12-01T16:15+01:00",
+      "summary": "Jeśli korzystacie aktywnie z abonamentu Xbox Game Pass, to otrzymaliście dzisiaj dostęp do 3 nowych gier. Pierwszą z nich jest mające swą premierę Hela: Of Mice and Magic. To trzecioosobowa produkcja studia Windup, w której wcielicie się w myszkę przemierzającą w pojedynkę lub w trybie kooperacji otwarty świat inspirowany Szwecją. Oprócz tego, ogracie The Outlast Trials oraz Arkheron, które udostępniono jako Game Preview. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Premiera-Hela_-of-Mice-Magic-w-XGPU.-Oferta-Xbox-Game-Pass-na-druga-polowe-listopada_miniaturka-224x224.jpg",
+      "articleSlug": "d6c6cf10d56c",
+      "articleBody": "Jeśli korzystacie aktywnie z abonamentu Xbox Game Pass, to otrzymaliście dzisiaj dostęp do 3 nowych gier. Pierwszą z nich jest mające swą premierę Hela: Of Mice and Magic. To trzecioosobowa produkcja studia Windup, w której wcielicie się w myszkę przemierzającą w pojedynkę lub w trybie kooperacji otwarty świat inspirowany Szwecją. Oprócz tego, ogracie The Outlast Trials oraz Arkheron, które udostępniono jako Game Preview. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Voltron z Henrym Cavillem na pierwszym zwiastunie! Kultowe anime powraca w wersji aktorskiej",
+      "sourceUrl": "https://www.ppe.pl/news/435180/voltron-z-henrym-cavillem-na-pierwszym-zwiastunie-kultowe-anime-powraca-w-wersji-aktorskiej.html",
+      "publishedAt": "2026-12-01T16:15+01:00",
+      "summary": "Amazon MGM Studios zaprezentowało pierwszy zwiastun aktorskiego „Voltrona”.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/68e9c6196308f792a0b4/68e9c6196308f792a0b4.png",
+      "articleSlug": "ecea10163e5e",
+      "articleBody": "Amazon MGM Studios zaprezentowało pierwszy zwiastun aktorskiego „Voltrona”."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Henry Cavill powraca. Pierwszy zwiastun z jego nowego widowiska science fiction ujawnia, w jaką rolę wcieli się były Superman",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/henry-cavill-powraca-pierwsze-zdjecia-z-jego-nowego-widowiska-sci/z232508",
+      "publishedAt": "2026-12-01T16:05+01:00",
+      "summary": "Wkrótce fani Henry’ego Cavilla będą mogli zobaczyć aktora w nowym widowisku science fiction. Są pierwsze zdjęcia i zwiastun z nadchodzącej produkcji.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533812426.jpg",
+      "articleSlug": "990d1a52d589",
+      "articleBody": "Wkrótce fani Henry’ego Cavilla będą mogli zobaczyć aktora w nowym widowisku science fiction. Są pierwsze zdjęcia i zwiastun z nadchodzącej produkcji."
+    },
     {
       "sourceName": "PPE",
       "title": "Helldivers 2 eksperymentuje z obligacjami wojennymi. Flagowy live-service Sony otrzyma nietypowe nowości",
@@ -67,6 +166,28 @@
       "imageUrl": "https://pliki.ppe.pl/storage/654e0d281a214be8e4f7/654e0d281a214be8e4f7.jpg",
       "articleSlug": "54f39efc9503",
       "articleBody": "Kolejne odsłony Dawn of War tak mocno różniły się od siebie, że trudno było zadowolić wszystkich fanów jednym pomysłem na kontynuację. Jedni chcieli rozbudowywać bazy i dowodzić dużymi armiami, inni znacznie lepiej wspominali kameralną ka..."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Nowy Professor Layton jeszcze nie wyszedł, a twórcy już szykują 3 kolejne gry. W planach jest nowa trylogia i głośny remake",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/nowy-professor-layton-jeszcze-nie-wyszedl-a-tworcy-juz-szykuja-3/z032524",
+      "publishedAt": "2026-12-01T15:42+01:00",
+      "summary": "Najnowsza gra z serii Professor Layton jeszcze nie zdążyła zadebiutować na rynku, a studio Level-5 już ma w planach trzy kolejne.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533832161.jpg",
+      "articleSlug": "767720c50914",
+      "articleBody": "Najnowsza gra z serii Professor Layton jeszcze nie zdążyła zadebiutować na rynku, a studio Level-5 już ma w planach trzy kolejne."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Gracze czekali na tę wiadomość od miesięcy. NVIDIA miała wreszcie ustalić harmonogram premiery GeForce RTX 60",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/gracze-czekali-na-te-wiadomosc-od-miesiecy-nvidia-miala-wreszcie/zf32523",
+      "publishedAt": "2026-12-01T15:40+01:00",
+      "summary": "Znany leaker sugeruje, że RTX-y 60 faktycznie powstają. NVIDIA ma już przygotowywać pierwsze harmonogramy premier, a insider dodatkowo przekazał tajemniczą wiadomość.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533831924.jpg",
+      "articleSlug": "cf9485d858ce",
+      "articleBody": "Znany leaker sugeruje, że RTX-y 60 faktycznie powstają. NVIDIA ma już przygotowywać pierwsze harmonogramy premier, a insider dodatkowo przekazał tajemniczą wiadomość."
     },
     {
       "sourceName": "PPE",
@@ -221,127 +342,6 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/linkin-park-hybrid-theory-2b-224x224.jpg",
       "articleSlug": "986aa614dd4e",
       "articleBody": "W polskim oddziale sklepu Amazon możecie kupić taniej debiutancki album Linkin Park taniej. Płyta winylowa Hybrid Theory, z takimi hitami jak In The End, czy też Crawling, kosztuje teraz 73,80 zł. Jeśli jesteście w trakcie uzupełniania swojej kolekcji winyli bądź też chcecie komuś sprawić fajny prezent, oferta naszym zdaniem jest warta rozważenia. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Forza Horizon 6 z potężną aktualizacją! Ponad 90 samochodów z nowymi silnikami",
-      "sourceUrl": "https://www.ppe.pl/news/435163/forza-horizon-6-z-potezna-aktualizacja-ponad-90-samochodow-z-nowymi-silnikami.html",
-      "publishedAt": "2026-12-01T14:25+01:00",
-      "summary": "Playground Games udostępniło dużą aktualizację do Forza Horizon 6, która wprowadza nowe możliwości modyfikowania samochodów, dodatkowe wyścigi i poprawki techniczne.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/db76c82372157d23fc5f/db76c82372157d23fc5f.jpg",
-      "articleSlug": "b7d0453a9958",
-      "articleBody": "Playground Games udostępniło dużą aktualizację do Forza Horizon 6, która wprowadza nowe możliwości modyfikowania samochodów, dodatkowe wyścigi i poprawki techniczne."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Twórcy Jurassic World Evolution 3 znowu rozpieszczają fanów dinozaurów. Nadchodzi Sanctuary Expansion i darmowa aktualizacja",
-      "sourceUrl": "https://cdaction.pl/newsy/fani-jurassic-world-evolution-3-maja-powody-do-zadowolenia-nadchodza-sanctuary-expansion-i-darmowa-aktualizacja-a-wraz-z-nimi-zatrzesienie-nowosci/",
-      "publishedAt": "2026-12-01T14:15+01:00",
-      "summary": "Jurassic World Evolution 3: Sanctuary Expansion oraz darmowa aktualizacja zadebiutują już 8 grudnia na pecetach, PlayStation 5 oraz Xboksach Series X/S.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Zrzut-ekranu-2026-12-1-o-12.31.12-1260x662.jpg",
-      "articleSlug": "9210bb494855",
-      "articleBody": "Jurassic World Evolution 3: Sanctuary Expansion oraz darmowa aktualizacja zadebiutują już 8 grudnia na pecetach, PlayStation 5 oraz Xboksach Series X/S."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Nowy Warhammer szybko padł ofiarą piratów. Gra wyciekła do sieci bez Denuvo",
-      "sourceUrl": "https://www.ppe.pl/news/435164/nowy-warhammer-szybko-padl-ofiara-piratow-gra-wyciekla-do-sieci-bez-denuvo.html",
-      "publishedAt": "2026-12-01T14:05+01:00",
-      "summary": "Warhammer 40,000: Dawn of War 4 padło ofiarą piractwa niemal natychmiast po premierze. Hakerzy złamali zabezpieczenia produkcji.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/ffb3f4d35ac1b75ba23c/ffb3f4d35ac1b75ba23c.jpg",
-      "articleSlug": "73c7690a0520",
-      "articleBody": "Warhammer 40,000: Dawn of War 4 padło ofiarą piractwa niemal natychmiast po premierze. Hakerzy złamali zabezpieczenia produkcji."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "MOZA Racing R5 Bundle RS20 do PC za 1240,40 zł na Allegro",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/moza-racing-r5-bundle-rs20-do-pc-za-124040-zl-na-allegro/",
-      "publishedAt": "2026-12-01T13:57+01:00",
-      "summary": "W serwisie Allegro pojawiła się niezła oferta na Moza Racing R5. Zestaw dla miłośników symulatorów samochodowych i Direct Drive, w skład którego wchodzą baza, obręcz, hamulec z gazem oraz pakiet mocowań do blatu, kosztuje 1240,40 zł. Sprzęt jest kompatybilny z PC. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/09/moza-racing-r5-bundle-1b-224x224.jpg",
-      "articleSlug": "e4070ee1cf37",
-      "articleBody": "W serwisie Allegro pojawiła się niezła oferta na Moza Racing R5. Zestaw dla miłośników symulatorów samochodowych i Direct Drive, w skład którego wchodzą baza, obręcz, hamulec z gazem oraz pakiet mocowań do blatu, kosztuje 1240,40 zł. Sprzęt jest kompatybilny z PC. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "GTA 6 zachwyciło fanów Metal Gear Solid! Nagranie z bazy wojskowej obejrzało już 31 milionów osób",
-      "sourceUrl": "https://www.ppe.pl/news/435160/gta-6-zachwycilo-fanow-metal-gear-solid-nagranie-z-bazy-wojskowej-obejrzalo-juz-31-milionow-osob.html",
-      "publishedAt": "2026-12-01T13:47+01:00",
-      "summary": "GTA 6 ponownie podbija media społecznościowe, tym razem za sprawą nagrania pokazującego możliwości skradania.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/56d60f53186490dd3997/56d60f53186490dd3997.jpg",
-      "articleSlug": "c0bddde6b273",
-      "articleBody": "GTA 6 ponownie podbija media społecznościowe, tym razem za sprawą nagrania pokazującego możliwości skradania."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Preorder LEGO Icons PlayStation za 509,99 zł (cena katalogowa 689,99 zł) na Allegro",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/preorder-lego-icons-playstation-za-50999-zl-cena-katalogowa-68999-zl-na-allegro/",
-      "publishedAt": "2026-12-01T13:39+01:00",
-      "summary": "Mający swą premierę z początkiem grudnia zestaw LEGO Icons PlayStation, jest dostępny taniej poprzez serwis Allegro. Składający się z 1911 elementów set, z którego zbudujecie pierwszą konsolę firmy Sony, pełną smaczków schowanych wewnątrz, kosztuje 509,99 zł w przedsprzedaży. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/09/lego-playstation-miniaturka-224x224.jpg",
-      "articleSlug": "beb08b987508",
-      "articleBody": "Mający swą premierę z początkiem grudnia zestaw LEGO Icons PlayStation, jest dostępny taniej poprzez serwis Allegro. Składający się z 1911 elementów set, z którego zbudujecie pierwszą konsolę firmy Sony, pełną smaczków schowanych wewnątrz, kosztuje 509,99 zł w przedsprzedaży. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Twórcy Star Wars: Galactic Racer naprawili jedną z kluczowych bolączek graczy. Jest też nowe DLC nawiązujące do „The Mandalorian” i filmu o Hanie Solo",
-      "sourceUrl": "https://cdaction.pl/newsy/tworcy-star-wars-galactic-racer-naprawili-jedna-z-kluczowych-bolaczek-graczy-jest-tez-nowe-dlc-nawiazujace-do-the-mandalorian-i-filmu-o-hanie-solo/",
-      "publishedAt": "2026-12-01T13:30+01:00",
-      "summary": "W końcu Star Wars: Galactic Racer pozwala na stworzenie lobby dla więcej niż dwóch osób.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Star-Wars-Galactic-Racers.jpg",
-      "articleSlug": "857966fdcbd1",
-      "articleBody": "W końcu Star Wars: Galactic Racer pozwala na stworzenie lobby dla więcej niż dwóch osób."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Gears of War: E-Day otrzymało WIELKĄ aktualizację! Wracają kultowe postacie i mapy",
-      "sourceUrl": "https://www.ppe.pl/news/435161/gears-of-war-e-day-otrzymalo-wielka-aktualizacje-wracaja-kultowe-postacie-i-mapy.html",
-      "publishedAt": "2026-12-01T13:30+01:00",
-      "summary": "The Coalition udostępniło drugi sezon Gears of War: E-Day zatytułowany Legacy. Aktualizacja jest jednocześnie częścią obchodów 20-lecia całej serii i przynosi sporo atrakcji dla fanów.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/500dcd5b7f17059019f3/500dcd5b7f17059019f3.jpg",
-      "articleSlug": "4efff50623b6",
-      "articleBody": "The Coalition udostępniło drugi sezon Gears of War: E-Day zatytułowany Legacy. Aktualizacja jest jednocześnie częścią obchodów 20-lecia całej serii i przynosi sporo atrakcji dla fanów."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Pudełkowe Alan Wake 2 na PS5 za 99,89 zł w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-alan-wake-2-na-ps5-za-9989-zl-w-amazon-pl/",
-      "publishedAt": "2026-12-01T13:17+01:00",
-      "summary": "Pudełkowe wydanie gry Alan Wake 2 na PS5 czeka na Was w bardzo dobrej cenie w polskim oddziale sklepu Amazon. Kontynuacja historii amerykańskiego pisarza, opracowana przez Remedy Entertainment, może być wasza za 99,89 zł. Przypominamy, że edycja ta, oprócz podstawowej wersji gry, zawiera także dwa fabularne dodatki! Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/08/Pudelkowe-Alan-Wake-2-Deluxe-Edition-na-PS5-tanio-na-Allegro.-Gra-dodatki-juz-za-16262-zl_minaturka-224x224.jpg",
-      "articleSlug": "0fa14787a18e",
-      "articleBody": "Pudełkowe wydanie gry Alan Wake 2 na PS5 czeka na Was w bardzo dobrej cenie w polskim oddziale sklepu Amazon. Kontynuacja historii amerykańskiego pisarza, opracowana przez Remedy Entertainment, może być wasza za 99,89 zł. Przypominamy, że edycja ta, oprócz podstawowej wersji gry, zawiera także dwa fabularne dodatki! Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "GTA 6 przejęło konsole Sony i Microsoftu. Ponad 40% całego czasu z gier należało do hitu Rockstara",
-      "sourceUrl": "https://www.ppe.pl/news/435159/gta-6-przejelo-konsole-sony-i-microsoftu-ponad-40-calego-czasu-z-gier-nalezalo-do-hitu-rockstara.html",
-      "publishedAt": "2026-12-01T13:11+01:00",
-      "summary": "GTA 6 błyskawicznie zdominowało konsole obecnej generacji.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/93aaac4fd35bd36289eb/93aaac4fd35bd36289eb.webp",
-      "articleSlug": "54d3ae529f7c",
-      "articleBody": "GTA 6 błyskawicznie zdominowało konsole obecnej generacji."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Ładowarka USB-C IKEA SJOSS 65W PD za 38,50 zł, 2x USB-C 45W za 33,24 zł na Allegro",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/ladowarka-usb-c-ikea-sjoss-65w-pd-za-3850-zl-2x-usb-c-45w-za-3324-zl-na-allegro/",
-      "publishedAt": "2026-12-01T12:57+01:00",
-      "summary": "Jednoportowa ładowarka USB-C IKEA SJOSS, jest możliwa do kupienia taniej poprzez serwis Allegro. Sprzęt oferujący moc ładowania na poziomie 65W, dodatkowo ze wsparciem dla technologii Quick Charge oraz Power Delivery, kosztuje aktualnie 38,50 zł. Pojawił się również model z dwoma portami USB-C, oferujący moc 45W. To z kolei otrzymacie w cenie 33,24 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/09/ikea-sjoss-ladowarka-usb-c-65W-2b-224x224.jpg",
-      "articleSlug": "cfda6341c9bf",
-      "articleBody": "Jednoportowa ładowarka USB-C IKEA SJOSS, jest możliwa do kupienia taniej poprzez serwis Allegro. Sprzęt oferujący moc ładowania na poziomie 65W, dodatkowo ze wsparciem dla technologii Quick Charge oraz Power Delivery, kosztuje aktualnie 38,50 zł. Pojawił się również model z dwoma portami USB-C, oferujący moc 45W. To z kolei otrzymacie w cenie 33,24 zł. Czytaj więcej »"
     }
   ],
   "indie": [
