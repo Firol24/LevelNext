@@ -1,18 +1,40 @@
 {
   "status": "rss-only",
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T06:01+01:00",
+  "updatedAt": "2026-12-01T07:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Netflix przejął MEGA HIT na podstawie powieści Stephena Kinga. Widzowie zobaczą wszystkie 30 odcinków",
-    "summary": "Netflix przygotował znakomitą propozycję na początek miesiąca! Widzowie mogą już sięgnąć po jeden z najlepiej ocenianych thrillerów kryminalnych ostatnich lat, który przed laty zachwycił recenzentów i zdobył uznanie miłośników mocnych,...",
-    "sourceUrl": "https://www.ppe.pl/news/435066/netflix-przejal-mega-hit-na-podstawie-powiesci-stephena-kinga-widzowie-zobacza-wszystkie-30-odcinkow.html",
-    "articleSlug": "905ba23571e5",
-    "imageUrl": "https://pliki.ppe.pl/storage/d53b8b42f91cc9ec20bb/d53b8b42f91cc9ec20bb.jpg"
+    "title": "Rockstar odebrało graczom GTA 6 nowy tryb. Wystarczyło kilka godzin, by fani go odblokowali",
+    "summary": "Gracze GTA 6 znaleźli sposób na odblokowanie trybu pierwszoosobowego, choć Rockstar Games oficjalnie nie udostępniło takiej możliwości. Deweloperzy postanowili jednak szybko zareagować i we wczorajszej aktualizacji zablokowali błąd pozwalając...",
+    "sourceUrl": "https://www.ppe.pl/news/435070/rockstar-odebralo-graczom-gta-6-nowy-tryb-wystarczylo-kilka-godzin-by-fani-go-odblokowali.html",
+    "articleSlug": "d7917b2da2ba",
+    "imageUrl": "https://pliki.ppe.pl/storage/e123b9e027e5bd096949/e123b9e027e5bd096949.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Rockstar odebrało graczom GTA 6 nowy tryb. Wystarczyło kilka godzin, by fani go odblokowali",
+      "sourceUrl": "https://www.ppe.pl/news/435070/rockstar-odebralo-graczom-gta-6-nowy-tryb-wystarczylo-kilka-godzin-by-fani-go-odblokowali.html",
+      "publishedAt": "2026-12-01T06:40+01:00",
+      "summary": "Gracze GTA 6 znaleźli sposób na odblokowanie trybu pierwszoosobowego, choć Rockstar Games oficjalnie nie udostępniło takiej możliwości. Deweloperzy postanowili jednak szybko zareagować i we wczorajszej aktualizacji zablokowali błąd pozwalając...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/e123b9e027e5bd096949/e123b9e027e5bd096949.jpg",
+      "articleSlug": "d7917b2da2ba",
+      "articleBody": "Gracze GTA 6 znaleźli sposób na odblokowanie trybu pierwszoosobowego, choć Rockstar Games oficjalnie nie udostępniło takiej możliwości. Deweloperzy postanowili jednak szybko zareagować i we wczorajszej aktualizacji zablokowali błąd pozwalając..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "PS Plus na grudzień od dzisiaj! Hit Microsoftu w abonamencie Sony",
+      "sourceUrl": "https://www.ppe.pl/news/435067/ps-plus-na-grudzien-od-dzisiaj-hit-microsoftu-w-abonamencie-sony.html",
+      "publishedAt": "2026-12-01T06:16+01:00",
+      "summary": "Sony rozpoczyna grudzień od udostępnienia kolejnych gier w PlayStation Plus! Już dzisiaj subskrybenci PS Plus Essential mogą sięgnąć po trzy produkcje, które reprezentują zupełnie różne gatunki.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/22f154ed4e9769491a05/22f154ed4e9769491a05.jpg",
+      "articleSlug": "7a95c1f19029",
+      "articleBody": "Sony rozpoczyna grudzień od udostępnienia kolejnych gier w PlayStation Plus! Już dzisiaj subskrybenci PS Plus Essential mogą sięgnąć po trzy produkcje, które reprezentują zupełnie różne gatunki."
+    },
     {
       "sourceName": "PPE",
       "title": "Netflix przejął MEGA HIT na podstawie powieści Stephena Kinga. Widzowie zobaczą wszystkie 30 odcinków",
