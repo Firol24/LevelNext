@@ -1,18 +1,117 @@
 {
   "status": "rss-only",
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T20:01+01:00",
+  "updatedAt": "2026-12-01T21:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Do połowy grudnia Game Pass dostanie 7 nowych gier, w tym 3 premierowe. Na koniec roku z abonamentu zniknie 13 tytułów",
-    "summary": "FreeStyle Football 2, A Game About Digging A Hole Together i There Are No Ghosts at the Grand – takie 3 premierowe gry trafią do Game Passa w pierwszej połowie grudnia. Poza tym dostaniemy m.in. The Precinct oraz Schedule I.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/do-polowy-grudnia-game-pass-dostanie-7-nowych-gier-w-tym-3-premie/zd3252a",
-    "articleSlug": "7ac810475a67",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/533848887.jpg"
+    "title": "Behemot! (2026) - recenzja filmu. Pedro Pascal ma jeszcze sporo do zagrania",
+    "summary": "Pedro Pascal zdążył już uratować dzieci, całą galaktykę i wielki świat, więc dobrze zobaczyć go w roli faceta, który powinien wreszcie zająć się sobą. W „Behemot!” gra znakomitego wiolonczelistę, mającego znacznie większy problem ...",
+    "sourceUrl": "https://www.ppe.pl/recenzje/435191/behemot-2026-recenzja-filmu-pedro-pascal-ma-jeszcze-sporo-do-zagrania.html",
+    "articleSlug": "f5da62f02c7e",
+    "imageUrl": "https://pliki.ppe.pl/storage/464d3f411819d490552c/464d3f411819d490552c.png"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Behemot! (2026) - recenzja filmu. Pedro Pascal ma jeszcze sporo do zagrania",
+      "sourceUrl": "https://www.ppe.pl/recenzje/435191/behemot-2026-recenzja-filmu-pedro-pascal-ma-jeszcze-sporo-do-zagrania.html",
+      "publishedAt": "2026-12-01T21:00+01:00",
+      "summary": "Pedro Pascal zdążył już uratować dzieci, całą galaktykę i wielki świat, więc dobrze zobaczyć go w roli faceta, który powinien wreszcie zająć się sobą. W „Behemot!” gra znakomitego wiolonczelistę, mającego znacznie większy problem ...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/464d3f411819d490552c/464d3f411819d490552c.png",
+      "articleSlug": "f5da62f02c7e",
+      "articleBody": "Pedro Pascal zdążył już uratować dzieci, całą galaktykę i wielki świat, więc dobrze zobaczyć go w roli faceta, który powinien wreszcie zająć się sobą. W „Behemot!” gra znakomitego wiolonczelistę, mającego znacznie większy problem ..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Wystartowało głosowanie Player’s Voice The Game Awards 2026. Tu liczą się tylko głosy graczy!",
+      "sourceUrl": "https://lowcygier.pl/aktualnosci/wystartowalo-glosowanie-players-voice-the-game-awards-2026-tu-licza-sie-tylko-glosy-graczy/",
+      "publishedAt": "2026-12-01T20:57+01:00",
+      "summary": "Wczoraj wieczorem Geoff Keighley zaanonsował start głosowania w kategorii Player’s Voice. Wyniki zostaną ogłoszone na tegorocznym, zaplanowanym na piątek, 11 grudnia, The Game Awards. Wybierać możemy spośród 30 tytułów, a na liście widać zarówno pozycje wydane w tym roku, jak i gry usługi. Warto zaznaczyć, że to jedyna nagroda, którą w pełni przyznajemy my, jako gracze. O ile w pozostałych kategoriach wpływ społeczności na decyzje jurorów jest znikomy, tak akurat w tym jednym konkretnym przypadku jury nie ma kompletnie nic do gadania. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Players-Voice-The-Game-Awards-logo-224x224.jpg",
+      "articleSlug": "7cffa47f0f40",
+      "articleBody": "Wczoraj wieczorem Geoff Keighley zaanonsował start głosowania w kategorii Player’s Voice. Wyniki zostaną ogłoszone na tegorocznym, zaplanowanym na piątek, 11 grudnia, The Game Awards. Wybierać możemy spośród 30 tytułów, a na liście widać zarówno pozycje wydane w tym roku, jak i gry usługi. Warto zaznaczyć, że to jedyna nagroda, którą w pełni przyznajemy my, jako gracze. O ile w pozostałych kategoriach wpływ społeczności na decyzje jurorów jest znikomy, tak akurat w tym jednym konkretnym przypadku jury nie ma kompletnie nic do gadania. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Jednak nie Ubisoft? Twórcy Dishonored mogą zostać uratowani przez tajemniczego wybawiciela, ale Marvel’s Blade się opóźni",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/jednak-nie-ubisoft-tworcy-dishonored-moga-zostac-uratowani-przez/ze3252b",
+      "publishedAt": "2026-12-01T20:51+01:00",
+      "summary": "Marvel’s Blade może zostać uratowane, lecz jednocześnie opóźnione. Nowe doniesienia wskazują, że znalazł się kupiec na Arkane Lyon – i że nie jest nim Ubisoft.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533850498.jpg",
+      "articleSlug": "93eaf717b77c",
+      "articleBody": "Marvel’s Blade może zostać uratowane, lecz jednocześnie opóźnione. Nowe doniesienia wskazują, że znalazł się kupiec na Arkane Lyon – i że nie jest nim Ubisoft."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "W grudniu tylko jedna paczka i to z narkotykami. Xbox Game Pass prezentuje ofertę na koniec roku",
+      "sourceUrl": "https://cdaction.pl/newsy/w-grudniu-tylko-jedna-paczka-i-to-z-narkotykami-xbox-game-pass-prezentuje-oferte-na-koniec-roku/",
+      "publishedAt": "2026-12-01T20:48+01:00",
+      "summary": "Na pożegnanie roku.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/xbox2-1260x709.jpg",
+      "articleSlug": "2b895a437bd6",
+      "articleBody": "Na pożegnanie roku."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Amazon Prime Video z jednym z najlepszych seriali w historii! Wszystkie 121 odcinków już dostępne",
+      "sourceUrl": "https://www.ppe.pl/news/435215/amazon-prime-video-z-jednym-z-najlepszych-seriali-w-historii-wszystkie-121-odcinkow-juz-dostepne.html",
+      "publishedAt": "2026-12-01T20:48+01:00",
+      "summary": "Dla jednych to najlepszy serial w historii telewizji, dla innych jedna z największych niewykorzystanych szans. Jedno jest jednak pewne – niewiele produkcji wywołało tak ogromne emocje i przez tyle lat pozostawało tematem gorących dyskusji. Amazon...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/16dbf7f37ddba3fda9ec/16dbf7f37ddba3fda9ec.jpg",
+      "articleSlug": "4a520b1a85b5",
+      "articleBody": "Dla jednych to najlepszy serial w historii telewizji, dla innych jedna z największych niewykorzystanych szans. Jedno jest jednak pewne – niewiele produkcji wywołało tak ogromne emocje i przez tyle lat pozostawało tematem gorących dyskusji. Amazon..."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Metro 2039 gotowe na premierę. Developerzy poinformowali o zakończeniu prac nad grą",
+      "sourceUrl": "https://cdaction.pl/newsy/metro-2039-gotowe-na-premiere-developerzy-poinformowali-o-zakonczeniu-prac-nad-gra/",
+      "publishedAt": "2026-12-01T20:45+01:00",
+      "summary": "Postapokaliptyczne podziemia już czekają na wielkie otwarcie.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/metro-2039-3923.jpg",
+      "articleSlug": "2b4ff23b07e2",
+      "articleBody": "Postapokaliptyczne podziemia już czekają na wielkie otwarcie."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Hisense 65UR9S - test telewizora. RGB Mini LED, który rzuca wyzwanie OLED-om",
+      "sourceUrl": "https://www.ppe.pl/recenzje/434235/hisense-65ur9s-test-telewizora-rgb-mini-led-ktory-rzuca-wyzwanie-oled-om.html",
+      "publishedAt": "2026-12-01T20:40+01:00",
+      "summary": "Hisense 65UR9S to ciekawy sprzęt. Dobrze sprawdzi się przy wieczornym filmie, sportowej transmisji i graniu na mocnym komputerze. Łączy nowe podświetlenie RGB Mini LED z matową powłoką ekranu, wysokim odświeżaniem i rozbudowanym nagłośnienie...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/48bd64b463ea1192dd62/48bd64b463ea1192dd62.jpg",
+      "articleSlug": "cd61e096f243",
+      "articleBody": "Hisense 65UR9S to ciekawy sprzęt. Dobrze sprawdzi się przy wieczornym filmie, sportowej transmisji i graniu na mocnym komputerze. Łączy nowe podświetlenie RGB Mini LED z matową powłoką ekranu, wysokim odświeżaniem i rozbudowanym nagłośnienie..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Elden Ring Nightreign Seekers Edition na PS4 i PS5 + steelbook od 69,99 zł w polskich sklepach",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/elden-ring-nightreign-seekers-edition-na-ps4-i-ps5-steelbook-od-6999-zl-w-polskich-sklepach/",
+      "publishedAt": "2026-12-01T20:35+01:00",
+      "summary": "Specjalne, zawierające steelbook wydanie Elden Ring: Nightreign – Seekers Edition, kupicie taniej poprzez serwis Allegro. Poboczna odsłona soulslike studia FromSoftware, skupiająca się na dynamicznej, kooperacyjnej rozgrywce, kosztuje 74,99 zł w wersji na konsole Sony PlayStation 5 i nieco mniej w wydaniu na PS4. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/02/Preorder-Elden-Ring-Nightreign-Seekers-Edition-na-konsole-za-18390-zl-dostawa-w-Gamefinity_obrazek-224x224.jpg",
+      "articleSlug": "b2d05f2c861c",
+      "articleBody": "Specjalne, zawierające steelbook wydanie Elden Ring: Nightreign – Seekers Edition, kupicie taniej poprzez serwis Allegro. Poboczna odsłona soulslike studia FromSoftware, skupiająca się na dynamicznej, kooperacyjnej rozgrywce, kosztuje 74,99 zł w wersji na konsole Sony PlayStation 5 i nieco mniej w wydaniu na PS4. Czytaj więcej »"
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Odkrywaj i podbijaj z Fanatical. Nowa paczka Build Your Own Bundle jest pełna gier RPG",
+      "sourceUrl": "https://lowcygier.pl/bundle/odkrywaj-i-podbijaj-z-fanatical-nowa-paczka-build-your-own-bundle-jest-pelna-gier-rpg/",
+      "publishedAt": "2026-12-01T20:26+01:00",
+      "summary": "Dziś w nasze ręce wpadła kolejna paczka gier od Fanatical. Build Your Own Quest & Conquer Bundle oferuje nam 17 pozycji do wyboru, a większość z nich to RPGi. Całość dostępna jest w trzech progach cenowych, a najdroższy z nich wyceniony został na 88,74 zł. Za jeden klucz Steam zapłacicie więc 8,87 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Build-your-own-quest-conquer-bundle-logo-224x224.jpg",
+      "articleSlug": "f432d73d74e4",
+      "articleBody": "Dziś w nasze ręce wpadła kolejna paczka gier od Fanatical. Build Your Own Quest & Conquer Bundle oferuje nam 17 pozycji do wyboru, a większość z nich to RPGi. Całość dostępna jest w trzech progach cenowych, a najdroższy z nich wyceniony został na 88,74 zł. Za jeden klucz Steam zapłacicie więc 8,87 zł. Czytaj więcej »"
+    },
     {
       "sourceName": "GRY-Online",
       "title": "Do połowy grudnia Game Pass dostanie 7 nowych gier, w tym 3 premierowe. Na koniec roku z abonamentu zniknie 13 tytułów",
@@ -243,105 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/806ea631a7f6168a820b/806ea631a7f6168a820b.jpg",
       "articleSlug": "689e4a78be6a",
       "articleBody": "W 2021 roku debiutowało Aeterna Noctis – metroidvaniowy tytuł od hiszpańskiego studia Aeternum Game Studios. Produkcja została ciepło przyjęta, zwłaszcza dzięki oszałamiającej, ręcznie malowanej, nieco mrocznej baśniowej grafice. Wprawdzie..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Path of Exile 2 szykuje się do wersji 1.0. Twórcy potwierdzili duże zmiany przed premierą",
-      "sourceUrl": "https://www.ppe.pl/news/435174/path-of-exile-2-szykuje-sie-do-wersji-1-0-tworcy-potwierdzili-duze-zmiany-przed-premiera.html",
-      "publishedAt": "2026-12-01T17:45+01:00",
-      "summary": "Grinding Gear Games przygotowuje „Path of Exile 2” do premiery wersji 1.0, ale nie wszystkie mechaniki i rodzaje uzbrojenia trafią do gry w tym terminie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/1d7274726b31a7ef0719/1d7274726b31a7ef0719.webp",
-      "articleSlug": "d3c6ea22256f",
-      "articleBody": "Grinding Gear Games przygotowuje „Path of Exile 2” do premiery wersji 1.0, ale nie wszystkie mechaniki i rodzaje uzbrojenia trafią do gry w tym terminie."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Pudełkowe Uncharted Kolekcja Dziedzictwo Złodziei na PS5 za 89 zł w RTV Euro AGD",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-uncharted-kolekcja-dziedzictwo-zlodziei-na-ps5-za-89-zl-w-rtv-euro-agd/",
-      "publishedAt": "2026-12-01T17:35+01:00",
-      "summary": "Choć pogoda za oknem nie sprzyja przygodom, zawsze możecie wybrać się w daleką podróż dzięki swoim konsolom. Pomoże Wam w tym gra Uncharted Kolekcja Dziedzictwo Złodziei, którą dorwiecie obecnie za 89 zł w RTV Euro AGD. Na płycie czeka na Was Uncharted 4: Kres Złodzieja oraz Uncharted: Zaginione Dziedzictwo. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2023/06/uncharted-ps5-miniaturka-scaled.jpg",
-      "articleSlug": "c192dbde94eb",
-      "articleBody": "Choć pogoda za oknem nie sprzyja przygodom, zawsze możecie wybrać się w daleką podróż dzięki swoim konsolom. Pomoże Wam w tym gra Uncharted Kolekcja Dziedzictwo Złodziei, którą dorwiecie obecnie za 89 zł w RTV Euro AGD. Na płycie czeka na Was Uncharted 4: Kres Złodzieja oraz Uncharted: Zaginione Dziedzictwo. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Polak ma szansę stać się Mistrzem Świata w Excelu. Już jutro zmierzy się z innymi zawodnikami w ćwierćfinale",
-      "sourceUrl": "https://cdaction.pl/newsy/polak-ma-szanse-stac-sie-mistrzem-swiata-w-excelu-juz-jutro-zmierzy-sie-z-innymi-zawodnikami-w-cwiercfinale/",
-      "publishedAt": "2026-12-01T17:30+01:00",
-      "summary": "Jeżeli zwycięzca krajowego turnieju przejdzie do finału, będzie drugim Polakiem, który tego dokonał.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Excel-1260x771.jpg",
-      "articleSlug": "a172c657aa78",
-      "articleBody": "Jeżeli zwycięzca krajowego turnieju przejdzie do finału, będzie drugim Polakiem, który tego dokonał."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Twórca strategii Manor Lords mówi „nie” głosom AI. Grzegorz Styczeń poleca inną, lepszą i w pełni „ludzką” metodę",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/tworca-strategii-manor-lords-mowi-nie-glosom-ai-grzegorz-styczen/z232526",
-      "publishedAt": "2026-12-01T17:18+01:00",
-      "summary": "Mniejsi deweloperzy nie są skazani jedynie na głosy wygenerowane przez AI w swoich grach. Twórca Manor Lords przypomniał o prostej alternatywie dla udźwiękowienia bohaterów niezależnej produkcji.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533837885.jpg",
-      "articleSlug": "b0670ddd9587",
-      "articleBody": "Mniejsi deweloperzy nie są skazani jedynie na głosy wygenerowane przez AI w swoich grach. Twórca Manor Lords przypomniał o prostej alternatywie dla udźwiękowienia bohaterów niezależnej produkcji."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Biedronka ma coś dla fanów Gran Turismo! I to za mniej niż 25 zł",
-      "sourceUrl": "https://www.ppe.pl/news/435187/biedronka-ma-cos-dla-fanow-gran-turismo-modele-porsche-mozna-kupic-za-mniej-niz-24-zl.html",
-      "publishedAt": "2026-12-01T17:16+01:00",
-      "summary": "W sklepach Biedronka można kupić modele samochodu Majorette Porsche Edition Deluxe Vision Gran Turismo w dwóch wariantach kolorystycznych - niebieskim i białym.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/413bf66ab3cd0cc07414/413bf66ab3cd0cc07414.jpg",
-      "articleSlug": "3ba6c75b4378",
-      "articleBody": "W sklepach Biedronka można kupić modele samochodu Majorette Porsche Edition Deluxe Vision Gran Turismo w dwóch wariantach kolorystycznych - niebieskim i białym."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Zestaw dla fanów Lovecrafta w GMG. Paczka 6 mrocznych gier na Steam za 39 zł + FBC: Firebreak gratis!",
-      "sourceUrl": "https://lowcygier.pl/bundle/zestaw-dla-fanow-lovecrafta-w-gmg-paczka-6-mrocznych-gier-na-steam-za-39-zl-fbc-firebreak-gratis/",
-      "publishedAt": "2026-12-01T17:06+01:00",
-      "summary": "Green Man Gaming rozpoczął dziś sprzedaż kolejnej paczki z grami. Pakiet MOUNTAINS OF MAD DEALS BUNDLE to 6 pozycji, które powinny przypaść do gustu miłośnikom Lovecrafta i szeroko pojętego horroru. Za pakiet zawierający m.in. Forgive Me Father i Lovecraft’s Untold Story musimy zapłacić 39 zł. Zakup paczki upoważnia Was do odebrania gratis klucza do FBC: Firebreak. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Bundle-GMG-logo-224x224.jpg",
-      "articleSlug": "52fcfeb95c89",
-      "articleBody": "Green Man Gaming rozpoczął dziś sprzedaż kolejnej paczki z grami. Pakiet MOUNTAINS OF MAD DEALS BUNDLE to 6 pozycji, które powinny przypaść do gustu miłośnikom Lovecrafta i szeroko pojętego horroru. Za pakiet zawierający m.in. Forgive Me Father i Lovecraft’s Untold Story musimy zapłacić 39 zł. Zakup paczki upoważnia Was do odebrania gratis klucza do FBC: Firebreak. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Sony chce przewidywać... rage quit graczy. Nowy patent może podpowiadać, jak pokonać trudnego bossa",
-      "sourceUrl": "https://www.ppe.pl/news/435181/sony-chce-przewidywac-rage-quit-graczy-nowy-patent-moze-podpowiadac-jak-pokonac-trudnego-bossa.html",
-      "publishedAt": "2026-12-01T17:02+01:00",
-      "summary": "Sony zgłosiło patent na system, który ma rozpoznawać, kiedy gracz jest bliski porzucenia rozgrywki z powodu frustracji. Technologia analizowałaby zachowanie użytkownika oraz jego postępy, aby przewidzieć ryzyko przedwczesnego wyłączenia gry i ...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/a6717be68f89cfb5d007/a6717be68f89cfb5d007-jpg-1600w.jpg",
-      "articleSlug": "a4ae6b2aa89a",
-      "articleBody": "Sony zgłosiło patent na system, który ma rozpoznawać, kiedy gracz jest bliski porzucenia rozgrywki z powodu frustracji. Technologia analizowałaby zachowanie użytkownika oraz jego postępy, aby przewidzieć ryzyko przedwczesnego wyłączenia gry i ..."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Projektant Skyrima zdradził po co w RPG-ach złe ścieżki, których prawie nikt nie używa",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/projektant-skyrima-zdradzil-po-co-w-rpg-ach-zle-sciezki-ktorych-p/z132525",
-      "publishedAt": "2026-12-01T16:58+01:00",
-      "summary": "Wywiad z deweloperem Bethesdy rzuca nieco światła na popularny sposób podejmowania decyzji w RPG. Granie złolem wcale nie jest tak powszechne, ale już sama możliwość wyboru wpływa korzystnie na odbiór gry.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533836617.jpg",
-      "articleSlug": "20dc0106a2b4",
-      "articleBody": "Wywiad z deweloperem Bethesdy rzuca nieco światła na popularny sposób podejmowania decyzji w RPG. Granie złolem wcale nie jest tak powszechne, ale już sama możliwość wyboru wpływa korzystnie na odbiór gry."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Serial Harry Potter ze świąteczną niespodzianką od HBO Max. Znamy szczegółowy harmonogram 1. sezonu",
-      "sourceUrl": "https://www.ppe.pl/news/435186/serial-harry-potter-ze-swiateczna-niespodzianka-od-hbo-max-znamy-szczegolowy-harmonogram-1-sezonu.html",
-      "publishedAt": "2026-12-01T16:54+01:00",
-      "summary": "Widzowie HBO Max mogą się już szykować na święta z Harrym Potterem. Warner Bros. Discovery ujawniło daty premiery wszystkich odcinków i potwierdziło miłą niespodziankę z racji debiutu w świątecznym okresie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/3ae740bf18ab48491282/3ae740bf18ab48491282.webp",
-      "articleSlug": "85147a4cd9f8",
-      "articleBody": "Widzowie HBO Max mogą się już szykować na święta z Harrym Potterem. Warner Bros. Discovery ujawniło daty premiery wszystkich odcinków i potwierdziło miłą niespodziankę z racji debiutu w świątecznym okresie."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -530,5 +530,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "75a83a1cc9585127dee4ca36b2041fc703d3785c80a5338e2e09399723b58a3a"
+  "editorialHash": "91569687512a1d22e020e4f98ef3aec0cd642cd808901cb1a705b36bfe8bc8e7"
 }
