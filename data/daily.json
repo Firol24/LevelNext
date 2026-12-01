@@ -1,18 +1,139 @@
 {
   "status": "rss-only",
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T10:01+01:00",
+  "updatedAt": "2026-12-01T11:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Henry Cavill powraca. Pierwsze zdjęcia z jego nowego widowiska science fiction ujawniają, w jaką rolę wcieli się były Superman",
-    "summary": "Wkrótce fani Henry’ego Cavilla będą mogli zobaczyć aktora w nowym widowisku science fiction. Są pierwsze zdjęcia z nadchodzącej produkcji.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/henry-cavill-powraca-pierwsze-zdjecia-z-jego-nowego-widowiska-sci/z232508",
-    "articleSlug": "990d1a52d589",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/533812426.jpg"
+    "title": "Po 14 latach twórcy fanowskiego remake'u Obliviona wreszcie podali ostateczne okno premiery. Tak naprawdę to kolejne opóźnienie, ale fani i tak czekają",
+    "summary": "Wiemy wreszcie, w jakim terminie zadebiutuje Skyblivion, czyli fanowski remake The Elder Scrolls IV: Oblivion.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/po-14-latach-tworcy-fanowskiego-remakeu-obliviona-wreszcie-podali/z03250f",
+    "articleSlug": "e5b138dcf867",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/533817011.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "Po 14 latach twórcy fanowskiego remake'u Obliviona wreszcie podali ostateczne okno premiery. Tak naprawdę to kolejne opóźnienie, ale fani i tak czekają",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/po-14-latach-tworcy-fanowskiego-remakeu-obliviona-wreszcie-podali/z03250f",
+      "publishedAt": "2026-12-01T11:30+01:00",
+      "summary": "Wiemy wreszcie, w jakim terminie zadebiutuje Skyblivion, czyli fanowski remake The Elder Scrolls IV: Oblivion.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533817011.jpg",
+      "articleSlug": "e5b138dcf867",
+      "articleBody": "Wiemy wreszcie, w jakim terminie zadebiutuje Skyblivion, czyli fanowski remake The Elder Scrolls IV: Oblivion."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Jutro wraca jeden z najlepszych seriali kryminalnych Apple TV, a serwis już teraz podjął decyzję o kontynuacji polecanego przez 92% krytyków „uzależniającego” widowiska",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/jutro-na-apple-tv-wraca-malpi-biznes-apple-tv-wlasnie-zamowilo-3/z332509",
+      "publishedAt": "2026-12-01T11:20+01:00",
+      "summary": "Apple TV nie trzymało fanów długo w niepewności i jeszcze przed premierą drugiego sezonu lubianego serialu kryminalno-komediowego, Małpiego biznesu, podjęło decyzję w sprawie przyszłości tego tytułu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533813590.jpg",
+      "articleSlug": "bb727be50f93",
+      "articleBody": "Apple TV nie trzymało fanów długo w niepewności i jeszcze przed premierą drugiego sezonu lubianego serialu kryminalno-komediowego, Małpiego biznesu, podjęło decyzję w sprawie przyszłości tego tytułu."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "„Byłbym zaskoczony, gdyby było to RDR 3”. Weteran Rockstar Games ma kiepskie przeczucia co do przyszłości firmy po GTA 6",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/bylbym-zaskoczony-gdyby-bylo-to-rdr-3-weteran-rockstar-games-ma-k/zc3250b",
+      "publishedAt": "2026-12-01T11:20+01:00",
+      "summary": "Były pracownik Rockstar Games uważa, że studio wie już, nad jaką grą będzie pracować po GTA 6. Nie wydaje mu się jednak, żeby było to Red Dead Redemption 3.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533815129.jpg",
+      "articleSlug": "1b8cf5ca8ac0",
+      "articleBody": "Były pracownik Rockstar Games uważa, że studio wie już, nad jaką grą będzie pracować po GTA 6. Nie wydaje mu się jednak, żeby było to Red Dead Redemption 3."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Twórca Stardew Valley wrzucił do sieci jeden obrazek. Fani oszaleli, bo najbardziej znienawidzony NPC może mieć poważne kłopoty",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/tworca-stardew-valley-wrzucil-do-sieci-jeden-obrazek-fani-oszalel/zd3250c",
+      "publishedAt": "2026-12-01T11:08+01:00",
+      "summary": "Stardew Valley może nieco popsuć nastrój (i sklep) jednego z bohaterów tej popularnej gry.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533815369.jpg",
+      "articleSlug": "962165ae9109",
+      "articleBody": "Stardew Valley może nieco popsuć nastrój (i sklep) jednego z bohaterów tej popularnej gry."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Ruszyło głosowanie na najlepszą grę 2026 roku. W komentarzach wbrew pozorom nie dominuje GTA 6",
+      "sourceUrl": "https://www.ppe.pl/news/435128/ruszylo-glosowanie-na-najlepsza-gre-2026-roku-w-komentarzach-wbrew-pozorom-nie-dominuje-gta-6.html",
+      "publishedAt": "2026-12-01T10:56+01:00",
+      "summary": "Jedną z najważniejszych kategorii gali The Game Awards jest \"Player's Voice\". Bo tutaj o wszystkim decydują gracze.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/bfe38437ca2f76924408/bfe38437ca2f76924408.jpg",
+      "articleSlug": "24f69d769d30",
+      "articleBody": "Jedną z najważniejszych kategorii gali The Game Awards jest \"Player's Voice\". Bo tutaj o wszystkim decydują gracze."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Zbliżają się Mikołajki i Gwiazdka. Kup klocki LEGO taniej o 30 zł na Allegro z kuponem",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/zblizaja-sie-mikolajki-i-gwiazdka-kup-klocki-lego-taniej-o-30-zl-na-allegro-z-kuponem/",
+      "publishedAt": "2026-12-01T10:48+01:00",
+      "summary": "Ledwo skończyło się czarnopiątkowe szaleństwo, a już trzeba wkroczyć w kolejny etap zakupowej gorączki. Święta już za trzy tygodnie, a w niedzielę Mikołajki. Macie więc chwilę, by kupić prezenty. Jeśli chcecie obdarować kogoś zestawem LEGO, na Allegro przez 3 dni możecie skorzystać z kuponu ZABAWKI30 , który obniży cenę zamówienia za min. 200 zł o 30 złotych. Wybraliśmy dla Was z morza ofert kilka najciekawszych. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/lego-allegro-mikolajki-zabawki30-1b-224x224.jpg",
+      "articleSlug": "5eeb6412b199",
+      "articleBody": "Ledwo skończyło się czarnopiątkowe szaleństwo, a już trzeba wkroczyć w kolejny etap zakupowej gorączki. Święta już za trzy tygodnie, a w niedzielę Mikołajki. Macie więc chwilę, by kupić prezenty. Jeśli chcecie obdarować kogoś zestawem LEGO, na Allegro przez 3 dni możecie skorzystać z kuponu ZABAWKI30 , który obniży cenę zamówienia za min. 200 zł o 30 złotych. Wybraliśmy dla Was z morza ofert kilka najciekawszych. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nowa aktualizacja GTA 6 nie poprawiła tego elementu. Rockstar Games nie odrobił pracy domowej",
+      "sourceUrl": "https://www.ppe.pl/news/435132/nowa-aktualizacja-gta-6-nie-poprawila-tego-elementu-rockstar-games-nie-odrobil-pracy-domowej.html",
+      "publishedAt": "2026-12-01T10:48+01:00",
+      "summary": "Najnowsza, wielka aktualizacja do Grand Theft Auto 6 wycięła z gry ponad setkę różnych błędów i popsuła humor chociażby fanom słynnego triku z rozebraną Lucią, ale wygląda na to, że Rockstar przeoczył jedną naprawdę grubą sprawę.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/fd08cd9413e87673c0a7/fd08cd9413e87673c0a7.webp",
+      "articleSlug": "95c60c823464",
+      "articleBody": "Najnowsza, wielka aktualizacja do Grand Theft Auto 6 wycięła z gry ponad setkę różnych błędów i popsuła humor chociażby fanom słynnego triku z rozebraną Lucią, ale wygląda na to, że Rockstar przeoczył jedną naprawdę grubą sprawę."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "21 ekspertów od szyfrowania wydało oświadczenie po przełomie AI. Dane w sieci są bezpieczne, ale to sygnał ostrzegawczy",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/21-ekspertow-od-szyfrowania-przygotowuje-sie-na-wazne-ogloszenie/zf324ea",
+      "publishedAt": "2026-12-01T10:40+01:00",
+      "summary": "Obawy o złamanie zabezpieczeń internetu czy sieci Bitcoina nie potwierdziły się. Odkrycie modeli AI od Anthropica nie zagraża dziś użytkownikom, ale eksperci zalecają czujność.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533734368.jpg",
+      "articleSlug": "51c3972931d3",
+      "articleBody": "Obawy o złamanie zabezpieczeń internetu czy sieci Bitcoina nie potwierdziły się. Odkrycie modeli AI od Anthropica nie zagraża dziś użytkownikom, ale eksperci zalecają czujność."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Rockstar potwierdza, że GTA 6 zostało stworzone z myślą o dalszej rozbudowie. Chodzi o tryb online czy fabularne DLC?",
+      "sourceUrl": "https://cdaction.pl/newsy/rockstar-potwierdza-ze-gta-6-zostalo-stworzone-z-mysla-o-dalszej-rozbudowie-chodzi-o-tryb-online-czy-fabularne-dlc/",
+      "publishedAt": "2026-12-01T10:30+01:00",
+      "summary": "Słowa Stephena Donkina rozbudziły wyobraźnię fanów.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/GTA-6-Lucia-1.jpg",
+      "articleSlug": "5dfeeff357fd",
+      "articleBody": "Słowa Stephena Donkina rozbudziły wyobraźnię fanów."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Pudełkowe REANIMAL Deluxe Edition na Nintendo Switch 2 za 137,50 zł w Amazon PL",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-reanimal-deluxe-edition-na-nintendo-switch-2-za-13750-zl-w-amazon-pl/",
+      "publishedAt": "2026-12-01T10:28+01:00",
+      "summary": "W ofercie polskiego oddziału sklepu Amazon znajdziecie REANIMAL Deluxe Edition w niższej cenie. Przygodówka utrzymana w klimacie grozy, opracowana przez zespół Tarsier Studios, może być wasza za 137,50 zł. Jest to wersja przeznaczona na konsole Nintendo Switch 2, a do tego zawiera Season Pass i bonus przedsprzedażowy. Pudełko posiada okładkę w języku niemieckim. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/02/Przeglad-ofert-na-REANIMAL_-cena-premiera-edycje.-Nowa-gra-tworcow-Little-Nightmares_obraz104-224x224.jpg",
+      "articleSlug": "0751b5369e49",
+      "articleBody": "W ofercie polskiego oddziału sklepu Amazon znajdziecie REANIMAL Deluxe Edition w niższej cenie. Przygodówka utrzymana w klimacie grozy, opracowana przez zespół Tarsier Studios, może być wasza za 137,50 zł. Jest to wersja przeznaczona na konsole Nintendo Switch 2, a do tego zawiera Season Pass i bonus przedsprzedażowy. Pudełko posiada okładkę w języku niemieckim. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "NVIDIA z kolejnymi OGROMNYMI problemami. Ludzie tracą oszczędności",
+      "sourceUrl": "https://www.ppe.pl/news/435131/nvidia-z-kolejnymi-ogromnymi-problemami-ludzie-traca-oszczednosci.html",
+      "publishedAt": "2026-12-01T10:26+01:00",
+      "summary": "Nad Nvidią najwyraźniej zawisło ostatnio jakieś fatum, bo gigant od kart graficznych i sztucznej inteligencji nie może złapać nawet chwili spokoju. Ledwo opadł pierwszy kurz po głośnym zamieszaniu wokół Jensena Huanga i jego powrocie ogłosz...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/08c389fe14066e599a09/08c389fe14066e599a09.jpg",
+      "articleSlug": "e21e8948478b",
+      "articleBody": "Nad Nvidią najwyraźniej zawisło ostatnio jakieś fatum, bo gigant od kart graficznych i sztucznej inteligencji nie może złapać nawet chwili spokoju. Ledwo opadł pierwszy kurz po głośnym zamieszaniu wokół Jensena Huanga i jego powrocie ogłosz..."
+    },
     {
       "sourceName": "GRY-Online",
       "title": "Henry Cavill powraca. Pierwsze zdjęcia z jego nowego widowiska science fiction ujawniają, w jaką rolę wcieli się były Superman",
@@ -34,6 +155,28 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533812211.jpg",
       "articleSlug": "f81a18e74912",
       "articleBody": "Steam Next Fest musi przejść duże zmiany, nim Valve da twórcom gier kolejną szansę na wypromowanie swoich dzieło wersjami demo."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Motywy z kultowych filmów w GTA 6. Pokazujemy, jak zgarnąć samochód i broń z \"Człowieka z Blizną\"",
+      "sourceUrl": "https://www.ppe.pl/news/435129/motywy-z-kultowych-filmow-w-gta-6-prezentujemy-jak-zgarnac-samochod-i-bron-z-czlowieka-z-blizna.html",
+      "publishedAt": "2026-12-01T10:10+01:00",
+      "summary": "W GTA 6 można zgarnąć na stałe \"czołg\", ale to małe piwo (bezalkoholowe). W projekcie Rockstar aż roi się od innych smaczków, które są często związane z kultowymi filmami.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/312b6ec2708e993da453/312b6ec2708e993da453.jpg",
+      "articleSlug": "0a2319eb377a",
+      "articleBody": "W GTA 6 można zgarnąć na stałe \"czołg\", ale to małe piwo (bezalkoholowe). W projekcie Rockstar aż roi się od innych smaczków, które są często związane z kultowymi filmami."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Naga Lucia z GTA 6 zniknęła. Rockstar Games wyłącza graczom kolejną funkcję",
+      "sourceUrl": "https://www.ppe.pl/news/435119/naga-lucia-z-gta-6-zniknela-rockstar-games-wylacza-graczom-kolejna-funkcje.html",
+      "publishedAt": "2026-12-01T10:02+01:00",
+      "summary": "30 listopada Grand Theft Auto 6 dostało na PlayStation 5 oraz Xboksach Series X/S swoją drugą dużą aktualizację, która posprzątała ponad setkę różnych błędów. I choć na pierwszy rzut oka najważniejsze powinny być poprawki płynności c...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/63e7f6ce753eadda21ed/63e7f6ce753eadda21ed-jpg-1600w.jpg",
+      "articleSlug": "6094af21bdd4",
+      "articleBody": "30 listopada Grand Theft Auto 6 dostało na PlayStation 5 oraz Xboksach Series X/S swoją drugą dużą aktualizację, która posprzątała ponad setkę różnych błędów. I choć na pierwszy rzut oka najważniejsze powinny być poprawki płynności c..."
     },
     {
       "sourceName": "CD-Action",
@@ -199,149 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/1260732720edcc1d9908/1260732720edcc1d9908.jpg",
       "articleSlug": "50b8770f9bb4",
       "articleBody": "W ramach nowej promocji w sklepie internetowym RTV Euro AGD możemy kupić taniej o 50 zł powerbanka firmy Baseus."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Gothic 1 Remake na PS5/XSX/PC od 109 zł zamiast 189 zł",
-      "sourceUrl": "https://www.ppe.pl/promocje/gry/promocje/435122/gothic-1-remake-na-ps5-xsx-pc-od-109-zl-zamiast-189-zl.html",
-      "publishedAt": "2026-12-01T08:53+01:00",
-      "summary": "Zauważyliśmy, że wydawca gry Gothic 1 Remake postanowił świętować premierę GTA 6... zniżką na Gothic 1 Remake.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/cc576757ab799e7a54cc/cc576757ab799e7a54cc.png",
-      "articleSlug": "2db8ef725bed",
-      "articleBody": "Zauważyliśmy, że wydawca gry Gothic 1 Remake postanowił świętować premierę GTA 6... zniżką na Gothic 1 Remake."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Promocja na Apple iPhone 18 Pro na Allegro. Model 256GB już za 5954 zł!",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/promocja-na-apple-iphone-18-pro-na-allegro-model-256gb-juz-za-5954-zl/",
-      "publishedAt": "2026-12-01T08:40+01:00",
-      "summary": "Bezpośrednio na Allegro pojawiła się promocja na najnowszy smartfon z logo Apple. W ramach oferty cena iPhone 18 Pro z 256GB pamięci, w wersji kolorystycznej Burgund, została obniżona do 5954,13 zł. Urządzenie zostało wyposażone w aparat główny Fusion 48 MP, 6‑rdzeniowy procesor A20 Pro oraz wyświetlacz Super Retina XDR o przekątnej 6.3″. Pojawił się także model w kolorze czarnym, kosztujący 5991,01 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Promocja-na-Apple-iPhone-18-Pro-na-Allegro.-Model-256GB-Burgund-juz-za-607948-zl_miniaturka-224x224.jpg",
-      "articleSlug": "a858a3dbcff4",
-      "articleBody": "Bezpośrednio na Allegro pojawiła się promocja na najnowszy smartfon z logo Apple. W ramach oferty cena iPhone 18 Pro z 256GB pamięci, w wersji kolorystycznej Burgund, została obniżona do 5954,13 zł. Urządzenie zostało wyposażone w aparat główny Fusion 48 MP, 6‑rdzeniowy procesor A20 Pro oraz wyświetlacz Super Retina XDR o przekątnej 6.3″. Pojawił się także model w kolorze czarnym, kosztujący 5991,01 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "PvE wraca do ARC Raiders. Embark Studios ujawniło konkretną datę dodania nowego trybu",
-      "sourceUrl": "https://cdaction.pl/newsy/pve-wraca-do-arc-raiders-embark-studios-ujawnilo-konkretna-date-dodania-nowego-trybu/",
-      "publishedAt": "2026-12-01T08:30+01:00",
-      "summary": "Developerzy zdecydowali się posłuchać społeczności.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/arc-raiders-9437.jpg",
-      "articleSlug": "bb887c7f2918",
-      "articleBody": "Developerzy zdecydowali się posłuchać społeczności."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Czekacie na kolejny Steam Next Fest? To przestańcie, bo Valve właśnie go odwołało",
-      "sourceUrl": "https://cdaction.pl/newsy/czekacie-na-kolejny-steam-next-fest-to-przestancie-bo-valve-wlasnie-go-odwolalo/",
-      "publishedAt": "2026-12-01T08:05+01:00",
-      "summary": "Spieszmy się kochać Festiwal Dem, tak szybko odchodzi. Zostaje po nich AI slop i nie jeden smutny chłop.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/steam-next-fest-3922.jpg",
-      "articleSlug": "cf67dffd37e4",
-      "articleBody": "Spieszmy się kochać Festiwal Dem, tak szybko odchodzi. Zostaje po nich AI slop i nie jeden smutny chłop."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Kolejna gra Rockstar Games potwierdzona przez napisy końcowe GTA 6? Gracze mają zaskakującą teorię",
-      "sourceUrl": "https://www.ppe.pl/news/435073/kolejna-gra-rockstar-games-potwierdzona-przez-napisy-koncowe-gta-6-gracze-maja-zaskakujaca-teorie.html",
-      "publishedAt": "2026-12-01T07:50+01:00",
-      "summary": "Fani Rockstar Games nie przestają tworzyć ciekawych teorii… nawet po premierze GTA 6. Najnowsza jest związana z napisami końcowymi i kolejnym projektem studia.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/b8569acd8077120aa26b/b8569acd8077120aa26b.webp",
-      "articleSlug": "6c96a4e295e4",
-      "articleBody": "Fani Rockstar Games nie przestają tworzyć ciekawych teorii… nawet po premierze GTA 6. Najnowsza jest związana z napisami końcowymi i kolejnym projektem studia."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "PS5 i Xboksy masowo trafiają do naprawy po GTA 6. Polski specjalista bije na alarm",
-      "sourceUrl": "https://www.ppe.pl/news/435072/ps5-i-xboksy-masowo-trafiaja-do-naprawy-po-gta-6-polski-specjalista-bije-na-alarm.html",
-      "publishedAt": "2026-12-01T07:25+01:00",
-      "summary": "Kolejni gracze nie mogą cieszyć się rozgrywką w GTA 6, ponieważ po premierze najnowszej produkcji Rockstar Games pojawia się coraz więcej doniesień o poważnych problemach z konsolami. Przegrzewanie, nagłe wyłączanie sprzętu, a nawet całkow...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/18734f130a0d035d2ad6/18734f130a0d035d2ad6.jpg",
-      "articleSlug": "e217f9e43984",
-      "articleBody": "Kolejni gracze nie mogą cieszyć się rozgrywką w GTA 6, ponieważ po premierze najnowszej produkcji Rockstar Games pojawia się coraz więcej doniesień o poważnych problemach z konsolami. Przegrzewanie, nagłe wyłączanie sprzętu, a nawet całkow..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Masz tę aplikację? USUŃ JĄ JAK NAJSZYBCIEJ! Wykrada zdjęcia i filmy",
-      "sourceUrl": "https://www.ppe.pl/news/435071/masz-te-aplikacje-usun-ja-jak-najszybciej-wykrada-zdjecia-i-filmy.html",
-      "publishedAt": "2026-12-01T07:05+01:00",
-      "summary": "Przez pół roku w oficjalnym sklepie Apple można było pobrać aplikację, która zamiast pomagać użytkownikom, potajemnie zbierała ich prywatne dane. Program miał służyć do diagnostyki sieci komórkowej, ale w rzeczywistości pozwalał między...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/200621fdb570f55fcd6a/200621fdb570f55fcd6a.webp",
-      "articleSlug": "2d3a68b40660",
-      "articleBody": "Przez pół roku w oficjalnym sklepie Apple można było pobrać aplikację, która zamiast pomagać użytkownikom, potajemnie zbierała ich prywatne dane. Program miał służyć do diagnostyki sieci komórkowej, ale w rzeczywistości pozwalał między..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Rockstar odebrało graczom GTA 6 nowy tryb. Wystarczyło kilka godzin, by fani go odblokowali",
-      "sourceUrl": "https://www.ppe.pl/news/435070/rockstar-odebralo-graczom-gta-6-nowy-tryb-wystarczylo-kilka-godzin-by-fani-go-odblokowali.html",
-      "publishedAt": "2026-12-01T06:40+01:00",
-      "summary": "Gracze GTA 6 znaleźli sposób na odblokowanie trybu pierwszoosobowego, choć Rockstar Games oficjalnie nie udostępniło takiej możliwości. Deweloperzy postanowili jednak szybko zareagować i we wczorajszej aktualizacji zablokowali błąd pozwalając...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/e123b9e027e5bd096949/e123b9e027e5bd096949.jpg",
-      "articleSlug": "d7917b2da2ba",
-      "articleBody": "Gracze GTA 6 znaleźli sposób na odblokowanie trybu pierwszoosobowego, choć Rockstar Games oficjalnie nie udostępniło takiej możliwości. Deweloperzy postanowili jednak szybko zareagować i we wczorajszej aktualizacji zablokowali błąd pozwalając..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "PS Plus na grudzień od dzisiaj! Hit Microsoftu w abonamencie Sony",
-      "sourceUrl": "https://www.ppe.pl/news/435067/ps-plus-na-grudzien-od-dzisiaj-hit-microsoftu-w-abonamencie-sony.html",
-      "publishedAt": "2026-12-01T06:16+01:00",
-      "summary": "Sony rozpoczyna grudzień od udostępnienia kolejnych gier w PlayStation Plus! Już dzisiaj subskrybenci PS Plus Essential mogą sięgnąć po trzy produkcje, które reprezentują zupełnie różne gatunki.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/22f154ed4e9769491a05/22f154ed4e9769491a05.jpg",
-      "articleSlug": "7a95c1f19029",
-      "articleBody": "Sony rozpoczyna grudzień od udostępnienia kolejnych gier w PlayStation Plus! Już dzisiaj subskrybenci PS Plus Essential mogą sięgnąć po trzy produkcje, które reprezentują zupełnie różne gatunki."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Netflix przejął MEGA HIT na podstawie powieści Stephena Kinga. Widzowie zobaczą wszystkie 30 odcinków",
-      "sourceUrl": "https://www.ppe.pl/news/435066/netflix-przejal-mega-hit-na-podstawie-powiesci-stephena-kinga-widzowie-zobacza-wszystkie-30-odcinkow.html",
-      "publishedAt": "2026-12-01T05:43+01:00",
-      "summary": "Netflix przygotował znakomitą propozycję na początek miesiąca! Widzowie mogą już sięgnąć po jeden z najlepiej ocenianych thrillerów kryminalnych ostatnich lat, który przed laty zachwycił recenzentów i zdobył uznanie miłośników mocnych,...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/d53b8b42f91cc9ec20bb/d53b8b42f91cc9ec20bb.jpg",
-      "articleSlug": "905ba23571e5",
-      "articleBody": "Netflix przygotował znakomitą propozycję na początek miesiąca! Widzowie mogą już sięgnąć po jeden z najlepiej ocenianych thrillerów kryminalnych ostatnich lat, który przed laty zachwycił recenzentów i zdobył uznanie miłośników mocnych,..."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Krytykował grę, bo była totalną porażką. Teraz może stracić dom. Dramat youtubera, który miał sabotować MindsEye",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/krytykowal-gre-bo-byla-totalna-porazka-teraz-moze-stracic-dom-dra/z0324fa",
-      "publishedAt": "2026-11-30T17:42+01:00",
-      "summary": "Upadające studio Build a Rocket Boy najwyraźniej szuka ratunku na sali sądowej. Brytyjski youtuber twierdzi, że twórcy MindsEye domagają się od niego ogromnej sumy pieniędzy za rzekomy sabotaż gry.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533752844.jpg",
-      "articleSlug": "b3ca864786dc",
-      "articleBody": "Upadające studio Build a Rocket Boy najwyraźniej szuka ratunku na sali sądowej. Brytyjski youtuber twierdzi, że twórcy MindsEye domagają się od niego ogromnej sumy pieniędzy za rzekomy sabotaż gry."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Bethesda zmusza pracowników Obsidiana do pracy nad nowym Falloutem? Jest odpowiedź",
-      "sourceUrl": "https://www.ppe.pl/news/435029/bethesda-zmusza-pracownikow-obsidiana-do-pracy-nad-nowym-falloutem-jest-odpowiedz.html",
-      "publishedAt": "2026-11-30T17:31+01:00",
-      "summary": "Obsidian Entertainment może pracować nad nową odsłoną „Fallouta”, ale okoliczności, w jakich studio otrzymało to zadanie, wzbudziły sporo pytań.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/07f982c2e45f62e72ddf/07f982c2e45f62e72ddf.webp",
-      "articleSlug": "234a1e7038bd",
-      "articleBody": "Obsidian Entertainment może pracować nad nową odsłoną „Fallouta”, ale okoliczności, w jakich studio otrzymało to zadanie, wzbudziły sporo pytań."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Czy to najgorszy zestaw w historii LEGO? Fani klocków wracają do modelu, który słusznie zapomniano",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/czy-to-najgorszy-zestaw-w-historii-lego-fani-klockow-wracaja-do-m/z8324f9",
-      "publishedAt": "2026-11-30T17:31+01:00",
-      "summary": "LEGO może pochwalić się całą masą ciekawych i pięknych zestawów, ale co z tymi na drugiej stronie spektrum? Ten z 2011 roku ma duże szanse, by wygrać tę rywalizację.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533752241.jpg",
-      "articleSlug": "f0fffa1cc088",
-      "articleBody": "LEGO może pochwalić się całą masą ciekawych i pięknych zestawów, ale co z tymi na drugiej stronie spektrum? Ten z 2011 roku ma duże szanse, by wygrać tę rywalizację."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -530,5 +530,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "91569687512a1d22e020e4f98ef3aec0cd642cd808901cb1a705b36bfe8bc8e7"
+  "editorialHash": "75a83a1cc9585127dee4ca36b2041fc703d3785c80a5338e2e09399723b58a3a"
 }
