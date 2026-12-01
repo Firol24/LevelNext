@@ -1,18 +1,95 @@
 {
   "status": "rss-only",
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T19:01+01:00",
+  "updatedAt": "2026-12-01T20:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Action sprzedaje konsole retro za grosze! Nawet 100 gier w kieszonkowym wydaniu za mniej niż 13 zł",
-    "summary": "Nie musicie wydawać setki złotych na przenośną konsolę, żeby przypomnieć sobie klimat retro z dawnych lat.",
-    "sourceUrl": "https://www.ppe.pl/news/435185/action-sprzedaje-konsole-retro-za-grosze-nawet-100-gier-w-kieszonkowym-wydaniu-za-mniej-niz-13-zl.html",
-    "articleSlug": "d7088262a50a",
-    "imageUrl": "https://pliki.ppe.pl/storage/36062732b1e23df2271d/36062732b1e23df2271d.jpg"
+    "title": "Do połowy grudnia Game Pass dostanie 7 nowych gier, w tym 3 premierowe. Na koniec roku z abonamentu zniknie 13 tytułów",
+    "summary": "FreeStyle Football 2, A Game About Digging A Hole Together i There Are No Ghosts at the Grand – takie 3 premierowe gry trafią do Game Passa w pierwszej połowie grudnia. Poza tym dostaniemy m.in. The Precinct oraz Schedule I.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/do-polowy-grudnia-game-pass-dostanie-7-nowych-gier-w-tym-3-premie/zd3252a",
+    "articleSlug": "7ac810475a67",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/533848887.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "Do połowy grudnia Game Pass dostanie 7 nowych gier, w tym 3 premierowe. Na koniec roku z abonamentu zniknie 13 tytułów",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/do-polowy-grudnia-game-pass-dostanie-7-nowych-gier-w-tym-3-premie/zd3252a",
+      "publishedAt": "2026-12-01T20:21+01:00",
+      "summary": "FreeStyle Football 2, A Game About Digging A Hole Together i There Are No Ghosts at the Grand – takie 3 premierowe gry trafią do Game Passa w pierwszej połowie grudnia. Poza tym dostaniemy m.in. The Precinct oraz Schedule I.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533848887.jpg",
+      "articleSlug": "7ac810475a67",
+      "articleBody": "FreeStyle Football 2, A Game About Digging A Hole Together i There Are No Ghosts at the Grand – takie 3 premierowe gry trafią do Game Passa w pierwszej połowie grudnia. Poza tym dostaniemy m.in. The Precinct oraz Schedule I."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Za 7 dni popularna strzelanka zmieni się na zawsze. Tego chcieli gracze, ale nowy tryb ARC Raiders będzie mocno ograniczony",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/za-7-dni-popularna-strzelanka-zmieni-sie-na-zawsze-tego-chcieli-g/z532529",
+      "publishedAt": "2026-12-01T20:05+01:00",
+      "summary": "Październikowe testy pokazały, że w ARC Raiders jest miejsce na spokojniejszą zabawę, pozbawioną polowania na innych graczy. Embark Studios wyciągnęło wnioski z opinii społeczności i wkrótce wprowadzi PvE na stałe, choć nie obyło się bez kilku zmian.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533847866.jpg",
+      "articleSlug": "f08bcc1f7224",
+      "articleBody": "Październikowe testy pokazały, że w ARC Raiders jest miejsce na spokojniejszą zabawę, pozbawioną polowania na innych graczy. Embark Studios wyciągnęło wnioski z opinii społeczności i wkrótce wprowadzi PvE na stałe, choć nie obyło się bez kilku zmian."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Seth Rogen wraca z kolejnymi żartami z Hollywood! Apple TV podało datę premiery 2. sezonu The Studio",
+      "sourceUrl": "https://www.ppe.pl/news/435214/seth-rogen-wraca-z-kolejnymi-zartami-z-hollywood-apple-tv-podalo-date-premiery-2-sezonu-the-studio.html",
+      "publishedAt": "2026-12-01T20:00+01:00",
+      "summary": "Przygotujcie się na kolejną porcję żartów i szpilek wbijanych w branżę filmową w ramach popularnego serialu. Studio już wkrótce powróci z kolejnymi odcinkami.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/5c342ac15e18d1173640/5c342ac15e18d1173640.jpg",
+      "articleSlug": "d07b261b2ee2",
+      "articleBody": "Przygotujcie się na kolejną porcję żartów i szpilek wbijanych w branżę filmową w ramach popularnego serialu. Studio już wkrótce powróci z kolejnymi odcinkami."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "To ostatnia dostawa gier do Xbox Game Pass w tym roku. Poznaliśmy grudniową rozpiskę",
+      "sourceUrl": "https://lowcygier.pl/subskrypcje/to-ostatnia-dostawa-gier-do-xbox-game-pass-w-tym-roku-poznalismy-grudniowa-rozpiske/",
+      "publishedAt": "2026-12-01T19:50+01:00",
+      "summary": "Microsoft właśnie zaprezentował nam ostatnie gry, które trafią do poszczególnych progów subskrypcji Xbox Game Pass w tym roku. Na liście nie znajdziecie wielkich hitów, ale za to w nasze ręce wpadnie kilka sympatycznie wyglądających produkcji AA i indyków. Po szczegóły zapraszamy do dalszej części wpisu. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Freestyle-Football-2-Game-Pass-logo-224x224.jpg",
+      "articleSlug": "adeda6627a3d",
+      "articleBody": "Microsoft właśnie zaprezentował nam ostatnie gry, które trafią do poszczególnych progów subskrypcji Xbox Game Pass w tym roku. Na liście nie znajdziecie wielkich hitów, ale za to w nasze ręce wpadnie kilka sympatycznie wyglądających produkcji AA i indyków. Po szczegóły zapraszamy do dalszej części wpisu. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Znakomite survivalowe RPG z otwartym światem osiąga potężny kamień milowy. Enshrouded dostało pierwsze płatne DLC",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/znakomite-survivalowe-rpg-z-otwartym-swiatem-osiaga-potezny-kamie/z432528",
+      "publishedAt": "2026-12-01T19:31+01:00",
+      "summary": "Fani Enshrouded mogą zapoznać się ze świeżą „mapą drogową” gry. Twórcy ujawnili w niej swoje plany na 2027 rok.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533845873.jpg",
+      "articleSlug": "41500133400a",
+      "articleBody": "Fani Enshrouded mogą zapoznać się ze świeżą „mapą drogową” gry. Twórcy ujawnili w niej swoje plany na 2027 rok."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nintendo zaskoczyło. Najnowszy exclusive na Switcha 2 nie wyjdzie na tradycyjnym kartridżu",
+      "sourceUrl": "https://www.ppe.pl/news/435200/nintendo-zaskoczylo-najnowszy-exclusive-na-switcha-2-nie-wyjdzie-na-tradycyjnym-kartridzu.html",
+      "publishedAt": "2026-12-01T19:30+01:00",
+      "summary": "Kilka godzin temu poznaliśmy nową grę na wyłączność Switcha 2. Kirby and the World Beyond to dla Nintendo kolejna duża produkcja, która zadebiutuje w przyszłym roku. Okazuje się jednak, że Japończycy zdecydowali się na zaskakujący ruch.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/7f6be0bf74b1adbac3a5/7f6be0bf74b1adbac3a5.jpg",
+      "articleSlug": "e0f8cfed47f7",
+      "articleBody": "Kilka godzin temu poznaliśmy nową grę na wyłączność Switcha 2. Kirby and the World Beyond to dla Nintendo kolejna duża produkcja, która zadebiutuje w przyszłym roku. Okazuje się jednak, że Japończycy zdecydowali się na zaskakujący ruch."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Zestaw Humble Choice Grudzień 2026 już dostępny! Doom The Dark Ages + 8 gier Steam za 58 zł",
+      "sourceUrl": "https://lowcygier.pl/bundle/zestaw-humble-choice-grudzien-2026-juz-dostepny-doom-the-dark-ages-8-gier-steam-za-58-zl/",
+      "publishedAt": "2026-12-01T19:16+01:00",
+      "summary": "Przyszła pora na ostatnią w tym roku paczuchę z grami Humble Choice. Grudniowa odsłona wyjątkowo przyniosła nam aż dziewięć gier, w tym jedną aktywującą się na Battle.net. I niestety chodzi o główną atrakcję tego miesiąca, czyli DOOM The Dark Ages. Całość oferowana jest w standardowej cenie €12.99 (57,65 zł). Czas na dokonanie zakupu macie do 5 stycznia, do godziny 18:59. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2023/09/Humble-Choice-new_miniaturka-224x224.jpg",
+      "articleSlug": "60eb397efb02",
+      "articleBody": "Przyszła pora na ostatnią w tym roku paczuchę z grami Humble Choice. Grudniowa odsłona wyjątkowo przyniosła nam aż dziewięć gier, w tym jedną aktywującą się na Battle.net. I niestety chodzi o główną atrakcję tego miesiąca, czyli DOOM The Dark Ages. Całość oferowana jest w standardowej cenie €12.99 (57,65 zł). Czas na dokonanie zakupu macie do 5 stycznia, do godziny 18:59. Czytaj więcej »"
+    },
     {
       "sourceName": "PPE",
       "title": "Action sprzedaje konsole retro za grosze! Nawet 100 gier w kieszonkowym wydaniu za mniej niż 13 zł",
@@ -265,83 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/3ae740bf18ab48491282/3ae740bf18ab48491282.webp",
       "articleSlug": "85147a4cd9f8",
       "articleBody": "Widzowie HBO Max mogą się już szykować na święta z Harrym Potterem. Warner Bros. Discovery ujawniło daty premiery wszystkich odcinków i potwierdziło miłą niespodziankę z racji debiutu w świątecznym okresie."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Citizen Sleeper może doczekać się komiksów lub serialu animowanego. „Dla mnie to istnieje teraz poza grami wideo”",
-      "sourceUrl": "https://cdaction.pl/newsy/citizen-sleeper-moze-doczekac-sie-komiksow-lub-serialu-animowanego-dla-mnie-to-istnieje-teraz-poza-grami-wideo/",
-      "publishedAt": "2026-12-01T16:45+01:00",
-      "summary": "Ciekawe wieści dla fanów.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Citizen-Sleeper.jpg",
-      "articleSlug": "7255ec65ee38",
-      "articleBody": "Ciekawe wieści dla fanów."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Cyberpunk 2077 wrócił na szczyt! Gracze domagają się kolejnego dodatku, a CD Projekt RED odpowiada",
-      "sourceUrl": "https://www.ppe.pl/news/435175/cyberpunk-2077-wrocil-na-szczyt-gracze-domagaja-sie-kolejnego-dodatku-a-cd-projekt-red-odpowiada.html",
-      "publishedAt": "2026-12-01T16:44+01:00",
-      "summary": "„Cyberpunk 2077” ponownie znalazł się na szczycie globalnej listy bestsellerów Steam. Powrót gry na pierwsze miejsce wywołał kolejną falę dyskusji wśród fanów, którzy w komentarzach apelują do CD Projekt RED o przygotowanie jeszcze jedn...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/63c78ee9cd9cc3b8d27c/63c78ee9cd9cc3b8d27c.jpg",
-      "articleSlug": "e30784076afa",
-      "articleBody": "„Cyberpunk 2077” ponownie znalazł się na szczycie globalnej listy bestsellerów Steam. Powrót gry na pierwsze miejsce wywołał kolejną falę dyskusji wśród fanów, którzy w komentarzach apelują do CD Projekt RED o przygotowanie jeszcze jedn..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Nowy James Bond w akcji! Zobacz widowiskowy zwiastun filmy The Take Netflixa",
-      "sourceUrl": "https://www.ppe.pl/news/435183/nowy-james-bond-w-akcji-zobacz-widowiskowy-zwiastun-filmy-the-take-netflixa.html",
-      "publishedAt": "2026-12-01T16:29+01:00",
-      "summary": "Netflix zaprezentował pierwszy zwiastun thrillera „The Take”, w którym Robert Pattinson wciela się w byłego żołnierza wciągniętego w świat przestępczości przez doświadczonego złodzieja granego przez Denzela Washingtona.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/f537a55e041fe8f2af90/f537a55e041fe8f2af90.jpg",
-      "articleSlug": "e833ad400dc3",
-      "articleBody": "Netflix zaprezentował pierwszy zwiastun thrillera „The Take”, w którym Robert Pattinson wciela się w byłego żołnierza wciągniętego w świat przestępczości przez doświadczonego złodzieja granego przez Denzela Washingtona."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "LEGO Star Wars Myśliwiec N-1 Mandalorianina za 819 zł (30 zł taniej) w Media Expert",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-star-wars-mysliwiec-n-1-mandalorianina-za-819-zl-30-zl-taniej-w-media-expert/",
-      "publishedAt": "2026-12-01T16:25+01:00",
-      "summary": "Korzystając z kodu rabatowego w Media Expert, macie możliwość nabycia zestawu LEGO Star Wars Myśliwiec N-1 Mandalorianina w niższej cenie. Składający się z 1809 klocków set, z którego możecie zbudować pełen szczegółów model pojazdu kosmicznego, kosztuje aktualnie 819 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/05/lego-star-wars-mysliwiec-n1-mandalorianina-kwadrat-224x224.jpg",
-      "articleSlug": "b3dff677968e",
-      "articleBody": "Korzystając z kodu rabatowego w Media Expert, macie możliwość nabycia zestawu LEGO Star Wars Myśliwiec N-1 Mandalorianina w niższej cenie. Składający się z 1809 klocków set, z którego możecie zbudować pełen szczegółów model pojazdu kosmicznego, kosztuje aktualnie 819 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "25 tys. dolarów za zdjęcie palmy z GTA 6. Ogłoszono niecodzienny konkurs dla graczy",
-      "sourceUrl": "https://cdaction.pl/newsy/25-tys-dolarow-za-zdjecie-palmy-z-gta-6-ogloszono-niecodzienny-konkurs-dla-graczy/",
-      "publishedAt": "2026-12-01T16:15+01:00",
-      "summary": "Kto by pomyślał, że za zrzuty ekranu z GTA 6 będzie można dostać realną gotówkę.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/GTA-6.jpg",
-      "articleSlug": "1ea7fd97b906",
-      "articleBody": "Kto by pomyślał, że za zrzuty ekranu z GTA 6 będzie można dostać realną gotówkę."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Trzy gry od dziś w Xbox Game Pass. Premiera Hela Of Mice and Magic i Arkheron w usłudze",
-      "sourceUrl": "https://lowcygier.pl/subskrypcje/trzy-gry-od-dzis-w-xbox-game-pass-premiera-hela-of-mice-and-magic-i-arkheron-w-usludze/",
-      "publishedAt": "2026-12-01T16:15+01:00",
-      "summary": "Jeśli korzystacie aktywnie z abonamentu Xbox Game Pass, to otrzymaliście dzisiaj dostęp do 3 nowych gier. Pierwszą z nich jest mające swą premierę Hela: Of Mice and Magic. To trzecioosobowa produkcja studia Windup, w której wcielicie się w myszkę przemierzającą w pojedynkę lub w trybie kooperacji otwarty świat inspirowany Szwecją. Oprócz tego, ogracie The Outlast Trials oraz Arkheron, które udostępniono jako Game Preview. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Premiera-Hela_-of-Mice-Magic-w-XGPU.-Oferta-Xbox-Game-Pass-na-druga-polowe-listopada_miniaturka-224x224.jpg",
-      "articleSlug": "d6c6cf10d56c",
-      "articleBody": "Jeśli korzystacie aktywnie z abonamentu Xbox Game Pass, to otrzymaliście dzisiaj dostęp do 3 nowych gier. Pierwszą z nich jest mające swą premierę Hela: Of Mice and Magic. To trzecioosobowa produkcja studia Windup, w której wcielicie się w myszkę przemierzającą w pojedynkę lub w trybie kooperacji otwarty świat inspirowany Szwecją. Oprócz tego, ogracie The Outlast Trials oraz Arkheron, które udostępniono jako Game Preview. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Voltron z Henrym Cavillem na pierwszym zwiastunie! Kultowe anime powraca w wersji aktorskiej",
-      "sourceUrl": "https://www.ppe.pl/news/435180/voltron-z-henrym-cavillem-na-pierwszym-zwiastunie-kultowe-anime-powraca-w-wersji-aktorskiej.html",
-      "publishedAt": "2026-12-01T16:15+01:00",
-      "summary": "Amazon MGM Studios zaprezentowało pierwszy zwiastun aktorskiego „Voltrona”.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/68e9c6196308f792a0b4/68e9c6196308f792a0b4.png",
-      "articleSlug": "ecea10163e5e",
-      "articleBody": "Amazon MGM Studios zaprezentowało pierwszy zwiastun aktorskiego „Voltrona”."
     }
   ],
   "indie": [
