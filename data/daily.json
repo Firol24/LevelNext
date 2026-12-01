@@ -1,7 +1,7 @@
 {
   "status": "rss-only",
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T16:49+01:00",
+  "updatedAt": "2026-12-01T17:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
@@ -34,6 +34,28 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533836617.jpg",
       "articleSlug": "20dc0106a2b4",
       "articleBody": "Wywiad z deweloperem Bethesdy rzuca nieco światła na popularny sposób podejmowania decyzji w RPG. Granie złolem wcale nie jest tak powszechne, ale już sama możliwość wyboru wpływa korzystnie na odbiór gry."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Serial Harry Potter ze świąteczną niespodzianką od HBO Max. Znamy szczegółowy harmonogram 1. sezonu",
+      "sourceUrl": "https://www.ppe.pl/news/435186/serial-harry-potter-ze-swiateczna-niespodzianka-od-hbo-max-znamy-szczegolowy-harmonogram-1-sezonu.html",
+      "publishedAt": "2026-12-01T16:54+01:00",
+      "summary": "Widzowie HBO Max mogą się już szykować na święta z Harrym Potterem. Warner Bros. Discovery ujawniło daty premiery wszystkich odcinków i potwierdziło miłą niespodziankę z racji debiutu w świątecznym okresie.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/3ae740bf18ab48491282/3ae740bf18ab48491282.webp",
+      "articleSlug": "85147a4cd9f8",
+      "articleBody": "Widzowie HBO Max mogą się już szykować na święta z Harrym Potterem. Warner Bros. Discovery ujawniło daty premiery wszystkich odcinków i potwierdziło miłą niespodziankę z racji debiutu w świątecznym okresie."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Citizen Sleeper może doczekać się komiksów lub serialu animowanego. „Dla mnie to istnieje teraz poza grami wideo”",
+      "sourceUrl": "https://cdaction.pl/newsy/citizen-sleeper-moze-doczekac-sie-komiksow-lub-serialu-animowanego-dla-mnie-to-istnieje-teraz-poza-grami-wideo/",
+      "publishedAt": "2026-12-01T16:45+01:00",
+      "summary": "Ciekawe wieści dla fanów.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Citizen-Sleeper.jpg",
+      "articleSlug": "7255ec65ee38",
+      "articleBody": "Ciekawe wieści dla fanów."
     },
     {
       "sourceName": "PPE",
@@ -320,28 +342,6 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533827183.jpg",
       "articleSlug": "0d54d5c0b8f6",
       "articleBody": "W grudniu odbędą się testy Systemic War poprzedzone wydarzeniem na żywo w Warszawie. Twórcy podzielili się również listopadowymi postępami prac."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Tom Hardy wróci do hitowego serialu? Po niemal 10 latach aktor przekazał nowe informacje o 2. sezonie",
-      "sourceUrl": "https://www.ppe.pl/news/435168/tom-hardy-wroci-do-hitowego-serialu-po-niemal-10-latach-aktor-przekazal-nowe-informacje-o-2-sezonie.html",
-      "publishedAt": "2026-12-01T14:41+01:00",
-      "summary": "Na drugi sezon „Taboo” widzowie czekają już niemal dekadę. Niemniej projekt wciąż nie został porzucony.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/724a8f5f40a3bfed16c5/724a8f5f40a3bfed16c5.jpg",
-      "articleSlug": "08545073d169",
-      "articleBody": "Na drugi sezon „Taboo” widzowie czekają już niemal dekadę. Niemniej projekt wciąż nie został porzucony."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Płyta winylowa Linkin Park – Hybrid Theory za 73,80 zł w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/plyta-winylowa-linkin-park-hybrid-theory-za-7380-zl-w-amazon-pl/",
-      "publishedAt": "2026-12-01T14:41+01:00",
-      "summary": "W polskim oddziale sklepu Amazon możecie kupić taniej debiutancki album Linkin Park taniej. Płyta winylowa Hybrid Theory, z takimi hitami jak In The End, czy też Crawling, kosztuje teraz 73,80 zł. Jeśli jesteście w trakcie uzupełniania swojej kolekcji winyli bądź też chcecie komuś sprawić fajny prezent, oferta naszym zdaniem jest warta rozważenia. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/linkin-park-hybrid-theory-2b-224x224.jpg",
-      "articleSlug": "986aa614dd4e",
-      "articleBody": "W polskim oddziale sklepu Amazon możecie kupić taniej debiutancki album Linkin Park taniej. Płyta winylowa Hybrid Theory, z takimi hitami jak In The End, czy też Crawling, kosztuje teraz 73,80 zł. Jeśli jesteście w trakcie uzupełniania swojej kolekcji winyli bądź też chcecie komuś sprawić fajny prezent, oferta naszym zdaniem jest warta rozważenia. Czytaj więcej »"
     }
   ],
   "indie": [
