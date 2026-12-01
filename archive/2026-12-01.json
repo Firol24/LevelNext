@@ -1,18 +1,62 @@
 {
   "status": "rss-only",
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T21:01+01:00",
+  "updatedAt": "2026-12-01T22:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Behemot! (2026) - recenzja filmu. Pedro Pascal ma jeszcze sporo do zagrania",
-    "summary": "Pedro Pascal zdążył już uratować dzieci, całą galaktykę i wielki świat, więc dobrze zobaczyć go w roli faceta, który powinien wreszcie zająć się sobą. W „Behemot!” gra znakomitego wiolonczelistę, mającego znacznie większy problem ...",
-    "sourceUrl": "https://www.ppe.pl/recenzje/435191/behemot-2026-recenzja-filmu-pedro-pascal-ma-jeszcze-sporo-do-zagrania.html",
-    "articleSlug": "f5da62f02c7e",
-    "imageUrl": "https://pliki.ppe.pl/storage/464d3f411819d490552c/464d3f411819d490552c.png"
+    "title": "Na 2 miesiące przed premierą - Metro 2039 w złocie! Szykujcie się na podróż w nieznane",
+    "summary": "Fani Metro mogą już odliczać dni do kolejnej wyprawy w postapokaliptyczny świat. 4A Games przekazało znakomitą wiadomość – Metro 2039 oficjalnie osiągnęło złoty status.",
+    "sourceUrl": "https://www.ppe.pl/news/435196/na-2-miesiace-przed-premiera-metro-2039-w-zlocie-szykujcie-sie-na-podroz-w-nieznane.html",
+    "articleSlug": "3211338ff437",
+    "imageUrl": "https://pliki.ppe.pl/storage/f4a946999ad9018d9b7f/f4a946999ad9018d9b7f.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Na 2 miesiące przed premierą - Metro 2039 w złocie! Szykujcie się na podróż w nieznane",
+      "sourceUrl": "https://www.ppe.pl/news/435196/na-2-miesiace-przed-premiera-metro-2039-w-zlocie-szykujcie-sie-na-podroz-w-nieznane.html",
+      "publishedAt": "2026-12-01T21:53+01:00",
+      "summary": "Fani Metro mogą już odliczać dni do kolejnej wyprawy w postapokaliptyczny świat. 4A Games przekazało znakomitą wiadomość – Metro 2039 oficjalnie osiągnęło złoty status.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/f4a946999ad9018d9b7f/f4a946999ad9018d9b7f.jpg",
+      "articleSlug": "3211338ff437",
+      "articleBody": "Fani Metro mogą już odliczać dni do kolejnej wyprawy w postapokaliptyczny świat. 4A Games przekazało znakomitą wiadomość – Metro 2039 oficjalnie osiągnęło złoty status."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Miłość do gier bywa zabójcza. Pakiet Humble Bundle Love You to Death powrócił i oferuje 8 gier za 45 zł",
+      "sourceUrl": "https://lowcygier.pl/bundle/milosc-do-gier-bywa-zabojcza-pakiet-humble-bundle-love-you-to-death-powrocil-i-oferuje-8-gier-za-45-zl/",
+      "publishedAt": "2026-12-01T21:51+01:00",
+      "summary": "Jedna paczka z grami to za mało! Dziś Humble Bundle, oprócz Choice, dało nam też drugą szansę na zakup całkiem dobrego bundle sprzed kilku miesięcy. Zestaw Love You to Death liczy sobie 8 gier, a kupicie go już za niecałe 45 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/02/Czy-kochasz-gry-na-zaboj_-Swietny-zestaw-9-mrocznych-perelek-za-52-zl-od-Humble-Bundle_miniaturka-224x224.jpg",
+      "articleSlug": "3a871a5d2187",
+      "articleBody": "Jedna paczka z grami to za mało! Dziś Humble Bundle, oprócz Choice, dało nam też drugą szansę na zakup całkiem dobrego bundle sprzed kilku miesięcy. Zestaw Love You to Death liczy sobie 8 gier, a kupicie go już za niecałe 45 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Premiera Monster Hunter Wilds na Nintendo Switch 2 w ten piątek. Pudełko dostaniecie już od 144 zł w polskich sklepach",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/premiera-monster-hunter-wilds-na-nintendo-switch-2-w-ten-piatek-pudelko-dostaniecie-juz-od-144-zl-w-polskich-sklepach/",
+      "publishedAt": "2026-12-01T21:33+01:00",
+      "summary": "Na piątek, 4 grudnia, zaplanowana została premiera Monster Hunter Wilds na Nintendo Switch 2. Gra trafi w nasze ręce w pudełku, ale w środku nie znajdziecie standardowego kartridża, a Game-Key Card. Dodatkowo dostaniemy też kod na Zestaw Deluxe, który oferuje 15 kosmetycznych dodatków. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Monster-Hunter-Wilds-Switch-2-logo-224x224.jpg",
+      "articleSlug": "5cee1f281490",
+      "articleBody": "Na piątek, 4 grudnia, zaplanowana została premiera Monster Hunter Wilds na Nintendo Switch 2. Gra trafi w nasze ręce w pudełku, ale w środku nie znajdziecie standardowego kartridża, a Game-Key Card. Dodatkowo dostaniemy też kod na Zestaw Deluxe, który oferuje 15 kosmetycznych dodatków. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "11 gier za darmo na Nintendo Switcha 2 i Switcha 1! Wielka promocja pozwoli zgarnąć zestaw produkcji",
+      "sourceUrl": "https://www.ppe.pl/news/435195/11-gier-za-darmo-na-nintendo-switcha-2-i-switcha-1-wielka-promocja-pozwoli-zgarnac-zestaw-produkcji.html",
+      "publishedAt": "2026-12-01T21:15+01:00",
+      "summary": "Grudzień to nie tylko czas świątecznych wyprzedaży, ale również świetna okazja do powiększenia swojej biblioteki gier bez wydawania pieniędzy. Wydawca No Gravity Games ponownie przygotował specjalną akcję dla posiadaczy Nintendo Switcha, pod...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/9d440d1b864ed93d4415/9d440d1b864ed93d4415.webp",
+      "articleSlug": "929e8e3841ee",
+      "articleBody": "Grudzień to nie tylko czas świątecznych wyprzedaży, ale również świetna okazja do powiększenia swojej biblioteki gier bez wydawania pieniędzy. Wydawca No Gravity Games ponownie przygotował specjalną akcję dla posiadaczy Nintendo Switcha, pod..."
+    },
     {
       "sourceName": "PPE",
       "title": "Behemot! (2026) - recenzja filmu. Pedro Pascal ma jeszcze sporo do zagrania",
@@ -298,50 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/7823a0677c470f9f0670/7823a0677c470f9f0670.jpg",
       "articleSlug": "730f0bce8c02",
       "articleBody": "Grand Theft Auto 6 zdominowało tegoroczny rynek gier premium. Według szacunków firmy analitycznej Alinea Analytics produkcja Rockstar Games sprzedała się w 2026 roku w liczbie około 57 milionów egzemplarzy na Steamie, PlayStation i Xboksie. To wy..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Michael Caine nie żyje. Legenda kina odeszła w wieku 93 lat",
-      "sourceUrl": "https://www.ppe.pl/news/435197/michael-caine-nie-zyje-legenda-kina-odeszla-w-wieku-93-lat.html",
-      "publishedAt": "2026-12-01T18:04+01:00",
-      "summary": "Michael Caine, jeden z najbardziej rozpoznawalnych brytyjskich aktorów, zmarł w wieku 93 lat. Jego kariera trwała ponad sześć dekad, a na ekranie stworzył dziesiątki niezapomnianych kreacji.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/e64b2fbfea23c64292da/e64b2fbfea23c64292da.jpg",
-      "articleSlug": "38d28190b3c1",
-      "articleBody": "Michael Caine, jeden z najbardziej rozpoznawalnych brytyjskich aktorów, zmarł w wieku 93 lat. Jego kariera trwała ponad sześć dekad, a na ekranie stworzył dziesiątki niezapomnianych kreacji."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Dziś na Prime Video powróciły aż cztery filmy z jednej z największych serii science fiction",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/dzis-na-prime-video-powrocily-az-cztery-filmy-z-jednej-z-najwieks/zc3251a",
-      "publishedAt": "2026-12-01T18:02+01:00",
-      "summary": "Na Prime Video można ponownie obejrzeć cztery widowiska, które należą do jednej z największych serii science fiction.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533826346.jpg",
-      "articleSlug": "3905e72658f7",
-      "articleBody": "Na Prime Video można ponownie obejrzeć cztery widowiska, które należą do jednej z największych serii science fiction."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Nintendo złamie serca swoim fanom. Kirby and the World Beyond trafi do nas na Game-Key Card",
-      "sourceUrl": "https://lowcygier.pl/aktualnosci/nintendo-zlamie-serca-swoim-fanom-kirby-and-the-world-beyond-trafi-do-nas-na-game-key-card/",
-      "publishedAt": "2026-12-01T18:01+01:00",
-      "summary": "Mamy dla Was dwie informację – dobrą i złą. Zacznijmy od tej pierwszej. Właśnie poznaliśmy datę premiery Kirby and the World Beyond. Platformówka wpadnie w nasze ręce 4 marca 2027 r., a więc fani różowej puszystej kuleczki nie będą musieli długo czekać na możliwość wcielenia się w uroczego bohatera. Niestety, jest i gorsza wiadomość. Choć mamy do czynienia z grą traktowaną jako first-party Nintendo (trzeba jednak zaznaczyć, że HAL Laboratory nie należy do japońskiej korporacji, a jedynie ściśle z nią współpracuje, tworząc tytuły o Kirbym), produkt trafi do nas nie na standardowym kartridżu, a na Game-Key Card. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Kirby-and-the-World-Beyond-logo-224x224.jpg",
-      "articleSlug": "fd63eee129b2",
-      "articleBody": "Mamy dla Was dwie informację – dobrą i złą. Zacznijmy od tej pierwszej. Właśnie poznaliśmy datę premiery Kirby and the World Beyond. Platformówka wpadnie w nasze ręce 4 marca 2027 r., a więc fani różowej puszystej kuleczki nie będą musieli długo czekać na możliwość wcielenia się w uroczego bohatera. Niestety, jest i gorsza wiadomość. Choć mamy do czynienia z grą traktowaną jako first-party Nintendo (trzeba jednak zaznaczyć, że HAL Laboratory nie należy do japońskiej korporacji, a jedynie ściśle z nią współpracuje, tworząc tytuły o Kirbym), produkt trafi do nas nie na standardowym kartridżu, a na Game-Key Card. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Aeterna Lucis - recenzja gry. Światłość rusza do boju",
-      "sourceUrl": "https://www.ppe.pl/recenzje/435065/aeterna-lucis-recenzja-gry-swiatlosc-rusza-do-boju.html",
-      "publishedAt": "2026-12-01T18:00+01:00",
-      "summary": "W 2021 roku debiutowało Aeterna Noctis – metroidvaniowy tytuł od hiszpańskiego studia Aeternum Game Studios. Produkcja została ciepło przyjęta, zwłaszcza dzięki oszałamiającej, ręcznie malowanej, nieco mrocznej baśniowej grafice. Wprawdzie...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/806ea631a7f6168a820b/806ea631a7f6168a820b.jpg",
-      "articleSlug": "689e4a78be6a",
-      "articleBody": "W 2021 roku debiutowało Aeterna Noctis – metroidvaniowy tytuł od hiszpańskiego studia Aeternum Game Studios. Produkcja została ciepło przyjęta, zwłaszcza dzięki oszałamiającej, ręcznie malowanej, nieco mrocznej baśniowej grafice. Wprawdzie..."
     }
   ],
   "indie": [
