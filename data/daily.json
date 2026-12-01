@@ -1,18 +1,40 @@
 {
   "status": "rss-only",
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T18:01+01:00",
+  "updatedAt": "2026-12-01T19:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Metro 2039 z potwierdzonym dodatkiem fabularnym po premierze, polskim dubbingiem i ceną. FPS osiągnął złoty status [Aktualizacja]",
-    "summary": "Metro 2039 zostało ozłocone. Gracze, którzy zdecydują się na droższą wersję gry, po premierze uzyskają dostęp do płatnego rozszerzenia fabularnego.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/metro-2039-z-potwierdzonym-dodatkiem-fabularnym-po-premierze-i-ce/z231f2f",
-    "articleSlug": "bc26cea035e4",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/529611117.jpg"
+    "title": "Action sprzedaje konsole retro za grosze! Nawet 100 gier w kieszonkowym wydaniu za mniej niż 13 zł",
+    "summary": "Nie musicie wydawać setki złotych na przenośną konsolę, żeby przypomnieć sobie klimat retro z dawnych lat.",
+    "sourceUrl": "https://www.ppe.pl/news/435185/action-sprzedaje-konsole-retro-za-grosze-nawet-100-gier-w-kieszonkowym-wydaniu-za-mniej-niz-13-zl.html",
+    "articleSlug": "d7088262a50a",
+    "imageUrl": "https://pliki.ppe.pl/storage/36062732b1e23df2271d/36062732b1e23df2271d.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Action sprzedaje konsole retro za grosze! Nawet 100 gier w kieszonkowym wydaniu za mniej niż 13 zł",
+      "sourceUrl": "https://www.ppe.pl/news/435185/action-sprzedaje-konsole-retro-za-grosze-nawet-100-gier-w-kieszonkowym-wydaniu-za-mniej-niz-13-zl.html",
+      "publishedAt": "2026-12-01T19:00+01:00",
+      "summary": "Nie musicie wydawać setki złotych na przenośną konsolę, żeby przypomnieć sobie klimat retro z dawnych lat.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/36062732b1e23df2271d/36062732b1e23df2271d.jpg",
+      "articleSlug": "d7088262a50a",
+      "articleBody": "Nie musicie wydawać setki złotych na przenośną konsolę, żeby przypomnieć sobie klimat retro z dawnych lat."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Polskie gry znów w gronie nominowanych do Paszportów Polityki. Obie są debiutami",
+      "sourceUrl": "https://cdaction.pl/newsy/polskie-gry-znow-w-gronie-nominowanych-do-paszportow-polityki-obie-sa-debiutami/",
+      "publishedAt": "2026-12-01T18:50+01:00",
+      "summary": "Tygodnik „Polityka” ogłosił nominacje do 34. Edycji Paszportów POLITYKI – ważnych nagród dla młodych twórców polskiej kultury. W kategorii Kultura cyfrowa, przyznawanej od 2016 roku, trafiło się miejsce dla aż dwóch studiów gier i dla jednej popularyzatorki sztuki. O Paszport zawalczą więc Rebel Wolves (The Blood of Dawnwalker), FumI Games (Mouse: P.I. For Hire) oraz...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/blood-of-dawnwalker-1260x709.jpg",
+      "articleSlug": "d1ddb9a8de1a",
+      "articleBody": "Tygodnik „Polityka” ogłosił nominacje do 34. Edycji Paszportów POLITYKI – ważnych nagród dla młodych twórców polskiej kultury. W kategorii Kultura cyfrowa, przyznawanej od 2016 roku, trafiło się miejsce dla aż dwóch studiów gier i dla jednej popularyzatorki sztuki. O Paszport zawalczą więc Rebel Wolves (The Blood of Dawnwalker), FumI Games (Mouse: P.I. For Hire) oraz..."
+    },
     {
       "sourceName": "GRY-Online",
       "title": "Metro 2039 z potwierdzonym dodatkiem fabularnym po premierze, polskim dubbingiem i ceną. FPS osiągnął złoty status [Aktualizacja]",
@@ -23,6 +45,39 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/529611117.jpg",
       "articleSlug": "bc26cea035e4",
       "articleBody": "Metro 2039 zostało ozłocone. Gracze, którzy zdecydują się na droższą wersję gry, po premierze uzyskają dostęp do płatnego rozszerzenia fabularnego."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Gracze decydują w wielkim głosowaniu Sony. PlayStation zaprasza do wybrania najlepszych gier 2026 roku",
+      "sourceUrl": "https://www.ppe.pl/news/435193/gracze-decyduja-w-wielkim-glosowaniu-sony-playstation-zaprasza-do-wybrania-najlepszych-gier-2026-roku.html",
+      "publishedAt": "2026-12-01T18:30+01:00",
+      "summary": "Mamy już grudzień, a to oznacza, że nadeszła pora na powrót corocznej akcji organizowanej dla fanów PlayStation.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/33832a1ebc64d6058db3/33832a1ebc64d6058db3.webp",
+      "articleSlug": "e8554ea776e9",
+      "articleBody": "Mamy już grudzień, a to oznacza, że nadeszła pora na powrót corocznej akcji organizowanej dla fanów PlayStation."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Metro 2039 w złocie! Premiera potwierdzona. Gdzie kupić klucz Steam z grą najtaniej?",
+      "sourceUrl": "https://lowcygier.pl/aktualnosci/metro-2039-w-zlocie-premiera-potwierdzona-gdzie-kupic-klucz-steam-z-gra-najtaniej/",
+      "publishedAt": "2026-12-01T18:27+01:00",
+      "summary": "Premiera Metro 2039 zaplanowana na 4 lutego 2027 r. została właśnie po raz kolejny potwierdzona przez studio 4A Games. Twórcy gier opartych na motywach trylogii napisanej przez Dmitrija Głuchowskiego pochwalili się właśnie w sieci, że ich nadchodząca strzelanka osiągnęła status gold. Oznacza to, że produkcja została już zakończona, a najbliższe tygodnie upłyną pod znakiem naprawiania błędów i dopieszczania detali. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/04/Metro-2039-logov2-224x224.jpg",
+      "articleSlug": "1dab8c3bc551",
+      "articleBody": "Premiera Metro 2039 zaplanowana na 4 lutego 2027 r. została właśnie po raz kolejny potwierdzona przez studio 4A Games. Twórcy gier opartych na motywach trylogii napisanej przez Dmitrija Głuchowskiego pochwalili się właśnie w sieci, że ich nadchodząca strzelanka osiągnęła status gold. Oznacza to, że produkcja została już zakończona, a najbliższe tygodnie upłyną pod znakiem naprawiania błędów i dopieszczania detali. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Nie żyje Michael Caine. Legendarny aktor i filmowy Alfred z trylogii „Mroczny Rycerz” miał 93 lata",
+      "sourceUrl": "https://cdaction.pl/kultura/nie-zyje-michael-caine-legendarny-aktor-i-filmowy-alfred-z-trylogii-mroczny-rycerz-mial-93-lata/",
+      "publishedAt": "2026-12-01T18:26+01:00",
+      "summary": "Odeszła kolejna legenda.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Michael-Caine.jpg",
+      "articleSlug": "288f4396b514",
+      "articleBody": "Odeszła kolejna legenda."
     },
     {
       "sourceName": "GRY-Online",
@@ -36,6 +91,17 @@
       "articleBody": "Kirby powraca w zupełnie nowej przygodzie. Nintendo ujawniło datę premiery gry Kirby and the World Beyond."
     },
     {
+      "sourceName": "PPE",
+      "title": "Wyjątkowy grudzień dla graczy Xbox Game Pass. Otrzymają wielkie hity, a stracą aż 13 gier",
+      "sourceUrl": "https://www.ppe.pl/news/435198/wyjatkowy-grudzien-dla-graczy-xbox-game-pass-otrzymaja-wielkie-hity-a-straca-az-13-gier.html",
+      "publishedAt": "2026-12-01T18:19+01:00",
+      "summary": "Microsoft właśnie zaprezentował ostatnie w 2026 roku zestawienie Xbox Game Pass i trzeba przyznać, że gracze nie będą mogli narzekać na brak atrakcji. Do abonamentu trafią zarówno duże produkcje, jak i mniejsze, niezwykle interesujące przygo...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/9f9ed54985eb4e58b24d/9f9ed54985eb4e58b24d.webp",
+      "articleSlug": "6356827d7424",
+      "articleBody": "Microsoft właśnie zaprezentował ostatnie w 2026 roku zestawienie Xbox Game Pass i trzeba przyznać, że gracze nie będą mogli narzekać na brak atrakcji. Do abonamentu trafią zarówno duże produkcje, jak i mniejsze, niezwykle interesujące przygo..."
+    },
+    {
       "sourceName": "GRY-Online",
       "title": "Inspirowana Władcą Pierścieni misja z DLC do Cyberpunka 2077 celowo wywraca wszystko do góry nogami. „Taki był zamysł”",
       "sourceUrl": "https://www.gry-online.pl/newsroom/inspirowana-wladca-pierscieni-misja-z-dlc-do-cyberpunka-2077-celo/z332527",
@@ -47,6 +113,28 @@
       "articleBody": "Twórcy Cyberpunka 2077: Widma wolności nie bali się eksperymentować z gameplayem, nawet jeśli oznaczało to odebranie graczom narzędzi, do których zdążyli się przyzwyczaić. Paweł Sasko opowiedział o kulisach jednej z najbardziej nietypowych misji dodatku i stojącym za nią pomyśle."
     },
     {
+      "sourceName": "PPE",
+      "title": "GTA 6 sprzedaje się jak żadna inna gra w 2026 roku. Wynik przebił ŁĄCZNE osiągnięcia konkurencji!",
+      "sourceUrl": "https://www.ppe.pl/news/435192/gta-6-sprzedaje-sie-jak-zadna-inna-gra-w-2026-roku-wynik-przebil-laczne-osiagniecia-konkurencji.html",
+      "publishedAt": "2026-12-01T18:04+01:00",
+      "summary": "Grand Theft Auto 6 zdominowało tegoroczny rynek gier premium. Według szacunków firmy analitycznej Alinea Analytics produkcja Rockstar Games sprzedała się w 2026 roku w liczbie około 57 milionów egzemplarzy na Steamie, PlayStation i Xboksie. To wy...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/7823a0677c470f9f0670/7823a0677c470f9f0670.jpg",
+      "articleSlug": "730f0bce8c02",
+      "articleBody": "Grand Theft Auto 6 zdominowało tegoroczny rynek gier premium. Według szacunków firmy analitycznej Alinea Analytics produkcja Rockstar Games sprzedała się w 2026 roku w liczbie około 57 milionów egzemplarzy na Steamie, PlayStation i Xboksie. To wy..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Michael Caine nie żyje. Legenda kina odeszła w wieku 93 lat",
+      "sourceUrl": "https://www.ppe.pl/news/435197/michael-caine-nie-zyje-legenda-kina-odeszla-w-wieku-93-lat.html",
+      "publishedAt": "2026-12-01T18:04+01:00",
+      "summary": "Michael Caine, jeden z najbardziej rozpoznawalnych brytyjskich aktorów, zmarł w wieku 93 lat. Jego kariera trwała ponad sześć dekad, a na ekranie stworzył dziesiątki niezapomnianych kreacji.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/e64b2fbfea23c64292da/e64b2fbfea23c64292da.jpg",
+      "articleSlug": "38d28190b3c1",
+      "articleBody": "Michael Caine, jeden z najbardziej rozpoznawalnych brytyjskich aktorów, zmarł w wieku 93 lat. Jego kariera trwała ponad sześć dekad, a na ekranie stworzył dziesiątki niezapomnianych kreacji."
+    },
+    {
       "sourceName": "GRY-Online",
       "title": "Dziś na Prime Video powróciły aż cztery filmy z jednej z największych serii science fiction",
       "sourceUrl": "https://www.gry-online.pl/newsroom/dzis-na-prime-video-powrocily-az-cztery-filmy-z-jednej-z-najwieks/zc3251a",
@@ -56,6 +144,17 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533826346.jpg",
       "articleSlug": "3905e72658f7",
       "articleBody": "Na Prime Video można ponownie obejrzeć cztery widowiska, które należą do jednej z największych serii science fiction."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Nintendo złamie serca swoim fanom. Kirby and the World Beyond trafi do nas na Game-Key Card",
+      "sourceUrl": "https://lowcygier.pl/aktualnosci/nintendo-zlamie-serca-swoim-fanom-kirby-and-the-world-beyond-trafi-do-nas-na-game-key-card/",
+      "publishedAt": "2026-12-01T18:01+01:00",
+      "summary": "Mamy dla Was dwie informację – dobrą i złą. Zacznijmy od tej pierwszej. Właśnie poznaliśmy datę premiery Kirby and the World Beyond. Platformówka wpadnie w nasze ręce 4 marca 2027 r., a więc fani różowej puszystej kuleczki nie będą musieli długo czekać na możliwość wcielenia się w uroczego bohatera. Niestety, jest i gorsza wiadomość. Choć mamy do czynienia z grą traktowaną jako first-party Nintendo (trzeba jednak zaznaczyć, że HAL Laboratory nie należy do japońskiej korporacji, a jedynie ściśle z nią współpracuje, tworząc tytuły o Kirbym), produkt trafi do nas nie na standardowym kartridżu, a na Game-Key Card. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Kirby-and-the-World-Beyond-logo-224x224.jpg",
+      "articleSlug": "fd63eee129b2",
+      "articleBody": "Mamy dla Was dwie informację – dobrą i złą. Zacznijmy od tej pierwszej. Właśnie poznaliśmy datę premiery Kirby and the World Beyond. Platformówka wpadnie w nasze ręce 4 marca 2027 r., a więc fani różowej puszystej kuleczki nie będą musieli długo czekać na możliwość wcielenia się w uroczego bohatera. Niestety, jest i gorsza wiadomość. Choć mamy do czynienia z grą traktowaną jako first-party Nintendo (trzeba jednak zaznaczyć, że HAL Laboratory nie należy do japońskiej korporacji, a jedynie ściśle z nią współpracuje, tworząc tytuły o Kirbym), produkt trafi do nas nie na standardowym kartridżu, a na Game-Key Card. Czytaj więcej »"
     },
     {
       "sourceName": "PPE",
@@ -243,105 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/68e9c6196308f792a0b4/68e9c6196308f792a0b4.png",
       "articleSlug": "ecea10163e5e",
       "articleBody": "Amazon MGM Studios zaprezentowało pierwszy zwiastun aktorskiego „Voltrona”."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Henry Cavill powraca. Pierwszy zwiastun z jego nowego widowiska science fiction ujawnia, w jaką rolę wcieli się były Superman",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/henry-cavill-powraca-pierwsze-zdjecia-z-jego-nowego-widowiska-sci/z232508",
-      "publishedAt": "2026-12-01T16:05+01:00",
-      "summary": "Wkrótce fani Henry’ego Cavilla będą mogli zobaczyć aktora w nowym widowisku science fiction. Są pierwsze zdjęcia i zwiastun z nadchodzącej produkcji.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533812426.jpg",
-      "articleSlug": "990d1a52d589",
-      "articleBody": "Wkrótce fani Henry’ego Cavilla będą mogli zobaczyć aktora w nowym widowisku science fiction. Są pierwsze zdjęcia i zwiastun z nadchodzącej produkcji."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Helldivers 2 eksperymentuje z obligacjami wojennymi. Flagowy live-service Sony otrzyma nietypowe nowości",
-      "sourceUrl": "https://www.ppe.pl/news/435179/helldivers-2-eksperymentuje-z-obligacjami-wojennymi-flagowy-live-service-sony-otrzyma-nietypowe-nowosci.html",
-      "publishedAt": "2026-12-01T16:00+01:00",
-      "summary": "Helldivers 2 na dniach otrzyma kolejną obligację wojenną. Nie będzie to jednak typowa kolekcja nowych broni i gadżetów, ponieważ twórcy zdecydowali się poeksperymentować z zawartością.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/fb6c386eb00c69b8dfbd/fb6c386eb00c69b8dfbd.jpg",
-      "articleSlug": "d3f396f087ca",
-      "articleBody": "Helldivers 2 na dniach otrzyma kolejną obligację wojenną. Nie będzie to jednak typowa kolekcja nowych broni i gadżetów, ponieważ twórcy zdecydowali się poeksperymentować z zawartością."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Pudełkowe Nine Sols na PS5 za 139 zł w RTV Euro AGD",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-nine-sols-na-ps5-za-139-zl-w-rtv-euro-agd/",
-      "publishedAt": "2026-12-01T15:52+01:00",
-      "summary": "Nine Sols, czyli platformówka z elementami metroidvanii, utrzymana w klimacie cyberpunkowym z nawiązaniami do mitologii Dalekiego Wschodu, jest dostępna w dobrej cenie w sklepie RTV Euro AGD. Pudełko z grą przeznaczoną na konsole Sony PlayStation 5, może być wasze za 139 złotych. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/nine-sols-miniaturka-224x224.jpg",
-      "articleSlug": "06b85fe2fb2b",
-      "articleBody": "Nine Sols, czyli platformówka z elementami metroidvanii, utrzymana w klimacie cyberpunkowym z nawiązaniami do mitologii Dalekiego Wschodu, jest dostępna w dobrej cenie w sklepie RTV Euro AGD. Pudełko z grą przeznaczoną na konsole Sony PlayStation 5, może być wasze za 139 złotych. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Half-Life 2: Episode 3 znów na językach. Wyciek z Portal 2 ujawnił plany Valve",
-      "sourceUrl": "https://www.ppe.pl/news/435173/half-life-2-episode-3-znow-na-jezykach-wyciek-z-portal-2-ujawnil-plany-valve.html",
-      "publishedAt": "2026-12-01T15:46+01:00",
-      "summary": "Fani Valve ponownie zaczęli szukać śladów po jednej z najbardziej wyczekiwanych, a zarazem anulowanych gier studia.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/170fe47cf2e0a96ab662/170fe47cf2e0a96ab662.jpg",
-      "articleSlug": "010bb0fd9d7e",
-      "articleBody": "Fani Valve ponownie zaczęli szukać śladów po jednej z najbardziej wyczekiwanych, a zarazem anulowanych gier studia."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Hideo Kojima mógł przejść samego siebie. Chciał dodać… pieluchy do specjalnej edycji OD",
-      "sourceUrl": "https://cdaction.pl/newsy/hideo-kojima-mogl-przejsc-samego-siebie-chcial-dodac-pieluchy-do-specjalnej-edycji-od/",
-      "publishedAt": "2026-12-01T15:45+01:00",
-      "summary": "Strach się bać tej gry, naprawdę.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/OD-Hideo-Kojimy.jpg",
-      "articleSlug": "e69f63b5927f",
-      "articleBody": "Strach się bać tej gry, naprawdę."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Warhammer 40,000: Dawn of War IV - recenzja gry. Właśnie o taką strategię chodziło!",
-      "sourceUrl": "https://www.ppe.pl/recenzje/435130/warhammer-40-000-dawn-of-war-iv-recenzja-gry-wlasnie-o-taka-strategie-chodzilo.html",
-      "publishedAt": "2026-12-01T15:45+01:00",
-      "summary": "Kolejne odsłony Dawn of War tak mocno różniły się od siebie, że trudno było zadowolić wszystkich fanów jednym pomysłem na kontynuację. Jedni chcieli rozbudowywać bazy i dowodzić dużymi armiami, inni znacznie lepiej wspominali kameralną ka...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/654e0d281a214be8e4f7/654e0d281a214be8e4f7.jpg",
-      "articleSlug": "54f39efc9503",
-      "articleBody": "Kolejne odsłony Dawn of War tak mocno różniły się od siebie, że trudno było zadowolić wszystkich fanów jednym pomysłem na kontynuację. Jedni chcieli rozbudowywać bazy i dowodzić dużymi armiami, inni znacznie lepiej wspominali kameralną ka..."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Nowy Professor Layton jeszcze nie wyszedł, a twórcy już szykują 3 kolejne gry. W planach jest nowa trylogia i głośny remake",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/nowy-professor-layton-jeszcze-nie-wyszedl-a-tworcy-juz-szykuja-3/z032524",
-      "publishedAt": "2026-12-01T15:42+01:00",
-      "summary": "Najnowsza gra z serii Professor Layton jeszcze nie zdążyła zadebiutować na rynku, a studio Level-5 już ma w planach trzy kolejne.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533832161.jpg",
-      "articleSlug": "767720c50914",
-      "articleBody": "Najnowsza gra z serii Professor Layton jeszcze nie zdążyła zadebiutować na rynku, a studio Level-5 już ma w planach trzy kolejne."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Gracze czekali na tę wiadomość od miesięcy. NVIDIA miała wreszcie ustalić harmonogram premiery GeForce RTX 60",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/gracze-czekali-na-te-wiadomosc-od-miesiecy-nvidia-miala-wreszcie/zf32523",
-      "publishedAt": "2026-12-01T15:40+01:00",
-      "summary": "Znany leaker sugeruje, że RTX-y 60 faktycznie powstają. NVIDIA ma już przygotowywać pierwsze harmonogramy premier, a insider dodatkowo przekazał tajemniczą wiadomość.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533831924.jpg",
-      "articleSlug": "cf9485d858ce",
-      "articleBody": "Znany leaker sugeruje, że RTX-y 60 faktycznie powstają. NVIDIA ma już przygotowywać pierwsze harmonogramy premier, a insider dodatkowo przekazał tajemniczą wiadomość."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Nintendo zapowiedziało różowe Joy-Cony 2. Kontrolery Kirby Edition trafią na rynek razem z nową grą",
-      "sourceUrl": "https://www.ppe.pl/news/435177/nintendo-zapowiedzialo-rozowe-joy-cony-2-kontrolery-kirby-edition-trafia-na-rynek-razem-z-nowa-gra.html",
-      "publishedAt": "2026-12-01T15:30+01:00",
-      "summary": "Nintendo przygotowuje kolejną niespodziankę dla posiadaczy Switcha 2. Firma zapowiedziała specjalną edycję kontrolerów Joy-Con 2 inspirowaną Kirby’m.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/dfdc4161bf5223832703/dfdc4161bf5223832703.jpg",
-      "articleSlug": "8184c39015c7",
-      "articleBody": "Nintendo przygotowuje kolejną niespodziankę dla posiadaczy Switcha 2. Firma zapowiedziała specjalną edycję kontrolerów Joy-Con 2 inspirowaną Kirby’m."
     }
   ],
   "indie": [
