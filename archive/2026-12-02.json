@@ -1,18 +1,117 @@
 {
   "status": "rss-only",
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T17:01+01:00",
+  "updatedAt": "2026-12-02T18:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Przez premierę GTA 6 na Steam wydarzyło się coś, co nigdy nie miało miejsca w 23-letniej historii platformy Valve",
-    "summary": "Gigantyczny sukces GTA 6 ma swoje konsekwencje nawet na rynku pecetowym. Najnowsze dane Alinea Analytics ujawniły bezprecedensową sytuację w historii Steama.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/przez-premiere-gta-6-na-steam-wydarzylo-sie-cos-co-nigdy-nie-mial/zf32550",
-    "articleSlug": "78c2c19597c7",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/533923875.jpg"
+    "title": "The One Piece z datą premiery. Netflix pokaże nowe anime od WIT Studios na początku przyszłego roku",
+    "summary": "Luffy i załoga Słomkowego Kapelusza już niedługo znów wypłyną na głębokie wody. Netflix potwierdził debiut długo wyczekiwanej nowej adaptacji mangi Eiichiro Ody.",
+    "sourceUrl": "https://www.ppe.pl/news/435293/the-one-piece-z-data-premiery-netflix-pokaze-nowe-anime-od-wit-studios-na-poczatku-przyszlego-roku.html",
+    "articleSlug": "9a35df427fb5",
+    "imageUrl": "https://pliki.ppe.pl/storage/0795ffb5f644a91784c1/0795ffb5f644a91784c1.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "The One Piece z datą premiery. Netflix pokaże nowe anime od WIT Studios na początku przyszłego roku",
+      "sourceUrl": "https://www.ppe.pl/news/435293/the-one-piece-z-data-premiery-netflix-pokaze-nowe-anime-od-wit-studios-na-poczatku-przyszlego-roku.html",
+      "publishedAt": "2026-12-02T18:00+01:00",
+      "summary": "Luffy i załoga Słomkowego Kapelusza już niedługo znów wypłyną na głębokie wody. Netflix potwierdził debiut długo wyczekiwanej nowej adaptacji mangi Eiichiro Ody.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/0795ffb5f644a91784c1/0795ffb5f644a91784c1.jpg",
+      "articleSlug": "9a35df427fb5",
+      "articleBody": "Luffy i załoga Słomkowego Kapelusza już niedługo znów wypłyną na głębokie wody. Netflix potwierdził debiut długo wyczekiwanej nowej adaptacji mangi Eiichiro Ody."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Dwustronna podkładka na biurko (80 x 40 cm), pod mysz i klawiaturę, za 22,99 zł w Amazon PL",
+      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/dwustronna-podkladka-na-biurko-80-x-40-cm-pod-mysz-i-klawiature-za-2299-zl-w-amazon-pl/",
+      "publishedAt": "2026-12-02T17:51+01:00",
+      "summary": "Jeśli szukacie taniej podkładki na biurko, Amazon przychodzi z pomocą. Teraz macie okazję zakupić dużą wodoodporną i antypoślizgową matę (80 x 40 cm) już za 22,99 zł. Jest dwustronna, z jednej strony czarna, a z drugiej brązowa. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Podkladka-na-biurko-logo-224x224.jpg",
+      "articleSlug": "2962f79fcba1",
+      "articleBody": "Jeśli szukacie taniej podkładki na biurko, Amazon przychodzi z pomocą. Teraz macie okazję zakupić dużą wodoodporną i antypoślizgową matę (80 x 40 cm) już za 22,99 zł. Jest dwustronna, z jednej strony czarna, a z drugiej brązowa. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Cities: Skylines 2 dostało dodatek z parkami. Ważniejsze może być jednak to, co gracze dostaną za darmo",
+      "sourceUrl": "https://cdaction.pl/newsy/cities-skylines-2-dostalo-dodatek-z-parkami-wazniejsze-moze-byc-jednak-to-co-gracze-dostana-za-darmo/",
+      "publishedAt": "2026-12-02T17:45+01:00",
+      "summary": "Spacerek po parku.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/cities-skylines-2-park-1260x709.jpg",
+      "articleSlug": "a56940614f01",
+      "articleBody": "Spacerek po parku."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Elden Ring bez limitu 60 FPS i DLSS 5? Teraz to możliwe i za darmo",
+      "sourceUrl": "https://www.ppe.pl/news/435272/elden-ring-bez-limitu-60-fps-i-dlss-5-teraz-to-mozliwe-i-za-darmo.html",
+      "publishedAt": "2026-12-02T17:45+01:00",
+      "summary": "Gracze pecetowi otrzymali kolejny powód, aby wrócić do Elden Ring. Darmowy mod GPC-Upscaler autorstwa GPC-Surgeon znacząco rozszerza możliwości techniczne produkcji FromSoftware.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/b09cb6208562a4fcd06a/b09cb6208562a4fcd06a.webp",
+      "articleSlug": "0a02a9ca2bd6",
+      "articleBody": "Gracze pecetowi otrzymali kolejny powód, aby wrócić do Elden Ring. Darmowy mod GPC-Upscaler autorstwa GPC-Surgeon znacząco rozszerza możliwości techniczne produkcji FromSoftware."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Metro 2039 zapowiada się znakomicie. 4A Games pokazało długi, 18-minutowy gameplay",
+      "sourceUrl": "https://www.ppe.pl/news/435278/metro-2039-zapowiada-sie-znakomicie-4a-games-pokazalo-dlugi-18-minutowy-gameplay.html",
+      "publishedAt": "2026-12-02T17:30+01:00",
+      "summary": "Metro 2039 ukaże się na początku przyszłego roku, ale gracze mogą już na własne oczy zobaczyć, jak nowe dzieło 4A Games prezentuje się w akcji.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/ea2fabf31c47b76c9c42/ea2fabf31c47b76c9c42.jpg",
+      "articleSlug": "7aec8ab241c9",
+      "articleBody": "Metro 2039 ukaże się na początku przyszłego roku, ale gracze mogą już na własne oczy zobaczyć, jak nowe dzieło 4A Games prezentuje się w akcji."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Ring Fit Adventure na Nintendo Switch za 229 zł w Amazon PL",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/ring-fit-adventure-na-nintendo-switch-za-229-zl-w-amazon-pl/",
+      "publishedAt": "2026-12-02T17:23+01:00",
+      "summary": "To ostatni moment na to, by rozpocząć robienie formy na lato w przyszłym roku! Pomoże Wam w tym Ring Fit Adventure, którego dorwiecie obecnie najtaniej w polskim oddziale Amazonu. Za grę fitness zapłacicie 229 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/11/Promocja-na-Ring-Fit-Adventure-na-Allegro.-Fitness-na-Nintendo-Switch-dostepny-juz-za-219-zl_miniaturka-224x224.jpg",
+      "articleSlug": "f45f45b5b386",
+      "articleBody": "To ostatni moment na to, by rozpocząć robienie formy na lato w przyszłym roku! Pomoże Wam w tym Ring Fit Adventure, którego dorwiecie obecnie najtaniej w polskim oddziale Amazonu. Za grę fitness zapłacicie 229 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Marvel’s Iron Man powraca! EA zapowiedziało nowy zwiastun gry",
+      "sourceUrl": "https://www.ppe.pl/news/435282/marvel-s-iron-man-powraca-ea-zapowiedzialo-nowy-zwiastun-gry.html",
+      "publishedAt": "2026-12-02T17:20+01:00",
+      "summary": "Electronic Arts szykuje prezentację gry Marvel’s Iron Man.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/658483a853316dcf5746/658483a853316dcf5746.jpg",
+      "articleSlug": "3aa91df68bf5",
+      "articleBody": "Electronic Arts szykuje prezentację gry Marvel’s Iron Man."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Dni Halo Studios są już policzone. Po udostępnieniu nowego trybu w Halo: Campaign Evolved firma ma zostać zamknięta",
+      "sourceUrl": "https://cdaction.pl/newsy/dni-halo-studios-sa-juz-policzone-po-udostepnieniu-nowego-trybu-w-halo-campaign-evolved-firma-ma-zostac-zamknieta/",
+      "publishedAt": "2026-12-02T17:15+01:00",
+      "summary": "Halo Studios bez Halo niczym ryba bez roweru.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/halo-campaign-evolved-9288.jpg",
+      "articleSlug": "e0e41cd9d417",
+      "articleBody": "Halo Studios bez Halo niczym ryba bez roweru."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Discord szykuje funkcję, na którą czekali gracze. Znajomi przejmą sterowanie podczas gry",
+      "sourceUrl": "https://www.ppe.pl/news/435273/discord-szykuje-funkcje-na-ktora-czekali-gracze-znajomi-przejma-sterowanie-podczas-gry.html",
+      "publishedAt": "2026-12-02T17:15+01:00",
+      "summary": "Discord szykuje dwie nowe funkcje, które mogą namieszać w streamingu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/97e0249bfde8c72ca0b6/97e0249bfde8c72ca0b6.jpg",
+      "articleSlug": "ba102cd4a2fe",
+      "articleBody": "Discord szykuje dwie nowe funkcje, które mogą namieszać w streamingu."
+    },
     {
       "sourceName": "GRY-Online",
       "title": "Przez premierę GTA 6 na Steam wydarzyło się coś, co nigdy nie miało miejsca w 23-letniej historii platformy Valve",
@@ -23,6 +122,17 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533923875.jpg",
       "articleSlug": "78c2c19597c7",
       "articleBody": "Gigantyczny sukces GTA 6 ma swoje konsekwencje nawet na rynku pecetowym. Najnowsze dane Alinea Analytics ujawniły bezprecedensową sytuację w historii Steama."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Return to Castle Wolfenstein dostanie kolejny fanowski dodatek na 25-lecie. Ma zebrać całą historię gry",
+      "sourceUrl": "https://cdaction.pl/newsy/return-to-castle-wolfenstein-dostanie-kolejny-fanowski-dodatek-na-25-lecie-ma-zebrac-cala-historie-gry/",
+      "publishedAt": "2026-12-02T17:00+01:00",
+      "summary": "Będzie to zatem świetna okazja, by powrócić do Return to Castle Wolfenstein.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Return-to-Castle-Wolfenstein-1260x644.jpg",
+      "articleSlug": "1a1eb7f49e80",
+      "articleBody": "Będzie to zatem świetna okazja, by powrócić do Return to Castle Wolfenstein."
     },
     {
       "sourceName": "Łowcy Gier",
@@ -232,116 +342,6 @@
       "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Spotify.jpg",
       "articleSlug": "b494ea0659c4",
       "articleBody": "Polska słucha polskiej muzyki."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Intel przygotowuje się do jednego z najważniejszych debiutów ostatnich lat. Procesory Nova Lake mają zostać zaprezentowane w styczniu",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/intel-przygotowuje-sie-do-jednego-z-najwazniejszych-debiutow-osta/z432546",
-      "publishedAt": "2026-12-02T15:00+01:00",
-      "summary": "Intel oficjalnie podał nazwę nowej serii procesorów Nova Lake. Pierwsza prezentacja odbędzie się za nieco ponad miesiąc.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533912347.jpg",
-      "articleSlug": "287d66c954c6",
-      "articleBody": "Intel oficjalnie podał nazwę nowej serii procesorów Nova Lake. Pierwsza prezentacja odbędzie się za nieco ponad miesiąc."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Half-Life 3 na pierwszych zdjęciach! Tak miała wyglądać gra Valve",
-      "sourceUrl": "https://www.ppe.pl/news/435267/half-life-3-na-pierwszych-zdjeciach-tak-miala-wygladac-gra-valve.html",
-      "publishedAt": "2026-12-02T15:00+01:00",
-      "summary": "Do sieci trafiło sześć zdjęć, które rzekomo przedstawiają wczesną wersję „Half-Life 3” z 2011 roku.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/4bb1d0e0a12e1606baa9/4bb1d0e0a12e1606baa9.jpg",
-      "articleSlug": "acd891eb4a4c",
-      "articleBody": "Do sieci trafiło sześć zdjęć, które rzekomo przedstawiają wczesną wersję „Half-Life 3” z 2011 roku."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "LEGO Pokemon Munchlax za 179,99 zł w polskich sklepach. Cena katalogowa to 299,99 zł!",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-pokemon-munchlax-za-17999-zl-w-polskich-sklepach-cena-katalogowa-to-29999-zl/",
-      "publishedAt": "2026-12-02T14:53+01:00",
-      "summary": "W wybranych sklepach internetowych możecie teraz nabyć w dobrej cenie LEGO Pokemon Munchlax. Zestaw składający się z 757 klocków, które pozwolą Wam zbudować uroczego, wiecznie głodnego kieszonkowego stworka o wysokości 18 centrymetrów, jest możliwy do kupienia za 179,99 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/lego-pokemon-munchlax-1b-224x224.jpg",
-      "articleSlug": "a64f12f4589f",
-      "articleBody": "W wybranych sklepach internetowych możecie teraz nabyć w dobrej cenie LEGO Pokemon Munchlax. Zestaw składający się z 757 klocków, które pozwolą Wam zbudować uroczego, wiecznie głodnego kieszonkowego stworka o wysokości 18 centrymetrów, jest możliwy do kupienia za 179,99 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Koniec z rzucaniem padem o ścianę? Sony opatentowało system, który wyczuje Twoją frustrację i po cichu ułatwi grę",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/koniec-z-rzucaniem-padem-o-sciane-sony-opatentowalo-system-ktory/z632548",
-      "publishedAt": "2026-12-02T14:45+01:00",
-      "summary": "Nowy wniosek patentowy firmy Sony to propozycja rozwiązania wykrywającego, kiedy gracze z wściekłości porzucają gry i implementującego ułatwienia mające to powstrzymać.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533915097.jpg",
-      "articleSlug": "4046bf64acbc",
-      "articleBody": "Nowy wniosek patentowy firmy Sony to propozycja rozwiązania wykrywającego, kiedy gracze z wściekłości porzucają gry i implementującego ułatwienia mające to powstrzymać."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Nintendo naciska wydawców na wybór Game-Key Cards! Switch 2 stanie się w pełni cyfrowy",
-      "sourceUrl": "https://www.ppe.pl/news/435261/nintendo-naciska-wydawcow-na-wybor-game-key-cards-switch-2-stanie-sie-w-pelni-cyfrowy.html",
-      "publishedAt": "2026-12-02T14:38+01:00",
-      "summary": "Nintendo ma coraz mocniej zachęcać wydawców do korzystania z Game-Key Cards przy fizycznych wydaniach gier na Switcha 2.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/04fa2a2dd6683ec3381a/04fa2a2dd6683ec3381a.jpg",
-      "articleSlug": "3ca4c9cb34cd",
-      "articleBody": "Nintendo ma coraz mocniej zachęcać wydawców do korzystania z Game-Key Cards przy fizycznych wydaniach gier na Switcha 2."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Znamy kandydatów do PlayStation Game of the Year Awards 2026! Głosowanie już ruszyło",
-      "sourceUrl": "https://cdaction.pl/newsy/znamy-kandydatow-do-playstation-game-of-the-year-awards-2026-glosowanie-juz-ruszylo/",
-      "publishedAt": "2026-12-02T14:30+01:00",
-      "summary": "Wybierzcie ulubione tytuły, które zadebiutowały na konsoli Sony.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/playstation-awards.jpg",
-      "articleSlug": "4b1700ffc430",
-      "articleBody": "Wybierzcie ulubione tytuły, które zadebiutowały na konsoli Sony."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Najlepszy port GTA 6 na PC może zniknąć. Twórca boi się pozwu Take-Two",
-      "sourceUrl": "https://www.ppe.pl/news/435258/najlepszy-port-gta-6-na-pc-moze-zniknac-tworca-boi-sie-pozwu-take-two.html",
-      "publishedAt": "2026-12-02T14:21+01:00",
-      "summary": "Nieoficjalne porty „GTA 6” na PC znalazły się pod coraz większą presją Take-Two. Foxhound, który według doniesień oferuje jedną z najlepiej działających fanowskich wersji gry może wkrótce przestać istnieć.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/56d60f53186490dd3997/56d60f53186490dd3997.jpg",
-      "articleSlug": "fc58a8d4e3bd",
-      "articleBody": "Nieoficjalne porty „GTA 6” na PC znalazły się pod coraz większą presją Take-Two. Foxhound, który według doniesień oferuje jedną z najlepiej działających fanowskich wersji gry może wkrótce przestać istnieć."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Granblue Fantasy: Relink – Endless Ragnarok za 168,35 zł w Nintendo eShop. Rekordowo niska cena",
-      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/granblue-fantasy-relink-endless-ragnarok-za-16835-zl-w-nintendo-eshop-rekordowo-niska-cena/",
-      "publishedAt": "2026-12-02T14:19+01:00",
-      "summary": "Japoński action RPG Granblue Fantasy: Relink – Endless Ragnarok, jest teraz dostępny w historycznie najniższej cenie w Nintendo eShop. Produkcja studia Cygames, w której odkryjecie historię barwnej załogi statku powietrznego Grandcypher, kosztuje teraz 168,35 zł. Jeśli interesuje Was bogatsza o przedmioty kosmetyczne i zasoby niezbędne do odblokowania kolejnych postaci Edycja Specjalna, za nią zapłacicie z kolei 220,35 zł. Granblue Fantasy: Relink – Endless Ragnarok NS2 168,35 zł Granblue Fantasy: Relink – Endless Ragnarok Special Edition NS2 220,35 zł Oferta jest ważna do 16 grudnia. Chcecie nieco zaoszczędzić na zakupie? Skorzystajcie z tańszych doładowań do eShopu. Przygotowaliśmy także poradnik tłumaczący, jak aktywować karty podarunkowe w sklepie Nintendo . Nintendo eShop Gift Card 120 PLN – Poland Więcej ofert znajdziesz na GG.deals Nintendo Switch to hybrydowa konsolka, która szyb",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/06/granblue-fantasy-endless-ragnarok-kwadrat-224x224.jpg",
-      "articleSlug": "d12f162579db",
-      "articleBody": "Japoński action RPG Granblue Fantasy: Relink – Endless Ragnarok, jest teraz dostępny w historycznie najniższej cenie w Nintendo eShop. Produkcja studia Cygames, w której odkryjecie historię barwnej załogi statku powietrznego Grandcypher, kosztuje teraz 168,35 zł. Jeśli interesuje Was bogatsza o przedmioty kosmetyczne i zasoby niezbędne do odblokowania kolejnych postaci Edycja Specjalna, za nią zapłacicie z kolei 220,35 zł. Granblue Fantasy: Relink – Endless Ragnarok NS2 168,35 zł Granblue Fantasy: Relink – Endless Ragnarok Special Edition NS2 220,35 zł Oferta jest ważna do 16 grudnia. Chcecie nieco zaoszczędzić na zakupie? Skorzystajcie z tańszych doładowań do eShopu. Przygotowaliśmy także poradnik tłumaczący, jak aktywować karty podarunkowe w sklepie Nintendo . Nintendo eShop Gift Card 120 PLN – Poland Więcej ofert znajdziesz na GG.deals Nintendo Switch to hybrydowa konsolka, która szyb"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Spotify Wrapped 2026 może pojawić się już dziś. O której godzinie można spodziewać się podsumowania roku? (Aktualizacja: już jest)",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/spotify-wrapped-2026-moze-pojawic-sie-juz-dzis-o-ktorej-godzinie/z23252f",
-      "publishedAt": "2026-12-02T14:13+01:00",
-      "summary": "Wszystko wskazuje na to, że Spotify Wrapped 2026 zostanie udostępnione jeszcze dzisiaj, 2 grudnia. Platforma opublikowała już oficjalną zapowiedź tegorocznego podsumowania.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533899746.jpg",
-      "articleSlug": "84f5d3442c2d",
-      "articleBody": "Wszystko wskazuje na to, że Spotify Wrapped 2026 zostanie udostępnione jeszcze dzisiaj, 2 grudnia. Platforma opublikowała już oficjalną zapowiedź tegorocznego podsumowania."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Resident Evil Veronica znacznie większy niż zakładano. Capcom zaskoczy graczy",
-      "sourceUrl": "https://www.ppe.pl/news/435257/resident-evil-veronica-znacznie-wiekszy-niz-zakladano-capcom-zaskoczy-graczy.html",
-      "publishedAt": "2026-12-02T14:01+01:00",
-      "summary": "Remake Resident Evil Code: Veronica może zaoferować znacznie większy świat niż pierwowzór.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/ea81a2ca3afaf4c3185e/ea81a2ca3afaf4c3185e-jpg-800w.jpg",
-      "articleSlug": "1e441f7d6285",
-      "articleBody": "Remake Resident Evil Code: Veronica może zaoferować znacznie większy świat niż pierwowzór."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -530,5 +530,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "75a83a1cc9585127dee4ca36b2041fc703d3785c80a5338e2e09399723b58a3a"
+  "editorialHash": "91569687512a1d22e020e4f98ef3aec0cd642cd808901cb1a705b36bfe8bc8e7"
 }
