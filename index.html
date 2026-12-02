@@ -13,7 +13,27 @@
 <meta name="twitter:description" content="Prywatna strona o grach, starym sprzęcie i wszystkim, co kręci się wokół grania.">
 <meta name="twitter:image" content="https://firol24.github.io/LevelNext/logo.png">
 
-</head><body><div class="site"><header class="masthead"><div class="logo-stage"><img class="logo" src="logo.png" alt="LEVEL NEXT"></div></header><nav class="nav" aria-label="Główna nawigacja">
+<style id="ln-twitch-live-styles">
+/* LEVEL NEXT TV — homepage broadcast panel */
+.ln-live-panel{position:relative;overflow:hidden}
+.ln-live-panel .panelhead{align-items:center}
+.ln-live-head-status{display:inline-flex;align-items:center;gap:7px;color:#ff8297;font:700 10px IBM Plex Mono,monospace;letter-spacing:1px}
+.ln-live-head-status:before{content:"";width:7px;height:7px;border-radius:50%;background:#ff526f;box-shadow:0 0 9px #ff526f;animation:lnLivePulse 1.4s infinite}
+.ln-live-intro{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin:0 0 12px;color:#bcaecb}
+.ln-live-intro strong{display:block;color:#eee8f7;font:700 17px IBM Plex Mono,monospace;letter-spacing:1px}
+.ln-live-intro small{display:block;margin-top:4px;color:#bcaecb;font-size:10px;letter-spacing:1px}
+.ln-live-stamp{flex:none;padding:5px 8px;border:1px solid #76588d;background:#171020;color:#ffdc55;font:10px IBM Plex Mono,monospace;letter-spacing:1px}
+.ln-live-screen{position:relative;width:100%;aspect-ratio:16/9;background:#08060d;border:2px ridge #76588d;box-shadow:inset 0 0 30px #000;overflow:hidden}
+.ln-live-screen iframe{display:block;width:100%;height:100%;border:0}
+.ln-live-screen:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(to bottom,transparent 0 3px,rgba(255,255,255,.035) 4px);mix-blend-mode:screen}
+.ln-live-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:10px;flex-wrap:wrap}
+.ln-live-note{color:#bcaecb;font:10px IBM Plex Mono,monospace;letter-spacing:.5px}
+.ln-live-note b{color:#ffdc55}
+.ln-live-link{display:inline-block;padding:8px 12px;border:1px solid #ffdc55;background:#2a1d38;color:#fff!important;text-decoration:none!important;font:700 10px IBM Plex Mono,monospace;letter-spacing:1px}
+.ln-live-link:hover{background:#ffdc55!important;color:#171020!important}
+@keyframes lnLivePulse{50%{opacity:.35;box-shadow:0 0 2px #ff526f}}
+@media(max-width:600px){.ln-live-intro{display:block}.ln-live-stamp{display:inline-block;margin-top:8px}.ln-live-bottom{align-items:flex-start}}
+</style></head><body><div class="site"><header class="masthead"><div class="logo-stage"><img class="logo" src="logo.png" alt="LEVEL NEXT"></div></header><nav class="nav" aria-label="Główna nawigacja">
 <a href="index.html" data-nav="index.html">START</a>
 <a href="o-nas.html" data-nav="o-nas.html">O NAS</a>
 <a href="materialy.html" data-nav="odkrywaj">ODKRYWAJ</a>
@@ -29,6 +49,16 @@
 </aside>
 <div class="col maincol">
 <section class="hero"><div class="hero-grid"><div><span class="tag">SIEMA, TU LEVEL NEXT</span><h1>MOJA STRONA. MOJE ZASADY.</h1><p class="lead">Gry, stare komputery, konsole, trochę internetu i rzeczy, których szkoda zapomnieć. Zwykła strona robiona po godzinach. Zajrzyj, jeśli masz ochotę.</p></div></div></section>
+<section class="panel ln-live-panel" id="level-next-live">
+<div class="panelhead"><h2>LEVEL NEXT TV</h2><small><span class="ln-live-head-status">BROADCAST CHANNEL</span></small></div>
+<div class="panelbody">
+<div class="ln-live-intro"><div><strong>FIROL // LIVE TRANSMISSION</strong><small>TRANSMISJA NA ŻYWO PROSTO Z ARCHIWUM</small></div><span class="ln-live-stamp">LN-TV / 001</span></div>
+<div class="ln-live-screen">
+<iframe src="https://player.twitch.tv/?channel=xfirol&amp;parent=firol24.github.io&amp;muted=true" title="Transmisja na żywo FIROL na Twitchu" loading="lazy" allowfullscreen="true" allow="autoplay; fullscreen"></iframe>
+</div>
+<div class="ln-live-bottom"><span class="ln-live-note"><b>●</b> PLAYER TWITCH // JEŚLI OFFLINE, SPRAWDŹ PONOWNIE PÓŹNIEJ</span><a class="ln-live-link" href="https://www.twitch.tv/xfirol" target="_blank" rel="noopener">OTWÓRZ NA TWITCHU »</a></div>
+</div>
+</section>
 <section class="panel"><div class="panelhead"><h2>CO TU JEST</h2><small>INDEX / 01</small></div><div class="panelbody"><div class="grid2"><article class="feature"><h3>Retro misja</h3><p>Losowe zadania dla tych, którzy lubią odpalać stare gry.</p></article><article class="feature"><h3>Sprzęt i stanowisko</h3><p>Mój sprzęt: od pecetów i telewizorów CRT po konsole.</p></article><article class="feature"><h3>Materiały</h3><p>Filmy, streamy, klipy i wpisy.</p></article><article class="feature"><h3>Archiwum</h3><p>Starsze wpisy i rzeczy, które wrzucałem na stronę.</p><a href="archiwum.html">Otwórz archiwum »</a></article><article class="feature"><h3>Forum społeczności</h3><p>Dołącz do rozmów o grach, retro sprzęcie, muzyce i projektach.</p></article></div></div></section>
 <section class="panel"><div class="panelhead"><h2>CO NOWEGO</h2><small>NA BIEŻĄCO</small></div><div class="panelbody"><div class="grid2"><div><h3 style="color:#f0d878">Najnowszy film</h3><div id="latestVideo" style="aspect-ratio:16/9;background:#09060d;border:1px solid #76528f;overflow:hidden"><iframe src="https://www.youtube.com/embed/J4GP394z1y8" title="Najnowsze filmy z kanału LEVEL NEXT" style="width:100%;height:100%;border:0;display:block" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><a class="button" href="https://www.youtube.com/@tufirol9695/videos" target="_blank" rel="noopener">Kanał YouTube »</a></div><div><h3 style="color:#f0d878">Z sieci</h3><p>Czasem streamuję, czasem wrzucam klipy. Linki są obok.</p></div></div></div></section>
 </div>
