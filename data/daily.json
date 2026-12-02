@@ -1,18 +1,29 @@
 {
   "status": "rss-only",
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T11:01+01:00",
+  "updatedAt": "2026-12-02T12:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
-    "category": "WIADOMOŚCI",
-    "title": "GTA 6 dokonało czegoś, czego nie udało się żadnej wcześniejszej grze. Rockstar pobił historyczny rekord dzięki świetnemu soundtrackowi",
-    "summary": "Rockstar bije rekordy nie tylko w świecie branży gier. Równie imponujące sukcesy studio notuje na płaszczyźnie muzycznej, czego dowodem jest topka Billboardu.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/gta-6-dokonalo-czegos-czego-nie-udalo-sie-zadnej-wczesniejszej-gr/z632539",
-    "articleSlug": "611c70eb6bfb",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/533905032.jpg"
+    "category": "PROMOCJE",
+    "title": "Recenzja Rayman Legends Retold. Nie wszystkie legendy powinno opowiadać się dwa razy",
+    "summary": "„Do zobaczenia w Raymanie Czwórce!” – te słowa dla fanów jednego z najbardziej kultowych bohaterów Ubisoftu do tej pory są niczym cios prosto w brzuch. Od ich wypowiedzenia dostaliśmy jednak kilka świetnych produkcji w 2D, w tym kultowe, pierwotnie mające być exem na Wii U, Legends. Nie zestarzało się ani o jotę, ale mimo to właśnie otrzymujemy jego remake. Na pytanie, czy warto się nim zainteresować, postara się odpowiedzieć nasza recenzja Rayman Legends Retold. Czytaj więcej »",
+    "sourceUrl": "https://lowcygier.pl/recenzje-gier/recenzja-rayman-legends-retold-nie-wszystkie-legendy-powinno-opowiadac-sie-dwa-razy/",
+    "articleSlug": "d65dabdc3f12",
+    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Recenzja-Rayman-Legends-Retold-logo-224x224.jpg"
   },
   "news": [
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Recenzja Rayman Legends Retold. Nie wszystkie legendy powinno opowiadać się dwa razy",
+      "sourceUrl": "https://lowcygier.pl/recenzje-gier/recenzja-rayman-legends-retold-nie-wszystkie-legendy-powinno-opowiadac-sie-dwa-razy/",
+      "publishedAt": "2026-12-02T12:00+01:00",
+      "summary": "„Do zobaczenia w Raymanie Czwórce!” – te słowa dla fanów jednego z najbardziej kultowych bohaterów Ubisoftu do tej pory są niczym cios prosto w brzuch. Od ich wypowiedzenia dostaliśmy jednak kilka świetnych produkcji w 2D, w tym kultowe, pierwotnie mające być exem na Wii U, Legends. Nie zestarzało się ani o jotę, ale mimo to właśnie otrzymujemy jego remake. Na pytanie, czy warto się nim zainteresować, postara się odpowiedzieć nasza recenzja Rayman Legends Retold. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Recenzja-Rayman-Legends-Retold-logo-224x224.jpg",
+      "articleSlug": "d65dabdc3f12",
+      "articleBody": "„Do zobaczenia w Raymanie Czwórce!” – te słowa dla fanów jednego z najbardziej kultowych bohaterów Ubisoftu do tej pory są niczym cios prosto w brzuch. Od ich wypowiedzenia dostaliśmy jednak kilka świetnych produkcji w 2D, w tym kultowe, pierwotnie mające być exem na Wii U, Legends. Nie zestarzało się ani o jotę, ale mimo to właśnie otrzymujemy jego remake. Na pytanie, czy warto się nim zainteresować, postara się odpowiedzieć nasza recenzja Rayman Legends Retold. Czytaj więcej »"
+    },
     {
       "sourceName": "GRY-Online",
       "title": "GTA 6 dokonało czegoś, czego nie udało się żadnej wcześniejszej grze. Rockstar pobił historyczny rekord dzięki świetnemu soundtrackowi",
@@ -23,6 +34,39 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533905032.jpg",
       "articleSlug": "611c70eb6bfb",
       "articleBody": "Rockstar bije rekordy nie tylko w świecie branży gier. Równie imponujące sukcesy studio notuje na płaszczyźnie muzycznej, czego dowodem jest topka Billboardu."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Warren Buffett nie żyje. Legendarny inwestor i wieloletni szef Berkshire Hathaway miał 96 lat",
+      "sourceUrl": "https://www.ppe.pl/news/435250/warren-buffett-nie-zyje-legendarny-inwestor-i-wieloletni-szef-berkshire-hathaway-mial-96-lat.html",
+      "publishedAt": "2026-12-02T11:55+01:00",
+      "summary": "Warren Buffett, jeden z najbardziej znanych inwestorów w historii i wieloletni przewodniczący Berkshire Hathaway, zmarł we wtorek w wieku 96 lat. Informację o jego śmierci przekazała zarządzana przez niego firma. Nie podano przyczyny zgonu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/41be7d05af52d80a9585/41be7d05af52d80a9585.jpg",
+      "articleSlug": "2b866c249493",
+      "articleBody": "Warren Buffett, jeden z najbardziej znanych inwestorów w historii i wieloletni przewodniczący Berkshire Hathaway, zmarł we wtorek w wieku 96 lat. Informację o jego śmierci przekazała zarządzana przez niego firma. Nie podano przyczyny zgonu."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Ta gra sprawi, że zapomnimy o GTA 6. \"Chińskie GTA\" gotowe do premiery. Za darmo i bez irytującej monetyzacji",
+      "sourceUrl": "https://www.ppe.pl/news/435247/ta-gra-sprawi-ze-zapomnimy-o-gta-6-chinskie-gta-gotowe-do-premiery-za-darmo-i-bez-irytujacej-monetyzacji.html",
+      "publishedAt": "2026-12-02T11:54+01:00",
+      "summary": "Chińczycy stworzyli już jedną grę ze stylistyką anime, inspirowaną marką GTA. Chodzi oczywiście o całkiem udane NTE. To nie koniec działań w tym kierunku ze strony deweloperów z Państwa Środka.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/b520a423b921aaff6f79/b520a423b921aaff6f79.jpg",
+      "articleSlug": "cd8b2cc431c1",
+      "articleBody": "Chińczycy stworzyli już jedną grę ze stylistyką anime, inspirowaną marką GTA. Chodzi oczywiście o całkiem udane NTE. To nie koniec działań w tym kierunku ze strony deweloperów z Państwa Środka."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Lokalizator Apple AirTag gen. 2 za 119 zł, a czteropak za 385 zł w Amazon PL",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lokalizator-apple-airtag-gen-2-za-119-zl-a-czteropak-za-385-zl-w-amazon-pl/",
+      "publishedAt": "2026-12-02T11:52+01:00",
+      "summary": "Jeśli należycie do tego typu osób, które notorycznie gubią swoje najważniejsze rzeczy, jak telefon, klucze czy portfel, albo macie kogoś bliskiego z takim problemem, to polski oddział Amazona ma dla Was ciekawą okazję. Kupicie tam bowiem teraz taniej Apple AirTag gen. 2. Za pojedynczy lokalizator zapłacicie obecnie 119 zł, natomiast czteropak takich akcesoriów to koszt 385 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/04/Lokalizator-Apple-AirTag-gen.-2-za-109-zl-a-czteropak-za-38999-zl-w-Amazon-PL_miniaturka-224x224.jpg",
+      "articleSlug": "6a85404b6d21",
+      "articleBody": "Jeśli należycie do tego typu osób, które notorycznie gubią swoje najważniejsze rzeczy, jak telefon, klucze czy portfel, albo macie kogoś bliskiego z takim problemem, to polski oddział Amazona ma dla Was ciekawą okazję. Kupicie tam bowiem teraz taniej Apple AirTag gen. 2. Za pojedynczy lokalizator zapłacicie obecnie 119 zł, natomiast czteropak takich akcesoriów to koszt 385 zł. Czytaj więcej »"
     },
     {
       "sourceName": "GRY-Online",
@@ -47,6 +91,50 @@
       "articleBody": "Ankieta wśród graczy pokazała, że widzą oni monopolistyczną pozycję Steama na rynku gier pecetowych, ale jednocześnie niespecjalnie im to przeszkadza."
     },
     {
+      "sourceName": "Łowcy Gier",
+      "title": "Premiera Rayman Legends Retold to kwestia godzin! Gdzie kupić pudełka na PS5 i Switcha 2 najtaniej?",
+      "sourceUrl": "https://lowcygier.pl/preordery/premiera-rayman-legends-retold-to-kwestia-godzin-gdzie-kupic-pudelka-na-ps5-i-switcha-2-najtaniej/",
+      "publishedAt": "2026-12-02T11:43+01:00",
+      "summary": "Na 3 grudnia zaplanowana została premiera Rayman Legends Retold. Gruntownie odświeżona wersja gry wydanej pierwotnie w 2013 roku zmierza na PC, PS5, Xbox Series oraz Nintendo Switch 2. Niestety, fizyczne wydanie, któremu poświęcamy ten wpis, pojawi się tylko w wersjach na dwie platformy. Warto natomiast nadmienić, że tak właściwie mamy tu do czynienia z zestawem, gdyż w pudełkach, obok płyty z Rayman Legends, znajdzie się też kod na remaster Rayman Origins. Jeśli macie ochotę powrócić do baśniowego świata od Ubisoftu, podpowiadamy, gdzie dorwiecie grę najtaniej. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Gdzie-kupic-Rayman-Legends-Retold-logo-224x224.jpg",
+      "articleSlug": "5f972a704d15",
+      "articleBody": "Na 3 grudnia zaplanowana została premiera Rayman Legends Retold. Gruntownie odświeżona wersja gry wydanej pierwotnie w 2013 roku zmierza na PC, PS5, Xbox Series oraz Nintendo Switch 2. Niestety, fizyczne wydanie, któremu poświęcamy ten wpis, pojawi się tylko w wersjach na dwie platformy. Warto natomiast nadmienić, że tak właściwie mamy tu do czynienia z zestawem, gdyż w pudełkach, obok płyty z Rayman Legends, znajdzie się też kod na remaster Rayman Origins. Jeśli macie ochotę powrócić do baśniowego świata od Ubisoftu, podpowiadamy, gdzie dorwiecie grę najtaniej. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Epic Games Store i GOG nie mają szans ze Steamem. Gracze są zauroczeni",
+      "sourceUrl": "https://www.ppe.pl/news/435245/epic-games-store-i-gog-nie-maja-szans-ze-steamem-gracze-sa-zauroczeni.html",
+      "publishedAt": "2026-12-02T11:42+01:00",
+      "summary": "Na rynku gier pecetowych konkurencja dla Steama istnieje dziś właściwie tylko na papierze. Choć co jakiś czas kolejne firmy próbują podgryzać giganta Valve, gracze jasno dają do zrozumienia, że inne platformy po prostu nie mają do niego startu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/e40ba4336a043ecde75d/e40ba4336a043ecde75d.jpg",
+      "articleSlug": "5a041d2164a3",
+      "articleBody": "Na rynku gier pecetowych konkurencja dla Steama istnieje dziś właściwie tylko na papierze. Choć co jakiś czas kolejne firmy próbują podgryzać giganta Valve, gracze jasno dają do zrozumienia, że inne platformy po prostu nie mają do niego startu."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Ogromny czerw pustyni z klocków oficjalnie zapowiedziany! Lego pokazało nowy zestaw z okazji premiery „Diuny: Części trzeciej”",
+      "sourceUrl": "https://cdaction.pl/kultura/ogromny-czerw-pustyni-z-klockow-oficjalnie-zapowiedziany-lego-pokazalo-nowy-zestaw-z-okazji-premiery-diuny-czesci-trzeciej/",
+      "publishedAt": "2026-12-02T11:30+01:00",
+      "summary": "Prawdziwy gigant z Arrakis na półkę.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/06/Diuna.jpg",
+      "articleSlug": "d07fc02d73f6",
+      "articleBody": "Prawdziwy gigant z Arrakis na półkę."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "To był piękny rok. Pierwsze TOP 10 hitów 2026 roku opublikowane",
+      "sourceUrl": "https://www.ppe.pl/news/435242/to-byl-piekny-rok-pierwsze-top-10-hitow-2026-roku-opublikowane.html",
+      "publishedAt": "2026-12-02T11:22+01:00",
+      "summary": "Choć od strony biznesowej 2026 rok dał branży gier nieźle w kość - wystarczy przypomnieć głośne zwolnienia, bolesne zamknięcie legendarnego BioWare czy zapowiedź Sony o rezygnacji z gier na płytach - to dla samych graczy był to absolutnie z...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/29266250a10b514235a8/29266250a10b514235a8.jpg",
+      "articleSlug": "caf201db2178",
+      "articleBody": "Choć od strony biznesowej 2026 rok dał branży gier nieźle w kość - wystarczy przypomnieć głośne zwolnienia, bolesne zamknięcie legendarnego BioWare czy zapowiedź Sony o rezygnacji z gier na płytach - to dla samych graczy był to absolutnie z..."
+    },
+    {
       "sourceName": "GRY-Online",
       "title": "Miała dość nocnych sesji swojego męża w WoW-ie, więc zorganizowała polowanie na niego w grze. Inni gracze chętnie ruszyli do akcji",
       "sourceUrl": "https://www.gry-online.pl/newsroom/miala-dosc-nocnych-sesji-swojego-meza-w-wow-ie-wiec-zorganizowala/z332536",
@@ -58,6 +146,17 @@
       "articleBody": "Miłość przezwycięży wszystko – nawet nocne sesje grania. Pewna kobieta postanowiła zadbać o dobry sen męża, organizując polowanie na jego postać w WoW-ie."
     },
     {
+      "sourceName": "Łowcy Gier",
+      "title": "Google Pixel 11 Pro 12/256GB 6.3″ OLED 120 Hz za 3999 zł (200 zł taniej) w Media Expert",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/google-pixel-11-pro-12-256gb-6-3-oled-120-hz-za-3999-zl-200-zl-taniej-w-media-expert/",
+      "publishedAt": "2026-12-02T11:19+01:00",
+      "summary": "Dzięki kodowi zniżkowemu, w sklepie Media Expert możecie kupić taniej Google Pixel 11 Pro. Dotycząca wszystkich czterech kolorów oferta, pozwoli Wam nabyć smartfon z wielkim G na pleckach za 3999 złotych. Urządzenie jest wyposażone w 12GB RAM oraz procesor Google Tensor G6. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/google-pixel-11-pro-2b-224x224.jpg",
+      "articleSlug": "2d5e79d8335b",
+      "articleBody": "Dzięki kodowi zniżkowemu, w sklepie Media Expert możecie kupić taniej Google Pixel 11 Pro. Dotycząca wszystkich czterech kolorów oferta, pozwoli Wam nabyć smartfon z wielkim G na pleckach za 3999 złotych. Urządzenie jest wyposażone w 12GB RAM oraz procesor Google Tensor G6. Czytaj więcej »"
+    },
+    {
       "sourceName": "GRY-Online",
       "title": "Wielka aktualizacja Eclipse do WoW o krok od premiery. Na liście nowy rajd, Mythic+ i zmiany w domostwach",
       "sourceUrl": "https://www.gry-online.pl/newsroom/wielka-aktualizacja-eclipse-do-wow-o-krok-od-premiery-na-liscie-n/z132534",
@@ -67,6 +166,28 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533901954.jpg",
       "articleSlug": "a734289cdf37",
       "articleBody": "Do World of Warcraft zmierza duża aktualizacja, która zakończy kampanię dodatku Midnight. Blizzard przedstawił najważniejsze nowości, jakie wprowadzi Eclipse."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Metacritic znów manipuluje ocenami użytkowników GTA 6. Trwa masowe usuwanie krytycznych opinii",
+      "sourceUrl": "https://www.ppe.pl/news/435238/metacritic-znow-manipuluje-ocenami-uzytkownikow-gta-6-trwa-masowe-usuwanie-krytycznych-opinii.html",
+      "publishedAt": "2026-12-02T11:03+01:00",
+      "summary": "Na Metacritic znów dzieją się w kontekście GTA 6 dziwne rzeczy ze średnią użytkowników.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/88fff8bc371b960385de/88fff8bc371b960385de.jpg",
+      "articleSlug": "1cd44ad28ecd",
+      "articleBody": "Na Metacritic znów dzieją się w kontekście GTA 6 dziwne rzeczy ze średnią użytkowników."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Prawie 2/3 graczy uważa Steama za monopolistę. Wyraźna większość z nich nie ma z tym problemu",
+      "sourceUrl": "https://cdaction.pl/newsy/prawie-2-3-graczy-uwaza-steama-za-monopoliste-wyrazna-wiekszosc-z-nich-nie-ma-z-tym-problemu/",
+      "publishedAt": "2026-12-02T11:00+01:00",
+      "summary": "Choć gracze zdają się być świadomi pozycji Steama, to i tak chętnie kupują na nim gry.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Steam.jpg",
+      "articleSlug": "c8272a58da06",
+      "articleBody": "Choć gracze zdają się być świadomi pozycji Steama, to i tak chętnie kupują na nim gry."
     },
     {
       "sourceName": "PPE",
@@ -221,127 +342,6 @@
       "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/05/Ahsoka-1.jpg",
       "articleSlug": "f9ae48513aef",
       "articleBody": "Lucasfilm stawia na odważne eksperymenty."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Cena Assassin's Creed Black Flag Resynced + mapa i artbook na PS5 i XSX spadła już o 20%",
-      "sourceUrl": "https://www.ppe.pl/promocje/gry/promocje/423426/cena-assassins-creed-black-flag-resynced-na-ps5-spadla-juz-o-23.html",
-      "publishedAt": "2026-12-02T09:27+01:00",
-      "summary": "W zaufanym sklepie internetowym Media Expert nabędziemy taniej grę Assassin's Creed Black Flag Resynced.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/85640d76ce7529e21962/85640d76ce7529e21962.jpg",
-      "articleSlug": "4a172924ab33",
-      "articleBody": "W zaufanym sklepie internetowym Media Expert nabędziemy taniej grę Assassin's Creed Black Flag Resynced."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Bardzo tanie słuchawki z bassem i ANC - dokanałowe MOTOROLA Moto Buds za 99 zł",
-      "sourceUrl": "https://www.ppe.pl/promocje/tech/technologie-1/435236/bardzo-tanie-sluchawki-z-bassem-i-anc-dokanalowe-motorola-moto-buds-za-99-zl.html",
-      "publishedAt": "2026-12-02T09:24+01:00",
-      "summary": "W sklepie Media Expert taniej o prawie 50% względem ceny standardowej nabędziemy słuchawki firmy Motorola.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/a5014c86005f4adedf33/a5014c86005f4adedf33.jpg",
-      "articleSlug": "462d047a2517",
-      "articleBody": "W sklepie Media Expert taniej o prawie 50% względem ceny standardowej nabędziemy słuchawki firmy Motorola."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Twórcy gier reagują na odwołanie lutowego Steam Next Festu. “„Mają wszystko zas*ane AI slopem”",
-      "sourceUrl": "https://cdaction.pl/newsy/tworcy-gier-reaguja-na-odwolanie-lutowego-steam-next-festu-maja-wszystko-zasane-ai-slopem/",
-      "publishedAt": "2026-12-02T09:00+01:00",
-      "summary": "Twórcy (no dobrze, jeden twórca) są oburzeni.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/steam-logo.jpg",
-      "articleSlug": "8308efa8b743",
-      "articleBody": "Twórcy (no dobrze, jeden twórca) są oburzeni."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Szef Nvidii z WIELKIM oświadczeniem. Zdrada żony, skrzywdzenie dzieci i więcej",
-      "sourceUrl": "https://www.ppe.pl/news/435229/szef-nvidii-z-wielkim-oswiadczeniem-zdrada-zony-skrzywdzenie-dzieci-i-wiecej.html",
-      "publishedAt": "2026-12-02T08:53+01:00",
-      "summary": "Szef Nvidii przerwał wreszcie milczenie i stanął twarzą w twarz z amerykańskimi politykami.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/22d17f37743ad0f115c6/22d17f37743ad0f115c6.jpg",
-      "articleSlug": "b9df746f7138",
-      "articleBody": "Szef Nvidii przerwał wreszcie milczenie i stanął twarzą w twarz z amerykańskimi politykami."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Obudowa PC MSI MAG Pano 130R PZ za 289 zł w RTV Euro AGD",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/obudowa-pc-msi-mag-pano-130r-pz-za-289-zl-w-rtv-euro-agd/",
-      "publishedAt": "2026-12-02T08:53+01:00",
-      "summary": "Hit Dnia sklepu Media Expert w ramach świątecznego odliczania przekształcił się w kalendarz adwentowy. W dzisiejszej promocji możecie ustrzelić MSI MAG Pano 130R PZ. To obudowa komputerowa typu middle tower, wyposażona w cztery fabryczne wentylatory oraz panel z portami USB, znajdujący się na bocznej ścianie u dołu. Sprzęt może być wasz za 289 złotych. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/msi-mag-pano-130R-pz-2b-224x224.jpg",
-      "articleSlug": "f7526839254a",
-      "articleBody": "Hit Dnia sklepu Media Expert w ramach świątecznego odliczania przekształcił się w kalendarz adwentowy. W dzisiejszej promocji możecie ustrzelić MSI MAG Pano 130R PZ. To obudowa komputerowa typu middle tower, wyposażona w cztery fabryczne wentylatory oraz panel z portami USB, znajdujący się na bocznej ścianie u dołu. Sprzęt może być wasz za 289 złotych. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "GTA 6 na PC zablokowane przez Take-Two! Wydawca uderza w popularny projekt fanów",
-      "sourceUrl": "https://www.ppe.pl/news/435224/gta-6-na-pc-zablokowane-przez-take-two-wydawca-uderza-w-popularny-projekt-fanow.html",
-      "publishedAt": "2026-12-02T08:40+01:00",
-      "summary": "GTA 6 nadal nie doczekało się oficjalnej wersji na komputery osobiste, ale część społeczności nie zamierza czekać na decyzję Rockstar Games. Fani od pewnego czasu pracują nad rozwiązaniami, które pozwoliłyby uruchomić konsolowe wydanie gry...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/b6af1930638159dec3f8/b6af1930638159dec3f8.webp",
-      "articleSlug": "c6f05cc51d2f",
-      "articleBody": "GTA 6 nadal nie doczekało się oficjalnej wersji na komputery osobiste, ale część społeczności nie zamierza czekać na decyzję Rockstar Games. Fani od pewnego czasu pracują nad rozwiązaniami, które pozwoliłyby uruchomić konsolowe wydanie gry..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Naga Lucia w GTA 6 z reakcjami: \"ta gra to mistrzostwo\"",
-      "sourceUrl": "https://www.ppe.pl/news/435228/naga-lucia-w-gta-6-z-reakcjami-ta-gra-to-mistrzostwo.html",
-      "publishedAt": "2026-12-02T08:32+01:00",
-      "summary": "Ledwo Rockstar zdążył załatać słynny błąd z rozebraną Lucią, a gracze już odkryli, że po Leonidzie w ogóle nie trzeba psuć kodu, żeby przez brak ubrań wpakować się w niezłe tarapaty. Wystarczy założyć na bohaterkę wyjątkowo skąp...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/277981406206964994e2/277981406206964994e2.png",
-      "articleSlug": "378664917c92",
-      "articleBody": "Ledwo Rockstar zdążył załatać słynny błąd z rozebraną Lucią, a gracze już odkryli, że po Leonidzie w ogóle nie trzeba psuć kodu, żeby przez brak ubrań wpakować się w niezłe tarapaty. Wystarczy założyć na bohaterkę wyjątkowo skąp..."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Enshrouded jeszcze nie powiedziało ostatniego słowa. Zapowiedziano mnóstwo nowości zmierzających do popularnego survivalu",
-      "sourceUrl": "https://cdaction.pl/newsy/enshrouded-jeszcze-nie-powiedzialo-ostatniego-slowa-zapowiedziano-mnostwo-nowosci-zmierzajacych-do-wydanego-niedawno-survivalu/",
-      "publishedAt": "2026-12-02T08:30+01:00",
-      "summary": "To nie koniec survivalu.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/enshrouded-5907.jpg",
-      "articleSlug": "112094e4785f",
-      "articleBody": "To nie koniec survivalu."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Rockstar Games żartuje z wielkiego wycieku GTA 6! Gracze odkryli niezwykły sekret",
-      "sourceUrl": "https://www.ppe.pl/news/435223/rockstar-games-zartuje-z-wielkiego-wycieku-gta-6-gracze-odkryli-niezwykly-sekret.html",
-      "publishedAt": "2026-12-02T08:15+01:00",
-      "summary": "GTA 6 jest dostępne od drugiej połowy listopada, ale gracze wciąż odkrywają kolejne niespodzianki przygotowane przez Rockstar Games. Najnowsze znalezisko jest jednak wyjątkowe, ponieważ deweloperzy postanowili nawiązać do jednego z najtrudniejs...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/6c0c394aabdfd59e7afd/6c0c394aabdfd59e7afd.jpg",
-      "articleSlug": "e58c44a7eea4",
-      "articleBody": "GTA 6 jest dostępne od drugiej połowy listopada, ale gracze wciąż odkrywają kolejne niespodzianki przygotowane przez Rockstar Games. Najnowsze znalezisko jest jednak wyjątkowe, ponieważ deweloperzy postanowili nawiązać do jednego z najtrudniejs..."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Arkane uratowane? Na horyzoncie pojawił się nowy kupiec, choć nie obejdzie się bez trudnych decyzji w kwestii Marvel’s Blade",
-      "sourceUrl": "https://cdaction.pl/newsy/arkane-uratowane-na-horyzoncie-pojawil-sie-nowy-kupiec-choc-nie-obejdzie-sie-bez-trudnych-decyzji-w-kwestii-marvels-blade/",
-      "publishedAt": "2026-12-02T08:08+01:00",
-      "summary": "Z otwieraniem szampana warto jeszcze chwilę poczekać.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/marvels-blade-9903.jpg",
-      "articleSlug": "57ddccddc0ac",
-      "articleBody": "Z otwieraniem szampana warto jeszcze chwilę poczekać."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "SkyShowtime z polską wersją zagranicznej perełki. Czy to będzie nowa jakość?",
-      "sourceUrl": "https://www.ppe.pl/news/435217/skyshowtime-z-polska-wersja-zagranicznej-perelki-czy-to-bedzie-nowa-jakosc.html",
-      "publishedAt": "2026-12-02T07:50+01:00",
-      "summary": "SkyShowtime coraz odważniej inwestuje w polskie produkcje, a już dzisiaj widzowie otrzymają kolejną interesującą propozycję. Tym razem platforma postawiła na rodzimą wersję popularnego zagranicznego formatu, który łączy kryminalne zagadki z...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/f6f3645b9fd6695c8c9a/f6f3645b9fd6695c8c9a.png",
-      "articleSlug": "9f110d442fad",
-      "articleBody": "SkyShowtime coraz odważniej inwestuje w polskie produkcje, a już dzisiaj widzowie otrzymają kolejną interesującą propozycję. Tym razem platforma postawiła na rodzimą wersję popularnego zagranicznego formatu, który łączy kryminalne zagadki z..."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -530,5 +530,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "75a83a1cc9585127dee4ca36b2041fc703d3785c80a5338e2e09399723b58a3a"
+  "editorialHash": "91569687512a1d22e020e4f98ef3aec0cd642cd808901cb1a705b36bfe8bc8e7"
 }
