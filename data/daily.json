@@ -1,18 +1,84 @@
 {
   "status": "rss-only",
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T20:01+01:00",
+  "updatedAt": "2026-12-02T21:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Nintendo skomentowało kontrowersje wokół Kirby and the World Beyond. Wkurzonym graczom to jednak nie wystarcza",
-    "summary": "Kirby and the World Beyond to następny exclusive na Switcha 2, który zyskał dużo uwagi wśród graczy. Jednak wywołane reakcje nie były takie, jakich producent konsol i gier mógłby oczekiwać, ponieważ zamiast euforii pojawiło się wzburzenie....",
-    "sourceUrl": "https://www.ppe.pl/news/435320/nintendo-skomentowalo-kontrowersje-wokol-kirby-and-the-world-beyond-wkurzonym-graczom-to-jednak-nie-wystarcza.html",
-    "articleSlug": "306090a53ab8",
-    "imageUrl": "https://pliki.ppe.pl/storage/813cea86b5c404915917/813cea86b5c404915917.jpg"
+    "title": "Nowa gra z otwartym światem od legendy Rockstar Games uderzy w ton znany z serii GTA. To już druga zapowiedź bez konkretów",
+    "summary": "Dan Houser i jego dawni współpracownicy z Rockstar Games szykują satyryczną grę akcji z otwartym światem. Nowa produkcja Absurd Ventures może szczególnie zainteresować fanów serii GTA.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/nowa-gra-z-otwartym-swiatem-od-legendy-rockstar-games-uderzy-w-to/z732558",
+    "articleSlug": "5fe07d28bf70",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/533938312.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "Nowa gra z otwartym światem od legendy Rockstar Games uderzy w ton znany z serii GTA. To już druga zapowiedź bez konkretów",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/nowa-gra-z-otwartym-swiatem-od-legendy-rockstar-games-uderzy-w-to/z732558",
+      "publishedAt": "2026-12-02T21:12+01:00",
+      "summary": "Dan Houser i jego dawni współpracownicy z Rockstar Games szykują satyryczną grę akcji z otwartym światem. Nowa produkcja Absurd Ventures może szczególnie zainteresować fanów serii GTA.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533938312.jpg",
+      "articleSlug": "5fe07d28bf70",
+      "articleBody": "Dan Houser i jego dawni współpracownicy z Rockstar Games szykują satyryczną grę akcji z otwartym światem. Nowa produkcja Absurd Ventures może szczególnie zainteresować fanów serii GTA."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "„Slopaganda” słowem roku Oxfordu. Internet zalewa propaganda robiona przez AI",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/slopaganda-slowem-roku-oxfordu-internet-zalewa-propaganda-robiona/z632557",
+      "publishedAt": "2026-12-02T20:52+01:00",
+      "summary": "Rok temu był „rage bait”, dwa lata temu „brain rot”. Teraz słownik oksfordzki wybrał słowo, które łączy jedno i drugie z nowym bohaterem naszych czasów - sztuczną inteligencją.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533937149.jpg",
+      "articleSlug": "9a0f08020ca5",
+      "articleBody": "Rok temu był „rage bait”, dwa lata temu „brain rot”. Teraz słownik oksfordzki wybrał słowo, które łączy jedno i drugie z nowym bohaterem naszych czasów - sztuczną inteligencją."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "LEGO Disney Stitch za 169,99 zł (cena katalogowa 279,99 zł) w Amazon PL. Pomysł na swiąteczny prezent",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-disney-stitch-za-16999-zl-cena-katalogowa-27999-zl-w-amazon-pl-pomysl-na-swiateczny-prezent/",
+      "publishedAt": "2026-12-02T20:47+01:00",
+      "summary": "Zbliżają się mikołajki, a niedługo później święta. Jeśli jeszcze nie macie żadnego pomysłu na prezent, pozwólcie, że Wam pomożemy. Składający się z 730 elementów zestaw LEGO Disney – Stitch przedstawiający bohatera słynnej bajki Disneya dostaniecie teraz taniej w Amazon PL. Model ten może być Wasz już za 169,99 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2024/02/lego-stitch-disney-2b-224x224.jpg",
+      "articleSlug": "be7a6c8b2e41",
+      "articleBody": "Zbliżają się mikołajki, a niedługo później święta. Jeśli jeszcze nie macie żadnego pomysłu na prezent, pozwólcie, że Wam pomożemy. Składający się z 730 elementów zestaw LEGO Disney – Stitch przedstawiający bohatera słynnej bajki Disneya dostaniecie teraz taniej w Amazon PL. Model ten może być Wasz już za 169,99 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Akcja „No Disc, No Buy” okazała się kompletną PORAŻKĄ. GTA 6 bez płyty zmieni branżę?",
+      "sourceUrl": "https://www.ppe.pl/news/435296/akcja-no-disc-no-buy-okazala-sie-kompletna-porazka-gta-6-bez-plyty-zmieni-branze.html",
+      "publishedAt": "2026-12-02T20:39+01:00",
+      "summary": "Rockstar Games podjęło kontrowersyjną decyzję, rezygnując z tradycyjnego wydania GTA 6 na płycie. Wielu graczy zapowiadało bojkot takich praktyk, ale najnowsze dane ze Stanów Zjednoczonych pokazują zupełnie inny obraz sytuacji.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/a40202273d9b98028772/a40202273d9b98028772.jpg",
+      "articleSlug": "ce28e2d833a2",
+      "articleBody": "Rockstar Games podjęło kontrowersyjną decyzję, rezygnując z tradycyjnego wydania GTA 6 na płycie. Wielu graczy zapowiadało bojkot takich praktyk, ale najnowsze dane ze Stanów Zjednoczonych pokazują zupełnie inny obraz sytuacji."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Luka, którą stworzył Steam, została błyskawicznie wypełniona. Gracze poczuli się jednak zlekceważeni i zignorowani",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/luka-ktora-stworzyl-steam-zostala-blyskawicznie-wypelniona-gracze/z432555",
+      "publishedAt": "2026-12-02T20:34+01:00",
+      "summary": "Valve odwołało następną edycję Steam Next Fest, więc jego konkurent ogłosił powstanie własnego wydarzenia skupionego na nowych grach.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533936227.jpg",
+      "articleSlug": "ae3f73b03f6d",
+      "articleBody": "Valve odwołało następną edycję Steam Next Fest, więc jego konkurent ogłosił powstanie własnego wydarzenia skupionego na nowych grach."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Nowa paczka Build Your Own Bundle w Fanatical. Tym razem coś dla fanów japońskich produkcji!",
+      "sourceUrl": "https://lowcygier.pl/bundle/nowa-paczka-build-your-own-bundle-w-fanatical-tym-razem-cos-dla-fanow-japonskich-produkcji/",
+      "publishedAt": "2026-12-02T20:23+01:00",
+      "summary": "Dziś w nasze ręce wpadła kolejna paczka gier od Fanatical. Build Your Own Mega Bento Bundle oferuje nam 30 pozycji do wyboru, a większość z nich powinna przypaść do gustu miłośnikom szeroko pojętej japońskiej kultury. Całość dostępna jest w trzech progach cenowych, a najdroższy z nich wyceniony został na 84,15 zł. Za jeden klucz Steam zapłacicie więc 4,21 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Fanatical-Mega-Bento-Bundle-logo-224x224.jpg",
+      "articleSlug": "8e782d6d579b",
+      "articleBody": "Dziś w nasze ręce wpadła kolejna paczka gier od Fanatical. Build Your Own Mega Bento Bundle oferuje nam 30 pozycji do wyboru, a większość z nich powinna przypaść do gustu miłośnikom szeroko pojętej japońskiej kultury. Całość dostępna jest w trzech progach cenowych, a najdroższy z nich wyceniony został na 84,15 zł. Za jeden klucz Steam zapłacicie więc 4,21 zł. Czytaj więcej »"
+    },
     {
       "sourceName": "PPE",
       "title": "Nintendo skomentowało kontrowersje wokół Kirby and the World Beyond. Wkurzonym graczom to jednak nie wystarcza",
@@ -276,72 +342,6 @@
       "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/halo-campaign-evolved-9288.jpg",
       "articleSlug": "e0e41cd9d417",
       "articleBody": "Halo Studios bez Halo niczym ryba bez roweru."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Discord szykuje funkcję, na którą czekali gracze. Znajomi przejmą sterowanie podczas gry",
-      "sourceUrl": "https://www.ppe.pl/news/435273/discord-szykuje-funkcje-na-ktora-czekali-gracze-znajomi-przejma-sterowanie-podczas-gry.html",
-      "publishedAt": "2026-12-02T17:15+01:00",
-      "summary": "Discord szykuje dwie nowe funkcje, które mogą namieszać w streamingu.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/97e0249bfde8c72ca0b6/97e0249bfde8c72ca0b6.jpg",
-      "articleSlug": "ba102cd4a2fe",
-      "articleBody": "Discord szykuje dwie nowe funkcje, które mogą namieszać w streamingu."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Przez premierę GTA 6 na Steam wydarzyło się coś, co nigdy nie miało miejsca w 23-letniej historii platformy Valve",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/przez-premiere-gta-6-na-steam-wydarzylo-sie-cos-co-nigdy-nie-mial/zf32550",
-      "publishedAt": "2026-12-02T17:12+01:00",
-      "summary": "Gigantyczny sukces GTA 6 ma swoje konsekwencje nawet na rynku pecetowym. Najnowsze dane Alinea Analytics ujawniły bezprecedensową sytuację w historii Steama.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533923875.jpg",
-      "articleSlug": "78c2c19597c7",
-      "articleBody": "Gigantyczny sukces GTA 6 ma swoje konsekwencje nawet na rynku pecetowym. Najnowsze dane Alinea Analytics ujawniły bezprecedensową sytuację w historii Steama."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Return to Castle Wolfenstein dostanie kolejny fanowski dodatek na 25-lecie. Ma zebrać całą historię gry",
-      "sourceUrl": "https://cdaction.pl/newsy/return-to-castle-wolfenstein-dostanie-kolejny-fanowski-dodatek-na-25-lecie-ma-zebrac-cala-historie-gry/",
-      "publishedAt": "2026-12-02T17:00+01:00",
-      "summary": "Będzie to zatem świetna okazja, by powrócić do Return to Castle Wolfenstein.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Return-to-Castle-Wolfenstein-1260x644.jpg",
-      "articleSlug": "1a1eb7f49e80",
-      "articleBody": "Będzie to zatem świetna okazja, by powrócić do Return to Castle Wolfenstein."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Licencjonowany budzik Lexibook Super Mario Yoshi za 74,99 zł (zamiast 143 zł) w Media Expert",
-      "sourceUrl": "https://lowcygier.pl/gadzety-dla-graczy/licencjonowany-budzik-lexibook-super-mario-yoshi-za-7499-zl-zamiast-143-zl-w-media-expert/",
-      "publishedAt": "2026-12-02T16:54+01:00",
-      "summary": "Zdajemy sobie sprawę z tego, jak bardzo lubicie gadżety związane z grami, dlatego też co jakiś czas staramy się Wam coś ciekawego z tej kategorii podrzucić. Tym razem znaleźliśmy dla Was budzik Lexibook Nintendo Super Mario Yoshi w media Expert. Przydatne akcesorium z podobizną uroczego dinozaura, które będzie Was podnosiło każdego ranka na nogi, kosztuje 74,99 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/LEXIBOOK-Super-Mario-Yoshi-logo-224x224.jpg",
-      "articleSlug": "d19de7138442",
-      "articleBody": "Zdajemy sobie sprawę z tego, jak bardzo lubicie gadżety związane z grami, dlatego też co jakiś czas staramy się Wam coś ciekawego z tej kategorii podrzucić. Tym razem znaleźliśmy dla Was budzik Lexibook Nintendo Super Mario Yoshi w media Expert. Przydatne akcesorium z podobizną uroczego dinozaura, które będzie Was podnosiło każdego ranka na nogi, kosztuje 74,99 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Marathon odchodzi od korzeni? Bungie szykuje ogromną przebudowę gry",
-      "sourceUrl": "https://www.ppe.pl/news/435269/marathon-odchodzi-od-korzeni-bungie-szykuje-ogromna-przebudowe-gry.html",
-      "publishedAt": "2026-12-02T16:45+01:00",
-      "summary": "Bungie nie zamierza poprzestawać na kolejnych aktualizacjach do Marathon. Studio zapowiedziało, że marzec 2027 roku przyniesie największą przebudowę struktury gry.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/e633c0ffba9f585313c0/e633c0ffba9f585313c0.jpg",
-      "articleSlug": "f80d8fdafa60",
-      "articleBody": "Bungie nie zamierza poprzestawać na kolejnych aktualizacjach do Marathon. Studio zapowiedziało, że marzec 2027 roku przyniesie największą przebudowę struktury gry."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Twórcy GTA i Red Dead Redemption wracają z nowym tytułem. Gra ma już wydawcę, a to dopiero początek konkretów",
-      "sourceUrl": "https://www.ppe.pl/news/435275/tworcy-gta-i-red-dead-redemption-wracaja-z-nowym-tytulem-gra-ma-juz-wydawce-a-to-dopiero-poczatek-konkretow.html",
-      "publishedAt": "2026-12-02T16:39+01:00",
-      "summary": "Weterani Rockstar Games i autorzy serii Grand Theft Auto szykują się do prezentacji nowej gry. Do Sieci trafiło ważne ogłoszenie związane z nadchodzącym tytułem.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/412b7d79a26df3b02e8d/412b7d79a26df3b02e8d.jpg",
-      "articleSlug": "71e9ed9d016b",
-      "articleBody": "Weterani Rockstar Games i autorzy serii Grand Theft Auto szykują się do prezentacji nowej gry. Do Sieci trafiło ważne ogłoszenie związane z nadchodzącym tytułem."
     }
   ],
   "indie": [
