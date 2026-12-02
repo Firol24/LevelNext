@@ -1,18 +1,161 @@
 {
   "status": "rss-only",
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T12:01+01:00",
+  "updatedAt": "2026-12-02T13:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
-    "category": "PROMOCJE",
-    "title": "Recenzja Rayman Legends Retold. Nie wszystkie legendy powinno opowiadać się dwa razy",
-    "summary": "„Do zobaczenia w Raymanie Czwórce!” – te słowa dla fanów jednego z najbardziej kultowych bohaterów Ubisoftu do tej pory są niczym cios prosto w brzuch. Od ich wypowiedzenia dostaliśmy jednak kilka świetnych produkcji w 2D, w tym kultowe, pierwotnie mające być exem na Wii U, Legends. Nie zestarzało się ani o jotę, ale mimo to właśnie otrzymujemy jego remake. Na pytanie, czy warto się nim zainteresować, postara się odpowiedzieć nasza recenzja Rayman Legends Retold. Czytaj więcej »",
-    "sourceUrl": "https://lowcygier.pl/recenzje-gier/recenzja-rayman-legends-retold-nie-wszystkie-legendy-powinno-opowiadac-sie-dwa-razy/",
-    "articleSlug": "d65dabdc3f12",
-    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Recenzja-Rayman-Legends-Retold-logo-224x224.jpg"
+    "category": "WIADOMOŚCI",
+    "title": "Dawn of War 4 zachwycił graczy malarzem armii. Dla wielu z nich, to dobre narzędzie do planowania malowania figurek",
+    "summary": "Malowanie figurek z Warhammera 40000 nigdy nie było prostsze. Masa graczy pokochała system edytora jednostek z Dawn of War 4.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/dawn-of-war-4-zachwycil-graczy-malarzem-armii-dla-wielu-z-nich-to/ze32540",
+    "articleSlug": "b628bb81964a",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/533910429.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "Dawn of War 4 zachwycił graczy malarzem armii. Dla wielu z nich, to dobre narzędzie do planowania malowania figurek",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/dawn-of-war-4-zachwycil-graczy-malarzem-armii-dla-wielu-z-nich-to/ze32540",
+      "publishedAt": "2026-12-02T13:27+01:00",
+      "summary": "Malowanie figurek z Warhammera 40000 nigdy nie było prostsze. Masa graczy pokochała system edytora jednostek z Dawn of War 4.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533910429.jpg",
+      "articleSlug": "b628bb81964a",
+      "articleBody": "Malowanie figurek z Warhammera 40000 nigdy nie było prostsze. Masa graczy pokochała system edytora jednostek z Dawn of War 4."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Natychmiastowy numer 1 Netflixa - nowy thriller polityczny podbija top 10 w Polsce już po 1 dniu",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/natychmiastowy-numer-1-netflixa-nowy-thriller-polityczny-podbija/z13253d",
+      "publishedAt": "2026-12-02T13:02+01:00",
+      "summary": "Kolejna produkcja Netflixa może pochwalić się szybkim sukcesem, jeśli chodzi o oglądalność. Popularność nowego thrillera z Richardem Maddenenem nie idzie jednak w parze z dobrymi recenzjami.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533908760.jpg",
+      "articleSlug": "e30bb20b0d6c",
+      "articleBody": "Kolejna produkcja Netflixa może pochwalić się szybkim sukcesem, jeśli chodzi o oglądalność. Popularność nowego thrillera z Richardem Maddenenem nie idzie jednak w parze z dobrymi recenzjami."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Chiny zakończyły testy ekspandera o mocy 600 MW - kluczowego elementu systemów magazynowania energii w sprężonym powietrzu",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/chiny-zakonczyly-testy-ekspandera-o-mocy-600-mw-kluczowego-elemen/z23253e",
+      "publishedAt": "2026-12-02T13:00+01:00",
+      "summary": "W Chinach osiągnięto kamień milowy w rozwoju ekspanderów, czyli turbin napędzanych sprężonym powietrzem, które wprawiają w ruch generatory. Moc 600 MW zamknięto w jednej maszynie.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533908764.jpg",
+      "articleSlug": "42ff338e6aab",
+      "articleBody": "W Chinach osiągnięto kamień milowy w rozwoju ekspanderów, czyli turbin napędzanych sprężonym powietrzem, które wprawiają w ruch generatory. Moc 600 MW zamknięto w jednej maszynie."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Recenzja Rayman Legends Retold. Po 13 latach Rayman wciąż zachwyca, ale jego wielki powrót obnaża problemy współczesnego gamingu",
+      "sourceUrl": "https://www.gry-online.pl/recenzje/recenzja-rayman-legends-retold-po-13-latach-rayman-wciaz-zachwyca/z749e5",
+      "publishedAt": "2026-12-02T13:00+01:00",
+      "summary": "Po trzynastu latach Rayman Legends doczekało się kompletnego remake’u z nową zawartością i kompletnie odświeżonym wyglądem. Rayman Legends Retold to bardzo dobra gra, ale nie jest to powrót serii, którego się spodziewaliśmy.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533904883.jpg",
+      "articleSlug": "4650e2ba693d",
+      "articleBody": "Po trzynastu latach Rayman Legends doczekało się kompletnego remake’u z nową zawartością i kompletnie odświeżonym wyglądem. Rayman Legends Retold to bardzo dobra gra, ale nie jest to powrót serii, którego się spodziewaliśmy."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Chińczycy nie boją się GTA 6. Nowa gra autorów Genshin Impact zadebiutuje pojutrze. Wersja Switch 2 w drodze",
+      "sourceUrl": "https://www.ppe.pl/news/431874/chinczycy-nie-boja-sie-gta-6-nowa-gra-autorow-genshin-impact-zadebiutuje-pojutrze-wersja-switch-2-w-drodze.html",
+      "publishedAt": "2026-12-02T12:57+01:00",
+      "summary": "Wydawałoby się, że wydawanie nowych gier w okresie po premierze GTA 6 to szaleństwo. Kolejny wydawca uważa, że jest inaczej.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/e2563dfc11526bce48f2/e2563dfc11526bce48f2.png",
+      "articleSlug": "9da938e30193",
+      "articleBody": "Wydawałoby się, że wydawanie nowych gier w okresie po premierze GTA 6 to szaleństwo. Kolejny wydawca uważa, że jest inaczej."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "PlayStation traci kolejną ekskluzywną grę. Kultowy shooter działa w 240 FPS z DLSS i FSR",
+      "sourceUrl": "https://www.ppe.pl/news/435252/playstation-traci-kolejna-ekskluzywna-gre-kultowy-shooter-dziala-w-240-fps-z-dlss-i-fsr.html",
+      "publishedAt": "2026-12-02T12:50+01:00",
+      "summary": "Fani klasycznych gier PlayStation mogą ponownie odwiedzić świat „Killzone”, tym razem na komputerach osobistych.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/8949fcf05c26da694823/8949fcf05c26da694823.jpg",
+      "articleSlug": "83e54536bb18",
+      "articleBody": "Fani klasycznych gier PlayStation mogą ponownie odwiedzić świat „Killzone”, tym razem na komputerach osobistych."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Polski soulslike znacznie taniej miesiąc po premierze! Pudełkowe Valor Mortis na PS5 za 99 zł w RTV Euro AGD",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/polski-soulslike-znacznie-taniej-miesiac-po-premierze-pudelkowe-valor-mortis-na-ps5-za-99-zl-w-rtv-euro-agd/",
+      "publishedAt": "2026-12-02T12:36+01:00",
+      "summary": "Ponad miesiąc po premierze możecie sięgnąć po pudełkowe Valor Mortis na PS5 w atrakcyjnej cenie. Polski soulslike od twórców Ghostrunnera, czyli studia One More Level, zabierze Was do alternatywnej Europy z czasów napoleońskich, gdzie jako wskrzeszony żołnierz wykorzystacie broń i nadprzyrodzone moce w walce z potworami. Grę kupicie w sklepie RTV Euro AGD już za 99 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/10/valor-mortis-miniaturka-224x224.jpg",
+      "articleSlug": "75b133b6438d",
+      "articleBody": "Ponad miesiąc po premierze możecie sięgnąć po pudełkowe Valor Mortis na PS5 w atrakcyjnej cenie. Polski soulslike od twórców Ghostrunnera, czyli studia One More Level, zabierze Was do alternatywnej Europy z czasów napoleońskich, gdzie jako wskrzeszony żołnierz wykorzystacie broń i nadprzyrodzone moce w walce z potworami. Grę kupicie w sklepie RTV Euro AGD już za 99 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Taktyczna strzelanka otrzyma jutro przełomowe nowości. Realistyczny gunplay i lepsza eksploracja PvE",
+      "sourceUrl": "https://www.ppe.pl/news/435248/taktyczna-strzelanka-otrzyma-jutro-przelomowe-nowosci-realistyczny-gunplay-i-lepsza-eksploracja-pve.html",
+      "publishedAt": "2026-12-02T12:35+01:00",
+      "summary": "Autorzy Gray Zone Warfare szykują się do wprowadzenia swojej strzelanki na zupełnie nowy poziom.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/99d3299d00eafa92fe22/99d3299d00eafa92fe22.jpg",
+      "articleSlug": "9338bbfe80ed",
+      "articleBody": "Autorzy Gray Zone Warfare szykują się do wprowadzenia swojej strzelanki na zupełnie nowy poziom."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Ponad 15 gier w 3 miesiące, a to tylko wierzchołek góry lodowej. Steam jest zalewany przez AI slop, a gracze boją się o tytuły indie",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/ponad-15-gier-w-3-miesiace-a-to-tylko-wierzcholek-gory-lodowej-st/z03253c",
+      "publishedAt": "2026-12-02T12:34+01:00",
+      "summary": "Czy tak duży skok w liczbie nowych gier jest pozytywnym zjawiskiem? Gracze obawiają się wysypu produkcji AI na Steamie.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533907281.jpg",
+      "articleSlug": "3a06fce4f4b5",
+      "articleBody": "Czy tak duży skok w liczbie nowych gier jest pozytywnym zjawiskiem? Gracze obawiają się wysypu produkcji AI na Steamie."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Ładowarka Sanicata 180W 6x USB Power Delivery za 80,85 zł w Amazon PL",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/ladowarka-sanicata-180w-6x-usb-power-delivery-za-8085-zl-w-amazon-pl/",
+      "publishedAt": "2026-12-02T12:27+01:00",
+      "summary": "Ładowarka typu GaN firmy Sanicata, pojawiła się w polskim oddziale sklepu Amazon w niezłej cenie. Model wyposażony w 6 portów USB, w tym trzy będące USB-C (C1 i C2 z ładowaniem do 65W), kosztuje 80,85 zł. Urządzenie wspiera Quick Charge, Power Delivery, a przede wszystkim ładowanie o łącznej mocy 180W. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/04/ladowarka-sanicata-gan-180W-6-usb-2b-224x224.jpg",
+      "articleSlug": "4ce2ec6fde9c",
+      "articleBody": "Ładowarka typu GaN firmy Sanicata, pojawiła się w polskim oddziale sklepu Amazon w niezłej cenie. Model wyposażony w 6 portów USB, w tym trzy będące USB-C (C1 i C2 z ładowaniem do 65W), kosztuje 80,85 zł. Urządzenie wspiera Quick Charge, Power Delivery, a przede wszystkim ładowanie o łącznej mocy 180W. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Nadchodzą testy jednej z najbardziej kontrowersyjnych polskich gier. Systemic War Jacka Bartosiaka wróci na dobrą drogę?",
+      "sourceUrl": "https://cdaction.pl/newsy/nadchodza-testy-jednej-z-najbardziej-kontrowersyjnych-polskich-gier-systemic-war-jacka-bartosiaka-wroci-na-dobra-droge/",
+      "publishedAt": "2026-12-02T12:15+01:00",
+      "summary": "Można mieć co do tego spore wątpliwości.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Systemic-War.jpg",
+      "articleSlug": "1ea5341ea429",
+      "articleBody": "Można mieć co do tego spore wątpliwości."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Krytykują za to GTA 6, a chwalą Red Dead Redemption 2. Rockstar Games ma problem",
+      "sourceUrl": "https://www.ppe.pl/news/435246/krytykuja-za-to-gta-6-a-chwala-red-dead-redemption-2-rockstar-games-ma-problem.html",
+      "publishedAt": "2026-12-02T12:11+01:00",
+      "summary": "Choć Grand Theft Auto 6 zbiera gigantyczne pochwały za kosmiczną grafikę, tysiące budynków, do których można wejść, oraz nieprzewidywalnych przechodniów, jedna nowość od premiery budzi wyjątkowo gorące spory i regularnie zbiera cięgi od ...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/0c02b57dd1b0e865d52b/0c02b57dd1b0e865d52b.webp",
+      "articleSlug": "8c5c593786db",
+      "articleBody": "Choć Grand Theft Auto 6 zbiera gigantyczne pochwały za kosmiczną grafikę, tysiące budynków, do których można wejść, oraz nieprzewidywalnych przechodniów, jedna nowość od premiery budzi wyjątkowo gorące spory i regularnie zbiera cięgi od ..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Słuchawki Motorola Moto Buds Bass z ANC (3 kolory) za jedyne 99,99 zł w Media Expert",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/sluchawki-motorola-moto-buds-bass-z-anc-3-kolory-za-jedyne-9999-zl-w-media-expert/",
+      "publishedAt": "2026-12-02T12:06+01:00",
+      "summary": "Niezła oferta na Motorola Moto Buds Bass, jest teraz dostępna w Media Expert. Sklep oferuje słuchawki typu true wireless wytrzymujące do 7 godzin czasu pracy na jednym ładowaniu, za 99,99 zł. Model ten obsługuje również aktywną redukcję szumów z trybem transparentnym. Dostępne są aż trzy kolory: ciemnoszary, niebieski i zielony. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/motorola-moto-buds-bass-anc-3b-224x224.jpg",
+      "articleSlug": "4c321b4b371c",
+      "articleBody": "Niezła oferta na Motorola Moto Buds Bass, jest teraz dostępna w Media Expert. Sklep oferuje słuchawki typu true wireless wytrzymujące do 7 godzin czasu pracy na jednym ładowaniu, za 99,99 zł. Model ten obsługuje również aktywną redukcję szumów z trybem transparentnym. Dostępne są aż trzy kolory: ciemnoszary, niebieski i zielony. Czytaj więcej »"
+    },
     {
       "sourceName": "Łowcy Gier",
       "title": "Recenzja Rayman Legends Retold. Nie wszystkie legendy powinno opowiadać się dwa razy",
@@ -23,6 +166,17 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Recenzja-Rayman-Legends-Retold-logo-224x224.jpg",
       "articleSlug": "d65dabdc3f12",
       "articleBody": "„Do zobaczenia w Raymanie Czwórce!” – te słowa dla fanów jednego z najbardziej kultowych bohaterów Ubisoftu do tej pory są niczym cios prosto w brzuch. Od ich wypowiedzenia dostaliśmy jednak kilka świetnych produkcji w 2D, w tym kultowe, pierwotnie mające być exem na Wii U, Legends. Nie zestarzało się ani o jotę, ale mimo to właśnie otrzymujemy jego remake. Na pytanie, czy warto się nim zainteresować, postara się odpowiedzieć nasza recenzja Rayman Legends Retold. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Rayman Legends Retold - recenzja gry. Czy każda opowieść potrzebuje odświeżenia?",
+      "sourceUrl": "https://www.ppe.pl/recenzje/435220/rayman-legends-retold-recenzja-gry-czy-kazda-opowiesc-potrzebuje-odswiezenia.html",
+      "publishedAt": "2026-12-02T12:00+01:00",
+      "summary": "Ubisoft w 2026 roku przypomniał graczom o wyjątkowej przygodzie piratów-asasynów, ale dość niespodziewanie postanowił przywrócić do życia jeszcze jedną kultową produkcję. Rayman Legends powraca w zupełnie nowej odsłonie, choć trudno nie ...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/5316f017a3e202917040/5316f017a3e202917040.jpg",
+      "articleSlug": "82bcada394ed",
+      "articleBody": "Ubisoft w 2026 roku przypomniał graczom o wyjątkowej przygodzie piratów-asasynów, ale dość niespodziewanie postanowił przywrócić do życia jeszcze jedną kultową produkcję. Rayman Legends powraca w zupełnie nowej odsłonie, choć trudno nie ..."
     },
     {
       "sourceName": "GRY-Online",
@@ -188,160 +342,6 @@
       "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Steam.jpg",
       "articleSlug": "c8272a58da06",
       "articleBody": "Choć gracze zdają się być świadomi pozycji Steama, to i tak chętnie kupują na nim gry."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Brutalne bronie w GTA 6 to za dużo. Rockstar Games musiał ugrzecznić grę",
-      "sourceUrl": "https://www.ppe.pl/news/435241/brutalne-bronie-w-gta-6-to-za-duzo-rockstar-games-musial-ugrzecznic-gre.html",
-      "publishedAt": "2026-12-02T10:56+01:00",
-      "summary": "Każdy, kto pamięta stare odsłony Grand Theft Auto, na pewno kojarzy te absurdalne chwile, gdy po ulicach można było biegać z piłą łańcuchową albo samurajskim mieczem i siać totalne spustoszenie. W GTA 6 takich szalonych zabawek jednak nie u�...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/a222a6c6dde618d55a45/a222a6c6dde618d55a45.jpg",
-      "articleSlug": "93d148066a11",
-      "articleBody": "Każdy, kto pamięta stare odsłony Grand Theft Auto, na pewno kojarzy te absurdalne chwile, gdy po ulicach można było biegać z piłą łańcuchową albo samurajskim mieczem i siać totalne spustoszenie. W GTA 6 takich szalonych zabawek jednak nie u�..."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Promocje na klawiatury dla graczy w RTV Euro AGD. Wybrane modele dostępne w cenie od 79,99 zł",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/promocje-na-klawiatury-dla-graczy-w-rtv-euro-agd-wybrane-modele-dostepne-w-cenie-od-7999-zl/",
-      "publishedAt": "2026-12-02T10:38+01:00",
-      "summary": "Szukacie klawiatury gamingowej na prezent? Możecie zerknąć do aktualnej oferty RTV Euro AGD. Postanowiliśmy przygotować dla Was krótki wpis, w którym zebraliśmy kilka bieżących promocji dostępnych we wspomnianym sklepie. Ceny rozpoczynają się od 79,99 zł za membranową Trust GXT Thado TKL. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/klawiatury-mikolajki-rtv-euro-agd-2026-2b-224x224.jpg",
-      "articleSlug": "89b61e84b73b",
-      "articleBody": "Szukacie klawiatury gamingowej na prezent? Możecie zerknąć do aktualnej oferty RTV Euro AGD. Postanowiliśmy przygotować dla Was krótki wpis, w którym zebraliśmy kilka bieżących promocji dostępnych we wspomnianym sklepie. Ceny rozpoczynają się od 79,99 zł za membranową Trust GXT Thado TKL. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "XBOX zamknie kolejne studio?! Microsoft wybrał ekipę, która \"zniknie\" już za chwilę",
-      "sourceUrl": "https://www.ppe.pl/news/435233/xbox-zamknie-kolejne-studio-microsoft-wybral-ekipe-ktora-zniknie-juz-za-chwile.html",
-      "publishedAt": "2026-12-02T10:29+01:00",
-      "summary": "Choć Marvel's Blade zostało uratowane, tak czarne chmury nad marką Xbox najwyraźniej nie zamierzają się rozwiać, bo coraz głośniej mówi się o tym, że Microsoft może wkrótce zamknąć kolejne swoje studio - i to nie byle jakie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/c666c39450bce662be50/c666c39450bce662be50.webp",
-      "articleSlug": "a5266fef13d8",
-      "articleBody": "Choć Marvel's Blade zostało uratowane, tak czarne chmury nad marką Xbox najwyraźniej nie zamierzają się rozwiać, bo coraz głośniej mówi się o tym, że Microsoft może wkrótce zamknąć kolejne swoje studio - i to nie byle jakie."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "GTA 6 przeszło downgrade graficzny po najnowszej aktualizacji? Digital Foundry zbadało szaloną teorię",
-      "sourceUrl": "https://cdaction.pl/newsy/gta-6-przeszlo-downgrade-graficzny-po-najnowszej-aktualizacji-digital-foundry-zbadalo-szalona-teorie/",
-      "publishedAt": "2026-12-02T10:15+01:00",
-      "summary": "Spokojnie, Rockstar nie pogorszył nagle swojego flagowego produktu.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/GTA-6-lucia-1260x709.jpg",
-      "articleSlug": "07275d2af664",
-      "articleBody": "Spokojnie, Rockstar nie pogorszył nagle swojego flagowego produktu."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "LEGO Speed Champions Wehikuł czasu z Powrotu do przyszłości za 61,99 zł (cena katalogowa 114,99 zł) w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-speed-champions-wehikul-czasu-z-powrotu-do-przyszlosci-za-6199-zl-cena-katalogowa-11499-zl-w-amazon-pl/",
-      "publishedAt": "2026-12-02T10:09+01:00",
-      "summary": "Bardzo dobra okazja na zakup zestawu LEGO Speed Champions – Wehikuł czasu z Powrotu do przyszłości pojawiła się w polskim oddziale sklepu Amazon. Pudełko liczące 357 klocków, które pozwolą Wam zbudować kultowego Deloreana będącego pojazdem do podróży w czasie, kosztuje obecnie 61,99 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/01/LEGO-77256-Speed-Champions-Wehikul-czasu-z-Powrotu-do-przyszlosci-logo-224x224.jpg",
-      "articleSlug": "3179657f2219",
-      "articleBody": "Bardzo dobra okazja na zakup zestawu LEGO Speed Champions – Wehikuł czasu z Powrotu do przyszłości pojawiła się w polskim oddziale sklepu Amazon. Pudełko liczące 357 klocków, które pozwolą Wam zbudować kultowego Deloreana będącego pojazdem do podróży w czasie, kosztuje obecnie 61,99 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "GTA 6 to gra na ocenę 7/10? Są pierwsze redakcje, które ostro krytykują nowość Rockstar",
-      "sourceUrl": "https://www.ppe.pl/news/435237/gta-6-to-gra-na-ocene-7-10-sa-pierwsze-redakcje-ktore-ostro-krytykuja-nowosc-rockstar.html",
-      "publishedAt": "2026-12-02T10:04+01:00",
-      "summary": "Od premiery GTA 6 część dziennikarzy (szczególnie z Kotaku) próbuje wmówić nam, że każdy, kto krytykuje ten tytuł, jest oszołomem. PPE jest natomiast miejscem otwartym na dyskusje i krytykę. I tak też pozostanie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/a93eb84139fd7853c3b6/a93eb84139fd7853c3b6.jpg",
-      "articleSlug": "ab7c9379a190",
-      "articleBody": "Od premiery GTA 6 część dziennikarzy (szczególnie z Kotaku) próbuje wmówić nam, że każdy, kto krytykuje ten tytuł, jest oszołomem. PPE jest natomiast miejscem otwartym na dyskusje i krytykę. I tak też pozostanie."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Rockstar Games przy GTA 6 pomyślał nawet o takim szczególe. Gracze są wniebowzięci",
-      "sourceUrl": "https://www.ppe.pl/news/435232/rockstar-games-przy-gta-6-pomyslal-nawet-o-takiej-pierdole-gracze-sa-wniebowzieci.html",
-      "publishedAt": "2026-12-02T10:03+01:00",
-      "summary": "W branży gier mało kto potrafi tak genialnie podkręcać atmosferę jak Rockstar Games, a przy okazji Grand Theft Auto 6 studio po raz kolejny pokazało, że w tworzeniu materiałów marketingowych po prostu nie ma sobie równych.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/8f516d625e455458ee73/8f516d625e455458ee73.png",
-      "articleSlug": "d3efa7f8a833",
-      "articleBody": "W branży gier mało kto potrafi tak genialnie podkręcać atmosferę jak Rockstar Games, a przy okazji Grand Theft Auto 6 studio po raz kolejny pokazało, że w tworzeniu materiałów marketingowych po prostu nie ma sobie równych."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Pudełkowe Death Stranding 2 On the Beach na PS5 za 91,65 zł w Amazon DE",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-death-stranding-2-on-the-beach-na-ps5-za-9165-zl-w-amazon-de/",
-      "publishedAt": "2026-12-02T09:55+01:00",
-      "summary": "W niemieckim oddziale sklepu Amazon znajdziecie świetną ofertę na najnowsze dzieło studia założonego przez Hideo Kojimę. Cena Death Stranding 2: On the Beach na PS5, bo właśnie o tej grze mowa, to obecnie około 92 złotych za pudełkowe wydanie. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/03/death-stranding-2-on-the-beach-miniaturka-224x224.jpg",
-      "articleSlug": "e79d8b2bf265",
-      "articleBody": "W niemieckim oddziale sklepu Amazon znajdziecie świetną ofertę na najnowsze dzieło studia założonego przez Hideo Kojimę. Cena Death Stranding 2: On the Beach na PS5, bo właśnie o tej grze mowa, to obecnie około 92 złotych za pudełkowe wydanie. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Listwa zasilająca Brennenstuhl Super Solid Line z 8 gniazdami dostępna już za 77 zł w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/listwa-zasilajaca-brennenstuhl-super-solid-line-z-8-gniazdami-dostepna-juz-za-77-zl-w-amazon-pl/",
-      "publishedAt": "2026-12-02T09:52+01:00",
-      "summary": "Bardzo dobra oferta na listwę zasilającą Brennenstuhl Super Solid Line pojawiła się, z okazji Black Friday 2026, w polskim oddziale sklepu Amazon. Model posiadający aż osiem gniazd do podłączenia sprzętów może być Wasz za nieco ponad 77 zł. Urządzenie wyposażone jest w kabel zasilający o długości 2,5 m, ochronę przeciwprzepięciową do 13 500 A oraz dodatkowy bezpiecznik 16 A. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Listwa-zasilajaca-Brennenstuhl-Super-Solid-Line-z-8-gniazdami-dostepna-juz-za-77-zl-w-Amazon-PL_miniaturka-224x224.jpg",
-      "articleSlug": "1aa582f4cbc2",
-      "articleBody": "Bardzo dobra oferta na listwę zasilającą Brennenstuhl Super Solid Line pojawiła się, z okazji Black Friday 2026, w polskim oddziale sklepu Amazon. Model posiadający aż osiem gniazd do podłączenia sprzętów może być Wasz za nieco ponad 77 zł. Urządzenie wyposażone jest w kabel zasilający o długości 2,5 m, ochronę przeciwprzepięciową do 13 500 A oraz dodatkowy bezpiecznik 16 A. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Rywal Uncharted ze ZNAKOMITĄ informacją. Topowa grafika i scenariusz od mistrzyni z PlayStation",
-      "sourceUrl": "https://www.ppe.pl/news/435231/rywal-uncharted-ze-znakomita-informacja-topowa-grafika-i-scenariusz-od-mistrzyni-z-playstation.html",
-      "publishedAt": "2026-12-02T09:39+01:00",
-      "summary": "Wokół Marvel 1943: Rise of Hydra zrobiło się w ostatnich miesiącach tak cicho, że internet zdążył już ulepić na temat tej gry całą górę dziwnych teorii.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/9dc6b393a5fa059cd056/9dc6b393a5fa059cd056.jpg",
-      "articleSlug": "1b451474ef1a",
-      "articleBody": "Wokół Marvel 1943: Rise of Hydra zrobiło się w ostatnich miesiącach tak cicho, że internet zdążył już ulepić na temat tej gry całą górę dziwnych teorii."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Koniec roku to również start Jingle Jam 2026. Szlachetna paczka 19 gier za 186 zł. Możecie wesprzeć aż 8 fundacji!",
-      "sourceUrl": "https://lowcygier.pl/bundle/koniec-roku-to-rowniez-start-jingle-jam-2026-szlachetna-paczka-19-gier-za-186-zl-mozecie-wesprzec-az-8-fundacji/",
-      "publishedAt": "2026-12-02T09:35+01:00",
-      "summary": "Zawsze z początkiem grudnia The Yogscast organizuje Jingle Jam, czyli paczkę gier studiów niezależnych, która jest przygotowywana w szczytnym celu. Dzieląc się swoimi 35 funtami, co daje w przeliczeniu około 186,38 zł, otrzymacie 19 kluczy Steam. Możecie liczyć na Necesse, Neva, Chained Together, Monster Train 2, Everhood 2, czy też Wax Heads. Tegoroczna odsłona Jingle Jam potrwa do 14 grudnia. Na liście organizacji znalazło się między innymi WWF UK, War Child UK i Make-A-Wish. Na ten moment zebrano prawie 563 tysięcy funtów. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/jingle-jam-2026-miniaturka-224x224.jpg",
-      "articleSlug": "19569ef0601d",
-      "articleBody": "Zawsze z początkiem grudnia The Yogscast organizuje Jingle Jam, czyli paczkę gier studiów niezależnych, która jest przygotowywana w szczytnym celu. Dzieląc się swoimi 35 funtami, co daje w przeliczeniu około 186,38 zł, otrzymacie 19 kluczy Steam. Możecie liczyć na Necesse, Neva, Chained Together, Monster Train 2, Everhood 2, czy też Wax Heads. Tegoroczna odsłona Jingle Jam potrwa do 14 grudnia. Na liście organizacji znalazło się między innymi WWF UK, War Child UK i Make-A-Wish. Na ten moment zebrano prawie 563 tysięcy funtów. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Valor Mortis na PS5 i XSX już za 99 zł zamiast 149 zł",
-      "sourceUrl": "https://www.ppe.pl/promocje/gry/promocje/435240/valor-mortis-na-ps5-i-xsx-juz-za-99-zl-zamiast-149-zl.html",
-      "publishedAt": "2026-12-02T09:31+01:00",
-      "summary": "W polskich elektromarketach oficjalnie obniżono cenę za stosunkowo nową, polską grę Valor Mortis.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/657f05996c680857a495/657f05996c680857a495.png",
-      "articleSlug": "2af3e4ab3770",
-      "articleBody": "W polskich elektromarketach oficjalnie obniżono cenę za stosunkowo nową, polską grę Valor Mortis."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Bardzo tani, a świetny soundbar Philips z mocą 290W - za jedyne 499 zł",
-      "sourceUrl": "https://www.ppe.pl/promocje/tech/technologie-1/435239/bardzo-tani-a-swietny-soundbar-philips-z-moca-290w-za-jedyne-499-zl.html",
-      "publishedAt": "2026-12-02T09:29+01:00",
-      "summary": "W sklepie Media Expert w ramach nowych zjazdów cenowych możemy nabyć taniej o równe 200 złotych bardzo dobry, a tani soundbar firmy Philips.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/53d04df699ac6b6cbe83/53d04df699ac6b6cbe83.jpg",
-      "articleSlug": "91ef8beb768b",
-      "articleBody": "W sklepie Media Expert w ramach nowych zjazdów cenowych możemy nabyć taniej o równe 200 złotych bardzo dobry, a tani soundbar firmy Philips."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Czarno-białe ujęcia, klimat Indiany Jonesa i horrorów Hammera. Nowe szczegóły 2. sezonu serialu „Ahsoka”",
-      "sourceUrl": "https://cdaction.pl/kultura/czarno-biale-ujecia-klimat-indiany-jonesa-i-horrorow-hammera-nowe-szczegoly-2-sezonu-serialu-ahsoka/",
-      "publishedAt": "2026-12-02T09:27+01:00",
-      "summary": "Lucasfilm stawia na odważne eksperymenty.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/05/Ahsoka-1.jpg",
-      "articleSlug": "f9ae48513aef",
-      "articleBody": "Lucasfilm stawia na odważne eksperymenty."
     }
   ],
   "indie": [
