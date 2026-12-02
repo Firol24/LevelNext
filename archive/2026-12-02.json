@@ -1,18 +1,139 @@
 {
   "status": "rss-only",
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T16:01+01:00",
+  "updatedAt": "2026-12-02T17:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Sony zwraca pieniądze za GTA 6 na PS5. Nie każdy ma jednak tyle szczęścia",
-    "summary": "Zwrot pieniędzy od Sony za problemy z grami nie jest czymś, na co gracze mogą liczyć w każdej sytuacji.",
-    "sourceUrl": "https://www.ppe.pl/news/435274/sony-zwraca-pieniadze-za-gta-6-na-ps5-nie-kazdy-maj-jednak-tyle-szczescia.html",
-    "articleSlug": "87259a75213e",
-    "imageUrl": "https://pliki.ppe.pl/storage/948b9509eaf58f0ffda1/948b9509eaf58f0ffda1.png"
+    "title": "Przez premierę GTA 6 na Steam wydarzyło się coś, co nigdy nie miało miejsca w 23-letniej historii platformy Valve",
+    "summary": "Gigantyczny sukces GTA 6 ma swoje konsekwencje nawet na rynku pecetowym. Najnowsze dane Alinea Analytics ujawniły bezprecedensową sytuację w historii Steama.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/przez-premiere-gta-6-na-steam-wydarzylo-sie-cos-co-nigdy-nie-mial/zf32550",
+    "articleSlug": "78c2c19597c7",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/533923875.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "Przez premierę GTA 6 na Steam wydarzyło się coś, co nigdy nie miało miejsca w 23-letniej historii platformy Valve",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/przez-premiere-gta-6-na-steam-wydarzylo-sie-cos-co-nigdy-nie-mial/zf32550",
+      "publishedAt": "2026-12-02T17:12+01:00",
+      "summary": "Gigantyczny sukces GTA 6 ma swoje konsekwencje nawet na rynku pecetowym. Najnowsze dane Alinea Analytics ujawniły bezprecedensową sytuację w historii Steama.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533923875.jpg",
+      "articleSlug": "78c2c19597c7",
+      "articleBody": "Gigantyczny sukces GTA 6 ma swoje konsekwencje nawet na rynku pecetowym. Najnowsze dane Alinea Analytics ujawniły bezprecedensową sytuację w historii Steama."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Licencjonowany budzik Lexibook Super Mario Yoshi za 74,99 zł (zamiast 143 zł) w Media Expert",
+      "sourceUrl": "https://lowcygier.pl/gadzety-dla-graczy/licencjonowany-budzik-lexibook-super-mario-yoshi-za-7499-zl-zamiast-143-zl-w-media-expert/",
+      "publishedAt": "2026-12-02T16:54+01:00",
+      "summary": "Zdajemy sobie sprawę z tego, jak bardzo lubicie gadżety związane z grami, dlatego też co jakiś czas staramy się Wam coś ciekawego z tej kategorii podrzucić. Tym razem znaleźliśmy dla Was budzik Lexibook Nintendo Super Mario Yoshi w media Expert. Przydatne akcesorium z podobizną uroczego dinozaura, które będzie Was podnosiło każdego ranka na nogi, kosztuje 74,99 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/LEXIBOOK-Super-Mario-Yoshi-logo-224x224.jpg",
+      "articleSlug": "d19de7138442",
+      "articleBody": "Zdajemy sobie sprawę z tego, jak bardzo lubicie gadżety związane z grami, dlatego też co jakiś czas staramy się Wam coś ciekawego z tej kategorii podrzucić. Tym razem znaleźliśmy dla Was budzik Lexibook Nintendo Super Mario Yoshi w media Expert. Przydatne akcesorium z podobizną uroczego dinozaura, które będzie Was podnosiło każdego ranka na nogi, kosztuje 74,99 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Marathon odchodzi od korzeni? Bungie szykuje ogromną przebudowę gry",
+      "sourceUrl": "https://www.ppe.pl/news/435269/marathon-odchodzi-od-korzeni-bungie-szykuje-ogromna-przebudowe-gry.html",
+      "publishedAt": "2026-12-02T16:45+01:00",
+      "summary": "Bungie nie zamierza poprzestawać na kolejnych aktualizacjach do Marathon. Studio zapowiedziało, że marzec 2027 roku przyniesie największą przebudowę struktury gry.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/e633c0ffba9f585313c0/e633c0ffba9f585313c0.jpg",
+      "articleSlug": "f80d8fdafa60",
+      "articleBody": "Bungie nie zamierza poprzestawać na kolejnych aktualizacjach do Marathon. Studio zapowiedziało, że marzec 2027 roku przyniesie największą przebudowę struktury gry."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Twórcy GTA i Red Dead Redemption wracają z nowym tytułem. Gra ma już wydawcę, a to dopiero początek konkretów",
+      "sourceUrl": "https://www.ppe.pl/news/435275/tworcy-gta-i-red-dead-redemption-wracaja-z-nowym-tytulem-gra-ma-juz-wydawce-a-to-dopiero-poczatek-konkretow.html",
+      "publishedAt": "2026-12-02T16:39+01:00",
+      "summary": "Weterani Rockstar Games i autorzy serii Grand Theft Auto szykują się do prezentacji nowej gry. Do Sieci trafiło ważne ogłoszenie związane z nadchodzącym tytułem.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/412b7d79a26df3b02e8d/412b7d79a26df3b02e8d.jpg",
+      "articleSlug": "71e9ed9d016b",
+      "articleBody": "Weterani Rockstar Games i autorzy serii Grand Theft Auto szykują się do prezentacji nowej gry. Do Sieci trafiło ważne ogłoszenie związane z nadchodzącym tytułem."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Głośnik Bluetooth soundcore Boom 3i za 199 zł (100 zł taniej) w x-kom",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/glosnik-bluetooth-soundcore-boom-3i-za-199-zl-100-zl-taniej-w-x-kom/",
+      "publishedAt": "2026-12-02T16:19+01:00",
+      "summary": "Sklep x-kom w Gorący Strzał wrzucić dziś soundcore Boom 3i. Głośnik bezprzewodowy ze stopniem ochrony przed kurzem i zachlapaniem na poziomie IP68, 16-godzinnym czasem pracy na jednym ładowaniu oraz podświetleniem RGB, kosztuje 199 złotych. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/05/soundcore-boom-3i-2b-224x224.jpg",
+      "articleSlug": "94afd2682c48",
+      "articleBody": "Sklep x-kom w Gorący Strzał wrzucić dziś soundcore Boom 3i. Głośnik bezprzewodowy ze stopniem ochrony przed kurzem i zachlapaniem na poziomie IP68, 16-godzinnym czasem pracy na jednym ładowaniu oraz podświetleniem RGB, kosztuje 199 złotych. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Pierwszy gracz przeszedł GTA 6 bez zabijania. Gra Rockstara dołącza do tytułów pozwalających na bycie pacyfistą",
+      "sourceUrl": "https://cdaction.pl/newsy/pierwszy-gracz-przeszedl-gta-6-bez-zabijania-gra-rockstara-dolacza-do-tytulow-pozwalajacych-na-bycie-pacyfista/",
+      "publishedAt": "2026-12-02T16:15+01:00",
+      "summary": "Powiało lekką erpegowością.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/gta6-4-1260x709.jpg",
+      "articleSlug": "e80e2ff01dce",
+      "articleBody": "Powiało lekką erpegowością."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Blizzard reorganizuje swoje studia. Firma przygotowuje się do wielkich premier",
+      "sourceUrl": "https://www.ppe.pl/news/435255/blizzard-reorganizuje-swoje-studia-firma-przygotowuje-sie-do-wielkich-premier.html",
+      "publishedAt": "2026-12-02T16:05+01:00",
+      "summary": "Blizzard Entertainment wprowadza zmiany w strukturze firmy, aby usprawnić rozwój swoich najważniejszych serii. Jak wynika z wpisu na blogu studia, każda z głównych marek otrzyma teraz dedykowany zespół. Dotyczy to Warcrafta, StarCrafta, Diablo o...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/47a639a1537a30aa797d/47a639a1537a30aa797d.jpg",
+      "articleSlug": "529acce21e59",
+      "articleBody": "Blizzard Entertainment wprowadza zmiany w strukturze firmy, aby usprawnić rozwój swoich najważniejszych serii. Jak wynika z wpisu na blogu studia, każda z głównych marek otrzyma teraz dedykowany zespół. Dotyczy to Warcrafta, StarCrafta, Diablo o..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Pudełkowe Endless Ocean Luminous na Nintendo Switch za 76 zł w MediaMarkt",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-endless-ocean-luminous-na-nintendo-switch-za-76-zl-w-mediamarkt/",
+      "publishedAt": "2026-12-02T16:03+01:00",
+      "summary": "Endless Ocean Luminous, czyli eksploracyjna przygodówka, w której przyjdzie Wam badać podwodny świat, pojawiła się w niższej cenie w ofercie sklepu MediaMarkt. Pudełko z ekskluzywną dla Nintendo Switch grą, będzie Was kosztować 75,97 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2024/03/endless-ocean-luminous-ns-miniaturka-224x224.jpg",
+      "articleSlug": "eb3726e78e36",
+      "articleBody": "Endless Ocean Luminous, czyli eksploracyjna przygodówka, w której przyjdzie Wam badać podwodny świat, pojawiła się w niższej cenie w ofercie sklepu MediaMarkt. Pudełko z ekskluzywną dla Nintendo Switch grą, będzie Was kosztować 75,97 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Nie wierzą w przyszłość, w której ludzie przestaną pisać kod ręcznie. Twórcy GameMakera mocno ograniczają AI",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/nie-wierza-w-przyszlosc-w-ktorej-ludzie-przestana-pisac-kod-reczn/z43254f",
+      "publishedAt": "2026-12-02T16:02+01:00",
+      "summary": "Twórcy silnika GameMaker postanowili mocno ograniczyć wykorzystywanie AI przy jego rozwoju.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533919761.jpg",
+      "articleSlug": "1c6a7a516f12",
+      "articleBody": "Twórcy silnika GameMaker postanowili mocno ograniczyć wykorzystywanie AI przy jego rozwoju."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Widzowie przyznali mu ocenę 8,36. Netflix ma u siebie nowy 12-odcinkowy hit science fiction",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/widzowie-przyznali-mu-ocene-836-netflix-ma-u-siebie-nowy-12-odcin/z132543",
+      "publishedAt": "2026-12-02T16:02+01:00",
+      "summary": "Netflix ma u siebie nowość science fiction, która została bardzo pozytywnie przyjęta przez widzów. Można już obejrzeć ją w całości.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533911290.jpg",
+      "articleSlug": "d07d5852ebbe",
+      "articleBody": "Netflix ma u siebie nowość science fiction, która została bardzo pozytywnie przyjęta przez widzów. Można już obejrzeć ją w całości."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Glorious Model D za 45 zł. Bardzo dobra mysz na początek poważniejszego grania",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/glorious-model-d-za-45-zl-bardzo-dobra-mysz-na-poczatek-powazniej/z33254e",
+      "publishedAt": "2026-12-02T15:54+01:00",
+      "summary": "Glorious Model D za 45 zł to bardzo dobry punkt startu nie tylko do gier online. Sprawdzony sensor PixArt PMW3360 i niska waga pokazują, że gaming nie musi być drogi.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533919281.jpg",
+      "articleSlug": "152c6d1dc338",
+      "articleBody": "Glorious Model D za 45 zł to bardzo dobry punkt startu nie tylko do gier online. Sprawdzony sensor PixArt PMW3360 i niska waga pokazują, że gaming nie musi być drogi."
+    },
     {
       "sourceName": "PPE",
       "title": "Sony zwraca pieniądze za GTA 6 na PS5. Nie każdy ma jednak tyle szczęścia",
@@ -23,6 +144,17 @@
       "imageUrl": "https://pliki.ppe.pl/storage/948b9509eaf58f0ffda1/948b9509eaf58f0ffda1.png",
       "articleSlug": "87259a75213e",
       "articleBody": "Zwrot pieniędzy od Sony za problemy z grami nie jest czymś, na co gracze mogą liczyć w każdej sytuacji."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Ponad 29 000 gier w jednym roku na Steamie. Scenarzysta Half-Life’a 2 przestrzega przed rozwiązaniem, które mogłoby uderzyć w niezależnych twórców",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/nie-mozna-po-prostu-pobierac-od-wszystkich-oplaty-w-wysokosci-300/z23254d",
+      "publishedAt": "2026-12-02T15:41+01:00",
+      "summary": "Scenarzysta hitów Valve nie widzi sensu w ograniczaniu dostępu twórcom do Steama, mimo zalewania platformy coraz większa liczbą gier.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533918080.jpg",
+      "articleSlug": "ebb76fe316bb",
+      "articleBody": "Scenarzysta hitów Valve nie widzi sensu w ograniczaniu dostępu twórcom do Steama, mimo zalewania platformy coraz większa liczbą gier."
     },
     {
       "sourceName": "PPE",
@@ -210,138 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/ea81a2ca3afaf4c3185e/ea81a2ca3afaf4c3185e-jpg-800w.jpg",
       "articleSlug": "1e441f7d6285",
       "articleBody": "Remake Resident Evil Code: Veronica może zaoferować znacznie większy świat niż pierwowzór."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Gothic Classic: Sketchbook zostanie wydany po polsku. Zobacz wyjątkowy album",
-      "sourceUrl": "https://cdaction.pl/newsy/gothic-classic-sketchbook-zostanie-wydany-po-polsku-zobacz-wyjatkowy-album/",
-      "publishedAt": "2026-12-02T14:00+01:00",
-      "summary": "W polskiej wersji sketchbook został przemianowany na szkicownik!",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Szkicownik.jpg",
-      "articleSlug": "6b9d689e6220",
-      "articleBody": "W polskiej wersji sketchbook został przemianowany na szkicownik!"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Jensen Huang twierdzi, że nie podejrzewał Alice Huang o szpiegostwo. Szef NVIDII odpiera zarzuty dotyczące przemytu chipów do Chin",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/jensen-huang-twierdzi-ze-nie-podejrzewal-alice-huang-o-szpiegostw/z33253f",
-      "publishedAt": "2026-12-02T14:00+01:00",
-      "summary": "Jensen Huang zeznał, że nie zdawał sobie sprawy z rzekomych powiązań Alice Huang z chińskim wywiadem. CEO odciął się od zarzutów o przemyt, ale politycy uważają, że celowo mija się on z prawdą.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533909085.jpg",
-      "articleSlug": "e5ff5e49c5d5",
-      "articleBody": "Jensen Huang zeznał, że nie zdawał sobie sprawy z rzekomych powiązań Alice Huang z chińskim wywiadem. CEO odciął się od zarzutów o przemyt, ale politycy uważają, że celowo mija się on z prawdą."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Śliczne wydanie premierowe Rayman Legends Retold w ostatnich sztukach od 159 zł na PS5 i NS2",
-      "sourceUrl": "https://www.ppe.pl/promocje/gry/promocje/435266/sliczne-wydanie-premierowe-rayman-legends-retold-w-ostatnich-sztukach-od-159-zl-na-ps5-i-ns2.html",
-      "publishedAt": "2026-12-02T13:57+01:00",
-      "summary": "Sklep RTV Euro AGD jako jedyny oferuje jeszcze Rayman Legends Retold w wersji premierowej, która zawiera dodatki fizyczne.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/1d4d6f38dbb12623264b/1d4d6f38dbb12623264b.webp",
-      "articleSlug": "e9735d51e160",
-      "articleBody": "Sklep RTV Euro AGD jako jedyny oferuje jeszcze Rayman Legends Retold w wersji premierowej, która zawiera dodatki fizyczne."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Denuvo znowu pokonane! Nową grę Square Enix złamano już pierwszego dnia",
-      "sourceUrl": "https://www.ppe.pl/news/435256/denuvo-znowu-pokonane-nowa-gre-square-enix-zlamano-juz-pierwszego-dnia.html",
-      "publishedAt": "2026-12-02T13:43+01:00",
-      "summary": "„Dragon Quest Monsters: The Withered World” nie zdołało długo oprzeć się zabezpieczeniom Denuvo. Grupa ARTIFACT poinformowała o ich ominięciu już w dniu udostępnienia wersji Digital Deluxe Edition.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/773b4884d9a2db028e3c/773b4884d9a2db028e3c.jpg",
-      "articleSlug": "77a303d62ec4",
-      "articleBody": "„Dragon Quest Monsters: The Withered World” nie zdołało długo oprzeć się zabezpieczeniom Denuvo. Grupa ARTIFACT poinformowała o ich ominięciu już w dniu udostępnienia wersji Digital Deluxe Edition."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Pudełkowe Mafia: The Old Country na PS5 za 89 zł w RTV Euro AGD",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-mafia-the-old-country-na-ps5-za-89-zl-w-rtv-euro-agd/",
-      "publishedAt": "2026-12-02T13:40+01:00",
-      "summary": "Korzystając z oferty RTV Euro AGD kupicie teraz taniej grę Mafia: The Old Country, czyli najnowszą odsłonę popularnego cyklu gangsterskich gier akcji. Produkcja studia Hangar 13 zabiera graczy na Sycylię z początku XX wieku, przedstawiając początki zorganizowanej przestępczości. Pudełkowe wydanie na konsolę PlayStation 5 kupicie już za 89 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Promocja-na-Mafia-The-Old-Country_miniaturka-224x224.jpg",
-      "articleSlug": "b94303577bab",
-      "articleBody": "Korzystając z oferty RTV Euro AGD kupicie teraz taniej grę Mafia: The Old Country, czyli najnowszą odsłonę popularnego cyklu gangsterskich gier akcji. Produkcja studia Hangar 13 zabiera graczy na Sycylię z początku XX wieku, przedstawiając początki zorganizowanej przestępczości. Pudełkowe wydanie na konsolę PlayStation 5 kupicie już za 89 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Apple iPhone 17 Pro Max 256GB Cosmic Orange za 5549 zł w MediaMarkt",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/apple-iphone-17-pro-max-256gb-cosmic-orange-za-5549-zl-w-mediamarkt/",
-      "publishedAt": "2026-12-02T13:38+01:00",
-      "summary": "Jeśli poszukujecie dobrej oferty na Apple iPhone 17 Pro Max, możecie skorzystać z tej dostępnej teraz w sklepie MediaMarkt. Smartfon z logo nadgryzionego jabłka, w wariancie kolorystycznym kosmiczna pomarańcz, jest możliwy do kupienia za 5549 złotych. Urządzenie jest wyposażone w 256GB pamięci wbudowanej, a jego sercem jednostka Apple A19 Pro. Sprzęt ma również ekran o przekątnej 6.9 cala. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/08/Promocja-na-Apple-iPhone-17-Pro-Max-256-GB-6.9_-120Hz_miniaturka-224x224.jpg",
-      "articleSlug": "741163e1d9a8",
-      "articleBody": "Jeśli poszukujecie dobrej oferty na Apple iPhone 17 Pro Max, możecie skorzystać z tej dostępnej teraz w sklepie MediaMarkt. Smartfon z logo nadgryzionego jabłka, w wariancie kolorystycznym kosmiczna pomarańcz, jest możliwy do kupienia za 5549 złotych. Urządzenie jest wyposażone w 256GB pamięci wbudowanej, a jego sercem jednostka Apple A19 Pro. Sprzęt ma również ekran o przekątnej 6.9 cala. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Warhammer 40,000: Dawn of War 4 podbija Steama. Gracze chwalą powrót do korzeni",
-      "sourceUrl": "https://cdaction.pl/newsy/warhammer-40000-dawn-of-war-4-podbija-steama-gracze-chwala-powrot-do-korzeni/",
-      "publishedAt": "2026-12-02T13:30+01:00",
-      "summary": "Ładne wyniki jak na tytuł, który nie miał jeszcze swojej premiery.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Projekt-bez-nazwy-2026-12-02T110423.322-1260x709.jpg",
-      "articleSlug": "b42fdbbff5c3",
-      "articleBody": "Ładne wyniki jak na tytuł, który nie miał jeszcze swojej premiery."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Dawn of War 4 zachwycił graczy malarzem armii. Dla wielu z nich, to dobre narzędzie do planowania malowania figurek",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/dawn-of-war-4-zachwycil-graczy-malarzem-armii-dla-wielu-z-nich-to/ze32540",
-      "publishedAt": "2026-12-02T13:27+01:00",
-      "summary": "Malowanie figurek z Warhammera 40000 nigdy nie było prostsze. Masa graczy pokochała system edytora jednostek z Dawn of War 4.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533910429.jpg",
-      "articleSlug": "b628bb81964a",
-      "articleBody": "Malowanie figurek z Warhammera 40000 nigdy nie było prostsze. Masa graczy pokochała system edytora jednostek z Dawn of War 4."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Rozpoczął się Sezon Gambitu Tyraela w Diablo IV. Sprawdź gdzie kupić wydanie Age of Hatred Collection na PC najtaniej",
-      "sourceUrl": "https://lowcygier.pl/keyshopy/rozpoczal-sie-sezon-gambitu-tyraela-w-diablo-iv-sprawdz-gdzie-kupic-wydanie-age-of-hatred-collection-na-pc-najtaniej/",
-      "publishedAt": "2026-12-02T13:27+01:00",
-      "summary": "Wystartował nowy sezon rozgrywek w hack and slashu studia Blizzard. Gambit Tyraela skupi się na dalszej walce z Kultem Śmierci Úllo Sar, stając u boku wspomnianego, dawnego Archanioła Sprawiedliwości. Czeka na Was między innymi walka z dwoma Żniwiarzami naraz, nowy sprzęt i ulepszone Plany Wojenne. To zaledwie wierzchołek góry lodowej i więcej czeka na odkrycie w świecie Sanktuarium. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/09/diablo-iv-age-of-hatred-collection-miniaturka-224x224.jpg",
-      "articleSlug": "c7e2f697d6d7",
-      "articleBody": "Wystartował nowy sezon rozgrywek w hack and slashu studia Blizzard. Gambit Tyraela skupi się na dalszej walce z Kultem Śmierci Úllo Sar, stając u boku wspomnianego, dawnego Archanioła Sprawiedliwości. Czeka na Was między innymi walka z dwoma Żniwiarzami naraz, nowy sprzęt i ulepszone Plany Wojenne. To zaledwie wierzchołek góry lodowej i więcej czeka na odkrycie w świecie Sanktuarium. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Call of Duty: Modern Warfare 4 otrzymało dużą aktualizację! Dwie nowe mapy i kolejne tryby gry",
-      "sourceUrl": "https://www.ppe.pl/news/435254/call-of-duty-modern-warfare-4-otrzymalo-duza-aktualizacje-dwie-nowe-mapy-i-kolejne-tryby-gry.html",
-      "publishedAt": "2026-12-02T13:27+01:00",
-      "summary": "„Call of Duty: Modern Warfare 4” oraz „Warzone” otrzymały aktualizację Season 1 Reloaded.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/77bd31d739d201830fe8/77bd31d739d201830fe8.webp",
-      "articleSlug": "232d6e52f5e2",
-      "articleBody": "„Call of Duty: Modern Warfare 4” oraz „Warzone” otrzymały aktualizację Season 1 Reloaded."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Tak wygląda GTA 6 z DLSS 5. Nieoficjalny test przyniósł zaskakujące rezultaty",
-      "sourceUrl": "https://www.ppe.pl/news/435253/tak-wyglada-gta-6-z-dlss-5-nieoficjalny-test-przyniosl-zaskakujace-rezultaty.html",
-      "publishedAt": "2026-12-02T13:11+01:00",
-      "summary": "Nieoficjalne testy „GTA 6” na komputerach osobistych wchodzą na kolejny poziom. Użytkownik Reddita o pseudonimie Kromatico postanowił sprawdzić, jak produkcja Rockstara prezentuje się z wykorzystaniem DLSS 5.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/6b9e90e6b8e5983128e4/6b9e90e6b8e5983128e4.webp",
-      "articleSlug": "3afd4e392016",
-      "articleBody": "Nieoficjalne testy „GTA 6” na komputerach osobistych wchodzą na kolejny poziom. Użytkownik Reddita o pseudonimie Kromatico postanowił sprawdzić, jak produkcja Rockstara prezentuje się z wykorzystaniem DLSS 5."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Akumulatorki Panasonic eneloop 4x AAA 800 mAh za 31,68 zł w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/akumulatorki-panasonic-eneloop-4x-aaa-800-mah-za-3168-zl-w-amazon-pl/",
-      "publishedAt": "2026-12-02T13:05+01:00",
-      "summary": "W polskim oddziale sklepu Amazon, możecie znaleźć ofertę na Panasonic eneloop w dobrej cenie. Ogniwa typu NiMH w rozmiarze AAA, kosztują aktualnie 31,68 zł, decydując się na 4 sztuki. Każde posiada pojemność 800 mAh oraz sprawdzi się w małych urządzeniach elektronicznych, korzystających z tego standardu. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/panasonic-eneloop-aaa-2a-224x224.jpg",
-      "articleSlug": "a8f152a5653f",
-      "articleBody": "W polskim oddziale sklepu Amazon, możecie znaleźć ofertę na Panasonic eneloop w dobrej cenie. Ogniwa typu NiMH w rozmiarze AAA, kosztują aktualnie 31,68 zł, decydując się na 4 sztuki. Każde posiada pojemność 800 mAh oraz sprawdzi się w małych urządzeniach elektronicznych, korzystających z tego standardu. Czytaj więcej »"
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -530,5 +530,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "91569687512a1d22e020e4f98ef3aec0cd642cd808901cb1a705b36bfe8bc8e7"
+  "editorialHash": "75a83a1cc9585127dee4ca36b2041fc703d3785c80a5338e2e09399723b58a3a"
 }
