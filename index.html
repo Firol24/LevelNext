@@ -31,6 +31,12 @@
 .ln-live-note b{color:#ffdc55}
 .ln-live-link{display:inline-block;padding:8px 12px;border:1px solid #ffdc55;background:#2a1d38;color:#fff!important;text-decoration:none!important;font:700 10px IBM Plex Mono,monospace;letter-spacing:1px}
 .ln-live-link:hover{background:#ffdc55!important;color:#171020!important}
+.ln-live-sourcebar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px;padding-top:10px;border-top:1px solid #493456}
+.ln-live-source-label{color:#bcaecb;font:10px IBM Plex Mono,monospace;letter-spacing:1px;margin-right:auto}
+.ln-live-source-btn{cursor:pointer;padding:7px 10px;border:1px solid #76588d;background:#171020;color:#d9c8e8;font:700 10px IBM Plex Mono,monospace;letter-spacing:.5px}
+.ln-live-source-btn[aria-pressed="true"]{border-color:#ffdc55;background:#392844;color:#ffdc55;box-shadow:0 0 8px #ffdc5533}
+.ln-live-source-btn:hover{border-color:#ffdc55;color:#ffdc55}
+.ln-live-source-note{display:block;margin-top:7px;color:#8f809d;font:9px IBM Plex Mono,monospace;line-height:1.5}
 @keyframes lnLivePulse{50%{opacity:.35;box-shadow:0 0 2px #ff526f}}
 @media(max-width:600px){.ln-live-intro{display:block}.ln-live-stamp{display:inline-block;margin-top:8px}.ln-live-bottom{align-items:flex-start}}
 </style></head><body><div class="site"><header class="masthead"><div class="logo-stage"><img class="logo" src="logo.png" alt="LEVEL NEXT"></div></header><nav class="nav" aria-label="Główna nawigacja">
@@ -54,9 +60,10 @@
 <div class="panelbody">
 <div class="ln-live-intro"><div><strong>FIROL // LIVE TRANSMISSION</strong><small>TRANSMISJA NA ŻYWO PROSTO Z ARCHIWUM</small></div><span class="ln-live-stamp">LN-TV / 001</span></div>
 <div class="ln-live-screen">
-<iframe src="https://player.twitch.tv/?channel=xfirol&amp;parent=firol24.github.io&amp;muted=true" title="Transmisja na żywo FIROL na Twitchu" loading="lazy" allowfullscreen="true" allow="autoplay; fullscreen"></iframe>
+<iframe id="lnTwitchPlayer" src="https://player.twitch.tv/?channel=xfirol&amp;parent=firol24.github.io&amp;muted=true" title="Transmisja na żywo FIROL na Twitchu" loading="lazy" allowfullscreen="true" allow="autoplay; fullscreen"></iframe>
 </div>
-<div class="ln-live-bottom"><span class="ln-live-note"><b>●</b> PLAYER TWITCH // JEŚLI OFFLINE, SPRAWDŹ PONOWNIE PÓŹNIEJ</span><a class="ln-live-link" href="https://www.twitch.tv/xfirol" target="_blank" rel="noopener">OTWÓRZ NA TWITCHU »</a></div>
+<div class="ln-live-bottom"><span class="ln-live-note" id="lnTwitchSourceStatus"><b>●</b> ŹRÓDŁO: XFIROL</span><a class="ln-live-link" id="lnTwitchOpenLink" href="https://www.twitch.tv/xfirol" target="_blank" rel="noopener">OTWÓRZ NA TWITCHU »</a></div>
+<div class="ln-live-sourcebar" role="group" aria-label="Wybór źródła transmisji"><span class="ln-live-source-label">WYBIERZ ŹRÓDŁO SYGNAŁU:</span><button class="ln-live-source-btn" type="button" data-ln-channel="xfirol" aria-pressed="true">FIROL / MAIN</button><button class="ln-live-source-btn" type="button" data-ln-channel="kromkaromka" aria-pressed="false">KROMKAROMKA / BACKUP</button></div><small class="ln-live-source-note">TRYB BEZ API: źródło zastępcze wybierasz ręcznie. Twitch nie udostępnia stronie informacji, że kanał xFirol jest offline i który kanał aktualnie poleca.</small>
 </div>
 </section>
 <section class="panel"><div class="panelhead"><h2>CO TU JEST</h2><small>INDEX / 01</small></div><div class="panelbody"><div class="grid2"><article class="feature"><h3>Retro misja</h3><p>Losowe zadania dla tych, którzy lubią odpalać stare gry.</p></article><article class="feature"><h3>Sprzęt i stanowisko</h3><p>Mój sprzęt: od pecetów i telewizorów CRT po konsole.</p></article><article class="feature"><h3>Materiały</h3><p>Filmy, streamy, klipy i wpisy.</p></article><article class="feature"><h3>Archiwum</h3><p>Starsze wpisy i rzeczy, które wrzucałem na stronę.</p><a href="archiwum.html">Otwórz archiwum »</a></article><article class="feature"><h3>Forum społeczności</h3><p>Dołącz do rozmów o grach, retro sprzęcie, muzyce i projektach.</p></article></div></div></section>
@@ -163,5 +170,32 @@ refresh();
 window.setInterval(refresh,60000);
 })();
 </script>
-
+<script id="ln-twitch-source-switcher">
+(function(){
+"use strict";
+var player=document.getElementById("lnTwitchPlayer");
+var status=document.getElementById("lnTwitchSourceStatus");
+var open=document.getElementById("lnTwitchOpenLink");
+var buttons=document.querySelectorAll("[data-ln-channel]");
+if(!player||!status||!open||!buttons.length)return;
+var channels={
+ xfirol:{label:"XFIROL",title:"Transmisja na żywo FIROL na Twitchu"},
+ kromkaromka:{label:"KROMKAROMKA",title:"Transmisja kanału kromkaromka na Twitchu"}
+};
+function select(channel){
+ var item=channels[channel];
+ if(!item)return;
+ player.src="https://player.twitch.tv/?channel="+encodeURIComponent(channel)+"&parent=firol24.github.io&muted=true";
+ player.title=item.title;
+ status.innerHTML="<b>●</b> ŹRÓDŁO: "+item.label;
+ open.href="https://www.twitch.tv/"+channel;
+ buttons.forEach(function(button){
+  button.setAttribute("aria-pressed",button.getAttribute("data-ln-channel")===channel?"true":"false");
+ });
+}
+buttons.forEach(function(button){
+ button.addEventListener("click",function(){select(button.getAttribute("data-ln-channel"));});
+});
+})();
+</script>
 <script src="chat.js?v=5"></script></body></html>
