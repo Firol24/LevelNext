@@ -1,18 +1,51 @@
 {
   "status": "rss-only",
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T07:01+01:00",
+  "updatedAt": "2026-12-02T08:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Gorsza jakość GTA 6 po aktualizacji? Specjaliści sprawdzili downgrade",
-    "summary": "Rockstar Games ponownie znalazło się w centrum gorącej dyskusji, a tym razem gracze zaczęli oskarżać studio o pogorszenie oprawy graficznej GTA 6. Według części społeczności pierwsza aktualizacja miała negatywnie wpłynąć na jakość tekst...",
-    "sourceUrl": "https://www.ppe.pl/news/435213/gorsza-jakosc-gta-6-po-aktualizacji-specjalisci-sprawdzili-downgrade.html",
-    "articleSlug": "f0a0f65f2c30",
-    "imageUrl": "https://pliki.ppe.pl/storage/3e12433bd8fc8be8bfae/3e12433bd8fc8be8bfae.png"
+    "title": "SkyShowtime z polską wersją zagranicznej perełki. Czy to będzie nowa jakość?",
+    "summary": "SkyShowtime coraz odważniej inwestuje w polskie produkcje, a już dzisiaj widzowie otrzymają kolejną interesującą propozycję. Tym razem platforma postawiła na rodzimą wersję popularnego zagranicznego formatu, który łączy kryminalne zagadki z...",
+    "sourceUrl": "https://www.ppe.pl/news/435217/skyshowtime-z-polska-wersja-zagranicznej-perelki-czy-to-bedzie-nowa-jakosc.html",
+    "articleSlug": "9f110d442fad",
+    "imageUrl": "https://pliki.ppe.pl/storage/f6f3645b9fd6695c8c9a/f6f3645b9fd6695c8c9a.png"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "SkyShowtime z polską wersją zagranicznej perełki. Czy to będzie nowa jakość?",
+      "sourceUrl": "https://www.ppe.pl/news/435217/skyshowtime-z-polska-wersja-zagranicznej-perelki-czy-to-bedzie-nowa-jakosc.html",
+      "publishedAt": "2026-12-02T07:50+01:00",
+      "summary": "SkyShowtime coraz odważniej inwestuje w polskie produkcje, a już dzisiaj widzowie otrzymają kolejną interesującą propozycję. Tym razem platforma postawiła na rodzimą wersję popularnego zagranicznego formatu, który łączy kryminalne zagadki z...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/f6f3645b9fd6695c8c9a/f6f3645b9fd6695c8c9a.png",
+      "articleSlug": "9f110d442fad",
+      "articleBody": "SkyShowtime coraz odważniej inwestuje w polskie produkcje, a już dzisiaj widzowie otrzymają kolejną interesującą propozycję. Tym razem platforma postawiła na rodzimą wersję popularnego zagranicznego formatu, który łączy kryminalne zagadki z..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "GTA 6 można ukończyć bez zabijania. Gracz dokonał niemożliwego",
+      "sourceUrl": "https://www.ppe.pl/news/435226/gta-6-mozna-ukonczyc-bez-zabijania-gracz-dokonal-niemozliwego.html",
+      "publishedAt": "2026-12-02T07:30+01:00",
+      "summary": "GTA 6 oferuje ogromną swobodę, ale trudno wyobrazić sobie ukończenie najnowszej produkcji Rockstar Games bez eliminowania przeciwników. Strzelaniny, pościgi i brutalne konfrontacje są przecież nieodłączną częścią Grand Theft Auto. Jeden z ...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/d44f955126f636342d61/d44f955126f636342d61.jpg",
+      "articleSlug": "699877edd9df",
+      "articleBody": "GTA 6 oferuje ogromną swobodę, ale trudno wyobrazić sobie ukończenie najnowszej produkcji Rockstar Games bez eliminowania przeciwników. Strzelaniny, pościgi i brutalne konfrontacje są przecież nieodłączną częścią Grand Theft Auto. Jeden z ..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Jedna z najbardziej wyczekiwanych gier Take-Two na The Game Awards? Xbox mógł zdradzić zapowiedź",
+      "sourceUrl": "https://www.ppe.pl/news/435225/jedna-z-najbardziej-wyczekiwanych-gier-take-two-na-the-game-awards-xbox-mogl-zdradzic-zapowiedz.html",
+      "publishedAt": "2026-12-02T07:05+01:00",
+      "summary": "Microsoft szykuje kolejną wyjątkową ofertę dla subskrybentów Xbox Game Pass, ale tym razem sprawa jest znacznie ciekawsza niż samo rozszerzenie katalogu. Potencjalna data ich udostępnienia pokrywa się z The Game Awards, a to natychmiast wywoła�...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/96f474e0e9bc09859d78/96f474e0e9bc09859d78.webp",
+      "articleSlug": "ea90a64a3bb9",
+      "articleBody": "Microsoft szykuje kolejną wyjątkową ofertę dla subskrybentów Xbox Game Pass, ale tym razem sprawa jest znacznie ciekawsza niż samo rozszerzenie katalogu. Potencjalna data ich udostępnienia pokrywa się z The Game Awards, a to natychmiast wywoła�..."
+    },
     {
       "sourceName": "PPE",
       "title": "Gorsza jakość GTA 6 po aktualizacji? Specjaliści sprawdzili downgrade",
@@ -309,17 +342,6 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533393707.jpg",
       "articleSlug": "7b780d789f46",
       "articleBody": "GTA 6 zachwyca grafiką już na podstawowym PS5, ale wersja na PS5 Pro potrafi dorzucić kilka wizualnych usprawnień. Czy różnice są warte dopłaty do mocniejszej konsoli? Sprawdziłem obie wersje i wiem, w co lepiej zainwestować. Sprawdziłem GTA 6 na PS5 i PS5 Pro. Droższa konsola oferuje lepszą grafikę, ale zdecydowanie odradzam przesiadkę został opublikowany przez gry-online.pl 25 listopada 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "15 lat temu Wiedźmin 2 uratował CD Projekt RED przed upadkiem. Wróciłem do gry, bez której moglibyśmy nigdy nie zobaczyć Wiedźmina 3 i 4",
-      "sourceUrl": "https://www.gry-online.pl/opinie/wiedzmin-2-ma-15-lat-i-wciaz-zyje-w-cieniu-trojki-a-przeciez-to-w/z649de",
-      "publishedAt": "2026-11-24T16:20+01:00",
-      "summary": "Zanim CDP RED podbił świat trzecim Wiedźminem, studio stało na krawędzi bankructwa, a kontynuację przygód Geralta ratowano z udziałem firmy Optimus. Odpaliłem ten zapomniany klasyk po latach i sprawdziłem, jak broni się dziś - i to na nietypowym sprzęcie. 15 lat temu Wiedźmin 2 uratował CD Projekt RED przed upadkiem. Wróciłem do gry, bez której moglibyśmy nigdy nie zobaczyć Wiedźmina 3 i 4 został opublikowany przez gry-online.pl 24 listopada 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533228048.jpg",
-      "articleSlug": "d98c9ef97495",
-      "articleBody": "Zanim CDP RED podbił świat trzecim Wiedźminem, studio stało na krawędzi bankructwa, a kontynuację przygód Geralta ratowano z udziałem firmy Optimus. Odpaliłem ten zapomniany klasyk po latach i sprawdziłem, jak broni się dziś - i to na nietypowym sprzęcie. 15 lat temu Wiedźmin 2 uratował CD Projekt RED przed upadkiem. Wróciłem do gry, bez której moglibyśmy nigdy nie zobaczyć Wiedźmina 3 i 4 został opublikowany przez gry-online.pl 24 listopada 2026. Zobacz zasady korzystania z naszych treści ."
     }
   ],
   "indie": [
