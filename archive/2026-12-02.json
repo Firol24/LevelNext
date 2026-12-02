@@ -1,18 +1,150 @@
 {
   "status": "rss-only",
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T10:01+01:00",
+  "updatedAt": "2026-12-02T11:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
-    "category": "PROMOCJE",
-    "title": "Pudełkowe Death Stranding 2 On the Beach na PS5 za 91,65 zł w Amazon DE",
-    "summary": "W niemieckim oddziale sklepu Amazon znajdziecie świetną ofertę na najnowsze dzieło studia założonego przez Hideo Kojimę. Cena Death Stranding 2: On the Beach na PS5, bo właśnie o tej grze mowa, to obecnie około 92 złotych za pudełkowe wydanie. Czytaj więcej »",
-    "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-death-stranding-2-on-the-beach-na-ps5-za-9165-zl-w-amazon-de/",
-    "articleSlug": "e79d8b2bf265",
-    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/03/death-stranding-2-on-the-beach-miniaturka-224x224.jpg"
+    "category": "WIADOMOŚCI",
+    "title": "GTA 6 dokonało czegoś, czego nie udało się żadnej wcześniejszej grze. Rockstar pobił historyczny rekord dzięki świetnemu soundtrackowi",
+    "summary": "Rockstar bije rekordy nie tylko w świecie branży gier. Równie imponujące sukcesy studio notuje na płaszczyźnie muzycznej, czego dowodem jest topka Billboardu.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/gta-6-dokonalo-czegos-czego-nie-udalo-sie-zadnej-wczesniejszej-gr/z632539",
+    "articleSlug": "611c70eb6bfb",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/533905032.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "GTA 6 dokonało czegoś, czego nie udało się żadnej wcześniejszej grze. Rockstar pobił historyczny rekord dzięki świetnemu soundtrackowi",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/gta-6-dokonalo-czegos-czego-nie-udalo-sie-zadnej-wczesniejszej-gr/z632539",
+      "publishedAt": "2026-12-02T11:57+01:00",
+      "summary": "Rockstar bije rekordy nie tylko w świecie branży gier. Równie imponujące sukcesy studio notuje na płaszczyźnie muzycznej, czego dowodem jest topka Billboardu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533905032.jpg",
+      "articleSlug": "611c70eb6bfb",
+      "articleBody": "Rockstar bije rekordy nie tylko w świecie branży gier. Równie imponujące sukcesy studio notuje na płaszczyźnie muzycznej, czego dowodem jest topka Billboardu."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Za 4 tygodnie na SkyShowtime obejrzysz jeden z największych fenomenów tego roku. Ten thriller psychologiczny zarobił ponad 500 mln dolarów",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/za-4-tygodnie-na-skyshowtime-obejrzysz-jeden-z-najwiekszych-fenom/z532538",
+      "publishedAt": "2026-12-02T11:47+01:00",
+      "summary": "Jeśli przegapiliście w kinach fenomen Curry’ego Barkera, to za miesiąc możecie nadrobić zaległości, zaglądając na SkyShowtime. Znakomicie oceniany thriller psychologiczny Obsesja zmierza na tę platformę.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533904459.jpg",
+      "articleSlug": "8b65ece28d92",
+      "articleBody": "Jeśli przegapiliście w kinach fenomen Curry’ego Barkera, to za miesiąc możecie nadrobić zaległości, zaglądając na SkyShowtime. Znakomicie oceniany thriller psychologiczny Obsesja zmierza na tę platformę."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Gracze widzą, że Steam jest monopolistą na PC, ale wcale im to nie przeszkadza. Raport pokazuje prawdę o zakupach",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/gracze-widza-ze-steam-jest-monopolista-na-pc-ale-wcale-im-to-nie/z432537",
+      "publishedAt": "2026-12-02T11:47+01:00",
+      "summary": "Ankieta wśród graczy pokazała, że widzą oni monopolistyczną pozycję Steama na rynku gier pecetowych, ale jednocześnie niespecjalnie im to przeszkadza.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533904455.jpg",
+      "articleSlug": "7136ad46069a",
+      "articleBody": "Ankieta wśród graczy pokazała, że widzą oni monopolistyczną pozycję Steama na rynku gier pecetowych, ale jednocześnie niespecjalnie im to przeszkadza."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Miała dość nocnych sesji swojego męża w WoW-ie, więc zorganizowała polowanie na niego w grze. Inni gracze chętnie ruszyli do akcji",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/miala-dosc-nocnych-sesji-swojego-meza-w-wow-ie-wiec-zorganizowala/z332536",
+      "publishedAt": "2026-12-02T11:19+01:00",
+      "summary": "Miłość przezwycięży wszystko – nawet nocne sesje grania. Pewna kobieta postanowiła zadbać o dobry sen męża, organizując polowanie na jego postać w WoW-ie.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533902784.jpg",
+      "articleSlug": "c77fc08d9e22",
+      "articleBody": "Miłość przezwycięży wszystko – nawet nocne sesje grania. Pewna kobieta postanowiła zadbać o dobry sen męża, organizując polowanie na jego postać w WoW-ie."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Wielka aktualizacja Eclipse do WoW o krok od premiery. Na liście nowy rajd, Mythic+ i zmiany w domostwach",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/wielka-aktualizacja-eclipse-do-wow-o-krok-od-premiery-na-liscie-n/z132534",
+      "publishedAt": "2026-12-02T11:07+01:00",
+      "summary": "Do World of Warcraft zmierza duża aktualizacja, która zakończy kampanię dodatku Midnight. Blizzard przedstawił najważniejsze nowości, jakie wprowadzi Eclipse.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533901954.jpg",
+      "articleSlug": "a734289cdf37",
+      "articleBody": "Do World of Warcraft zmierza duża aktualizacja, która zakończy kampanię dodatku Midnight. Blizzard przedstawił najważniejsze nowości, jakie wprowadzi Eclipse."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Brutalne bronie w GTA 6 to za dużo. Rockstar Games musiał ugrzecznić grę",
+      "sourceUrl": "https://www.ppe.pl/news/435241/brutalne-bronie-w-gta-6-to-za-duzo-rockstar-games-musial-ugrzecznic-gre.html",
+      "publishedAt": "2026-12-02T10:56+01:00",
+      "summary": "Każdy, kto pamięta stare odsłony Grand Theft Auto, na pewno kojarzy te absurdalne chwile, gdy po ulicach można było biegać z piłą łańcuchową albo samurajskim mieczem i siać totalne spustoszenie. W GTA 6 takich szalonych zabawek jednak nie u�...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/a222a6c6dde618d55a45/a222a6c6dde618d55a45.jpg",
+      "articleSlug": "93d148066a11",
+      "articleBody": "Każdy, kto pamięta stare odsłony Grand Theft Auto, na pewno kojarzy te absurdalne chwile, gdy po ulicach można było biegać z piłą łańcuchową albo samurajskim mieczem i siać totalne spustoszenie. W GTA 6 takich szalonych zabawek jednak nie u�..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Promocje na klawiatury dla graczy w RTV Euro AGD. Wybrane modele dostępne w cenie od 79,99 zł",
+      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/promocje-na-klawiatury-dla-graczy-w-rtv-euro-agd-wybrane-modele-dostepne-w-cenie-od-7999-zl/",
+      "publishedAt": "2026-12-02T10:38+01:00",
+      "summary": "Szukacie klawiatury gamingowej na prezent? Możecie zerknąć do aktualnej oferty RTV Euro AGD. Postanowiliśmy przygotować dla Was krótki wpis, w którym zebraliśmy kilka bieżących promocji dostępnych we wspomnianym sklepie. Ceny rozpoczynają się od 79,99 zł za membranową Trust GXT Thado TKL. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/klawiatury-mikolajki-rtv-euro-agd-2026-2b-224x224.jpg",
+      "articleSlug": "89b61e84b73b",
+      "articleBody": "Szukacie klawiatury gamingowej na prezent? Możecie zerknąć do aktualnej oferty RTV Euro AGD. Postanowiliśmy przygotować dla Was krótki wpis, w którym zebraliśmy kilka bieżących promocji dostępnych we wspomnianym sklepie. Ceny rozpoczynają się od 79,99 zł za membranową Trust GXT Thado TKL. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "XBOX zamknie kolejne studio?! Microsoft wybrał ekipę, która \"zniknie\" już za chwilę",
+      "sourceUrl": "https://www.ppe.pl/news/435233/xbox-zamknie-kolejne-studio-microsoft-wybral-ekipe-ktora-zniknie-juz-za-chwile.html",
+      "publishedAt": "2026-12-02T10:29+01:00",
+      "summary": "Choć Marvel's Blade zostało uratowane, tak czarne chmury nad marką Xbox najwyraźniej nie zamierzają się rozwiać, bo coraz głośniej mówi się o tym, że Microsoft może wkrótce zamknąć kolejne swoje studio - i to nie byle jakie.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/c666c39450bce662be50/c666c39450bce662be50.webp",
+      "articleSlug": "a5266fef13d8",
+      "articleBody": "Choć Marvel's Blade zostało uratowane, tak czarne chmury nad marką Xbox najwyraźniej nie zamierzają się rozwiać, bo coraz głośniej mówi się o tym, że Microsoft może wkrótce zamknąć kolejne swoje studio - i to nie byle jakie."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "GTA 6 przeszło downgrade graficzny po najnowszej aktualizacji? Digital Foundry zbadało szaloną teorię",
+      "sourceUrl": "https://cdaction.pl/newsy/gta-6-przeszlo-downgrade-graficzny-po-najnowszej-aktualizacji-digital-foundry-zbadalo-szalona-teorie/",
+      "publishedAt": "2026-12-02T10:15+01:00",
+      "summary": "Spokojnie, Rockstar nie pogorszył nagle swojego flagowego produktu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/GTA-6-lucia-1260x709.jpg",
+      "articleSlug": "07275d2af664",
+      "articleBody": "Spokojnie, Rockstar nie pogorszył nagle swojego flagowego produktu."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "LEGO Speed Champions Wehikuł czasu z Powrotu do przyszłości za 61,99 zł (cena katalogowa 114,99 zł) w Amazon PL",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-speed-champions-wehikul-czasu-z-powrotu-do-przyszlosci-za-6199-zl-cena-katalogowa-11499-zl-w-amazon-pl/",
+      "publishedAt": "2026-12-02T10:09+01:00",
+      "summary": "Bardzo dobra okazja na zakup zestawu LEGO Speed Champions – Wehikuł czasu z Powrotu do przyszłości pojawiła się w polskim oddziale sklepu Amazon. Pudełko liczące 357 klocków, które pozwolą Wam zbudować kultowego Deloreana będącego pojazdem do podróży w czasie, kosztuje obecnie 61,99 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/01/LEGO-77256-Speed-Champions-Wehikul-czasu-z-Powrotu-do-przyszlosci-logo-224x224.jpg",
+      "articleSlug": "3179657f2219",
+      "articleBody": "Bardzo dobra okazja na zakup zestawu LEGO Speed Champions – Wehikuł czasu z Powrotu do przyszłości pojawiła się w polskim oddziale sklepu Amazon. Pudełko liczące 357 klocków, które pozwolą Wam zbudować kultowego Deloreana będącego pojazdem do podróży w czasie, kosztuje obecnie 61,99 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "GTA 6 to gra na ocenę 7/10? Są pierwsze redakcje, które ostro krytykują nowość Rockstar",
+      "sourceUrl": "https://www.ppe.pl/news/435237/gta-6-to-gra-na-ocene-7-10-sa-pierwsze-redakcje-ktore-ostro-krytykuja-nowosc-rockstar.html",
+      "publishedAt": "2026-12-02T10:04+01:00",
+      "summary": "Od premiery GTA 6 część dziennikarzy (szczególnie z Kotaku) próbuje wmówić nam, że każdy, kto krytykuje ten tytuł, jest oszołomem. PPE jest natomiast miejscem otwartym na dyskusje i krytykę. I tak też pozostanie.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/a93eb84139fd7853c3b6/a93eb84139fd7853c3b6.jpg",
+      "articleSlug": "ab7c9379a190",
+      "articleBody": "Od premiery GTA 6 część dziennikarzy (szczególnie z Kotaku) próbuje wmówić nam, że każdy, kto krytykuje ten tytuł, jest oszołomem. PPE jest natomiast miejscem otwartym na dyskusje i krytykę. I tak też pozostanie."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Rockstar Games przy GTA 6 pomyślał nawet o takim szczególe. Gracze są wniebowzięci",
+      "sourceUrl": "https://www.ppe.pl/news/435232/rockstar-games-przy-gta-6-pomyslal-nawet-o-takiej-pierdole-gracze-sa-wniebowzieci.html",
+      "publishedAt": "2026-12-02T10:03+01:00",
+      "summary": "W branży gier mało kto potrafi tak genialnie podkręcać atmosferę jak Rockstar Games, a przy okazji Grand Theft Auto 6 studio po raz kolejny pokazało, że w tworzeniu materiałów marketingowych po prostu nie ma sobie równych.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/8f516d625e455458ee73/8f516d625e455458ee73.png",
+      "articleSlug": "d3efa7f8a833",
+      "articleBody": "W branży gier mało kto potrafi tak genialnie podkręcać atmosferę jak Rockstar Games, a przy okazji Grand Theft Auto 6 studio po raz kolejny pokazało, że w tworzeniu materiałów marketingowych po prostu nie ma sobie równych."
+    },
     {
       "sourceName": "Łowcy Gier",
       "title": "Pudełkowe Death Stranding 2 On the Beach na PS5 za 91,65 zł w Amazon DE",
@@ -210,138 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/f6f3645b9fd6695c8c9a/f6f3645b9fd6695c8c9a.png",
       "articleSlug": "9f110d442fad",
       "articleBody": "SkyShowtime coraz odważniej inwestuje w polskie produkcje, a już dzisiaj widzowie otrzymają kolejną interesującą propozycję. Tym razem platforma postawiła na rodzimą wersję popularnego zagranicznego formatu, który łączy kryminalne zagadki z..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "GTA 6 można ukończyć bez zabijania. Gracz dokonał niemożliwego",
-      "sourceUrl": "https://www.ppe.pl/news/435226/gta-6-mozna-ukonczyc-bez-zabijania-gracz-dokonal-niemozliwego.html",
-      "publishedAt": "2026-12-02T07:30+01:00",
-      "summary": "GTA 6 oferuje ogromną swobodę, ale trudno wyobrazić sobie ukończenie najnowszej produkcji Rockstar Games bez eliminowania przeciwników. Strzelaniny, pościgi i brutalne konfrontacje są przecież nieodłączną częścią Grand Theft Auto. Jeden z ...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/d44f955126f636342d61/d44f955126f636342d61.jpg",
-      "articleSlug": "699877edd9df",
-      "articleBody": "GTA 6 oferuje ogromną swobodę, ale trudno wyobrazić sobie ukończenie najnowszej produkcji Rockstar Games bez eliminowania przeciwników. Strzelaniny, pościgi i brutalne konfrontacje są przecież nieodłączną częścią Grand Theft Auto. Jeden z ..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Jedna z najbardziej wyczekiwanych gier Take-Two na The Game Awards? Xbox mógł zdradzić zapowiedź",
-      "sourceUrl": "https://www.ppe.pl/news/435225/jedna-z-najbardziej-wyczekiwanych-gier-take-two-na-the-game-awards-xbox-mogl-zdradzic-zapowiedz.html",
-      "publishedAt": "2026-12-02T07:05+01:00",
-      "summary": "Microsoft szykuje kolejną wyjątkową ofertę dla subskrybentów Xbox Game Pass, ale tym razem sprawa jest znacznie ciekawsza niż samo rozszerzenie katalogu. Potencjalna data ich udostępnienia pokrywa się z The Game Awards, a to natychmiast wywoła�...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/96f474e0e9bc09859d78/96f474e0e9bc09859d78.webp",
-      "articleSlug": "ea90a64a3bb9",
-      "articleBody": "Microsoft szykuje kolejną wyjątkową ofertę dla subskrybentów Xbox Game Pass, ale tym razem sprawa jest znacznie ciekawsza niż samo rozszerzenie katalogu. Potencjalna data ich udostępnienia pokrywa się z The Game Awards, a to natychmiast wywoła�..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Gorsza jakość GTA 6 po aktualizacji? Specjaliści sprawdzili downgrade",
-      "sourceUrl": "https://www.ppe.pl/news/435213/gorsza-jakosc-gta-6-po-aktualizacji-specjalisci-sprawdzili-downgrade.html",
-      "publishedAt": "2026-12-02T06:40+01:00",
-      "summary": "Rockstar Games ponownie znalazło się w centrum gorącej dyskusji, a tym razem gracze zaczęli oskarżać studio o pogorszenie oprawy graficznej GTA 6. Według części społeczności pierwsza aktualizacja miała negatywnie wpłynąć na jakość tekst...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/3e12433bd8fc8be8bfae/3e12433bd8fc8be8bfae.png",
-      "articleSlug": "f0a0f65f2c30",
-      "articleBody": "Rockstar Games ponownie znalazło się w centrum gorącej dyskusji, a tym razem gracze zaczęli oskarżać studio o pogorszenie oprawy graficznej GTA 6. Według części społeczności pierwsza aktualizacja miała negatywnie wpłynąć na jakość tekst..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Najlepsze „fizyczne” wydanie GTA 6 jest przygotowane w Polsce. Fani nie kryją zachwytów",
-      "sourceUrl": "https://www.ppe.pl/news/435216/najlepsze-fizyczne-wydanie-gta-6-polska.html",
-      "publishedAt": "2026-12-02T06:14+01:00",
-      "summary": "Gracze nie doczekali się klasycznego pudełkowego wydania GTA 6 z płytą, ale Rockstar Games przygotowało inną propozycję dla kolekcjonerów. Część fanów zdecydowała się kupić produkcję na… winylu! I choć oczywiście nie znajdziemy na ni...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/bcdf26eef85e3af8edcc/bcdf26eef85e3af8edcc.webp",
-      "articleSlug": "ad359f20d03d",
-      "articleBody": "Gracze nie doczekali się klasycznego pudełkowego wydania GTA 6 z płytą, ale Rockstar Games przygotowało inną propozycję dla kolekcjonerów. Część fanów zdecydowała się kupić produkcję na… winylu! I choć oczywiście nie znajdziemy na ni..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Amazon Prime Video z najważniejszą premierą tygodnia! Arnold Schwarzenegger i Alan Ritchson w nowości",
-      "sourceUrl": "https://www.ppe.pl/news/435218/amazon-prime-video-z-najwazniejsza-premiera-tygodnia-arnold-schwarzenegger-i-alan-ritchson-w-nowosci.html",
-      "publishedAt": "2026-12-02T05:47+01:00",
-      "summary": "Amazon Prime Video rozpoczyna grudzień od mocnego uderzenia i proponuje widzom jedną z najciekawszych premier tygodnia. Tym razem platforma przygotowała świąteczne widowisko, w którym nie zabraknie wielkich gwiazd, widowiskowej akcji i solidnej da...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/c840dae283d7f8faeba4/c840dae283d7f8faeba4.png",
-      "articleSlug": "33a673c1ee5e",
-      "articleBody": "Amazon Prime Video rozpoczyna grudzień od mocnego uderzenia i proponuje widzom jedną z najciekawszych premier tygodnia. Tym razem platforma przygotowała świąteczne widowisko, w którym nie zabraknie wielkich gwiazd, widowiskowej akcji i solidnej da..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "GTA 6 sprzedaje się jak żadna inna gra w 2026 roku. Wynik przebił ŁĄCZNE osiągnięcia konkurencji!",
-      "sourceUrl": "https://www.ppe.pl/news/435192/gta-6-sprzedaje-sie-jak-zadna-inna-gra-w-2026-roku-wynik-przebil-laczne-osiagniecia-konkurencji.html",
-      "publishedAt": "2026-12-01T18:04+01:00",
-      "summary": "Grand Theft Auto 6 zdominowało tegoroczny rynek gier premium. Według szacunków firmy analitycznej Alinea Analytics produkcja Rockstar Games sprzedała się w 2026 roku w liczbie około 57 milionów egzemplarzy na PlayStation i Xboksie. To wynik, któ...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/7823a0677c470f9f0670/7823a0677c470f9f0670.jpg",
-      "articleSlug": "730f0bce8c02",
-      "articleBody": "Grand Theft Auto 6 zdominowało tegoroczny rynek gier premium. Według szacunków firmy analitycznej Alinea Analytics produkcja Rockstar Games sprzedała się w 2026 roku w liczbie około 57 milionów egzemplarzy na PlayStation i Xboksie. To wynik, któ..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Michael Caine nie żyje. Legenda kina odeszła w wieku 93 lat",
-      "sourceUrl": "https://www.ppe.pl/news/435197/michael-caine-nie-zyje-legenda-kina-odeszla-w-wieku-93-lat.html",
-      "publishedAt": "2026-12-01T18:04+01:00",
-      "summary": "Michael Caine, jeden z najbardziej rozpoznawalnych brytyjskich aktorów, zmarł w wieku 93 lat. Jego kariera trwała ponad sześć dekad, a na ekranie stworzył dziesiątki niezapomnianych kreacji.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/e64b2fbfea23c64292da/e64b2fbfea23c64292da.jpg",
-      "articleSlug": "38d28190b3c1",
-      "articleBody": "Michael Caine, jeden z najbardziej rozpoznawalnych brytyjskich aktorów, zmarł w wieku 93 lat. Jego kariera trwała ponad sześć dekad, a na ekranie stworzył dziesiątki niezapomnianych kreacji."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Dziś na Prime Video powróciły aż cztery filmy z jednej z największych serii science fiction",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/dzis-na-prime-video-powrocily-az-cztery-filmy-z-jednej-z-najwieks/zc3251a",
-      "publishedAt": "2026-12-01T18:02+01:00",
-      "summary": "Na Prime Video można ponownie obejrzeć cztery widowiska, które należą do jednej z największych serii science fiction.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533826346.jpg",
-      "articleSlug": "3905e72658f7",
-      "articleBody": "Na Prime Video można ponownie obejrzeć cztery widowiska, które należą do jednej z największych serii science fiction."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Nintendo złamie serca swoim fanom. Kirby and the World Beyond trafi do nas na Game-Key Card",
-      "sourceUrl": "https://lowcygier.pl/aktualnosci/nintendo-zlamie-serca-swoim-fanom-kirby-and-the-world-beyond-trafi-do-nas-na-game-key-card/",
-      "publishedAt": "2026-12-01T18:01+01:00",
-      "summary": "Mamy dla Was dwie informację – dobrą i złą. Zacznijmy od tej pierwszej. Właśnie poznaliśmy datę premiery Kirby and the World Beyond. Platformówka wpadnie w nasze ręce 4 marca 2027 r., a więc fani różowej puszystej kuleczki nie będą musieli długo czekać na możliwość wcielenia się w uroczego bohatera. Niestety, jest i gorsza wiadomość. Choć mamy do czynienia z grą traktowaną jako first-party Nintendo (trzeba jednak zaznaczyć, że HAL Laboratory nie należy do japońskiej korporacji, a jedynie ściśle z nią współpracuje, tworząc tytuły o Kirbym), produkt trafi do nas nie na standardowym kartridżu, a na Game-Key Card. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Kirby-and-the-World-Beyond-logo-224x224.jpg",
-      "articleSlug": "fd63eee129b2",
-      "articleBody": "Mamy dla Was dwie informację – dobrą i złą. Zacznijmy od tej pierwszej. Właśnie poznaliśmy datę premiery Kirby and the World Beyond. Platformówka wpadnie w nasze ręce 4 marca 2027 r., a więc fani różowej puszystej kuleczki nie będą musieli długo czekać na możliwość wcielenia się w uroczego bohatera. Niestety, jest i gorsza wiadomość. Choć mamy do czynienia z grą traktowaną jako first-party Nintendo (trzeba jednak zaznaczyć, że HAL Laboratory nie należy do japońskiej korporacji, a jedynie ściśle z nią współpracuje, tworząc tytuły o Kirbym), produkt trafi do nas nie na standardowym kartridżu, a na Game-Key Card. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Aeterna Lucis - recenzja gry. Światłość rusza do boju",
-      "sourceUrl": "https://www.ppe.pl/recenzje/435065/aeterna-lucis-recenzja-gry-swiatlosc-rusza-do-boju.html",
-      "publishedAt": "2026-12-01T18:00+01:00",
-      "summary": "W 2021 roku debiutowało Aeterna Noctis – metroidvaniowy tytuł od hiszpańskiego studia Aeternum Game Studios. Produkcja została ciepło przyjęta, zwłaszcza dzięki oszałamiającej, ręcznie malowanej, nieco mrocznej baśniowej grafice. Wprawdzie...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/806ea631a7f6168a820b/806ea631a7f6168a820b.jpg",
-      "articleSlug": "689e4a78be6a",
-      "articleBody": "W 2021 roku debiutowało Aeterna Noctis – metroidvaniowy tytuł od hiszpańskiego studia Aeternum Game Studios. Produkcja została ciepło przyjęta, zwłaszcza dzięki oszałamiającej, ręcznie malowanej, nieco mrocznej baśniowej grafice. Wprawdzie..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Path of Exile 2 szykuje się do wersji 1.0. Twórcy potwierdzili duże zmiany przed premierą",
-      "sourceUrl": "https://www.ppe.pl/news/435174/path-of-exile-2-szykuje-sie-do-wersji-1-0-tworcy-potwierdzili-duze-zmiany-przed-premiera.html",
-      "publishedAt": "2026-12-01T17:45+01:00",
-      "summary": "Grinding Gear Games przygotowuje „Path of Exile 2” do premiery wersji 1.0, ale nie wszystkie mechaniki i rodzaje uzbrojenia trafią do gry w tym terminie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/1d7274726b31a7ef0719/1d7274726b31a7ef0719.webp",
-      "articleSlug": "d3c6ea22256f",
-      "articleBody": "Grinding Gear Games przygotowuje „Path of Exile 2” do premiery wersji 1.0, ale nie wszystkie mechaniki i rodzaje uzbrojenia trafią do gry w tym terminie."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Pudełkowe Uncharted Kolekcja Dziedzictwo Złodziei na PS5 za 89 zł w RTV Euro AGD",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-uncharted-kolekcja-dziedzictwo-zlodziei-na-ps5-za-89-zl-w-rtv-euro-agd/",
-      "publishedAt": "2026-12-01T17:35+01:00",
-      "summary": "Choć pogoda za oknem nie sprzyja przygodom, zawsze możecie wybrać się w daleką podróż dzięki swoim konsolom. Pomoże Wam w tym gra Uncharted Kolekcja Dziedzictwo Złodziei, którą dorwiecie obecnie za 89 zł w RTV Euro AGD. Na płycie czeka na Was Uncharted 4: Kres Złodzieja oraz Uncharted: Zaginione Dziedzictwo. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2023/06/uncharted-ps5-miniaturka-scaled.jpg",
-      "articleSlug": "c192dbde94eb",
-      "articleBody": "Choć pogoda za oknem nie sprzyja przygodom, zawsze możecie wybrać się w daleką podróż dzięki swoim konsolom. Pomoże Wam w tym gra Uncharted Kolekcja Dziedzictwo Złodziei, którą dorwiecie obecnie za 89 zł w RTV Euro AGD. Na płycie czeka na Was Uncharted 4: Kres Złodzieja oraz Uncharted: Zaginione Dziedzictwo. Czytaj więcej »"
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -530,5 +530,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "91569687512a1d22e020e4f98ef3aec0cd642cd808901cb1a705b36bfe8bc8e7"
+  "editorialHash": "75a83a1cc9585127dee4ca36b2041fc703d3785c80a5338e2e09399723b58a3a"
 }
