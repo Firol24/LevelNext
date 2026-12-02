@@ -1,18 +1,117 @@
 {
   "status": "rss-only",
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T18:01+01:00",
+  "updatedAt": "2026-12-02T19:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "The One Piece z datą premiery. Netflix pokaże nowe anime od WIT Studios na początku przyszłego roku",
-    "summary": "Luffy i załoga Słomkowego Kapelusza już niedługo znów wypłyną na głębokie wody. Netflix potwierdził debiut długo wyczekiwanej nowej adaptacji mangi Eiichiro Ody.",
-    "sourceUrl": "https://www.ppe.pl/news/435293/the-one-piece-z-data-premiery-netflix-pokaze-nowe-anime-od-wit-studios-na-poczatku-przyszlego-roku.html",
-    "articleSlug": "9a35df427fb5",
-    "imageUrl": "https://pliki.ppe.pl/storage/0795ffb5f644a91784c1/0795ffb5f644a91784c1.jpg"
+    "title": "Pożądana gra survivalowa z otwartym światem ma datę premiery. Twórcy State of Decay 3 obiecują „regularne” i „znaczące” aktualizacje",
+    "summary": "Wiemy, kiedy wyczekiwany survival State of Decay 3 trafi do wczesnego dostępu na PC. Undead Labs połączyło siły z wydawcą świetnie przyjętego Star Wars: Galactic Racer.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/pozadana-gra-survivalowa-z-otwartym-swiatem-ma-date-premiery-twor/z532556",
+    "articleSlug": "a4c2ea328d3b",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/533933885.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "Pożądana gra survivalowa z otwartym światem ma datę premiery. Twórcy State of Decay 3 obiecują „regularne” i „znaczące” aktualizacje",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/pozadana-gra-survivalowa-z-otwartym-swiatem-ma-date-premiery-twor/z532556",
+      "publishedAt": "2026-12-02T19:58+01:00",
+      "summary": "Wiemy, kiedy wyczekiwany survival State of Decay 3 trafi do wczesnego dostępu na PC. Undead Labs połączyło siły z wydawcą świetnie przyjętego Star Wars: Galactic Racer.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533933885.jpg",
+      "articleSlug": "a4c2ea328d3b",
+      "articleBody": "Wiemy, kiedy wyczekiwany survival State of Decay 3 trafi do wczesnego dostępu na PC. Undead Labs połączyło siły z wydawcą świetnie przyjętego Star Wars: Galactic Racer."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "4-letnia cisza zostanie przerwana jutro. Marvel’s Iron Man od twórców Dead Space Remake nadchodzi, „tym razem na poważnie”",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/4-letnia-cisza-zostanie-przerwana-jutro-marvels-iron-man-od-tworc/z332554",
+      "publishedAt": "2026-12-02T19:29+01:00",
+      "summary": "Marvel’s Iron Man dostanie jutro pierwszy trailer. Electronic Arts wreszcie pokaże nam w akcji słynnego superbohatera.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533932194.jpg",
+      "articleSlug": "52f454c59455",
+      "articleBody": "Marvel’s Iron Man dostanie jutro pierwszy trailer. Electronic Arts wreszcie pokaże nam w akcji słynnego superbohatera."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Wydawca GTA 6 wprost mówi o wersji PC po raz pierwszy w historii. Take-Two wypowiada otwartą wojnę nieoficjalnym portom hitu Rockstara",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/wydawca-gta-6-wprost-mowi-o-wersji-pc-po-raz-pierwszy-w-historii/z232553",
+      "publishedAt": "2026-12-02T19:09+01:00",
+      "summary": "Take-Two rozpoczęło zmasowaną ofensywę przeciwko nieoficjalnym portom GTA 6 na PC. Przy okazji wydawca zdradził coś, na co pecetowcy czekali od dawna.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533930901.jpg",
+      "articleSlug": "b77b5873f934",
+      "articleBody": "Take-Two rozpoczęło zmasowaną ofensywę przeciwko nieoficjalnym portom GTA 6 na PC. Przy okazji wydawca zdradził coś, na co pecetowcy czekali od dawna."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Football Manager 27 otrzyma kolejną dużą aktualizację. Co przyniesie patch 27.2.0?",
+      "sourceUrl": "https://www.ppe.pl/news/435270/football-manager-27-otrzyma-kolejna-duza-aktualizacje-co-przyniesie-patch-27-2-0.html",
+      "publishedAt": "2026-12-02T18:55+01:00",
+      "summary": "Sports Interactive kończy prace nad aktualizacją 27.2.0 do Football Managera 2027. Patch ma zadebiutować w przyszłym tygodniu i będzie podobnej wielkości do poprzedniej dużej aktualizacji, która ukazała się 17 listopada. Twórcy zapowiadają l...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/5fb7e3f00388c307f73b/5fb7e3f00388c307f73b.jpg",
+      "articleSlug": "3623d40652b8",
+      "articleBody": "Sports Interactive kończy prace nad aktualizacją 27.2.0 do Football Managera 2027. Patch ma zadebiutować w przyszłym tygodniu i będzie podobnej wielkości do poprzedniej dużej aktualizacji, która ukazała się 17 listopada. Twórcy zapowiadają l..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Broń wieży do utraty tchu! Humble Tower Defense 2 Bundle powraca z 9 grami na Steam",
+      "sourceUrl": "https://lowcygier.pl/bundle/bron-wiezy-do-utraty-tchu-humble-tower-defense-2-bundle-powraca-z-9-grami-na-steam/",
+      "publishedAt": "2026-12-02T18:31+01:00",
+      "summary": "Dziś w ramach akcji Holiday Encore Humble przywróciło do sprzedaży paczkę z grami Tower Defense. Przez najbliższe 3 dni macie okazję zakupić zestaw składający się z maksymalnie 9 tytułów, na czele ze świetnie ocenianym Thronefall. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/04/Cudowna-paczka-dla-fanow-Tower-Defense.-Zestaw-9-gier-Steam-za-jedyne-59-zl-w-Humble-Bundle_minaturka-224x224.jpg",
+      "articleSlug": "3a9d5a810c4a",
+      "articleBody": "Dziś w ramach akcji Holiday Encore Humble przywróciło do sprzedaży paczkę z grami Tower Defense. Przez najbliższe 3 dni macie okazję zakupić zestaw składający się z maksymalnie 9 tytułów, na czele ze świetnie ocenianym Thronefall. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Jeden z najbardziej prowokacyjnych seriali Netflixa powróci z 2. sezonem. Platforma ma kolejny HIT!",
+      "sourceUrl": "https://www.ppe.pl/news/435294/jeden-z-najbardziej-prowokacyjnych-seriali-netflixa-powroci-z-2-sezonem-platforma-ma-kolejny-hit.html",
+      "publishedAt": "2026-12-02T18:31+01:00",
+      "summary": "Netflix oficjalnie zamówił drugi sezon serialu „Ciało”. Produkcja, która zadebiutowała w listopadzie i trafiła do zestawienia Top 10 platformy w wielu krajach świata, doczeka się kontynuacji.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/014eda1e26bdb1a1afc8/014eda1e26bdb1a1afc8.jpg",
+      "articleSlug": "53341cbe6d48",
+      "articleBody": "Netflix oficjalnie zamówił drugi sezon serialu „Ciało”. Produkcja, która zadebiutowała w listopadzie i trafiła do zestawienia Top 10 platformy w wielu krajach świata, doczeka się kontynuacji."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Gra za darmo na GOG na Mikołajki. To mroczny thriller z pełną polską wersją językową, który zachwyca klimatem i fabułą",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/gra-za-darmo-na-gog-na-mikolajki-to-mroczny-horror-z-pelna-polska/z132552",
+      "publishedAt": "2026-12-02T18:24+01:00",
+      "summary": "Na zbliżające się Mikołajki gracze mogą zapewnić sobie za darmo grę Overclocked: A History of Violence. Platforma GOG rozdaje mroczny tytuł w ramach promocji.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533928258.jpg",
+      "articleSlug": "828b4bda0c15",
+      "articleBody": "Na zbliżające się Mikołajki gracze mogą zapewnić sobie za darmo grę Overclocked: A History of Violence. Platforma GOG rozdaje mroczny tytuł w ramach promocji."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "State of Decay 3 trafi do graczy w przyszłym roku. Undead Labs ujawniło datę premiery i nowego wydawcę",
+      "sourceUrl": "https://www.ppe.pl/news/435277/state-of-decay-3-trafi-do-graczy-w-przyszlym-roku-undead-labs-ujawnilo-date-premiery-i-nowego-wydawce.html",
+      "publishedAt": "2026-12-02T18:15+01:00",
+      "summary": "Zbliża się koniec oczekiwania na State of Decay 3. Undead Labs podzieliło się długo wyczekiwanymi, dobrymi nowinami.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/598558c4141936ec6b37/598558c4141936ec6b37.jpg",
+      "articleSlug": "1626896c9527",
+      "articleBody": "Zbliża się koniec oczekiwania na State of Decay 3. Undead Labs podzieliło się długo wyczekiwanymi, dobrymi nowinami."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Rayman Legends Retold kupiło mnie bardziej, niż bym się tego spodziewał. Ubisoft ma wszystko, by powrócić do Raymana na dobre [RECENZJA]",
+      "sourceUrl": "https://cdaction.pl/recenzje/rayman-legends-retold-kupilo-mnie-bardziej-niz-bym-sie-tego-spodziewal-ubisoft-ma-wszystko-by-powrocic-do-raymana-na-dobre-recenzja/",
+      "publishedAt": "2026-12-02T18:14+01:00",
+      "summary": "Ależ mi ćwieka zabiło Ubi! Jako fan przecierania szlaków ludzką myślą kreatywną oraz szeroko pojętej świeżości pojawiającej się na naszych konsolach i pecetach nie pałam szczególną miłością do wszelkiej maści remasterów, rebootów i innych tego typu zabiegów.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/AhaConvert_e9101b8cb3703a4d07a7ae046e9a785290e0b915389bf97b-1260x709.jpg",
+      "articleSlug": "d7115bafe3d3",
+      "articleBody": "Ależ mi ćwieka zabiło Ubi! Jako fan przecierania szlaków ludzką myślą kreatywną oraz szeroko pojętej świeżości pojawiającej się na naszych konsolach i pecetach nie pałam szczególną miłością do wszelkiej maści remasterów, rebootów i innych tego typu zabiegów."
+    },
     {
       "sourceName": "PPE",
       "title": "The One Piece z datą premiery. Netflix pokaże nowe anime od WIT Studios na początku przyszłego roku",
@@ -23,6 +122,17 @@
       "imageUrl": "https://pliki.ppe.pl/storage/0795ffb5f644a91784c1/0795ffb5f644a91784c1.jpg",
       "articleSlug": "9a35df427fb5",
       "articleBody": "Luffy i załoga Słomkowego Kapelusza już niedługo znów wypłyną na głębokie wody. Netflix potwierdził debiut długo wyczekiwanej nowej adaptacji mangi Eiichiro Ody."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Świat wita PlayStation Vita, wielkie gwiezdnowojenne MMO oraz pożegnanie twórców Stalkera. Co działo się w grudniu 15 lat temu? [RetroKalendarium]",
+      "sourceUrl": "https://cdaction.pl/retro/swiat-wita-playstation-vita-wielkie-gwiezdnowojenne-mmo-oraz-pozegnanie-tworcow-stalkera-co-dzialo-sie-w-grudniu-15-lat-temu-retrokalendarium/",
+      "publishedAt": "2026-12-02T17:58+01:00",
+      "summary": "Przypomnijmy sobie, jakie informacje i wydarzenia budziły nasze emocje dokładnie 15 lat temu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/old_republic-1260x709.webp",
+      "articleSlug": "820e8cd8ab09",
+      "articleBody": "Przypomnijmy sobie, jakie informacje i wydarzenia budziły nasze emocje dokładnie 15 lat temu."
     },
     {
       "sourceName": "Łowcy Gier",
@@ -232,116 +342,6 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533911290.jpg",
       "articleSlug": "d07d5852ebbe",
       "articleBody": "Netflix ma u siebie nowość science fiction, która została bardzo pozytywnie przyjęta przez widzów. Można już obejrzeć ją w całości."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Glorious Model D za 45 zł. Bardzo dobra mysz na początek poważniejszego grania",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/glorious-model-d-za-45-zl-bardzo-dobra-mysz-na-poczatek-powazniej/z33254e",
-      "publishedAt": "2026-12-02T15:54+01:00",
-      "summary": "Glorious Model D za 45 zł to bardzo dobry punkt startu nie tylko do gier online. Sprawdzony sensor PixArt PMW3360 i niska waga pokazują, że gaming nie musi być drogi.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533919281.jpg",
-      "articleSlug": "152c6d1dc338",
-      "articleBody": "Glorious Model D za 45 zł to bardzo dobry punkt startu nie tylko do gier online. Sprawdzony sensor PixArt PMW3360 i niska waga pokazują, że gaming nie musi być drogi."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Sony zwraca pieniądze za GTA 6 na PS5. Nie każdy ma jednak tyle szczęścia",
-      "sourceUrl": "https://www.ppe.pl/news/435274/sony-zwraca-pieniadze-za-gta-6-na-ps5-nie-kazdy-maj-jednak-tyle-szczescia.html",
-      "publishedAt": "2026-12-02T15:50+01:00",
-      "summary": "Zwrot pieniędzy od Sony za problemy z grami nie jest czymś, na co gracze mogą liczyć w każdej sytuacji.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/948b9509eaf58f0ffda1/948b9509eaf58f0ffda1.png",
-      "articleSlug": "87259a75213e",
-      "articleBody": "Zwrot pieniędzy od Sony za problemy z grami nie jest czymś, na co gracze mogą liczyć w każdej sytuacji."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Ponad 29 000 gier w jednym roku na Steamie. Scenarzysta Half-Life’a 2 przestrzega przed rozwiązaniem, które mogłoby uderzyć w niezależnych twórców",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/nie-mozna-po-prostu-pobierac-od-wszystkich-oplaty-w-wysokosci-300/z23254d",
-      "publishedAt": "2026-12-02T15:41+01:00",
-      "summary": "Scenarzysta hitów Valve nie widzi sensu w ograniczaniu dostępu twórcom do Steama, mimo zalewania platformy coraz większa liczbą gier.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533918080.jpg",
-      "articleSlug": "ebb76fe316bb",
-      "articleBody": "Scenarzysta hitów Valve nie widzi sensu w ograniczaniu dostępu twórcom do Steama, mimo zalewania platformy coraz większa liczbą gier."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Nintendo Switch 2 z DLSS Frame Generation? NVIDIA nie wyklucza takiej opcji",
-      "sourceUrl": "https://www.ppe.pl/news/435263/nintendo-switch-2-z-dlss-frame-generation-nvidia-nie-wyklucza-takiej-opcji.html",
-      "publishedAt": "2026-12-02T15:38+01:00",
-      "summary": "Nintendo Switch 2 korzysta z technologii NVIDIA DLSS Super Resolution, ale nie obsługuje generowania dodatkowych klatek DLSS Frame Generation. Nowy patent amerykańskiego producenta kart graficznych może jednak zmienić sytuację w przyszłych urządz...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/d8c381ec5c7be832a3a0/d8c381ec5c7be832a3a0.jpg",
-      "articleSlug": "d602cc13d508",
-      "articleBody": "Nintendo Switch 2 korzysta z technologii NVIDIA DLSS Super Resolution, ale nie obsługuje generowania dodatkowych klatek DLSS Frame Generation. Nowy patent amerykańskiego producenta kart graficznych może jednak zmienić sytuację w przyszłych urządz..."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Rayman Legends Retold przywraca blask uwielbianej platformówce. Recenzenci stawiają wysokie noty, choć nie brakuje krytyki",
-      "sourceUrl": "https://cdaction.pl/newsy/rayman-legends-retold-przywraca-blask-uwielbianej-platformowce-recenzenci-stawiaja-wysokie-noty-choc-nie-brakuje-krytyki/",
-      "publishedAt": "2026-12-02T15:30+01:00",
-      "summary": "Wydaje się, że fani mogą ostrożnie zacierać ręce.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Rayman-Legends-Retold.jpg",
-      "articleSlug": "0165042a759f",
-      "articleBody": "Wydaje się, że fani mogą ostrożnie zacierać ręce."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Odbierz Overclocked A History of Violence za darmo w GOG! To przygodowy thriller point and click",
-      "sourceUrl": "https://lowcygier.pl/darmowe/odbierz-overclocked-a-history-of-violence-za-darmo-w-gog-to-przygodowy-thriller-point-and-click/",
-      "publishedAt": "2026-12-02T15:29+01:00",
-      "summary": "Niemieckie studio House of Tales stworzyło przygodówkę Overclocked: A History of Violence, którą teraz odbierzecie za darmo w GOG.com. Produkcja z gatunku point and click przybliży Wam historię kilku postaci, dzięki czemu poznacie tytułową historię przemocy, z perspektywy kilku osób. Głównym bohaterem jest Dave McNamara, lekarz psychiatra. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/overclocked-a-history-of-violence-miniaturka-cyfra-224x224.jpg",
-      "articleSlug": "5c4c5fae2f50",
-      "articleBody": "Niemieckie studio House of Tales stworzyło przygodówkę Overclocked: A History of Violence, którą teraz odbierzecie za darmo w GOG.com. Produkcja z gatunku point and click przybliży Wam historię kilku postaci, dzięki czemu poznacie tytułową historię przemocy, z perspektywy kilku osób. Głównym bohaterem jest Dave McNamara, lekarz psychiatra. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Ależ to pięknie wygląda! Dark Souls 3 otrzymał path tracing i oprawę jak z remake’u",
-      "sourceUrl": "https://www.ppe.pl/news/435262/alez-to-pieknie-wyglada-dark-souls-3-otrzymal-path-tracing-i-oprawe-jak-z-remake-u.html",
-      "publishedAt": "2026-12-02T15:17+01:00",
-      "summary": "„Dark Souls 3” może wkrótce doczekać się jednej z najbardziej imponujących modyfikacji graficznych w swojej historii.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/23c85fc08d94b0554c0d/23c85fc08d94b0554c0d.jpg",
-      "articleSlug": "d90bd8201e56",
-      "articleBody": "„Dark Souls 3” może wkrótce doczekać się jednej z najbardziej imponujących modyfikacji graficznych w swojej historii."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Słuchawki Koss Porta Pro Limited Edition Rhythm Beige za 224,19 zł w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/sluchawki-koss-porta-pro-limited-edition-rhythm-beige-za-22419-zl-w-amazon-pl/",
-      "publishedAt": "2026-12-02T15:16+01:00",
-      "summary": "Legendarny model słuchawek Koss Porta Pro, pojawił się w limitowanej edycji w polskim oddziale sklepu Amazon. Akcesorium, które jest dostępne w kolorze kości słoniowej, nazwanym przez producenta Rhythm Beige, kosztuje 224,19 zł. Nowością jest tu również obecność mikrofonu na kablu z połączeniem jack 3,5 mm. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/koss-porta-pro-limited-edition-rhythm-beige-3b-224x224.jpg",
-      "articleSlug": "f0170b11b768",
-      "articleBody": "Legendarny model słuchawek Koss Porta Pro, pojawił się w limitowanej edycji w polskim oddziale sklepu Amazon. Akcesorium, które jest dostępne w kolorze kości słoniowej, nazwanym przez producenta Rhythm Beige, kosztuje 224,19 zł. Nowością jest tu również obecność mikrofonu na kablu z połączeniem jack 3,5 mm. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Za 2 tygodnie na ADN jeden z największych hitów anime ostatnich lat wreszcie otrzyma polski dubbing",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/za-2-tygodnie-na-adn-jeden-z-najwiekszych-hitow-anime-ostatnich-l/ze3253a",
-      "publishedAt": "2026-12-02T15:02+01:00",
-      "summary": "2 lata po premierze przebojowe anime otrzyma polski dubbing. Już za 2 tygodnie trafi on na ADN.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533905404.jpg",
-      "articleSlug": "bc2bb10fec98",
-      "articleBody": "2 lata po premierze przebojowe anime otrzyma polski dubbing. Już za 2 tygodnie trafi on na ADN."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Spotify Wrapped 2026 już jest! Sprawdźcie, czego słuchała redakcja CD-Action",
-      "sourceUrl": "https://cdaction.pl/kultura/spotify-wrapped-2026-juz-jest-sprawdzcie-czego-sluchala-redakcja-cd-action/",
-      "publishedAt": "2026-12-02T15:02+01:00",
-      "summary": "Polska słucha polskiej muzyki.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Spotify.jpg",
-      "articleSlug": "b494ea0659c4",
-      "articleBody": "Polska słucha polskiej muzyki."
     }
   ],
   "indie": [
