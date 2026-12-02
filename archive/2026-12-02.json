@@ -1,18 +1,84 @@
 {
   "status": "rss-only",
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T14:01+01:00",
+  "updatedAt": "2026-12-02T14:31+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Resident Evil Veronica znacznie większy niż zakładano. Capcom zaskoczy graczy",
-    "summary": "Remake Resident Evil Code: Veronica może zaoferować znacznie większy świat niż pierwowzór.",
-    "sourceUrl": "https://www.ppe.pl/news/435257/resident-evil-veronica-znacznie-wiekszy-niz-zakladano-capcom-zaskoczy-graczy.html",
-    "articleSlug": "1e441f7d6285",
-    "imageUrl": "https://pliki.ppe.pl/storage/ea81a2ca3afaf4c3185e/ea81a2ca3afaf4c3185e-jpg-800w.jpg"
+    "title": "Za 2 tygodnie na ADN jeden z największych hitów anime ostatnich lat wreszcie otrzyma polski dubbing",
+    "summary": "2 lata po premierze przebojowe anime otrzyma polski dubbing. Już za 2 tygodnie trafi on na ADN.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/za-2-tygodnie-na-adn-jeden-z-najwiekszych-hitow-anime-ostatnich-l/ze3253a",
+    "articleSlug": "bc2bb10fec98",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/533905404.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "Za 2 tygodnie na ADN jeden z największych hitów anime ostatnich lat wreszcie otrzyma polski dubbing",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/za-2-tygodnie-na-adn-jeden-z-najwiekszych-hitow-anime-ostatnich-l/ze3253a",
+      "publishedAt": "2026-12-02T15:02+01:00",
+      "summary": "2 lata po premierze przebojowe anime otrzyma polski dubbing. Już za 2 tygodnie trafi on na ADN.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533905404.jpg",
+      "articleSlug": "bc2bb10fec98",
+      "articleBody": "2 lata po premierze przebojowe anime otrzyma polski dubbing. Już za 2 tygodnie trafi on na ADN."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Intel przygotowuje się do jednego z najważniejszych debiutów ostatnich lat. Procesory Nova Lake mają zostać zaprezentowane w styczniu",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/intel-przygotowuje-sie-do-jednego-z-najwazniejszych-debiutow-osta/z432546",
+      "publishedAt": "2026-12-02T15:00+01:00",
+      "summary": "Intel oficjalnie podał nazwę nowej serii procesorów Nova Lake. Pierwsza prezentacja odbędzie się za nieco ponad miesiąc.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533912347.jpg",
+      "articleSlug": "287d66c954c6",
+      "articleBody": "Intel oficjalnie podał nazwę nowej serii procesorów Nova Lake. Pierwsza prezentacja odbędzie się za nieco ponad miesiąc."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Koniec z rzucaniem padem o ścianę? Sony opatentowało system, który wyczuje Twoją frustrację i po cichu ułatwi grę",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/koniec-z-rzucaniem-padem-o-sciane-sony-opatentowalo-system-ktory/z632548",
+      "publishedAt": "2026-12-02T14:45+01:00",
+      "summary": "Nowy wniosek patentowy firmy Sony to propozycja rozwiązania wykrywającego, kiedy gracze z wściekłości porzucają gry i implementującego ułatwienia mające to powstrzymać.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533915097.jpg",
+      "articleSlug": "4046bf64acbc",
+      "articleBody": "Nowy wniosek patentowy firmy Sony to propozycja rozwiązania wykrywającego, kiedy gracze z wściekłości porzucają gry i implementującego ułatwienia mające to powstrzymać."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Najlepszy port GTA 6 na PC może zniknąć. Twórca boi się pozwu Take-Two",
+      "sourceUrl": "https://www.ppe.pl/news/435258/najlepszy-port-gta-6-na-pc-moze-zniknac-tworca-boi-sie-pozwu-take-two.html",
+      "publishedAt": "2026-12-02T14:21+01:00",
+      "summary": "Nieoficjalne porty „GTA 6” na PC znalazły się pod coraz większą presją Take-Two. Foxhound, który według doniesień oferuje jedną z najlepiej działających fanowskich wersji gry może wkrótce przestać istnieć.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/56d60f53186490dd3997/56d60f53186490dd3997.jpg",
+      "articleSlug": "fc58a8d4e3bd",
+      "articleBody": "Nieoficjalne porty „GTA 6” na PC znalazły się pod coraz większą presją Take-Two. Foxhound, który według doniesień oferuje jedną z najlepiej działających fanowskich wersji gry może wkrótce przestać istnieć."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Granblue Fantasy: Relink – Endless Ragnarok za 168,35 zł w Nintendo eShop. Rekordowo niska cena",
+      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/granblue-fantasy-relink-endless-ragnarok-za-16835-zl-w-nintendo-eshop-rekordowo-niska-cena/",
+      "publishedAt": "2026-12-02T14:19+01:00",
+      "summary": "Japoński action RPG Granblue Fantasy: Relink – Endless Ragnarok, jest teraz dostępny w historycznie najniższej cenie w Nintendo eShop. Produkcja studia Cygames, w której odkryjecie historię barwnej załogi statku powietrznego Grandcypher, kosztuje teraz 168,35 zł. Jeśli interesuje Was bogatsza o przedmioty kosmetyczne i zasoby niezbędne do odblokowania kolejnych postaci Edycja Specjalna, za nią zapłacicie z kolei 220,35 zł. Granblue Fantasy: Relink – Endless Ragnarok NS2 168,35 zł Granblue Fantasy: Relink – Endless Ragnarok Special Edition NS2 220,35 zł Oferta jest ważna do 16 grudnia. Chcecie nieco zaoszczędzić na zakupie? Skorzystajcie z tańszych doładowań do eShopu. Przygotowaliśmy także poradnik tłumaczący, jak aktywować karty podarunkowe w sklepie Nintendo . Nintendo eShop Gift Card 120 PLN – Poland Więcej ofert znajdziesz na GG.deals Nintendo Switch to hybrydowa konsolka, która szyb",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/06/granblue-fantasy-endless-ragnarok-kwadrat-224x224.jpg",
+      "articleSlug": "d12f162579db",
+      "articleBody": "Japoński action RPG Granblue Fantasy: Relink – Endless Ragnarok, jest teraz dostępny w historycznie najniższej cenie w Nintendo eShop. Produkcja studia Cygames, w której odkryjecie historię barwnej załogi statku powietrznego Grandcypher, kosztuje teraz 168,35 zł. Jeśli interesuje Was bogatsza o przedmioty kosmetyczne i zasoby niezbędne do odblokowania kolejnych postaci Edycja Specjalna, za nią zapłacicie z kolei 220,35 zł. Granblue Fantasy: Relink – Endless Ragnarok NS2 168,35 zł Granblue Fantasy: Relink – Endless Ragnarok Special Edition NS2 220,35 zł Oferta jest ważna do 16 grudnia. Chcecie nieco zaoszczędzić na zakupie? Skorzystajcie z tańszych doładowań do eShopu. Przygotowaliśmy także poradnik tłumaczący, jak aktywować karty podarunkowe w sklepie Nintendo . Nintendo eShop Gift Card 120 PLN – Poland Więcej ofert znajdziesz na GG.deals Nintendo Switch to hybrydowa konsolka, która szyb"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Spotify Wrapped 2026 może pojawić się już dziś. O której godzinie można spodziewać się podsumowania roku? (Aktualizacja: już jest)",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/spotify-wrapped-2026-moze-pojawic-sie-juz-dzis-o-ktorej-godzinie/z23252f",
+      "publishedAt": "2026-12-02T14:13+01:00",
+      "summary": "Wszystko wskazuje na to, że Spotify Wrapped 2026 zostanie udostępnione jeszcze dzisiaj, 2 grudnia. Platforma opublikowała już oficjalną zapowiedź tegorocznego podsumowania.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533899746.jpg",
+      "articleSlug": "84f5d3442c2d",
+      "articleBody": "Wszystko wskazuje na to, że Spotify Wrapped 2026 zostanie udostępnione jeszcze dzisiaj, 2 grudnia. Platforma opublikowała już oficjalną zapowiedź tegorocznego podsumowania."
+    },
     {
       "sourceName": "PPE",
       "title": "Resident Evil Veronica znacznie większy niż zakładano. Capcom zaskoczy graczy",
@@ -23,6 +89,28 @@
       "imageUrl": "https://pliki.ppe.pl/storage/ea81a2ca3afaf4c3185e/ea81a2ca3afaf4c3185e-jpg-800w.jpg",
       "articleSlug": "1e441f7d6285",
       "articleBody": "Remake Resident Evil Code: Veronica może zaoferować znacznie większy świat niż pierwowzór."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Gothic Classic: Sketchbook zostanie wydany po polsku. Zobacz wyjątkowy album",
+      "sourceUrl": "https://cdaction.pl/newsy/gothic-classic-sketchbook-zostanie-wydany-po-polsku-zobacz-wyjatkowy-album/",
+      "publishedAt": "2026-12-02T14:00+01:00",
+      "summary": "W polskiej wersji sketchbook został przemianowany na szkicownik!",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Szkicownik.jpg",
+      "articleSlug": "6b9d689e6220",
+      "articleBody": "W polskiej wersji sketchbook został przemianowany na szkicownik!"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Jensen Huang twierdzi, że nie podejrzewał Alice Huang o szpiegostwo. Szef NVIDII odpiera zarzuty dotyczące przemytu chipów do Chin",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/jensen-huang-twierdzi-ze-nie-podejrzewal-alice-huang-o-szpiegostw/z33253f",
+      "publishedAt": "2026-12-02T14:00+01:00",
+      "summary": "Jensen Huang zeznał, że nie zdawał sobie sprawy z rzekomych powiązań Alice Huang z chińskim wywiadem. CEO odciął się od zarzutów o przemyt, ale politycy uważają, że celowo mija się on z prawdą.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533909085.jpg",
+      "articleSlug": "e5ff5e49c5d5",
+      "articleBody": "Jensen Huang zeznał, że nie zdawał sobie sprawy z rzekomych powiązań Alice Huang z chińskim wywiadem. CEO odciął się od zarzutów o przemyt, ale politycy uważają, że celowo mija się on z prawdą."
     },
     {
       "sourceName": "PPE",
@@ -254,94 +342,6 @@
       "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Systemic-War.jpg",
       "articleSlug": "1ea5341ea429",
       "articleBody": "Można mieć co do tego spore wątpliwości."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Krytykują za to GTA 6, a chwalą Red Dead Redemption 2. Rockstar Games ma problem",
-      "sourceUrl": "https://www.ppe.pl/news/435246/krytykuja-za-to-gta-6-a-chwala-red-dead-redemption-2-rockstar-games-ma-problem.html",
-      "publishedAt": "2026-12-02T12:11+01:00",
-      "summary": "Choć Grand Theft Auto 6 zbiera gigantyczne pochwały za kosmiczną grafikę, tysiące budynków, do których można wejść, oraz nieprzewidywalnych przechodniów, jedna nowość od premiery budzi wyjątkowo gorące spory i regularnie zbiera cięgi od ...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/0c02b57dd1b0e865d52b/0c02b57dd1b0e865d52b.webp",
-      "articleSlug": "8c5c593786db",
-      "articleBody": "Choć Grand Theft Auto 6 zbiera gigantyczne pochwały za kosmiczną grafikę, tysiące budynków, do których można wejść, oraz nieprzewidywalnych przechodniów, jedna nowość od premiery budzi wyjątkowo gorące spory i regularnie zbiera cięgi od ..."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Słuchawki Motorola Moto Buds Bass z ANC (3 kolory) za jedyne 99,99 zł w Media Expert",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/sluchawki-motorola-moto-buds-bass-z-anc-3-kolory-za-jedyne-9999-zl-w-media-expert/",
-      "publishedAt": "2026-12-02T12:06+01:00",
-      "summary": "Niezła oferta na Motorola Moto Buds Bass, jest teraz dostępna w Media Expert. Sklep oferuje słuchawki typu true wireless wytrzymujące do 7 godzin czasu pracy na jednym ładowaniu, za 99,99 zł. Model ten obsługuje również aktywną redukcję szumów z trybem transparentnym. Dostępne są aż trzy kolory: ciemnoszary, niebieski i zielony. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/motorola-moto-buds-bass-anc-3b-224x224.jpg",
-      "articleSlug": "4c321b4b371c",
-      "articleBody": "Niezła oferta na Motorola Moto Buds Bass, jest teraz dostępna w Media Expert. Sklep oferuje słuchawki typu true wireless wytrzymujące do 7 godzin czasu pracy na jednym ładowaniu, za 99,99 zł. Model ten obsługuje również aktywną redukcję szumów z trybem transparentnym. Dostępne są aż trzy kolory: ciemnoszary, niebieski i zielony. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Recenzja Rayman Legends Retold. Nie wszystkie legendy powinno opowiadać się dwa razy",
-      "sourceUrl": "https://lowcygier.pl/recenzje-gier/recenzja-rayman-legends-retold-nie-wszystkie-legendy-powinno-opowiadac-sie-dwa-razy/",
-      "publishedAt": "2026-12-02T12:00+01:00",
-      "summary": "„Do zobaczenia w Raymanie Czwórce!” – te słowa dla fanów jednego z najbardziej kultowych bohaterów Ubisoftu do tej pory są niczym cios prosto w brzuch. Od ich wypowiedzenia dostaliśmy jednak kilka świetnych produkcji w 2D, w tym kultowe, pierwotnie mające być exem na Wii U, Legends. Nie zestarzało się ani o jotę, ale mimo to właśnie otrzymujemy jego remake. Na pytanie, czy warto się nim zainteresować, postara się odpowiedzieć nasza recenzja Rayman Legends Retold. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Recenzja-Rayman-Legends-Retold-logo-224x224.jpg",
-      "articleSlug": "d65dabdc3f12",
-      "articleBody": "„Do zobaczenia w Raymanie Czwórce!” – te słowa dla fanów jednego z najbardziej kultowych bohaterów Ubisoftu do tej pory są niczym cios prosto w brzuch. Od ich wypowiedzenia dostaliśmy jednak kilka świetnych produkcji w 2D, w tym kultowe, pierwotnie mające być exem na Wii U, Legends. Nie zestarzało się ani o jotę, ale mimo to właśnie otrzymujemy jego remake. Na pytanie, czy warto się nim zainteresować, postara się odpowiedzieć nasza recenzja Rayman Legends Retold. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Rayman Legends Retold - recenzja gry. Czy każda opowieść potrzebuje odświeżenia?",
-      "sourceUrl": "https://www.ppe.pl/recenzje/435220/rayman-legends-retold-recenzja-gry-czy-kazda-opowiesc-potrzebuje-odswiezenia.html",
-      "publishedAt": "2026-12-02T12:00+01:00",
-      "summary": "Ubisoft w 2026 roku przypomniał graczom o wyjątkowej przygodzie piratów-asasynów, ale dość niespodziewanie postanowił przywrócić do życia jeszcze jedną kultową produkcję. Rayman Legends powraca w zupełnie nowej odsłonie, choć trudno nie ...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/5316f017a3e202917040/5316f017a3e202917040.jpg",
-      "articleSlug": "82bcada394ed",
-      "articleBody": "Ubisoft w 2026 roku przypomniał graczom o wyjątkowej przygodzie piratów-asasynów, ale dość niespodziewanie postanowił przywrócić do życia jeszcze jedną kultową produkcję. Rayman Legends powraca w zupełnie nowej odsłonie, choć trudno nie ..."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "GTA 6 dokonało czegoś, czego nie udało się żadnej wcześniejszej grze. Rockstar pobił historyczny rekord dzięki świetnemu soundtrackowi",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/gta-6-dokonalo-czegos-czego-nie-udalo-sie-zadnej-wczesniejszej-gr/z632539",
-      "publishedAt": "2026-12-02T11:57+01:00",
-      "summary": "Rockstar bije rekordy nie tylko w świecie branży gier. Równie imponujące sukcesy studio notuje na płaszczyźnie muzycznej, czego dowodem jest topka Billboardu.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533905032.jpg",
-      "articleSlug": "611c70eb6bfb",
-      "articleBody": "Rockstar bije rekordy nie tylko w świecie branży gier. Równie imponujące sukcesy studio notuje na płaszczyźnie muzycznej, czego dowodem jest topka Billboardu."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Warren Buffett nie żyje. Legendarny inwestor i wieloletni szef Berkshire Hathaway miał 96 lat",
-      "sourceUrl": "https://www.ppe.pl/news/435250/warren-buffett-nie-zyje-legendarny-inwestor-i-wieloletni-szef-berkshire-hathaway-mial-96-lat.html",
-      "publishedAt": "2026-12-02T11:55+01:00",
-      "summary": "Warren Buffett, jeden z najbardziej znanych inwestorów w historii i wieloletni przewodniczący Berkshire Hathaway, zmarł we wtorek w wieku 96 lat. Informację o jego śmierci przekazała zarządzana przez niego firma. Nie podano przyczyny zgonu.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/41be7d05af52d80a9585/41be7d05af52d80a9585.jpg",
-      "articleSlug": "2b866c249493",
-      "articleBody": "Warren Buffett, jeden z najbardziej znanych inwestorów w historii i wieloletni przewodniczący Berkshire Hathaway, zmarł we wtorek w wieku 96 lat. Informację o jego śmierci przekazała zarządzana przez niego firma. Nie podano przyczyny zgonu."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Ta gra sprawi, że zapomnimy o GTA 6. \"Chińskie GTA\" gotowe do premiery. Za darmo i bez irytującej monetyzacji",
-      "sourceUrl": "https://www.ppe.pl/news/435247/ta-gra-sprawi-ze-zapomnimy-o-gta-6-chinskie-gta-gotowe-do-premiery-za-darmo-i-bez-irytujacej-monetyzacji.html",
-      "publishedAt": "2026-12-02T11:54+01:00",
-      "summary": "Chińczycy stworzyli już jedną grę ze stylistyką anime, inspirowaną marką GTA. Chodzi oczywiście o całkiem udane NTE. To nie koniec działań w tym kierunku ze strony deweloperów z Państwa Środka.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/b520a423b921aaff6f79/b520a423b921aaff6f79.jpg",
-      "articleSlug": "cd8b2cc431c1",
-      "articleBody": "Chińczycy stworzyli już jedną grę ze stylistyką anime, inspirowaną marką GTA. Chodzi oczywiście o całkiem udane NTE. To nie koniec działań w tym kierunku ze strony deweloperów z Państwa Środka."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Lokalizator Apple AirTag gen. 2 za 119 zł, a czteropak za 385 zł w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lokalizator-apple-airtag-gen-2-za-119-zl-a-czteropak-za-385-zl-w-amazon-pl/",
-      "publishedAt": "2026-12-02T11:52+01:00",
-      "summary": "Jeśli należycie do tego typu osób, które notorycznie gubią swoje najważniejsze rzeczy, jak telefon, klucze czy portfel, albo macie kogoś bliskiego z takim problemem, to polski oddział Amazona ma dla Was ciekawą okazję. Kupicie tam bowiem teraz taniej Apple AirTag gen. 2. Za pojedynczy lokalizator zapłacicie obecnie 119 zł, natomiast czteropak takich akcesoriów to koszt 385 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/04/Lokalizator-Apple-AirTag-gen.-2-za-109-zl-a-czteropak-za-38999-zl-w-Amazon-PL_miniaturka-224x224.jpg",
-      "articleSlug": "6a85404b6d21",
-      "articleBody": "Jeśli należycie do tego typu osób, które notorycznie gubią swoje najważniejsze rzeczy, jak telefon, klucze czy portfel, albo macie kogoś bliskiego z takim problemem, to polski oddział Amazona ma dla Was ciekawą okazję. Kupicie tam bowiem teraz taniej Apple AirTag gen. 2. Za pojedynczy lokalizator zapłacicie obecnie 119 zł, natomiast czteropak takich akcesoriów to koszt 385 zł. Czytaj więcej »"
     }
   ],
   "indie": [
