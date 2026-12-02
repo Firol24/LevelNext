@@ -1,7 +1,7 @@
 {
   "status": "rss-only",
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T14:31+01:00",
+  "updatedAt": "2026-12-02T15:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
@@ -36,6 +36,28 @@
       "articleBody": "Intel oficjalnie podał nazwę nowej serii procesorów Nova Lake. Pierwsza prezentacja odbędzie się za nieco ponad miesiąc."
     },
     {
+      "sourceName": "PPE",
+      "title": "Half-Life 3 na pierwszych zdjęciach! Tak miała wyglądać gra Valve",
+      "sourceUrl": "https://www.ppe.pl/news/435267/half-life-3-na-pierwszych-zdjeciach-tak-miala-wygladac-gra-valve.html",
+      "publishedAt": "2026-12-02T15:00+01:00",
+      "summary": "Do sieci trafiło sześć zdjęć, które rzekomo przedstawiają wczesną wersję „Half-Life 3” z 2011 roku.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/4bb1d0e0a12e1606baa9/4bb1d0e0a12e1606baa9.jpg",
+      "articleSlug": "acd891eb4a4c",
+      "articleBody": "Do sieci trafiło sześć zdjęć, które rzekomo przedstawiają wczesną wersję „Half-Life 3” z 2011 roku."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "LEGO Pokemon Munchlax za 179,99 zł w polskich sklepach. Cena katalogowa to 299,99 zł!",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-pokemon-munchlax-za-17999-zl-w-polskich-sklepach-cena-katalogowa-to-29999-zl/",
+      "publishedAt": "2026-12-02T14:53+01:00",
+      "summary": "W wybranych sklepach internetowych możecie teraz nabyć w dobrej cenie LEGO Pokemon Munchlax. Zestaw składający się z 757 klocków, które pozwolą Wam zbudować uroczego, wiecznie głodnego kieszonkowego stworka o wysokości 18 centrymetrów, jest możliwy do kupienia za 179,99 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/lego-pokemon-munchlax-1b-224x224.jpg",
+      "articleSlug": "a64f12f4589f",
+      "articleBody": "W wybranych sklepach internetowych możecie teraz nabyć w dobrej cenie LEGO Pokemon Munchlax. Zestaw składający się z 757 klocków, które pozwolą Wam zbudować uroczego, wiecznie głodnego kieszonkowego stworka o wysokości 18 centrymetrów, jest możliwy do kupienia za 179,99 zł. Czytaj więcej »"
+    },
+    {
       "sourceName": "GRY-Online",
       "title": "Koniec z rzucaniem padem o ścianę? Sony opatentowało system, który wyczuje Twoją frustrację i po cichu ułatwi grę",
       "sourceUrl": "https://www.gry-online.pl/newsroom/koniec-z-rzucaniem-padem-o-sciane-sony-opatentowalo-system-ktory/z632548",
@@ -45,6 +67,28 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533915097.jpg",
       "articleSlug": "4046bf64acbc",
       "articleBody": "Nowy wniosek patentowy firmy Sony to propozycja rozwiązania wykrywającego, kiedy gracze z wściekłości porzucają gry i implementującego ułatwienia mające to powstrzymać."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nintendo naciska wydawców na wybór Game-Key Cards! Switch 2 stanie się w pełni cyfrowy",
+      "sourceUrl": "https://www.ppe.pl/news/435261/nintendo-naciska-wydawcow-na-wybor-game-key-cards-switch-2-stanie-sie-w-pelni-cyfrowy.html",
+      "publishedAt": "2026-12-02T14:38+01:00",
+      "summary": "Nintendo ma coraz mocniej zachęcać wydawców do korzystania z Game-Key Cards przy fizycznych wydaniach gier na Switcha 2.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/04fa2a2dd6683ec3381a/04fa2a2dd6683ec3381a.jpg",
+      "articleSlug": "3ca4c9cb34cd",
+      "articleBody": "Nintendo ma coraz mocniej zachęcać wydawców do korzystania z Game-Key Cards przy fizycznych wydaniach gier na Switcha 2."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Znamy kandydatów do PlayStation Game of the Year Awards 2026! Głosowanie już ruszyło",
+      "sourceUrl": "https://cdaction.pl/newsy/znamy-kandydatow-do-playstation-game-of-the-year-awards-2026-glosowanie-juz-ruszylo/",
+      "publishedAt": "2026-12-02T14:30+01:00",
+      "summary": "Wybierzcie ulubione tytuły, które zadebiutowały na konsoli Sony.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/playstation-awards.jpg",
+      "articleSlug": "4b1700ffc430",
+      "articleBody": "Wybierzcie ulubione tytuły, które zadebiutowały na konsoli Sony."
     },
     {
       "sourceName": "PPE",
@@ -298,50 +342,6 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/10/valor-mortis-miniaturka-224x224.jpg",
       "articleSlug": "75b133b6438d",
       "articleBody": "Ponad miesiąc po premierze możecie sięgnąć po pudełkowe Valor Mortis na PS5 w atrakcyjnej cenie. Polski soulslike od twórców Ghostrunnera, czyli studia One More Level, zabierze Was do alternatywnej Europy z czasów napoleońskich, gdzie jako wskrzeszony żołnierz wykorzystacie broń i nadprzyrodzone moce w walce z potworami. Grę kupicie w sklepie RTV Euro AGD już za 99 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Taktyczna strzelanka otrzyma jutro przełomowe nowości. Realistyczny gunplay i lepsza eksploracja PvE",
-      "sourceUrl": "https://www.ppe.pl/news/435248/taktyczna-strzelanka-otrzyma-jutro-przelomowe-nowosci-realistyczny-gunplay-i-lepsza-eksploracja-pve.html",
-      "publishedAt": "2026-12-02T12:35+01:00",
-      "summary": "Autorzy Gray Zone Warfare szykują się do wprowadzenia swojej strzelanki na zupełnie nowy poziom.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/99d3299d00eafa92fe22/99d3299d00eafa92fe22.jpg",
-      "articleSlug": "9338bbfe80ed",
-      "articleBody": "Autorzy Gray Zone Warfare szykują się do wprowadzenia swojej strzelanki na zupełnie nowy poziom."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Ponad 15 gier w 3 miesiące, a to tylko wierzchołek góry lodowej. Steam jest zalewany przez AI slop, a gracze boją się o tytuły indie",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/ponad-15-gier-w-3-miesiace-a-to-tylko-wierzcholek-gory-lodowej-st/z03253c",
-      "publishedAt": "2026-12-02T12:34+01:00",
-      "summary": "Czy tak duży skok w liczbie nowych gier jest pozytywnym zjawiskiem? Gracze obawiają się wysypu produkcji AI na Steamie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533907281.jpg",
-      "articleSlug": "3a06fce4f4b5",
-      "articleBody": "Czy tak duży skok w liczbie nowych gier jest pozytywnym zjawiskiem? Gracze obawiają się wysypu produkcji AI na Steamie."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Ładowarka Sanicata 180W 6x USB Power Delivery za 80,85 zł w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/ladowarka-sanicata-180w-6x-usb-power-delivery-za-8085-zl-w-amazon-pl/",
-      "publishedAt": "2026-12-02T12:27+01:00",
-      "summary": "Ładowarka typu GaN firmy Sanicata, pojawiła się w polskim oddziale sklepu Amazon w niezłej cenie. Model wyposażony w 6 portów USB, w tym trzy będące USB-C (C1 i C2 z ładowaniem do 65W), kosztuje 80,85 zł. Urządzenie wspiera Quick Charge, Power Delivery, a przede wszystkim ładowanie o łącznej mocy 180W. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/04/ladowarka-sanicata-gan-180W-6-usb-2b-224x224.jpg",
-      "articleSlug": "4ce2ec6fde9c",
-      "articleBody": "Ładowarka typu GaN firmy Sanicata, pojawiła się w polskim oddziale sklepu Amazon w niezłej cenie. Model wyposażony w 6 portów USB, w tym trzy będące USB-C (C1 i C2 z ładowaniem do 65W), kosztuje 80,85 zł. Urządzenie wspiera Quick Charge, Power Delivery, a przede wszystkim ładowanie o łącznej mocy 180W. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Nadchodzą testy jednej z najbardziej kontrowersyjnych polskich gier. Systemic War Jacka Bartosiaka wróci na dobrą drogę?",
-      "sourceUrl": "https://cdaction.pl/newsy/nadchodza-testy-jednej-z-najbardziej-kontrowersyjnych-polskich-gier-systemic-war-jacka-bartosiaka-wroci-na-dobra-droge/",
-      "publishedAt": "2026-12-02T12:15+01:00",
-      "summary": "Można mieć co do tego spore wątpliwości.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Systemic-War.jpg",
-      "articleSlug": "1ea5341ea429",
-      "articleBody": "Można mieć co do tego spore wątpliwości."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -530,5 +530,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "91569687512a1d22e020e4f98ef3aec0cd642cd808901cb1a705b36bfe8bc8e7"
+  "editorialHash": "75a83a1cc9585127dee4ca36b2041fc703d3785c80a5338e2e09399723b58a3a"
 }
