@@ -1,18 +1,29 @@
 {
   "status": "rss-only",
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T05:01+01:00",
+  "updatedAt": "2026-12-02T06:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "GTA 6 sprzedaje się jak żadna inna gra w 2026 roku. Wynik przebił ŁĄCZNE osiągnięcia konkurencji!",
-    "summary": "Grand Theft Auto 6 zdominowało tegoroczny rynek gier premium. Według szacunków firmy analitycznej Alinea Analytics produkcja Rockstar Games sprzedała się w 2026 roku w liczbie około 57 milionów egzemplarzy na PlayStation i Xboksie. To wynik, któ...",
-    "sourceUrl": "https://www.ppe.pl/news/435192/gta-6-sprzedaje-sie-jak-zadna-inna-gra-w-2026-roku-wynik-przebil-laczne-osiagniecia-konkurencji.html",
-    "articleSlug": "730f0bce8c02",
-    "imageUrl": "https://pliki.ppe.pl/storage/7823a0677c470f9f0670/7823a0677c470f9f0670.jpg"
+    "title": "Amazon Prime Video z najważniejszą premierą tygodnia! Arnold Schwarzenegger i Alan Ritchson w nowości",
+    "summary": "Amazon Prime Video rozpoczyna grudzień od mocnego uderzenia i proponuje widzom jedną z najciekawszych premier tygodnia. Tym razem platforma przygotowała świąteczne widowisko, w którym nie zabraknie wielkich gwiazd, widowiskowej akcji i solidnej da...",
+    "sourceUrl": "https://www.ppe.pl/news/435218/amazon-prime-video-z-najwazniejsza-premiera-tygodnia-arnold-schwarzenegger-i-alan-ritchson-w-nowosci.html",
+    "articleSlug": "33a673c1ee5e",
+    "imageUrl": "https://pliki.ppe.pl/storage/c840dae283d7f8faeba4/c840dae283d7f8faeba4.png"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Amazon Prime Video z najważniejszą premierą tygodnia! Arnold Schwarzenegger i Alan Ritchson w nowości",
+      "sourceUrl": "https://www.ppe.pl/news/435218/amazon-prime-video-z-najwazniejsza-premiera-tygodnia-arnold-schwarzenegger-i-alan-ritchson-w-nowosci.html",
+      "publishedAt": "2026-12-02T05:47+01:00",
+      "summary": "Amazon Prime Video rozpoczyna grudzień od mocnego uderzenia i proponuje widzom jedną z najciekawszych premier tygodnia. Tym razem platforma przygotowała świąteczne widowisko, w którym nie zabraknie wielkich gwiazd, widowiskowej akcji i solidnej da...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/c840dae283d7f8faeba4/c840dae283d7f8faeba4.png",
+      "articleSlug": "33a673c1ee5e",
+      "articleBody": "Amazon Prime Video rozpoczyna grudzień od mocnego uderzenia i proponuje widzom jedną z najciekawszych premier tygodnia. Tym razem platforma przygotowała świąteczne widowisko, w którym nie zabraknie wielkich gwiazd, widowiskowej akcji i solidnej da..."
+    },
     {
       "sourceName": "PPE",
       "title": "GTA 6 sprzedaje się jak żadna inna gra w 2026 roku. Wynik przebił ŁĄCZNE osiągnięcia konkurencji!",
