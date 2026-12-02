@@ -1,18 +1,84 @@
 {
   "status": "rss-only",
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T15:01+01:00",
+  "updatedAt": "2026-12-02T16:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Za 2 tygodnie na ADN jeden z największych hitów anime ostatnich lat wreszcie otrzyma polski dubbing",
-    "summary": "2 lata po premierze przebojowe anime otrzyma polski dubbing. Już za 2 tygodnie trafi on na ADN.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/za-2-tygodnie-na-adn-jeden-z-najwiekszych-hitow-anime-ostatnich-l/ze3253a",
-    "articleSlug": "bc2bb10fec98",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/533905404.jpg"
+    "title": "Sony zwraca pieniądze za GTA 6 na PS5. Nie każdy ma jednak tyle szczęścia",
+    "summary": "Zwrot pieniędzy od Sony za problemy z grami nie jest czymś, na co gracze mogą liczyć w każdej sytuacji.",
+    "sourceUrl": "https://www.ppe.pl/news/435274/sony-zwraca-pieniadze-za-gta-6-na-ps5-nie-kazdy-maj-jednak-tyle-szczescia.html",
+    "articleSlug": "87259a75213e",
+    "imageUrl": "https://pliki.ppe.pl/storage/948b9509eaf58f0ffda1/948b9509eaf58f0ffda1.png"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Sony zwraca pieniądze za GTA 6 na PS5. Nie każdy ma jednak tyle szczęścia",
+      "sourceUrl": "https://www.ppe.pl/news/435274/sony-zwraca-pieniadze-za-gta-6-na-ps5-nie-kazdy-maj-jednak-tyle-szczescia.html",
+      "publishedAt": "2026-12-02T15:50+01:00",
+      "summary": "Zwrot pieniędzy od Sony za problemy z grami nie jest czymś, na co gracze mogą liczyć w każdej sytuacji.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/948b9509eaf58f0ffda1/948b9509eaf58f0ffda1.png",
+      "articleSlug": "87259a75213e",
+      "articleBody": "Zwrot pieniędzy od Sony za problemy z grami nie jest czymś, na co gracze mogą liczyć w każdej sytuacji."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nintendo Switch 2 z DLSS Frame Generation? NVIDIA nie wyklucza takiej opcji",
+      "sourceUrl": "https://www.ppe.pl/news/435263/nintendo-switch-2-z-dlss-frame-generation-nvidia-nie-wyklucza-takiej-opcji.html",
+      "publishedAt": "2026-12-02T15:38+01:00",
+      "summary": "Nintendo Switch 2 korzysta z technologii NVIDIA DLSS Super Resolution, ale nie obsługuje generowania dodatkowych klatek DLSS Frame Generation. Nowy patent amerykańskiego producenta kart graficznych może jednak zmienić sytuację w przyszłych urządz...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/d8c381ec5c7be832a3a0/d8c381ec5c7be832a3a0.jpg",
+      "articleSlug": "d602cc13d508",
+      "articleBody": "Nintendo Switch 2 korzysta z technologii NVIDIA DLSS Super Resolution, ale nie obsługuje generowania dodatkowych klatek DLSS Frame Generation. Nowy patent amerykańskiego producenta kart graficznych może jednak zmienić sytuację w przyszłych urządz..."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Rayman Legends Retold przywraca blask uwielbianej platformówce. Recenzenci stawiają wysokie noty, choć nie brakuje krytyki",
+      "sourceUrl": "https://cdaction.pl/newsy/rayman-legends-retold-przywraca-blask-uwielbianej-platformowce-recenzenci-stawiaja-wysokie-noty-choc-nie-brakuje-krytyki/",
+      "publishedAt": "2026-12-02T15:30+01:00",
+      "summary": "Wydaje się, że fani mogą ostrożnie zacierać ręce.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Rayman-Legends-Retold.jpg",
+      "articleSlug": "0165042a759f",
+      "articleBody": "Wydaje się, że fani mogą ostrożnie zacierać ręce."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Odbierz Overclocked A History of Violence za darmo w GOG! To przygodowy thriller point and click",
+      "sourceUrl": "https://lowcygier.pl/darmowe/odbierz-overclocked-a-history-of-violence-za-darmo-w-gog-to-przygodowy-thriller-point-and-click/",
+      "publishedAt": "2026-12-02T15:29+01:00",
+      "summary": "Niemieckie studio House of Tales stworzyło przygodówkę Overclocked: A History of Violence, którą teraz odbierzecie za darmo w GOG.com. Produkcja z gatunku point and click przybliży Wam historię kilku postaci, dzięki czemu poznacie tytułową historię przemocy, z perspektywy kilku osób. Głównym bohaterem jest Dave McNamara, lekarz psychiatra. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/overclocked-a-history-of-violence-miniaturka-cyfra-224x224.jpg",
+      "articleSlug": "5c4c5fae2f50",
+      "articleBody": "Niemieckie studio House of Tales stworzyło przygodówkę Overclocked: A History of Violence, którą teraz odbierzecie za darmo w GOG.com. Produkcja z gatunku point and click przybliży Wam historię kilku postaci, dzięki czemu poznacie tytułową historię przemocy, z perspektywy kilku osób. Głównym bohaterem jest Dave McNamara, lekarz psychiatra. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Ależ to pięknie wygląda! Dark Souls 3 otrzymał path tracing i oprawę jak z remake’u",
+      "sourceUrl": "https://www.ppe.pl/news/435262/alez-to-pieknie-wyglada-dark-souls-3-otrzymal-path-tracing-i-oprawe-jak-z-remake-u.html",
+      "publishedAt": "2026-12-02T15:17+01:00",
+      "summary": "„Dark Souls 3” może wkrótce doczekać się jednej z najbardziej imponujących modyfikacji graficznych w swojej historii.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/23c85fc08d94b0554c0d/23c85fc08d94b0554c0d.jpg",
+      "articleSlug": "d90bd8201e56",
+      "articleBody": "„Dark Souls 3” może wkrótce doczekać się jednej z najbardziej imponujących modyfikacji graficznych w swojej historii."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Słuchawki Koss Porta Pro Limited Edition Rhythm Beige za 224,19 zł w Amazon PL",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/sluchawki-koss-porta-pro-limited-edition-rhythm-beige-za-22419-zl-w-amazon-pl/",
+      "publishedAt": "2026-12-02T15:16+01:00",
+      "summary": "Legendarny model słuchawek Koss Porta Pro, pojawił się w limitowanej edycji w polskim oddziale sklepu Amazon. Akcesorium, które jest dostępne w kolorze kości słoniowej, nazwanym przez producenta Rhythm Beige, kosztuje 224,19 zł. Nowością jest tu również obecność mikrofonu na kablu z połączeniem jack 3,5 mm. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/koss-porta-pro-limited-edition-rhythm-beige-3b-224x224.jpg",
+      "articleSlug": "f0170b11b768",
+      "articleBody": "Legendarny model słuchawek Koss Porta Pro, pojawił się w limitowanej edycji w polskim oddziale sklepu Amazon. Akcesorium, które jest dostępne w kolorze kości słoniowej, nazwanym przez producenta Rhythm Beige, kosztuje 224,19 zł. Nowością jest tu również obecność mikrofonu na kablu z połączeniem jack 3,5 mm. Czytaj więcej »"
+    },
     {
       "sourceName": "GRY-Online",
       "title": "Za 2 tygodnie na ADN jeden z największych hitów anime ostatnich lat wreszcie otrzyma polski dubbing",
@@ -23,6 +89,17 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533905404.jpg",
       "articleSlug": "bc2bb10fec98",
       "articleBody": "2 lata po premierze przebojowe anime otrzyma polski dubbing. Już za 2 tygodnie trafi on na ADN."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Spotify Wrapped 2026 już jest! Sprawdźcie, czego słuchała redakcja CD-Action",
+      "sourceUrl": "https://cdaction.pl/kultura/spotify-wrapped-2026-juz-jest-sprawdzcie-czego-sluchala-redakcja-cd-action/",
+      "publishedAt": "2026-12-02T15:02+01:00",
+      "summary": "Polska słucha polskiej muzyki.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Spotify.jpg",
+      "articleSlug": "b494ea0659c4",
+      "articleBody": "Polska słucha polskiej muzyki."
     },
     {
       "sourceName": "GRY-Online",
@@ -265,83 +342,6 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/panasonic-eneloop-aaa-2a-224x224.jpg",
       "articleSlug": "a8f152a5653f",
       "articleBody": "W polskim oddziale sklepu Amazon, możecie znaleźć ofertę na Panasonic eneloop w dobrej cenie. Ogniwa typu NiMH w rozmiarze AAA, kosztują aktualnie 31,68 zł, decydując się na 4 sztuki. Każde posiada pojemność 800 mAh oraz sprawdzi się w małych urządzeniach elektronicznych, korzystających z tego standardu. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Natychmiastowy numer 1 Netflixa - nowy thriller polityczny podbija top 10 w Polsce już po 1 dniu",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/natychmiastowy-numer-1-netflixa-nowy-thriller-polityczny-podbija/z13253d",
-      "publishedAt": "2026-12-02T13:02+01:00",
-      "summary": "Kolejna produkcja Netflixa może pochwalić się szybkim sukcesem, jeśli chodzi o oglądalność. Popularność nowego thrillera z Richardem Maddenenem nie idzie jednak w parze z dobrymi recenzjami.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533908760.jpg",
-      "articleSlug": "e30bb20b0d6c",
-      "articleBody": "Kolejna produkcja Netflixa może pochwalić się szybkim sukcesem, jeśli chodzi o oglądalność. Popularność nowego thrillera z Richardem Maddenenem nie idzie jednak w parze z dobrymi recenzjami."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Chiny zakończyły testy ekspandera o mocy 600 MW - kluczowego elementu systemów magazynowania energii w sprężonym powietrzu",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/chiny-zakonczyly-testy-ekspandera-o-mocy-600-mw-kluczowego-elemen/z23253e",
-      "publishedAt": "2026-12-02T13:00+01:00",
-      "summary": "W Chinach osiągnięto kamień milowy w rozwoju ekspanderów, czyli turbin napędzanych sprężonym powietrzem, które wprawiają w ruch generatory. Moc 600 MW zamknięto w jednej maszynie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533908764.jpg",
-      "articleSlug": "42ff338e6aab",
-      "articleBody": "W Chinach osiągnięto kamień milowy w rozwoju ekspanderów, czyli turbin napędzanych sprężonym powietrzem, które wprawiają w ruch generatory. Moc 600 MW zamknięto w jednej maszynie."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Recenzja Rayman Legends Retold. Po 13 latach Rayman wciąż zachwyca, ale jego wielki powrót obnaża problemy współczesnego gamingu",
-      "sourceUrl": "https://www.gry-online.pl/recenzje/recenzja-rayman-legends-retold-po-13-latach-rayman-wciaz-zachwyca/z749e5",
-      "publishedAt": "2026-12-02T13:00+01:00",
-      "summary": "Po trzynastu latach Rayman Legends doczekało się kompletnego remake’u z nową zawartością i kompletnie odświeżonym wyglądem. Rayman Legends Retold to bardzo dobra gra, ale nie jest to powrót serii, którego się spodziewaliśmy.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533904883.jpg",
-      "articleSlug": "4650e2ba693d",
-      "articleBody": "Po trzynastu latach Rayman Legends doczekało się kompletnego remake’u z nową zawartością i kompletnie odświeżonym wyglądem. Rayman Legends Retold to bardzo dobra gra, ale nie jest to powrót serii, którego się spodziewaliśmy."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Czyżby cyfrowe przestępstwa wciągały bardziej niż prawdziwe? Policja w Greensboro zarejestrowała spadek liczby zgłoszeń po premierze GTA 6",
-      "sourceUrl": "https://cdaction.pl/newsy/czyzby-cyfrowe-przestepstwa-wciagaly-bardziej-niz-prawdziwe-policja-w-greensboro-zarejestrowala-spadek-liczby-zgloszen-po-premierze-gta-6/",
-      "publishedAt": "2026-12-02T13:00+01:00",
-      "summary": "Rockstar przybywa mundurowym z odsieczą.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/GTAVI-33_1-1260x709.jpg",
-      "articleSlug": "3c0ab1ac1d6c",
-      "articleBody": "Rockstar przybywa mundurowym z odsieczą."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Chińczycy nie boją się GTA 6. Nowa gra autorów Genshin Impact zadebiutuje pojutrze. Wersja Switch 2 w drodze",
-      "sourceUrl": "https://www.ppe.pl/news/431874/chinczycy-nie-boja-sie-gta-6-nowa-gra-autorow-genshin-impact-zadebiutuje-pojutrze-wersja-switch-2-w-drodze.html",
-      "publishedAt": "2026-12-02T12:57+01:00",
-      "summary": "Wydawałoby się, że wydawanie nowych gier w okresie po premierze GTA 6 to szaleństwo. Kolejny wydawca uważa, że jest inaczej.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/e2563dfc11526bce48f2/e2563dfc11526bce48f2.png",
-      "articleSlug": "9da938e30193",
-      "articleBody": "Wydawałoby się, że wydawanie nowych gier w okresie po premierze GTA 6 to szaleństwo. Kolejny wydawca uważa, że jest inaczej."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "PlayStation traci kolejną ekskluzywną grę. Kultowy shooter działa w 240 FPS z DLSS i FSR",
-      "sourceUrl": "https://www.ppe.pl/news/435252/playstation-traci-kolejna-ekskluzywna-gre-kultowy-shooter-dziala-w-240-fps-z-dlss-i-fsr.html",
-      "publishedAt": "2026-12-02T12:50+01:00",
-      "summary": "Fani klasycznych gier PlayStation mogą ponownie odwiedzić świat „Killzone”, tym razem na komputerach osobistych.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/8949fcf05c26da694823/8949fcf05c26da694823.jpg",
-      "articleSlug": "83e54536bb18",
-      "articleBody": "Fani klasycznych gier PlayStation mogą ponownie odwiedzić świat „Killzone”, tym razem na komputerach osobistych."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Polski soulslike znacznie taniej miesiąc po premierze! Pudełkowe Valor Mortis na PS5 za 99 zł w RTV Euro AGD",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/polski-soulslike-znacznie-taniej-miesiac-po-premierze-pudelkowe-valor-mortis-na-ps5-za-99-zl-w-rtv-euro-agd/",
-      "publishedAt": "2026-12-02T12:36+01:00",
-      "summary": "Ponad miesiąc po premierze możecie sięgnąć po pudełkowe Valor Mortis na PS5 w atrakcyjnej cenie. Polski soulslike od twórców Ghostrunnera, czyli studia One More Level, zabierze Was do alternatywnej Europy z czasów napoleońskich, gdzie jako wskrzeszony żołnierz wykorzystacie broń i nadprzyrodzone moce w walce z potworami. Grę kupicie w sklepie RTV Euro AGD już za 99 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/10/valor-mortis-miniaturka-224x224.jpg",
-      "articleSlug": "75b133b6438d",
-      "articleBody": "Ponad miesiąc po premierze możecie sięgnąć po pudełkowe Valor Mortis na PS5 w atrakcyjnej cenie. Polski soulslike od twórców Ghostrunnera, czyli studia One More Level, zabierze Was do alternatywnej Europy z czasów napoleońskich, gdzie jako wskrzeszony żołnierz wykorzystacie broń i nadprzyrodzone moce w walce z potworami. Grę kupicie w sklepie RTV Euro AGD już za 99 zł. Czytaj więcej »"
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -530,5 +530,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "75a83a1cc9585127dee4ca36b2041fc703d3785c80a5338e2e09399723b58a3a"
+  "editorialHash": "91569687512a1d22e020e4f98ef3aec0cd642cd808901cb1a705b36bfe8bc8e7"
 }
