@@ -1,18 +1,139 @@
 {
   "status": "rss-only",
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T12:01+01:00",
+  "updatedAt": "2026-12-03T13:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Ta gra wygląda czasami lepiej od GTA 6. Kolejny świetny materiał",
-    "summary": "Studio Mundfish nie pozwala graczom o sobie zapomnieć i podkręca atmosferę kolejną zajawką Atomic Heart: The Cube. Wystarczy kilka sekund nowego teasera, żeby rzuciła się w oczy jedna rzecz - ta gra ma po prostu nieziemską grafikę.",
-    "sourceUrl": "https://www.ppe.pl/news/435399/ta-gra-wyglada-czasami-lepiej-od-gta-6-kolejny-swietny-material.html",
-    "articleSlug": "582ed9e81020",
-    "imageUrl": "https://pliki.ppe.pl/storage/26d1d079bb25d5ddf27d/26d1d079bb25d5ddf27d.png"
+    "title": "Brad Pitt, George Clooney i Matt Damon znów połączą siły! Kultowa ekipa złodziei wraca po 19 latach",
+    "summary": "Po latach plotek, opóźnień i problemów z ustaleniem terminów Ocean's 14 wreszcie nabiera rozpędu. Za kamerą filmu stanie David Leitch, reżyser znany między innymi z serii „John Wick” i „Bullet Train”.",
+    "sourceUrl": "https://www.ppe.pl/news/435412/brad-pitt-george-clooney-i-matt-damon-znow-polacza-sily-kultowa-ekipa-zlodziei-wraca-po-19-latach.html",
+    "articleSlug": "36dc34a98dd0",
+    "imageUrl": "https://pliki.ppe.pl/storage/c5677596771b7f455ba5/c5677596771b7f455ba5.png"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Brad Pitt, George Clooney i Matt Damon znów połączą siły! Kultowa ekipa złodziei wraca po 19 latach",
+      "sourceUrl": "https://www.ppe.pl/news/435412/brad-pitt-george-clooney-i-matt-damon-znow-polacza-sily-kultowa-ekipa-zlodziei-wraca-po-19-latach.html",
+      "publishedAt": "2026-12-03T13:01+01:00",
+      "summary": "Po latach plotek, opóźnień i problemów z ustaleniem terminów Ocean's 14 wreszcie nabiera rozpędu. Za kamerą filmu stanie David Leitch, reżyser znany między innymi z serii „John Wick” i „Bullet Train”.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/c5677596771b7f455ba5/c5677596771b7f455ba5.png",
+      "articleSlug": "36dc34a98dd0",
+      "articleBody": "Po latach plotek, opóźnień i problemów z ustaleniem terminów Ocean's 14 wreszcie nabiera rozpędu. Za kamerą filmu stanie David Leitch, reżyser znany między innymi z serii „John Wick” i „Bullet Train”."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Promocje na słuchawki gamingowe w Media Expert. Wybrane modele dostępne już od 149 zł",
+      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/promocje-na-sluchawki-gamingowe-w-media-expert-wybrane-modele-dostepne-juz-od-149-zl/",
+      "publishedAt": "2026-12-03T13:00+01:00",
+      "summary": "Szukacie pomysłu na prezent mikołajkowy lub świąteczny? Jeśli macie gracza w rodzinie, możecie obdarować kogoś słuchawkami. Przyjrzeliśmy się ofercie sklepu Media Expert i wybraliśmy dla Was najlepsze promocje. Ceny rozpoczynają się od 149 zł za SteelSeries Arctis Nova 1. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/sluchawki-media-expert-grudzien-2026-3b-224x224.jpg",
+      "articleSlug": "0b02469be4af",
+      "articleBody": "Szukacie pomysłu na prezent mikołajkowy lub świąteczny? Jeśli macie gracza w rodzinie, możecie obdarować kogoś słuchawkami. Przyjrzeliśmy się ofercie sklepu Media Expert i wybraliśmy dla Was najlepsze promocje. Ceny rozpoczynają się od 149 zł za SteelSeries Arctis Nova 1. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Szef Twitcha odchodzi po 4 latach zarządzania platformą. „To rola, która pochłaniała większość mojego czasu i energii”",
+      "sourceUrl": "https://cdaction.pl/newsy/szef-twitcha-odchodzi-po-4-latach-zarzadzania-platforma-to-rola-ktora-pochlaniala-wiekszosc-mojego-czasu-i-energii/",
+      "publishedAt": "2026-12-03T12:45+01:00",
+      "summary": "Dan Clancy pożegnał się ze społecznością streamerską.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/twitch.jpg",
+      "articleSlug": "11b43097f10f",
+      "articleBody": "Dan Clancy pożegnał się ze społecznością streamerską."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "GTA 6 na PC coraz bliżej? Take-Two chce powstrzymać fanowskie porty",
+      "sourceUrl": "https://www.ppe.pl/news/435411/gta-6-na-pc-coraz-blizej-take-two-chce-powstrzymac-fanowskie-porty.html",
+      "publishedAt": "2026-12-03T12:41+01:00",
+      "summary": "Take-Two rozpoczęło zdecydowaną walkę z nieoficjalnymi projektami, których twórcy próbują przenieść GTA 6 na komputery PC, zanim zrobi to samo Rockstar Games.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/bcdf26eef85e3af8edcc/bcdf26eef85e3af8edcc.webp",
+      "articleSlug": "62f591d05788",
+      "articleBody": "Take-Two rozpoczęło zdecydowaną walkę z nieoficjalnymi projektami, których twórcy próbują przenieść GTA 6 na komputery PC, zanim zrobi to samo Rockstar Games."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Elite Box Pokemon TCG Mega Evolution Acended Heroes z 9 boosterami za 459,99 zł na Allegro",
+      "sourceUrl": "https://lowcygier.pl/edycje-kolekcjonerskie/elite-box-pokemon-tcg-mega-evolution-acended-heroes-z-9-boosterami-za-45999-zl-na-allegro/",
+      "publishedAt": "2026-12-03T12:34+01:00",
+      "summary": "Jeśli kolekcjonujecie karty z kieszonkowymi stworkami, może Was zainteresować aktualna oferta serwisu Allegro. Z kodem rabatowym PREZENT możecie bowiem kupić taniej Pokemon TCG Elite Box Mega Evolution – Ascended Heroes taniej. Zestaw zawierający 9 boosterów, countery, monetę i koszulki na karty, kosztuje 459,99 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/elite-box-pokemon-tcg-mega-evolution-ascended-heroes-2b-224x224.jpg",
+      "articleSlug": "bba675d7b8a0",
+      "articleBody": "Jeśli kolekcjonujecie karty z kieszonkowymi stworkami, może Was zainteresować aktualna oferta serwisu Allegro. Z kodem rabatowym PREZENT możecie bowiem kupić taniej Pokemon TCG Elite Box Mega Evolution – Ascended Heroes taniej. Zestaw zawierający 9 boosterów, countery, monetę i koszulki na karty, kosztuje 459,99 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Microsoft nie nadąża z produkcją Xbox po premierze GTA 6. Brak konsol w sklepach i chore ceny",
+      "sourceUrl": "https://www.ppe.pl/news/435403/microsoft-nie-nadaza-z-produkcja-xbox-po-premierze-gta-6-brak-konsol-w-sklepach-i-chore-ceny.html",
+      "publishedAt": "2026-12-03T12:27+01:00",
+      "summary": "Do problemów z dostępnością konsol Xbox Series X w Polsce już się niestety przyzwyczailiśmy (piszemy na ten temat od wielu miesięcy). Teraz okazuje się, że konsole bardzo trudno znaleźć również m.in. w Wielkiej Brytanii, Kanadzie i Stanach...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/9e5195df5613379e3147/9e5195df5613379e3147.jpg",
+      "articleSlug": "cf3ee3fc7f9c",
+      "articleBody": "Do problemów z dostępnością konsol Xbox Series X w Polsce już się niestety przyzwyczailiśmy (piszemy na ten temat od wielu miesięcy). Teraz okazuje się, że konsole bardzo trudno znaleźć również m.in. w Wielkiej Brytanii, Kanadzie i Stanach..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "100 godzin w GTA 6 to rozgrzewka. Statystyka mówi, ile osób poznało zakończenie GTA 6",
+      "sourceUrl": "https://www.ppe.pl/news/435408/100-godzin-w-gta-6-to-rozgrzewka-statystyka-mowi-ile-osob-poznalo-zakonczenie-gta-6.html",
+      "publishedAt": "2026-12-03T12:19+01:00",
+      "summary": "Od premiery Grand Theft Auto 6 minęło dopiero kilkanaście dni, a gracze już wykręcają w nim wyniki, od których może zakręcić się w głowie.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/63e7f6ce753eadda21ed/63e7f6ce753eadda21ed-jpg-1600w.jpg",
+      "articleSlug": "85761459e739",
+      "articleBody": "Od premiery Grand Theft Auto 6 minęło dopiero kilkanaście dni, a gracze już wykręcają w nim wyniki, od których może zakręcić się w głowie."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Preorder Joy-Con 2 Kirby Edition do Nintendo Switch 2 za 459 zł w Amazon DE",
+      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/preorder-joy-con-2-kirby-edition-do-nintendo-switch-2-za-459-zl-w-amazon-de/",
+      "publishedAt": "2026-12-03T12:18+01:00",
+      "summary": "W ofercie niemieckiego oddziału sklepu Amazon pojawiła się para uroczych kontrolerów dedykowanych konsoli Nintendo Switch 2. Cena Joy-Con 2 Kirby Edition, będących w różowym kolorze jak okrąglutki protagonista, wynosi około 459 złotych. Akcesorium pojawi się na rynku z początkiem marca. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/joy-con-2-kirby-edition-2b-224x224.jpg",
+      "articleSlug": "d92bace6e626",
+      "articleBody": "W ofercie niemieckiego oddziału sklepu Amazon pojawiła się para uroczych kontrolerów dedykowanych konsoli Nintendo Switch 2. Cena Joy-Con 2 Kirby Edition, będących w różowym kolorze jak okrąglutki protagonista, wynosi około 459 złotych. Akcesorium pojawi się na rynku z początkiem marca. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Najpiękniejsze gry 2026 roku na PC z technikami RTX",
+      "sourceUrl": "https://www.ppe.pl/publicystyka/435259/najpiekniejsze-gry-2026-roku-na-pc-z-technikami-rtx.html",
+      "publishedAt": "2026-12-03T12:15+01:00",
+      "summary": "W 2026 roku naprawdę trudno było narzekać na brak dobrych gier. Znacznie łatwiej na brak czasu, żeby je wszystkie skończyć. James Bond wrócił z nową przygodą, Capcom dostarczył kolejną odsłonę Resident Evil i zupełnie nową Pragmatę, Re...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/90cfb00b376832e1290d/90cfb00b376832e1290d.jpg",
+      "articleSlug": "6d305ffafdf0",
+      "articleBody": "W 2026 roku naprawdę trudno było narzekać na brak dobrych gier. Znacznie łatwiej na brak czasu, żeby je wszystkie skończyć. James Bond wrócił z nową przygodą, Capcom dostarczył kolejną odsłonę Resident Evil i zupełnie nową Pragmatę, Re..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Gwiazdka z HP i serią HyperX. Najlepsze prezenty dla gracza w różnych budżetach",
+      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/gwiazdka-z-hp-i-seria-hyperx-najlepsze-prezenty-dla-gracza-w-roznych-budzetach/",
+      "publishedAt": "2026-12-03T12:12+01:00",
+      "summary": "Święta coraz bliżej, ale jako że po drodze mamy jeszcze Mikołajki, to najwyższy czas, by zacząć kompletować prezenty, zarówno dla siebie, jak i dla bliskich. Jeśli stoicie przed koniecznością zakupu sprzętu gamingowego, HP i HyperX spieszą z pomocą, proponując akcesoria dla graczy w różnych przedziałach cenowych, zależnie od tego, ile chcecie na to przeznaczyć. Tym poradnikiem prezentowym spróbujemy Wam nieco ułatwić zadanie. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/hyperx-poradnik-prezentowy-kwadrat-224x224.jpg",
+      "articleSlug": "9db980794b4a",
+      "articleBody": "Święta coraz bliżej, ale jako że po drodze mamy jeszcze Mikołajki, to najwyższy czas, by zacząć kompletować prezenty, zarówno dla siebie, jak i dla bliskich. Jeśli stoicie przed koniecznością zakupu sprzętu gamingowego, HP i HyperX spieszą z pomocą, proponując akcesoria dla graczy w różnych przedziałach cenowych, zależnie od tego, ile chcecie na to przeznaczyć. Tym poradnikiem prezentowym spróbujemy Wam nieco ułatwić zadanie. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Rockstar rozważał trzecią grywalną postać w GTA 6. Gracze odkryli jej ślady w plikach gry i spekulują, że może chodzić o Tommy’ego Vercettiego",
+      "sourceUrl": "https://cdaction.pl/newsy/rockstar-rozwazal-trzecia-grywalna-postac-w-gta-6-gracze-odkryli-jej-slady-w-plikach-gry-i-spekuluja-ze-moze-chodzic-o-tommyego-vercettiego/",
+      "publishedAt": "2026-12-03T12:00+01:00",
+      "summary": "Rob Nelson z Rockstara ujawnił, że twórcy GTA 6 eksperymentowali z różnymi pomysłami, zanim postawili na Jasona i Lucię.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Zrzut-ekranu-2026-12-3-o-10.56.39-1260x662.jpg",
+      "articleSlug": "70515cb58a67",
+      "articleBody": "Rob Nelson z Rockstara ujawnił, że twórcy GTA 6 eksperymentowali z różnymi pomysłami, zanim postawili na Jasona i Lucię."
+    },
     {
       "sourceName": "PPE",
       "title": "Ta gra wygląda czasami lepiej od GTA 6. Kolejny świetny materiał",
@@ -221,127 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/0b1556a517e8b6477751/0b1556a517e8b6477751.jpg",
       "articleSlug": "a661f9a70e88",
       "articleBody": "Autorzy Pickmon, którzy zmienili ostatnio nazwę swojego projektu na \"Pickmos\" nie przestają urządzać sobie kpin z Nintendo i marki Pokemon."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Lords of the Fallen 2 zdetronizuje Elden Ring? Polacy komentują niecodzienny element soulslike'ów",
-      "sourceUrl": "https://www.ppe.pl/news/435382/lords-of-the-fallen-2-zdetronizuje-elden-ring-polacy-komentuja-niecodzienny-element-soulslike-ow.html",
-      "publishedAt": "2026-12-03T10:28+01:00",
-      "summary": "Elden Ring od lat siedzi na tronie gier soulslike tak pewnie, że większość konkurencji nawet nie próbuje mu podskoczyć, tylko grzecznie kopiuje pomysły FromSoftware.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/a37db60d1815add2f36b/a37db60d1815add2f36b.jpg",
-      "articleSlug": "5b269afbe8bb",
-      "articleBody": "Elden Ring od lat siedzi na tronie gier soulslike tak pewnie, że większość konkurencji nawet nie próbuje mu podskoczyć, tylko grzecznie kopiuje pomysły FromSoftware."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Nowe studio współzałożyciela Rockstara pracuje pełną parą nad nową grą w stylu GTA. Na pokładzie jest kilka znanych nazwisk",
-      "sourceUrl": "https://cdaction.pl/newsy/nowe-studio-wspolzalozyciela-rockstara-pracuje-pelna-para-nad-nowa-gra-w-stylu-gta-na-pokladzie-jest-kilka-znanych-nazwisk/",
-      "publishedAt": "2026-12-03T10:17+01:00",
-      "summary": "Drugie GTA czy może Saints Row?",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Projekt-bez-nazwy-2026-12-03T101438.462-1260x709.jpg",
-      "articleSlug": "f1dcb18e06fd",
-      "articleBody": "Drugie GTA czy może Saints Row?"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Nintendo idzie drogą Sony. Wyciekł koszt kartridży i fizycznych, nieopłacalnych wydań",
-      "sourceUrl": "https://www.ppe.pl/news/435381/nintendo-idzie-droga-sony-wyciekl-koszt-kartridzy-i-fizycznych-nieoplacalnych-wydan.html",
-      "publishedAt": "2026-12-03T10:02+01:00",
-      "summary": "Wydawało się, że akurat Nintendo będzie bronić tradycyjnych pudełek do ostatniej kropli krwi, ale rzeczywistość na Switchu 2 szybko weryfikuje te marzenia. Wygląda na to, że Japończycy sami zaczynają powoli odchodzić od prawdziwych kartrid�...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/77100648381da325ac1f/77100648381da325ac1f.webp",
-      "articleSlug": "9dc2f62967c2",
-      "articleBody": "Wydawało się, że akurat Nintendo będzie bronić tradycyjnych pudełek do ostatniej kropli krwi, ale rzeczywistość na Switchu 2 szybko weryfikuje te marzenia. Wygląda na to, że Japończycy sami zaczynają powoli odchodzić od prawdziwych kartrid�..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Nowa gra twórców Wuthering Waves zadziwia rozmachem. Pierwszy gameplayowy zwiastun Burn Nor Blaze",
-      "sourceUrl": "https://www.ppe.pl/news/435391/nowa-gra-tworcow-wuthering-waves-zadziwia-rozmachem-pierwszy-gameplayowy-zwiastun-burn-nor-blaze.html",
-      "publishedAt": "2026-12-03T09:55+01:00",
-      "summary": "Autorzy Wuthering Waves nie zwalniają i po mocnych miesiącach szykują dla nas na aktualizację 4.0 z nowym regionem w WuWa. Równolegle powstaje zupełnie nowa gra, która została właśnie przedstawiona na pierwszym, gameplayowym zwiastunie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/9b1a36e54c82b6e95983/9b1a36e54c82b6e95983.jpg",
-      "articleSlug": "9c8f136a4826",
-      "articleBody": "Autorzy Wuthering Waves nie zwalniają i po mocnych miesiącach szykują dla nas na aktualizację 4.0 z nowym regionem w WuWa. Równolegle powstaje zupełnie nowa gra, która została właśnie przedstawiona na pierwszym, gameplayowym zwiastunie."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Mysz bezprzewodowa Logitech M185 za jedyne 29,49 zł w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/mysz-bezprzewodowa-logitech-m185-za-jedyne-2949-zl-w-amazon-pl/",
-      "publishedAt": "2026-12-03T09:55+01:00",
-      "summary": "Szukacie prostej myszki bezprzewodowej do domu lub pracy biurowej? Skorzystajcie z oferty polskiego oddziału sklepu Amazon. Możecie tam bowiem znaleźć Logitech M185 w kolorze czerwonym. Model z łącznością poprzez adapter USB, kosztuje 29,49 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/10/logitech-m185-czerwona-2b-224x224.jpg",
-      "articleSlug": "35d59f40def5",
-      "articleBody": "Szukacie prostej myszki bezprzewodowej do domu lub pracy biurowej? Skorzystajcie z oferty polskiego oddziału sklepu Amazon. Możecie tam bowiem znaleźć Logitech M185 w kolorze czerwonym. Model z łącznością poprzez adapter USB, kosztuje 29,49 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Monitor ASUS ROG Strix XG32UCWG 4K 165 Hz HDMI 2.1 za 2199 zł (700 zł taniej) w Komputronik",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/monitor-asus-rog-strix-xg32ucwg-4k-165-hz-hdmi-2-1-za-2199-zl-700-zl-taniej-w-komputronik/",
-      "publishedAt": "2026-12-03T09:41+01:00",
-      "summary": "Posiadający matrycę WOLED o przekątnej 31,5 cala monitor ASUS ROG Strix XG32UCWG, jest dostępny w rewelacyjnej cenie w sklepie internetowym Komputronik. Model z obsługą rozdzielczości 3840 x 2160 pikseli z częstotliwością odświeżania 165 Hz i FullHD przy 330 Hz, kosztuje 2199 złotych. Sprzęt posiada również wsparcie dla AMD FreeSync Premium i jest kompatybilny z G-Sync. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/asus-rog-XG32UCWG-3b-224x224.jpg",
-      "articleSlug": "e4132d75e33d",
-      "articleBody": "Posiadający matrycę WOLED o przekątnej 31,5 cala monitor ASUS ROG Strix XG32UCWG, jest dostępny w rewelacyjnej cenie w sklepie internetowym Komputronik. Model z obsługą rozdzielczości 3840 x 2160 pikseli z częstotliwością odświeżania 165 Hz i FullHD przy 330 Hz, kosztuje 2199 złotych. Sprzęt posiada również wsparcie dla AMD FreeSync Premium i jest kompatybilny z G-Sync. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Lucia i Jason nie mogą się od siebie oderwać. 10 lat pracy nad GTA 6 \"nie poszło na marne\"",
-      "sourceUrl": "https://www.ppe.pl/news/435380/lucia-i-jason-nie-moga-sie-od-siebie-oderwac-10-lat-pracy-nad-gta-6-nie-poszlo-na-marne.html",
-      "publishedAt": "2026-12-03T09:38+01:00",
-      "summary": "Skoro przez niemal dziesięć lat odgrywa się przed kamerami parę zakochanych po uszy bandziorów, to czy uczucie może w końcu przenieść się ze studia nagraniowego do prawdziwego życia?",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/8f02d29c25d8df3e7aa0/8f02d29c25d8df3e7aa0.jpg",
-      "articleSlug": "bbab9275071c",
-      "articleBody": "Skoro przez niemal dziesięć lat odgrywa się przed kamerami parę zakochanych po uszy bandziorów, to czy uczucie może w końcu przenieść się ze studia nagraniowego do prawdziwego życia?"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "„Diuna: Część trzecia” podzieli fanów? Krytycy chwalą Roberta Pattinsona i rozmach, ale wskazują na duży problem fabularny",
-      "sourceUrl": "https://cdaction.pl/kultura/diuna-czesc-trzecia-podzieli-fanow-krytycy-chwala-roberta-pattinsona-i-rozmach-ale-wskazuja-na-duzy-problem-fabularny/",
-      "publishedAt": "2026-12-03T09:30+01:00",
-      "summary": "Padają porównania do „Władcy pierścieni”.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/07/Diuna-1.jpg",
-      "articleSlug": "262f608f47c4",
-      "articleBody": "Padają porównania do „Władcy pierścieni”."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Promocja na Assassin's Creed Mirage na PS5 - gra za 55 zł + darmowa dostawa",
-      "sourceUrl": "https://www.ppe.pl/promocje/gry/promocje/435390/promocja-na-assassin-s-creed-mirage-na-ps5-gra-za-55-zl-darmowa-dostawa.html",
-      "publishedAt": "2026-12-03T09:29+01:00",
-      "summary": "W ramach kolejnych dni wyprzedaży w zaufanym sklepie prowl poprzez Allegro bardzo tanio nabędziemy grę Assassin's Creed Mirage.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/b871bc29786f596fb2cb/b871bc29786f596fb2cb.png",
-      "articleSlug": "828a537ccb11",
-      "articleBody": "W ramach kolejnych dni wyprzedaży w zaufanym sklepie prowl poprzez Allegro bardzo tanio nabędziemy grę Assassin's Creed Mirage."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Idealny Garmin dla sportowych świrów teraz z rabatem ponad 300 zł!",
-      "sourceUrl": "https://www.ppe.pl/promocje/tech/technologie-1/435389/idealny-garmin-dla-sportowych-swirow-teraz-z-rabatem-ponad-300-zl.html",
-      "publishedAt": "2026-12-03T09:27+01:00",
-      "summary": "W sklepie RTV Euro AGD w ramach promocji po Black Friday nabędziemy taniej o ponad 300 złotych smartwatcha firmy Garmin.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/9d225fc1c9682d75b059/9d225fc1c9682d75b059.webp",
-      "articleSlug": "8bc7bf6d394a",
-      "articleBody": "W sklepie RTV Euro AGD w ramach promocji po Black Friday nabędziemy taniej o ponad 300 złotych smartwatcha firmy Garmin."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Najnowszy Monster Hunter Wilds od 49 zł na PS5 i NS2",
-      "sourceUrl": "https://www.ppe.pl/promocje/gry/promocje/435388/najnowszy-monster-hunter-wilds-od-49-zl-na-ps5-i-ns2.html",
-      "publishedAt": "2026-12-03T09:24+01:00",
-      "summary": "Monster Hunter Wilds w sklepie Perfect Blue przez platformę Empik został wyceniony na kwotę 49 zł zamiast przeszło 100 zł względem poprzednich cen, a takżę względem 339 zł w RTV Euro AGD.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/8ab8724597e5ef59ca0b/8ab8724597e5ef59ca0b.jpg",
-      "articleSlug": "f5ae99096785",
-      "articleBody": "Monster Hunter Wilds w sklepie Perfect Blue przez platformę Empik został wyceniony na kwotę 49 zł zamiast przeszło 100 zł względem poprzednich cen, a takżę względem 339 zł w RTV Euro AGD."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -530,5 +530,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "91569687512a1d22e020e4f98ef3aec0cd642cd808901cb1a705b36bfe8bc8e7"
+  "editorialHash": "75a83a1cc9585127dee4ca36b2041fc703d3785c80a5338e2e09399723b58a3a"
 }
