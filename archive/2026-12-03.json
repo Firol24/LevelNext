@@ -1,18 +1,51 @@
 {
   "status": "rss-only",
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T22:01+01:00",
+  "updatedAt": "2026-12-03T23:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Obiecujący survival horror z Polski wreszcie ma okno premiery. W mrocznym Holstin „groza nadejdzie z każdej perspektywy”",
-    "summary": "Nowy zwiastun Holstin zdradził okno premiery polskiej produkcji. W nadchodzącym survival horrorze „groza nadejdzie z każdej perspektywy”.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/obiecujacy-survival-horror-z-polski-wreszcie-ma-okno-premiery-w-m/za32588",
-    "articleSlug": "1c27bc0f350b",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/534029230.jpg"
+    "title": "Polski HIT z 2026 roku otrzyma wielki dodatek! Poznajcie Mouse: P.I. For Hire The Invincible Trio",
+    "summary": "Mouse: P.I. for Hire okazało się jedną z najciekawszych niespodzianek 2026 roku, a teraz twórcy oficjalnie zapowiedzieli rozbudowę gry o zupełnie nową przygodę. Gracze otrzymają dodatkową kampanię fabularną, trzech grywalnych bohaterów, now...",
+    "sourceUrl": "https://www.ppe.pl/news/435477/polski-hit-z-2026-roku-otrzyma-wielki-dodatek-poznajcie-mouse-p-i-for-hire-the-invincible-trio.html",
+    "articleSlug": "a2fa249ac7fa",
+    "imageUrl": "https://pliki.ppe.pl/storage/528fbf05e64442de3d4f/528fbf05e64442de3d4f.png"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Polski HIT z 2026 roku otrzyma wielki dodatek! Poznajcie Mouse: P.I. For Hire The Invincible Trio",
+      "sourceUrl": "https://www.ppe.pl/news/435477/polski-hit-z-2026-roku-otrzyma-wielki-dodatek-poznajcie-mouse-p-i-for-hire-the-invincible-trio.html",
+      "publishedAt": "2026-12-03T22:55+01:00",
+      "summary": "Mouse: P.I. for Hire okazało się jedną z najciekawszych niespodzianek 2026 roku, a teraz twórcy oficjalnie zapowiedzieli rozbudowę gry o zupełnie nową przygodę. Gracze otrzymają dodatkową kampanię fabularną, trzech grywalnych bohaterów, now...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/528fbf05e64442de3d4f/528fbf05e64442de3d4f.png",
+      "articleSlug": "a2fa249ac7fa",
+      "articleBody": "Mouse: P.I. for Hire okazało się jedną z najciekawszych niespodzianek 2026 roku, a teraz twórcy oficjalnie zapowiedzieli rozbudowę gry o zupełnie nową przygodę. Gracze otrzymają dodatkową kampanię fabularną, trzech grywalnych bohaterów, now..."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Amazon Luna w grudniu. Solidna dawka Warhammera, Mouse: P.I. for Hire oraz gwiezdne klocki",
+      "sourceUrl": "https://cdaction.pl/newsy/amazon-luna-w-grudniu-solidna-dawka-warhammera-mouse-p-i-for-hire-oraz-gwiezdne-klocki/",
+      "publishedAt": "2026-12-03T22:45+01:00",
+      "summary": "Ujawniono grudniową ofertę Luny dostępną w ramach abonamentu Amazonu Prime.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/amazon-luna-6000.jpg",
+      "articleSlug": "3e6561b14798",
+      "articleBody": "Ujawniono grudniową ofertę Luny dostępną w ramach abonamentu Amazonu Prime."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Ruszaj na podbój królestw z Humble Bundle. Zostań królem lub rycerzem dzięki nowej paczce gier PC",
+      "sourceUrl": "https://lowcygier.pl/bundle/ruszaj-na-podboj-krolestw-z-humble-bundle-zostan-krolem-lub-rycerzem-dzieki-nowej-paczce-gier-pc/",
+      "publishedAt": "2026-12-03T22:43+01:00",
+      "summary": "Pora trochę porządzić! Ewentualnie sięgnąć po miecz i ruszyć na wroga. Pomoże Wam w tym nowy bundle od Humble. Do zgarnięcia macie maksymalnie 7 gier oraz 2 DLC. Zestaw dostępny jest w trzech progach cenowych. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Humble-Bundle-Blade-logo-224x224.jpg",
+      "articleSlug": "82c378e90004",
+      "articleBody": "Pora trochę porządzić! Ewentualnie sięgnąć po miecz i ruszyć na wroga. Pomoże Wam w tym nowy bundle od Humble. Do zgarnięcia macie maksymalnie 7 gier oraz 2 DLC. Zestaw dostępny jest w trzech progach cenowych. Czytaj więcej »"
+    },
     {
       "sourceName": "GRY-Online",
       "title": "Obiecujący survival horror z Polski wreszcie ma okno premiery. W mrocznym Holstin „groza nadejdzie z każdej perspektywy”",
@@ -34,6 +67,28 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533829349.jpg",
       "articleSlug": "843bb0fce569",
       "articleBody": "Warhammer 40,000: Dawn of War 4 zaliczył imponują premierę na Steamie, zarówno pod względem wyników aktywności, jak i opinii graczy."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Platynowa Kolekcja w Fanatical. Zbuduj swój własny bundle z 22 dostępnych gier.",
+      "sourceUrl": "https://lowcygier.pl/bundle/platynowa-kolekcja-w-fanatical-zbuduj-swoj-wlasny-bundle-z-22-dostepnych-gier/",
+      "publishedAt": "2026-12-03T22:04+01:00",
+      "summary": "Mało Wam bundli w tym tygodniu? Dziś Fanatical wystartował z kolejnym zestawem, a uwierzcie, to nie ostatni pakiet, o którym dziś Wam napiszemy. Nowy Platinum Collection bundle pozwoli złożyć własną paczkę maksymalnie 7 pozycji, za które zapłacicie ok. 88 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Platinum-Collection-Build-Your-Own-Bundle-logo-224x224.jpg",
+      "articleSlug": "a9cd38b79220",
+      "articleBody": "Mało Wam bundli w tym tygodniu? Dziś Fanatical wystartował z kolejnym zestawem, a uwierzcie, to nie ostatni pakiet, o którym dziś Wam napiszemy. Nowy Platinum Collection bundle pozwoli złożyć własną paczkę maksymalnie 7 pozycji, za które zapłacicie ok. 88 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Holstin coraz bliżej. Developerzy ujawnili okienko debiutu wyczekiwanego horroru",
+      "sourceUrl": "https://cdaction.pl/newsy/holstin-coraz-blizej-developerzy-ujawnili-okienko-debiutu-wyczekiwanego-horroru/",
+      "publishedAt": "2026-12-03T22:01+01:00",
+      "summary": "Jeziorne-Kolonia stanie otworem w sezonie urlopowym.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/holstin-9329.jpg",
+      "articleSlug": "c0d250dafb49",
+      "articleBody": "Jeziorne-Kolonia stanie otworem w sezonie urlopowym."
     },
     {
       "sourceName": "PPE",
@@ -287,61 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/24aa154cfe6caf28dd1e/24aa154cfe6caf28dd1e.png",
       "articleSlug": "b6da6313fcc9",
       "articleBody": "Ryan Reynolds został narratorem i producentem wykonawczym nowego serialu przyrodniczego National Geographic. „Animal Oddballs” przybliży widzom najbardziej niezwykłych przedstawicieli świata zwierząt. Produkcja będzie składać się z trzech o..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Nowe Halo oficjalnie powstaje! Za grę odpowiadają twórcy Titanfall, Fortnite, Destiny i Call of Duty",
-      "sourceUrl": "https://www.ppe.pl/news/435450/nowe-halo-oficjalnie-powstaje-za-gre-odpowiadaja-tworcy-titanfall-fortnite-destiny-i-call-of-duty.html",
-      "publishedAt": "2026-12-03T18:18+01:00",
-      "summary": "Microsoft szykuje wielki powrót jednej ze swoich najważniejszych marek, ale tym razem zdecydował się na dość zaskakujący ruch. Activision oficjalnie potwierdziło przejęcie studia Methodical Games, które otrzymało zadanie przygotowania kolejne...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/96b861953ea1188ea097/96b861953ea1188ea097.jpg",
-      "articleSlug": "80144213ced1",
-      "articleBody": "Microsoft szykuje wielki powrót jednej ze swoich najważniejszych marek, ale tym razem zdecydował się na dość zaskakujący ruch. Activision oficjalnie potwierdziło przejęcie studia Methodical Games, które otrzymało zadanie przygotowania kolejne..."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Dziś premiera Warhammer 40,000 Dawn of War IV na PC. Gdzie kupić RTSa najtaniej?",
-      "sourceUrl": "https://lowcygier.pl/keyshopy/dzis-premiera-warhammer-40000-dawn-of-war-iv-na-pc-gdzie-kupic-rtsa-najtaniej/",
-      "publishedAt": "2026-12-03T18:15+01:00",
-      "summary": "Czwarta już odsłona serii strategii czasu rzeczywistego osadzona w uniwersum „Młotka” właśnie zadebiutowała. Za wydaniem swoistego powrotu do korzeni stoi Deep Silver, z kolei studio zajmujące się tworzeniem gry to KING Art Games, mające na swoim koncie Iron Harvest. Cena Warhammer 40,000: Dawn of War IV, bo właśnie o tej grze mowa, rozpoczyna się od pułapu około 169 złotych. Na rynku pojawią się dwie wersje, standardowa oraz Commander Edition, kosztujące 250 zł w sklepach oferujących klucze Steam. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/warhammer-40000-dawn-of-war-iv-miniaturka-cyfra-224x224.jpg",
-      "articleSlug": "bbc06040a08d",
-      "articleBody": "Czwarta już odsłona serii strategii czasu rzeczywistego osadzona w uniwersum „Młotka” właśnie zadebiutowała. Za wydaniem swoistego powrotu do korzeni stoi Deep Silver, z kolei studio zajmujące się tworzeniem gry to KING Art Games, mające na swoim koncie Iron Harvest. Cena Warhammer 40,000: Dawn of War IV, bo właśnie o tej grze mowa, rozpoczyna się od pułapu około 169 złotych. Na rynku pojawią się dwie wersje, standardowa oraz Commander Edition, kosztujące 250 zł w sklepach oferujących klucze Steam. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "GTA: San Andreas uruchomisz teraz w przeglądarce! Nie musisz niczego instalować",
-      "sourceUrl": "https://www.ppe.pl/news/435438/gta-san-andreas-uruchomisz-teraz-w-przegladarce-nie-musisz-niczego-instalowac.html",
-      "publishedAt": "2026-12-03T18:15+01:00",
-      "summary": "Fani kultowego GTA: San Andreas mają kolejny powód, aby wrócić do świata CJ-a. Deweloper Teo Zeng, znany w serwisie GitHub jako Sir-Teo, przygotował przeglądarkową wersję gry Rockstara.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/4436203ae4001f47e0c4/4436203ae4001f47e0c4.jpg",
-      "articleSlug": "e227265470cd",
-      "articleBody": "Fani kultowego GTA: San Andreas mają kolejny powód, aby wrócić do świata CJ-a. Deweloper Teo Zeng, znany w serwisie GitHub jako Sir-Teo, przygotował przeglądarkową wersję gry Rockstara."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "81. gra za darmo w 2026 roku w Epic Games Store [Aktualizacja]",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/81-gra-za-darmo-w-2026-roku-w-epic-games-store/z13255b",
-      "publishedAt": "2026-12-03T18:10+01:00",
-      "summary": "Dzisiejsza darmówka w Epic Games Store ma aż 95 procent pozytywnych recenzji na Steamie. Jak się okazuje, sprzedawaniu „dziwnych artefaktów” może towarzyszyć mroczny klimat i ciekawa fabuła.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533941447.jpg",
-      "articleSlug": "8e04117ccf62",
-      "articleBody": "Dzisiejsza darmówka w Epic Games Store ma aż 95 procent pozytywnych recenzji na Steamie. Jak się okazuje, sprzedawaniu „dziwnych artefaktów” może towarzyszyć mroczny klimat i ciekawa fabuła."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Iron Man wreszcie zaprezentowany. Twórcy remake’u Dead Space’a pokazują nowe oblicze Tony’ego Starka",
-      "sourceUrl": "https://cdaction.pl/newsy/iron-man-wreszcie-zaprezentowany-tworcy-remakeu-dead-spacea-pokazuja-nowe-oblicze-tonyego-starka/",
-      "publishedAt": "2026-12-03T18:07+01:00",
-      "summary": "Po 4 latach od zapowiedzi udostępniono pierwszy trailer Iron Mana.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/iron-man-2913.jpg",
-      "articleSlug": "6d6e91d7ab33",
-      "articleBody": "Po 4 latach od zapowiedzi udostępniono pierwszy trailer Iron Mana."
     }
   ],
   "indie": [
