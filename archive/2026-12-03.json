@@ -1,18 +1,62 @@
 {
   "status": "rss-only",
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T17:16+01:00",
+  "updatedAt": "2026-12-03T18:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
-    "category": "WIADOMOŚCI",
-    "title": "Tak kręcono „Diunę 3”. Denis Villeneuve ujawnia kulisy zdjęć na pustyni",
-    "summary": "Denis Villeneuve zadbał o to, aby realizacja „Diuny: Części trzeciej” nie pozostawiła śladów w naturalnym środowisku.",
-    "sourceUrl": "https://www.ppe.pl/news/435430/tak-krecono-diune-3-denis-villeneuve-ujawnia-kulisy-zdjec-na-pustyni.html",
-    "articleSlug": "81796fb44324",
-    "imageUrl": "https://pliki.ppe.pl/storage/ecbe26ecc7c2134af0d6/ecbe26ecc7c2134af0d6.jpg"
+    "category": "PROMOCJE",
+    "title": "EA Motive zdradza, jak wygląda Marvel’s Iron Man w akcji. Premiera w przyszłym roku!",
+    "summary": "O istnieniu Marvel’s Iron Man po raz pierwszy usłyszeliśmy w 2023 r. Od tamtej pory panowała cisza, aż do wakacji tego roku, kiedy to wyciekły fragmenty gameplayu. Dziś w końcu dane nam było oficjalnie ujrzeć grę w akcji. Zwiastun zawierał krótkie elementy rozgrywki, a więc ujrzeliśmy, jak prezentuje się poruszanie, walka, czy kreacja poszczególnych postaci. Dzieło studia EA Motive zadebiutuje na PC oraz konsolach PlayStation 5 i Xbox Series X|S w przyszłym roku. Dzięki temu posiadacze sprzętu Sony będą mieli jeszcze okazję zakupić Marvel’s Iron Man w pudełku. Czytaj więcej »",
+    "sourceUrl": "https://lowcygier.pl/aktualnosci/ea-motive-zdradza-jak-wyglada-marvels-iron-man-w-akcji-premiera-w-przyszlym-roku/",
+    "articleSlug": "92fa50278341",
+    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Marvels-Iron-Man-logo-224x224.jpg"
   },
   "news": [
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "EA Motive zdradza, jak wygląda Marvel’s Iron Man w akcji. Premiera w przyszłym roku!",
+      "sourceUrl": "https://lowcygier.pl/aktualnosci/ea-motive-zdradza-jak-wyglada-marvels-iron-man-w-akcji-premiera-w-przyszlym-roku/",
+      "publishedAt": "2026-12-03T17:46+01:00",
+      "summary": "O istnieniu Marvel’s Iron Man po raz pierwszy usłyszeliśmy w 2023 r. Od tamtej pory panowała cisza, aż do wakacji tego roku, kiedy to wyciekły fragmenty gameplayu. Dziś w końcu dane nam było oficjalnie ujrzeć grę w akcji. Zwiastun zawierał krótkie elementy rozgrywki, a więc ujrzeliśmy, jak prezentuje się poruszanie, walka, czy kreacja poszczególnych postaci. Dzieło studia EA Motive zadebiutuje na PC oraz konsolach PlayStation 5 i Xbox Series X|S w przyszłym roku. Dzięki temu posiadacze sprzętu Sony będą mieli jeszcze okazję zakupić Marvel’s Iron Man w pudełku. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Marvels-Iron-Man-logo-224x224.jpg",
+      "articleSlug": "92fa50278341",
+      "articleBody": "O istnieniu Marvel’s Iron Man po raz pierwszy usłyszeliśmy w 2023 r. Od tamtej pory panowała cisza, aż do wakacji tego roku, kiedy to wyciekły fragmenty gameplayu. Dziś w końcu dane nam było oficjalnie ujrzeć grę w akcji. Zwiastun zawierał krótkie elementy rozgrywki, a więc ujrzeliśmy, jak prezentuje się poruszanie, walka, czy kreacja poszczególnych postaci. Dzieło studia EA Motive zadebiutuje na PC oraz konsolach PlayStation 5 i Xbox Series X|S w przyszłym roku. Dzięki temu posiadacze sprzętu Sony będą mieli jeszcze okazję zakupić Marvel’s Iron Man w pudełku. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Gothic 3 dostało zupełnie nowy silnik! Ray Tracing, DLSS i nowoczesna grafika po 20 latach",
+      "sourceUrl": "https://www.ppe.pl/news/435432/gothic-3-dostalo-zupelnie-nowy-silnik-ray-tracing-dlss-i-nowoczesna-grafika-po-20-latach.html",
+      "publishedAt": "2026-12-03T17:44+01:00",
+      "summary": "Dwadzieścia lat po premierze Gothic 3 otrzymało jedną z najbardziej ambitnych fanowskich modyfikacji w swojej historii.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/8823c0c59597b042561a/8823c0c59597b042561a.jpg",
+      "articleSlug": "477a3212e6c7",
+      "articleBody": "Dwadzieścia lat po premierze Gothic 3 otrzymało jedną z najbardziej ambitnych fanowskich modyfikacji w swojej historii."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Tajemnicze gry PC za darmo powracają do Epic Games. Świąteczne rozdawnictwo pełne niespodzianek",
+      "sourceUrl": "https://lowcygier.pl/darmowe/tajemnicze-gry-pc-za-darmo-powracaja-do-epic-games-swiateczne-rozdawnictwo-pelne-niespodzianek/",
+      "publishedAt": "2026-12-03T17:30+01:00",
+      "summary": "Udawajcie zaskoczonych! Co roku w okresie świątecznym w Epic Games Store rozpoczyna się świąteczne rozdawnictwo tajemniczych gier. Nie inaczej będzie i tym razem. Pierwsza z nich wpadnie w nasze ręce już za tydzień (10 grudnia). Na ten moment nie ujawniono jeszcze czy, zgodnie z tradycją, co dzień dostaniemy nową darmówkę, i tak przez dwa tygodnie, lecz można zakładać, że tak właśnie będzie. Prawdopodobnie termin ten to również dzień rozpoczęcia wielkiej wyprzedaży w sklepie. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Epic-Mystery-Game-logo-224x224.jpg",
+      "articleSlug": "b4121d762142",
+      "articleBody": "Udawajcie zaskoczonych! Co roku w okresie świątecznym w Epic Games Store rozpoczyna się świąteczne rozdawnictwo tajemniczych gier. Nie inaczej będzie i tym razem. Pierwsza z nich wpadnie w nasze ręce już za tydzień (10 grudnia). Na ten moment nie ujawniono jeszcze czy, zgodnie z tradycją, co dzień dostaniemy nową darmówkę, i tak przez dwa tygodnie, lecz można zakładać, że tak właśnie będzie. Prawdopodobnie termin ten to również dzień rozpoczęcia wielkiej wyprzedaży w sklepie. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Marvel's Iron Man oficjalnie nadlatuje. Mamy zwiastun, termin premiery i zapowiedź pełnej prezentacji",
+      "sourceUrl": "https://www.ppe.pl/news/435443/marvel-s-iron-man-oficjalnie-nadlatuje-mamy-zwiastun-termin-premiery-i-zapowiedz-pelnej-prezentacji.html",
+      "publishedAt": "2026-12-03T17:20+01:00",
+      "summary": "Doczekaliśmy się. EA Motive wreszcie jest gotowe, by zaprezentować światu grę Marvel's Iron Man.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/fcd067d311f40a896e41/fcd067d311f40a896e41.jpg",
+      "articleSlug": "ba7826231a8f",
+      "articleBody": "Doczekaliśmy się. EA Motive wreszcie jest gotowe, by zaprezentować światu grę Marvel's Iron Man."
+    },
     {
       "sourceName": "PPE",
       "title": "Tak kręcono „Diunę 3”. Denis Villeneuve ujawnia kulisy zdjęć na pustyni",
@@ -298,50 +342,6 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/10/arc-raiders-miniaturka-cyfra-224x224.jpg",
       "articleSlug": "b7158fb8bea5",
       "articleBody": "Dwie gry, zamiast jednej, zapowiedzianej na dziś FreeStyle Football 2, trafiły do abonamentu giganta z Redmond. Niespodzianką jest bowiem ARC Raiders, czyli trzecioosobowy extraction shooter, za stworzeniem którego stoi Embark Studios. Akcja rozgrywa się w postapokaliptycznym świecie, na powierzchni którego przyjdzie Wam zmierzyć się z dronami, maszynami oraz innymi poszukiwaczami najlepszego lootu. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Cronos: Lazarus - recenzja dodatku do gry. Szybszy, nastawiony na akcję origin story",
-      "sourceUrl": "https://www.ppe.pl/recenzje/435418/cronos-lazarus-recenzja-dodatku-do-gry-szybszy-nastawiony-na-akcje-origin-story.html",
-      "publishedAt": "2026-12-03T15:00+01:00",
-      "summary": "Zanim został Opiekunem, Przepatrywacz siedział w swojej bazie, starając się przywrócić do życia - czegoś, co efektywnie można by nazwać życiem - swoją ukochaną. W Cronos: Lazarus, gracz przekona się na własnej skórze, jak doszło do prze...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/0961b515d38d46487a02/0961b515d38d46487a02.jpg",
-      "articleSlug": "b729f8ffbd62",
-      "articleBody": "Zanim został Opiekunem, Przepatrywacz siedział w swojej bazie, starając się przywrócić do życia - czegoś, co efektywnie można by nazwać życiem - swoją ukochaną. W Cronos: Lazarus, gracz przekona się na własnej skórze, jak doszło do prze..."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Recenzja Cronos Lazarus. Historia pełna niedopowiedzeń",
-      "sourceUrl": "https://lowcygier.pl/recenzje-gier/recenzja-cronos-lazarus-historia-pelna-niedopowiedzen/",
-      "publishedAt": "2026-12-03T15:00+01:00",
-      "summary": "Polski survival-horror osadzony w postapokaliptycznym Krakowie lat 80. ubiegłego wieku powraca, by poszerzyć swoją historię o pełnoprawny rozdział. Dla znawców oryginału powinna to być niezła zachęta na ponowną wycieczkę do Nowego Świtu. Ale czy na pewno? Przekonacie się o tym dzięki niniejszej recenzji. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Cronos-Lazarus-recenzja-logo-224x224.jpg",
-      "articleSlug": "bd710afdaa00",
-      "articleBody": "Polski survival-horror osadzony w postapokaliptycznym Krakowie lat 80. ubiegłego wieku powraca, by poszerzyć swoją historię o pełnoprawny rozdział. Dla znawców oryginału powinna to być niezła zachęta na ponowną wycieczkę do Nowego Świtu. Ale czy na pewno? Przekonacie się o tym dzięki niniejszej recenzji. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "CD-Action co dwa miesiące!",
-      "sourceUrl": "https://cdaction.pl/newsy/cd-action-co-dwa-miesiace/",
-      "publishedAt": "2026-12-03T15:00+01:00",
-      "summary": "Nowy rok, nowy rytm wydawniczy. Od 2027 roku CD-Action będzie ukazywać się co dwa miesiące, ale w kalendarzu jest też miejsce na Retro i wydania specjalne. Co się zmieni, co pozostanie po staremu i dlaczego uznaliśmy, że to dobry moment na taki krok?",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/DWUMIESIECZNIK-CDA.png",
-      "articleSlug": "d27598f8c341",
-      "articleBody": "Nowy rok, nowy rytm wydawniczy. Od 2027 roku CD-Action będzie ukazywać się co dwa miesiące, ale w kalendarzu jest też miejsce na Retro i wydania specjalne. Co się zmieni, co pozostanie po staremu i dlaczego uznaliśmy, że to dobry moment na taki krok?"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Rockstar wydał MAJĄTEK na prawa do muzyki w GTA 6. Konkurencja może jedynie pozazdrościć",
-      "sourceUrl": "https://www.ppe.pl/news/435422/rockstar-wydal-majatek-na-prawa-do-muzyki-w-gta-6-konkurencja-moze-jedynie-pozazdroscic.html",
-      "publishedAt": "2026-12-03T14:56+01:00",
-      "summary": "Rockstar Games miało przeznaczyć od 11 do 16 milionów dolarów na licencje muzyczne wykorzystane w GTA 6. Takie szacunki przedstawił serwis The Ankler, powołując się na rozmowy z przedstawicielami branży wydawniczej i rynku licencjonowania muzyki.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/1c7a72e5dd6736cc81fc/1c7a72e5dd6736cc81fc.jpg",
-      "articleSlug": "54d0f7e2b903",
-      "articleBody": "Rockstar Games miało przeznaczyć od 11 do 16 milionów dolarów na licencje muzyczne wykorzystane w GTA 6. Takie szacunki przedstawił serwis The Ankler, powołując się na rozmowy z przedstawicielami branży wydawniczej i rynku licencjonowania muzyki."
     }
   ],
   "indie": [
