@@ -1,18 +1,139 @@
 {
   "status": "rss-only",
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T18:01+01:00",
+  "updatedAt": "2026-12-03T19:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
-    "category": "PROMOCJE",
-    "title": "EA Motive zdradza, jak wygląda Marvel’s Iron Man w akcji. Premiera w przyszłym roku!",
-    "summary": "O istnieniu Marvel’s Iron Man po raz pierwszy usłyszeliśmy w 2023 r. Od tamtej pory panowała cisza, aż do wakacji tego roku, kiedy to wyciekły fragmenty gameplayu. Dziś w końcu dane nam było oficjalnie ujrzeć grę w akcji. Zwiastun zawierał krótkie elementy rozgrywki, a więc ujrzeliśmy, jak prezentuje się poruszanie, walka, czy kreacja poszczególnych postaci. Dzieło studia EA Motive zadebiutuje na PC oraz konsolach PlayStation 5 i Xbox Series X|S w przyszłym roku. Dzięki temu posiadacze sprzętu Sony będą mieli jeszcze okazję zakupić Marvel’s Iron Man w pudełku. Czytaj więcej »",
-    "sourceUrl": "https://lowcygier.pl/aktualnosci/ea-motive-zdradza-jak-wyglada-marvels-iron-man-w-akcji-premiera-w-przyszlym-roku/",
-    "articleSlug": "92fa50278341",
-    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Marvels-Iron-Man-logo-224x224.jpg"
+    "category": "WIADOMOŚCI",
+    "title": "W ramach walki o 200 milionów dolarów twórcy po cichu usunęli z gry kontrowersyjną misję. Gracze MindsEye zachowali jednak czujność",
+    "summary": "Z MindsEye po cichu usunięto kontrowersyjną misję Blacklisted. Niewykluczone, że decyzja twórców gry ma związek z wielomilionową batalią sądową z youtuberem Cyberboiem.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/w-ramach-walki-o-200-milionow-dolarow-tworcy-po-cichu-usuneli-z-g/z532583",
+    "articleSlug": "7ab5906216c5",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/534019536.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "W ramach walki o 200 milionów dolarów twórcy po cichu usunęli z gry kontrowersyjną misję. Gracze MindsEye zachowali jednak czujność",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/w-ramach-walki-o-200-milionow-dolarow-tworcy-po-cichu-usuneli-z-g/z532583",
+      "publishedAt": "2026-12-03T19:46+01:00",
+      "summary": "Z MindsEye po cichu usunięto kontrowersyjną misję Blacklisted. Niewykluczone, że decyzja twórców gry ma związek z wielomilionową batalią sądową z youtuberem Cyberboiem.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534019536.jpg",
+      "articleSlug": "7ab5906216c5",
+      "articleBody": "Z MindsEye po cichu usunięto kontrowersyjną misję Blacklisted. Niewykluczone, że decyzja twórców gry ma związek z wielomilionową batalią sądową z youtuberem Cyberboiem."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Próbował przenieść GTA 6 na PC. Miał zostać aresztowany, bo naciągnął giganta AI na 600 tysięcy dolarów",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/probowal-przeniesc-gta-6-na-pc-mial-zostac-aresztowany-bo-naciagn/z432582",
+      "publishedAt": "2026-12-03T19:22+01:00",
+      "summary": "Problemy dosięgnęły kolejny nieoficjalny port GTA 6 na PC. Twórca Leonida Legacy miał zostać aresztowany za korzystanie z exploita Claude.ai, generującego szkody na kwotę 600 tysięcy dolarów.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534018040.jpg",
+      "articleSlug": "94df792d635f",
+      "articleBody": "Problemy dosięgnęły kolejny nieoficjalny port GTA 6 na PC. Twórca Leonida Legacy miał zostać aresztowany za korzystanie z exploita Claude.ai, generującego szkody na kwotę 600 tysięcy dolarów."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "LEGO Star Wars Krążownik typu Home One za 174,99 zł (cena kat. 299,99 zł) w polskich sklepach",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-star-wars-krazownik-typu-home-one-za-17499-zl-cena-kat-29999-zl-w-polskich-sklepach/",
+      "publishedAt": "2026-12-03T18:56+01:00",
+      "summary": "Wciąż szukacie prezentu dla najbliższych? Jeśli w gronie obdarowywanych jest miłośnik Gwiezdnych Wojen, być może zainteresują go klocki LEGO Star Wars przedstawiające krążownik typu Home One 18. Zestaw liczący sobie 559 elementów dorwiecie teraz za 174,99 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/LEGO-75405-Krazownik-typu-Home-One-logo-224x224.jpg",
+      "articleSlug": "bebd670ba4d7",
+      "articleBody": "Wciąż szukacie prezentu dla najbliższych? Jeśli w gronie obdarowywanych jest miłośnik Gwiezdnych Wojen, być może zainteresują go klocki LEGO Star Wars przedstawiające krążownik typu Home One 18. Zestaw liczący sobie 559 elementów dorwiecie teraz za 174,99 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Ryan Reynolds w nietypowej roli. Zobacz zapowiedź jego nowego serialu!",
+      "sourceUrl": "https://www.ppe.pl/news/435446/ryan-reynolds-w-nietypowej-roli-zobacz-zapowiedz-jego-nowego-serialu.html",
+      "publishedAt": "2026-12-03T18:47+01:00",
+      "summary": "Ryan Reynolds został narratorem i producentem wykonawczym nowego serialu przyrodniczego National Geographic. „Animal Oddballs” przybliży widzom najbardziej niezwykłych przedstawicieli świata zwierząt. Produkcja będzie składać się z trzech o...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/24aa154cfe6caf28dd1e/24aa154cfe6caf28dd1e.png",
+      "articleSlug": "b6da6313fcc9",
+      "articleBody": "Ryan Reynolds został narratorem i producentem wykonawczym nowego serialu przyrodniczego National Geographic. „Animal Oddballs” przybliży widzom najbardziej niezwykłych przedstawicieli świata zwierząt. Produkcja będzie składać się z trzech o..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nowe Halo oficjalnie powstaje! Za grę odpowiadają twórcy Titanfall, Fortnite, Destiny i Call of Duty",
+      "sourceUrl": "https://www.ppe.pl/news/435450/nowe-halo-oficjalnie-powstaje-za-gre-odpowiadaja-tworcy-titanfall-fortnite-destiny-i-call-of-duty.html",
+      "publishedAt": "2026-12-03T18:18+01:00",
+      "summary": "Microsoft szykuje wielki powrót jednej ze swoich najważniejszych marek, ale tym razem zdecydował się na dość zaskakujący ruch. Activision oficjalnie potwierdziło przejęcie studia Methodical Games, które otrzymało zadanie przygotowania kolejne...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/96b861953ea1188ea097/96b861953ea1188ea097.jpg",
+      "articleSlug": "80144213ced1",
+      "articleBody": "Microsoft szykuje wielki powrót jednej ze swoich najważniejszych marek, ale tym razem zdecydował się na dość zaskakujący ruch. Activision oficjalnie potwierdziło przejęcie studia Methodical Games, które otrzymało zadanie przygotowania kolejne..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Dziś premiera Warhammer 40,000 Dawn of War IV na PC. Gdzie kupić RTSa najtaniej?",
+      "sourceUrl": "https://lowcygier.pl/keyshopy/dzis-premiera-warhammer-40000-dawn-of-war-iv-na-pc-gdzie-kupic-rtsa-najtaniej/",
+      "publishedAt": "2026-12-03T18:15+01:00",
+      "summary": "Czwarta już odsłona serii strategii czasu rzeczywistego osadzona w uniwersum „Młotka” właśnie zadebiutowała. Za wydaniem swoistego powrotu do korzeni stoi Deep Silver, z kolei studio zajmujące się tworzeniem gry to KING Art Games, mające na swoim koncie Iron Harvest. Cena Warhammer 40,000: Dawn of War IV, bo właśnie o tej grze mowa, rozpoczyna się od pułapu około 169 złotych. Na rynku pojawią się dwie wersje, standardowa oraz Commander Edition, kosztujące 250 zł w sklepach oferujących klucze Steam. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/warhammer-40000-dawn-of-war-iv-miniaturka-cyfra-224x224.jpg",
+      "articleSlug": "bbc06040a08d",
+      "articleBody": "Czwarta już odsłona serii strategii czasu rzeczywistego osadzona w uniwersum „Młotka” właśnie zadebiutowała. Za wydaniem swoistego powrotu do korzeni stoi Deep Silver, z kolei studio zajmujące się tworzeniem gry to KING Art Games, mające na swoim koncie Iron Harvest. Cena Warhammer 40,000: Dawn of War IV, bo właśnie o tej grze mowa, rozpoczyna się od pułapu około 169 złotych. Na rynku pojawią się dwie wersje, standardowa oraz Commander Edition, kosztujące 250 zł w sklepach oferujących klucze Steam. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "GTA: San Andreas uruchomisz teraz w przeglądarce! Nie musisz niczego instalować",
+      "sourceUrl": "https://www.ppe.pl/news/435438/gta-san-andreas-uruchomisz-teraz-w-przegladarce-nie-musisz-niczego-instalowac.html",
+      "publishedAt": "2026-12-03T18:15+01:00",
+      "summary": "Fani kultowego GTA: San Andreas mają kolejny powód, aby wrócić do świata CJ-a. Deweloper Teo Zeng, znany w serwisie GitHub jako Sir-Teo, przygotował przeglądarkową wersję gry Rockstara.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/4436203ae4001f47e0c4/4436203ae4001f47e0c4.jpg",
+      "articleSlug": "e227265470cd",
+      "articleBody": "Fani kultowego GTA: San Andreas mają kolejny powód, aby wrócić do świata CJ-a. Deweloper Teo Zeng, znany w serwisie GitHub jako Sir-Teo, przygotował przeglądarkową wersję gry Rockstara."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "81. gra za darmo w 2026 roku w Epic Games Store [Aktualizacja]",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/81-gra-za-darmo-w-2026-roku-w-epic-games-store/z13255b",
+      "publishedAt": "2026-12-03T18:10+01:00",
+      "summary": "Dzisiejsza darmówka w Epic Games Store ma aż 95 procent pozytywnych recenzji na Steamie. Jak się okazuje, sprzedawaniu „dziwnych artefaktów” może towarzyszyć mroczny klimat i ciekawa fabuła.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533941447.jpg",
+      "articleSlug": "8e04117ccf62",
+      "articleBody": "Dzisiejsza darmówka w Epic Games Store ma aż 95 procent pozytywnych recenzji na Steamie. Jak się okazuje, sprzedawaniu „dziwnych artefaktów” może towarzyszyć mroczny klimat i ciekawa fabuła."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Iron Man wreszcie zaprezentowany. Twórcy remake’u Dead Space’a pokazują nowe oblicze Tony’ego Starka",
+      "sourceUrl": "https://cdaction.pl/newsy/iron-man-wreszcie-zaprezentowany-tworcy-remakeu-dead-spacea-pokazuja-nowe-oblicze-tonyego-starka/",
+      "publishedAt": "2026-12-03T18:07+01:00",
+      "summary": "Po 4 latach od zapowiedzi udostępniono pierwszy trailer Iron Mana.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/iron-man-2913.jpg",
+      "articleSlug": "6d6e91d7ab33",
+      "articleBody": "Po 4 latach od zapowiedzi udostępniono pierwszy trailer Iron Mana."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "EA Motive ujawnia pierwsze szczegóły fabuły i rozgrywki Marvel's Iron Man. Gra ma spełnić marzenia fanów",
+      "sourceUrl": "https://www.ppe.pl/news/435445/ea-motive-ujawnia-pierwsze-szczegoly-fabuly-i-rozgrywki-marvel-s-iron-man-gra-ma-spelnic-marzenia-fanow.html",
+      "publishedAt": "2026-12-03T18:02+01:00",
+      "summary": "Marvel's Iron Man żyje i wygląda na to, że ma się dobrze. EA Motive nie tylko podzieliło się pierwszym oficjalnym materiałem ukazującym grę w akcji, ale też kilkoma ciekawymi informacjami.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/9b8f635284345bd2e395/9b8f635284345bd2e395.jpg",
+      "articleSlug": "17c7391d05b1",
+      "articleBody": "Marvel's Iron Man żyje i wygląda na to, że ma się dobrze. EA Motive nie tylko podzieliło się pierwszym oficjalnym materiałem ukazującym grę w akcji, ale też kilkoma ciekawymi informacjami."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Premiera wyczekiwanego dodatku do polskiego hitu science fiction. Cena Cronos: Lazarus jest zaskakująco niska [Aktualizacja]",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/ujawniono-date-premiery-wyczekiwanego-dodatku-do-polskiego-hitu-s/zc3212d",
+      "publishedAt": "2026-12-03T17:55+01:00",
+      "summary": "Bloober Team wypuściło Cronos: Lazarus. Fabularne rozszerzenie „jedynki” jest dostępne w dość niskiej cenie.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/530899211.jpg",
+      "articleSlug": "7646335ddfee",
+      "articleBody": "Bloober Team wypuściło Cronos: Lazarus. Fabularne rozszerzenie „jedynki” jest dostępne w dość niskiej cenie."
+    },
     {
       "sourceName": "Łowcy Gier",
       "title": "EA Motive zdradza, jak wygląda Marvel’s Iron Man w akcji. Premiera w przyszłym roku!",
@@ -221,127 +342,6 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/03/indiana-jones-i-wielki-krag-ps5-miniaturka-224x224.jpg",
       "articleSlug": "f43b3f4cfa33",
       "articleBody": "Trudno dostępne w rozsądnej cenie Indiana Jones i Wielki Krąg, pojawiło się w ofercie sklepu Media Expert. Promocja na pudełkowe wydanie gry studia Machinegames to już duża rzadkość, więc bardziej naszym zdaniem warto dorzucić do swojej kolekcji fizyczną kopię pierwszoosobowej przygodówki. Zapłacicie za nią 209,99 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Klasyka z 1998 roku wraca z dodatkową kampanią i zbiera wysokie oceny. Premiera Thief: The Dark Project Remastered już dziś",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/klasyka-z-1998-roku-wraca-z-dodatkowa-kampania-i-zbiera-wysokie-o/z53257d",
-      "publishedAt": "2026-12-03T15:56+01:00",
-      "summary": "Thief: The Dark Project Remastered debiutuje dziś na rynku. Według recenzji jest to najlepszy remaster w dorobku studia Nightdive.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534005783.jpg",
-      "articleSlug": "8be941a8aa7b",
-      "articleBody": "Thief: The Dark Project Remastered debiutuje dziś na rynku. Według recenzji jest to najlepszy remaster w dorobku studia Nightdive."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "GOG.com zachęca do pochwalenia się kolekcjami pudełkowych gier. Wasze zdjęcia trafią na interaktywną mapę",
-      "sourceUrl": "https://cdaction.pl/newsy/gog-com-zacheca-do-pochwalenia-sie-kolekcjami-pudelkowych-gier-wasze-zdjecia-trafia-na-interaktywna-mape/",
-      "publishedAt": "2026-12-03T15:45+01:00",
-      "summary": "Wyjątkowo sympatyczna inicjatywa.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/GOG-pudelkowa-inicjatywa.jpg",
-      "articleSlug": "c49391abb330",
-      "articleBody": "Wyjątkowo sympatyczna inicjatywa."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Twórca portu GTA 6 na PC został aresztowany. Wyciekły zaskakujące szczegóły sprawy",
-      "sourceUrl": "https://www.ppe.pl/news/435425/tworca-portu-gta-6-na-pc-zostal-aresztowany-wyciekly-zaskakujace-szczegoly-sprawy.html",
-      "publishedAt": "2026-12-03T15:45+01:00",
-      "summary": "Osoba znana jako Orkan, stojąca za nieoficjalnymi projektami przenoszącymi GTA 6 na PC, miała zostać aresztowana.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/6f6dec2350d5979daf49/6f6dec2350d5979daf49.webp",
-      "articleSlug": "c487d60e4f76",
-      "articleBody": "Osoba znana jako Orkan, stojąca za nieoficjalnymi projektami przenoszącymi GTA 6 na PC, miała zostać aresztowana."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "LEGO Creator 3w1 – Kultowy Diabelski Młyn za 249,98 zł (cena katalogowa 379,99 zł) w Empiku",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-creator-3w1-kultowy-diabelski-mlyn-za-24998-zl-cena-katalogowa-37999-zl-w-empiku/",
-      "publishedAt": "2026-12-03T15:41+01:00",
-      "summary": "Składający się z 916 elementów zestaw LEGO Creator 3w1 – Kultowy Diabelski Młyn, jest dostępny w niemal rekordowej cenie w sklepie internetowym Empik.com. Klocki, które pozwolą Wam zbudować jedną z trzech atrakcji z parku rozrywki, czyli wspomniany diabelski młyn, kręciołka ufo i karuzelę z krzesełkami, kosztują 249,98 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/lego-creator-3w1-kultowy-diabelski-mlyn-prostokat-224x224.jpg",
-      "articleSlug": "b9345b09458a",
-      "articleBody": "Składający się z 916 elementów zestaw LEGO Creator 3w1 – Kultowy Diabelski Młyn, jest dostępny w niemal rekordowej cenie w sklepie internetowym Empik.com. Klocki, które pozwolą Wam zbudować jedną z trzech atrakcji z parku rozrywki, czyli wspomniany diabelski młyn, kręciołka ufo i karuzelę z krzesełkami, kosztują 249,98 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Czas rozpocząć show w starym, japońskim stylu. Twórcy Yakuzy opublikowali mocny zwiastun Stranger Than Heaven",
-      "sourceUrl": "https://www.ppe.pl/news/435433/czas-rozpoczac-show-w-starym-japonskim-stylu-tworcy-yakuzy-opublikowali-mocny-zwiastun-stranger-than-heaven.html",
-      "publishedAt": "2026-12-03T15:35+01:00",
-      "summary": "Ryu Ga Gotoku Studio podkręca tempo i stopień oczekiwania na Stranger Than Heaven. Zespół wypuścił zwiastun, który zachęca do wejścia w świat rozrywki w Japonii z dawnych lat.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/9632824037daaaeeac80/9632824037daaaeeac80.jpg",
-      "articleSlug": "e9a8936b4979",
-      "articleBody": "Ryu Ga Gotoku Studio podkręca tempo i stopień oczekiwania na Stranger Than Heaven. Zespół wypuścił zwiastun, który zachęca do wejścia w świat rozrywki w Japonii z dawnych lat."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Przegapiłem kilka najważniejszych momentów w historii gier. Premiera GTA 6 przypomniała mi, dlaczego niektórych zaległości nie da się nadrobić",
-      "sourceUrl": "https://www.gry-online.pl/opinie/czekajac-na-gta-6-na-pc-prawdopodobnie-dostaniecie-lepsza-gre-moz/z949e7",
-      "publishedAt": "2026-12-03T15:32+01:00",
-      "summary": "Dziś bez trudu nadrobisz zaległości dzięki remake’om czy remasterom, ale ulotnej magii premiery nie zapiszesz na żadnej płycie czy kartridżu. Skąd więc taka siła FOMO, skoro szanse, że przegapimy coś ważnego są nieporównywalnie mniejsze niż kiedyś?",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534003218.jpg",
-      "articleSlug": "36c1192a2958",
-      "articleBody": "Dziś bez trudu nadrobisz zaległości dzięki remake’om czy remasterom, ale ulotnej magii premiery nie zapiszesz na żadnej płycie czy kartridżu. Skąd więc taka siła FOMO, skoro szanse, że przegapimy coś ważnego są nieporównywalnie mniejsze niż kiedyś?"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Polski sklep nie zapomina o starych, dobrych grach na półkach. Tak działa nowy projekt GOG-a",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/polski-sklep-nie-zapomina-o-starych-dobrych-grach-na-polkach-tak/z43257c",
-      "publishedAt": "2026-12-03T15:25+01:00",
-      "summary": "Pudełkowa mapa świata to kolejna inicjatywa sklepu GOG.com związana z zachowaniem gier wideo.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534003091.jpg",
-      "articleSlug": "6a233941650c",
-      "articleBody": "Pudełkowa mapa świata to kolejna inicjatywa sklepu GOG.com związana z zachowaniem gier wideo."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Marvel’s Blade żyje mimo problemów Arkane. Gra może otrzymać gościnne występy znanych bohaterów z MCU",
-      "sourceUrl": "https://www.ppe.pl/news/435420/marvel-s-blade-zyje-mimo-problemow-arkane-gra-moze-otrzymac-goscinne-wystepy-znanych-bohaterow-z-mcu.html",
-      "publishedAt": "2026-12-03T15:21+01:00",
-      "summary": "Marvel’s Blade może być znacznie mocniej powiązany z filmowym uniwersum Marvela, niż dotychczas zakładano. Według informacji Toma Warrena z The Verge produkcja Arkane Lyon ma zachować związki z MCU, mimo że planowany film o łowcy wampirów z...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/7c161c10f88f2655f43d/7c161c10f88f2655f43d.jpg",
-      "articleSlug": "f526e6da17e5",
-      "articleBody": "Marvel’s Blade może być znacznie mocniej powiązany z filmowym uniwersum Marvela, niż dotychczas zakładano. Według informacji Toma Warrena z The Verge produkcja Arkane Lyon ma zachować związki z MCU, mimo że planowany film o łowcy wampirów z..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "WIEDŹMIN 4 z pokazem! CD Projekt RED potwierdza ZNAKOMITĄ wiadomość",
-      "sourceUrl": "https://www.ppe.pl/news/435437/wiedzmin-4-z-pokazem-za-7-dni-cd-projekt-red-potwierdza-znakomita-wiadomosc.html",
-      "publishedAt": "2026-12-03T15:20+01:00",
-      "summary": "Właśnie potwierdzono pokaz Wiedźmina 4 na tegorocznej, najważniejsze imprezy graczy - czyli The Game Awards 2026!",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/64b535122669753a2723/64b535122669753a2723.png",
-      "articleSlug": "0f7f0706912c",
-      "articleBody": "Właśnie potwierdzono pokaz Wiedźmina 4 na tegorocznej, najważniejsze imprezy graczy - czyli The Game Awards 2026!"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Nowe sterowniki NVIDIA sprawiają ogromne problemy. Lepiej ich nie instaluj!",
-      "sourceUrl": "https://www.ppe.pl/news/435434/nowe-sterowniki-nvidia-sprawiaja-ogromne-problemy-lepiej-ich-nie-instaluj.html",
-      "publishedAt": "2026-12-03T15:16+01:00",
-      "summary": "Najnowsze sterowniki NVIDIA GeForce Game Ready 621.47, udostępnione 1 grudnia 2026 roku, wywołały falę zgłoszeń dotyczących problemów ze stabilnością. Użytkownicy skarżą się między innymi na awarie ray tracingu, czarne ekrany, migotanie o...",
-      "category": "WIADOMOŚCI",
-      "articleSlug": "b1b5ee8219bd",
-      "articleBody": "Najnowsze sterowniki NVIDIA GeForce Game Ready 621.47, udostępnione 1 grudnia 2026 roku, wywołały falę zgłoszeń dotyczących problemów ze stabilnością. Użytkownicy skarżą się między innymi na awarie ray tracingu, czarne ekrany, migotanie o...",
-      "imageUrl": "https://pliki.ppe.pl/storage/14d4ab165442a37c2543/14d4ab165442a37c2543.webp"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "ARC Raiders w Xbox Game Pass! Extraction shooter niespodziewanie trafia do usługi razem z FreeStyle Football 2",
-      "sourceUrl": "https://lowcygier.pl/subskrypcje/arc-raiders-w-xbox-game-pass-extraction-shooter-niespodziewanie-trafia-do-uslugi-razem-z-freestyle-football-2/",
-      "publishedAt": "2026-12-03T15:15+01:00",
-      "summary": "Dwie gry, zamiast jednej, zapowiedzianej na dziś FreeStyle Football 2, trafiły do abonamentu giganta z Redmond. Niespodzianką jest bowiem ARC Raiders, czyli trzecioosobowy extraction shooter, za stworzeniem którego stoi Embark Studios. Akcja rozgrywa się w postapokaliptycznym świecie, na powierzchni którego przyjdzie Wam zmierzyć się z dronami, maszynami oraz innymi poszukiwaczami najlepszego lootu. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/10/arc-raiders-miniaturka-cyfra-224x224.jpg",
-      "articleSlug": "b7158fb8bea5",
-      "articleBody": "Dwie gry, zamiast jednej, zapowiedzianej na dziś FreeStyle Football 2, trafiły do abonamentu giganta z Redmond. Niespodzianką jest bowiem ARC Raiders, czyli trzecioosobowy extraction shooter, za stworzeniem którego stoi Embark Studios. Akcja rozgrywa się w postapokaliptycznym świecie, na powierzchni którego przyjdzie Wam zmierzyć się z dronami, maszynami oraz innymi poszukiwaczami najlepszego lootu. Czytaj więcej »"
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -422,7 +422,7 @@
       "note": "Rockstar potwierdza premierę 19 listopada na PS5 i Xbox Series X|S. Akcja przenosi serię do fikcyjnego stanu Leonida.",
       "sourceUrl": "https://www.rockstargames.com/VI",
       "summary": "Vice City, USA. Jason and Lucia have always known the deck is stacked against them. But when an easy score goes wrong, they find themselves on the darkest side of the sunniest place in America, in the middle of a criminal conspiracy stretching across the state of Leonida — forced to rely on each other more than ever if they want to make it out alive.",
-      "imageUrl": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?ibq8LvYPOTFfFz2InOvCR"
+      "imageUrl": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?JlKaxhkyL1Vt2oq-rwlYO"
     },
     {
       "date": "2026-11-24",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -530,5 +530,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "91569687512a1d22e020e4f98ef3aec0cd642cd808901cb1a705b36bfe8bc8e7"
+  "editorialHash": "6d3ce918e84de7a998cf2c54de2c3aec617c772b17bc3728360a37ffc917e25b"
 }
