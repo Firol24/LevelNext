@@ -1,18 +1,40 @@
 {
   "status": "rss-only",
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T11:01+01:00",
+  "updatedAt": "2026-12-03T12:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Cyberpunk 2077 wkroczył na podium najczęściej modowanych gier z historii i pokonał nawet jedną z wersji Skyrima",
-    "summary": "Stało się! Cyberpunk 2077 poniekąd zdetronizował Skyrima, jeżeli chodzi o kategorię najczęściej modowanych gier.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/cyberpunk-2077-wkroczyl-na-podium-najczesciej-modowanych-gier-z-h/z432564",
-    "articleSlug": "544c7f74eac9",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/533990503.jpg"
+    "title": "Ta gra wygląda czasami lepiej od GTA 6. Kolejny świetny materiał",
+    "summary": "Studio Mundfish nie pozwala graczom o sobie zapomnieć i podkręca atmosferę kolejną zajawką Atomic Heart: The Cube. Wystarczy kilka sekund nowego teasera, żeby rzuciła się w oczy jedna rzecz - ta gra ma po prostu nieziemską grafikę.",
+    "sourceUrl": "https://www.ppe.pl/news/435399/ta-gra-wyglada-czasami-lepiej-od-gta-6-kolejny-swietny-material.html",
+    "articleSlug": "582ed9e81020",
+    "imageUrl": "https://pliki.ppe.pl/storage/26d1d079bb25d5ddf27d/26d1d079bb25d5ddf27d.png"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Ta gra wygląda czasami lepiej od GTA 6. Kolejny świetny materiał",
+      "sourceUrl": "https://www.ppe.pl/news/435399/ta-gra-wyglada-czasami-lepiej-od-gta-6-kolejny-swietny-material.html",
+      "publishedAt": "2026-12-03T11:57+01:00",
+      "summary": "Studio Mundfish nie pozwala graczom o sobie zapomnieć i podkręca atmosferę kolejną zajawką Atomic Heart: The Cube. Wystarczy kilka sekund nowego teasera, żeby rzuciła się w oczy jedna rzecz - ta gra ma po prostu nieziemską grafikę.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/26d1d079bb25d5ddf27d/26d1d079bb25d5ddf27d.png",
+      "articleSlug": "582ed9e81020",
+      "articleBody": "Studio Mundfish nie pozwala graczom o sobie zapomnieć i podkręca atmosferę kolejną zajawką Atomic Heart: The Cube. Wystarczy kilka sekund nowego teasera, żeby rzuciła się w oczy jedna rzecz - ta gra ma po prostu nieziemską grafikę."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Ten easter egg z GTA 6 zachwyci fanów Nintendo. Co za motyw!",
+      "sourceUrl": "https://www.ppe.pl/news/435404/ten-easter-egg-z-gta-6-zachwyci-fanow-nintendo-co-za-motyw.html",
+      "publishedAt": "2026-12-03T11:56+01:00",
+      "summary": "W GTA 6 aż roi się od motywów, które czekają na odkrycie przez miłośników dokładnego eksplorowania przepastnej mapy. Dziś przedstawiamy kolejny taki smaczek.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/06246ad7064df4848abc/06246ad7064df4848abc.png",
+      "articleSlug": "0c8bc2959d16",
+      "articleBody": "W GTA 6 aż roi się od motywów, które czekają na odkrycie przez miłośników dokładnego eksplorowania przepastnej mapy. Dziś przedstawiamy kolejny taki smaczek."
+    },
     {
       "sourceName": "GRY-Online",
       "title": "Cyberpunk 2077 wkroczył na podium najczęściej modowanych gier z historii i pokonał nawet jedną z wersji Skyrima",
@@ -25,6 +47,50 @@
       "articleBody": "Stało się! Cyberpunk 2077 poniekąd zdetronizował Skyrima, jeżeli chodzi o kategorię najczęściej modowanych gier."
     },
     {
+      "sourceName": "Łowcy Gier",
+      "title": "Wander Stars na PC za jedyne 17,44 zł w Kinguinie. Tak tanio jeszcze nie było",
+      "sourceUrl": "https://lowcygier.pl/keyshopy/wander-stars-na-pc-za-jedyne-1744-zl-w-kinguinie-tak-tanio-jeszcze-nie-bylo/",
+      "publishedAt": "2026-12-03T11:42+01:00",
+      "summary": "Jeśli lubicie turowy system walki w RPG oraz stylistykę rodem z mangi i anime, Wander Stars powinno Wam przypaść do gustu. Produkcja niezależnego studia Paper Castle, w której wcielicie się w Ringo, ruszającą w poszukiwaniu brata mistrzynię sztuk walki, kosztuje 17,44 zł w wersji na pecety. Gra jest możliwa do kupienia w tej cenie w sklepie Kinguin. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/wander-stars-kwadrat-224x224.jpg",
+      "articleSlug": "c493a58de5ce",
+      "articleBody": "Jeśli lubicie turowy system walki w RPG oraz stylistykę rodem z mangi i anime, Wander Stars powinno Wam przypaść do gustu. Produkcja niezależnego studia Paper Castle, w której wcielicie się w Ringo, ruszającą w poszukiwaniu brata mistrzynię sztuk walki, kosztuje 17,44 zł w wersji na pecety. Gra jest możliwa do kupienia w tej cenie w sklepie Kinguin. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Trzech bohaterów GTA 6! Wyciekły plany Rockstar Games",
+      "sourceUrl": "https://www.ppe.pl/news/435397/trzech-bohaterow-gta-6-wyciekly-plany-rockstar-games.html",
+      "publishedAt": "2026-12-03T11:38+01:00",
+      "summary": "Dziś trudno sobie wyobrazić Grand Theft Auto 6 bez Jasona i Lucii, bo ta dwójka kompletnie skradła serca graczy. Okazuje się jednak, że na wczesnym etapie prac nowa gra Rockstara mogła pójść zupełnie inną drogą. W rozmowie z magazynem Slant...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/3a3d5ed0ec5ec0c980a0/3a3d5ed0ec5ec0c980a0.png",
+      "articleSlug": "ac4f71e169f1",
+      "articleBody": "Dziś trudno sobie wyobrazić Grand Theft Auto 6 bez Jasona i Lucii, bo ta dwójka kompletnie skradła serca graczy. Okazuje się jednak, że na wczesnym etapie prac nowa gra Rockstara mogła pójść zupełnie inną drogą. W rozmowie z magazynem Slant..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Szkoda nie brać! Zestaw LEGO Lionel Messi za 299 zł zamiast prawie 800 zł!",
+      "sourceUrl": "https://www.ppe.pl/promocje/tech/technologie-1/435402/szkoda-nie-brac-zestaw-lego-lionel-messi-za-299-zl-zamiast-prawie-800-zl.html",
+      "publishedAt": "2026-12-03T11:33+01:00",
+      "summary": "Osoby będące fanem Leo Messiego mogą zainteresować się bardzo ciekawym zestawem LEGO.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/b18d2e2871a513393c63/b18d2e2871a513393c63.jpg",
+      "articleSlug": "50c8281d37b8",
+      "articleBody": "Osoby będące fanem Leo Messiego mogą zainteresować się bardzo ciekawym zestawem LEGO."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Uniwersum „The Boys” wchodzi w lata 50.! Prime Video pokazało plakat „Vought Rising” z nowymi supkami",
+      "sourceUrl": "https://cdaction.pl/kultura/uniwersum-the-boys-wchodzi-w-lata-50-prime-video-pokazalo-plakat-vought-rising-z-nowymi-supkami/",
+      "publishedAt": "2026-12-03T11:30+01:00",
+      "summary": "Styl retro i powrót do korzeni korporacji Vought.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/The-Boys.jpg",
+      "articleSlug": "1bc77bd12819",
+      "articleBody": "Styl retro i powrót do korzeni korporacji Vought."
+    },
+    {
       "sourceName": "GRY-Online",
       "title": "Od 3 tygodni nie schodzi z top 10 i już dostał 2. sezon. Prime Video ma nowy hit, od którego widzowie nie mogą się oderwać",
       "sourceUrl": "https://www.gry-online.pl/newsroom/od-3-tygodni-nie-schodzi-z-top-10-i-juz-dostal-2-sezon-prime-vide/z232562",
@@ -34,6 +100,17 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533989430.jpg",
       "articleSlug": "71e6bc78898d",
       "articleBody": "Nowy przebój od Prime Video nie musiał długo czekać na to, by zapadła decyzja o jego kontynuacji. Niecały miesiąc po premierze zapowiedziano drugi sezon młodzieżowego serialu."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Ostatnie godziny, by odebrać gry za darmo. Nowy gratis to chwalona produkcja ze średnią 95%",
+      "sourceUrl": "https://www.ppe.pl/news/435400/ostatnie-godziny-by-odebrac-gry-za-darmo-nowy-gratis-to-chwalona-produkcja-ze-srednia-95.html",
+      "publishedAt": "2026-12-03T11:24+01:00",
+      "summary": "Mamy już tylko ostatnie godziny na odebranie dwóch gier za darmo z Epic Games Store.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/42d021084475ff02c4e2/42d021084475ff02c4e2.webp",
+      "articleSlug": "41bf0dc0b93e",
+      "articleBody": "Mamy już tylko ostatnie godziny na odebranie dwóch gier za darmo z Epic Games Store."
     },
     {
       "sourceName": "GRY-Online",
@@ -56,6 +133,28 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533989157.jpg",
       "articleSlug": "ba8381f7bac9",
       "articleBody": "Piraci dokonali rzeczy niespotykanej w przypadku tak dużej produkcji jak GTA 6. Z pomocą AI udostępnili nieautoryzowany port gry jeszcze przed premierą oficjalnej wersji pecetowej."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "MAD DOG Neutron Pro Intel Core Ultra 5 250KF Plus 32GB RAM DDR5 RTX 5070 za 9299 zł (1000 zł taniej) w Media Expert",
+      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/mad-dog-neutron-pro-intel-core-ultra-5-250kf-plus-32gb-ram-ddr5-rtx-5070-za-9299-zl-1000-zl-taniej-w-media-expert/",
+      "publishedAt": "2026-12-03T11:05+01:00",
+      "summary": "Gotowa jednostka MAD DOG Neutron Pro, jest teraz dostępna w promocyjnej cenie w sklepie Media Expert. Model posiadający w swojej konfiguracji 32GB RAM, kartę graficzną Nvidia GeForce RTX 5070, dysk SSD o pojemności 1TB oraz procesor Intel Core Ultra 5-250KF Plus, kosztuje 9299 złotych. Wszystko zamknięto w obudowie XYZ Neutron X Pro, która jest wyposażona w ekran. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/mad-dog-neutron-pro-1b-224x224.jpg",
+      "articleSlug": "b2a2e84c540d",
+      "articleBody": "Gotowa jednostka MAD DOG Neutron Pro, jest teraz dostępna w promocyjnej cenie w sklepie Media Expert. Model posiadający w swojej konfiguracji 32GB RAM, kartę graficzną Nvidia GeForce RTX 5070, dysk SSD o pojemności 1TB oraz procesor Intel Core Ultra 5-250KF Plus, kosztuje 9299 złotych. Wszystko zamknięto w obudowie XYZ Neutron X Pro, która jest wyposażona w ekran. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Sony trafiło do księgi rekordów Guinnessa i znów oburzyło graczy. Wyróżnienie nie należy się PlayStation?",
+      "sourceUrl": "https://cdaction.pl/newsy/sony-trafilo-do-ksiegi-rekordow-guinnessa-i-znow-oburzylo-graczy-wyroznienie-nie-nalezy-sie-playstation/",
+      "publishedAt": "2026-12-03T11:00+01:00",
+      "summary": "Jest na co się oburzać?",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/03/PlayStation-5.jpg",
+      "articleSlug": "67c75dd9713e",
+      "articleBody": "Jest na co się oburzać?"
     },
     {
       "sourceName": "PPE",
@@ -243,105 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/8ab8724597e5ef59ca0b/8ab8724597e5ef59ca0b.jpg",
       "articleSlug": "f5ae99096785",
       "articleBody": "Monster Hunter Wilds w sklepie Perfect Blue przez platformę Empik został wyceniony na kwotę 49 zł zamiast przeszło 100 zł względem poprzednich cen, a takżę względem 339 zł w RTV Euro AGD."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "LEGO Creator 3w1 Kwiaty w konewce za 59 zł (cena katalogowa 124,99 zł) w Media Expert",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-creator-3w1-kwiaty-w-konewce-za-59-zl-cena-katalogowa-12499-zl-w-media-expert/",
-      "publishedAt": "2026-12-03T09:12+01:00",
-      "summary": "Zestaw LEGO Creator 3w1 Kwiaty w konewce, który składa się z 420 elementów, jest dostępny w dobrej cenie w Media Expert w ramach dzisiejszego Hitu Dnia. Klocki, które pozwolą Wam zbudować kwiecistą ozdobę umieszczoną w konewce, w kaloszu lub dwa ptaki siedzące na gałązce, kupicie za 59 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2023/12/lego-creator-kwiaty-w-konewce-3b-224x224.jpg",
-      "articleSlug": "568adf7dae17",
-      "articleBody": "Zestaw LEGO Creator 3w1 Kwiaty w konewce, który składa się z 420 elementów, jest dostępny w dobrej cenie w Media Expert w ramach dzisiejszego Hitu Dnia. Klocki, które pozwolą Wam zbudować kwiecistą ozdobę umieszczoną w konewce, w kaloszu lub dwa ptaki siedzące na gałązce, kupicie za 59 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Cud na małym ekranie? Recenzje Monster Hunter Wilds to spora niespodzianka",
-      "sourceUrl": "https://www.ppe.pl/news/435319/cud-na-malym-ekranie-recenzje-monster-hunter-wilds-to-spora-niespodzianka.html",
-      "publishedAt": "2026-12-03T09:00+01:00",
-      "summary": "Pojawiły się już pierwsze recenzje Monster Hunter Wilds w wersji na Nintendo Switcha 2… i dla wielu graczy mogą być sporą niespodzianką.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/8ab8724597e5ef59ca0b/8ab8724597e5ef59ca0b.jpg",
-      "articleSlug": "3edc275a9f94",
-      "articleBody": "Pojawiły się już pierwsze recenzje Monster Hunter Wilds w wersji na Nintendo Switcha 2… i dla wielu graczy mogą być sporą niespodzianką."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "GTA 6 ukradło Steamowi najcenniejszych graczy i udaje niewiniątko. Skutki widać nawet w portfelu Valve",
-      "sourceUrl": "https://cdaction.pl/newsy/gta-6-ukradlo-steamowi-najcenniejszych-graczy-i-udaje-niewiniatko-skutki-widac-nawet-w-portfelu-valve/",
-      "publishedAt": "2026-12-03T09:00+01:00",
-      "summary": "Wielka kradzież graczy sześć.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/gta6-3-1260x709.jpg",
-      "articleSlug": "d3d6109bd55a",
-      "articleBody": "Wielka kradzież graczy sześć."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Najlepsza, ukryta scena seksu z Lucią w GTA 6 odkryta! Rockstar Games poszedł na całość",
-      "sourceUrl": "https://www.ppe.pl/news/435378/najlepsza-ukryta-scena-seksu-z-lucia-w-gta-6-odkryta-rockstar-games-poszedl-na-calosc.html",
-      "publishedAt": "2026-12-03T08:48+01:00",
-      "summary": "Relacja między Jasonem a Lucią od dnia premiery uchodzi za jedną z najlepszych rzeczy w całym Grand Theft Auto 6 - ta dwójka ma między sobą taką chemię, że naprawdę zachowują się jak prawdziwa para, tyle że z kilkoma napadami na bank po dr...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/9209f3b32945f1703867/9209f3b32945f1703867.png",
-      "articleSlug": "f0b7f926832c",
-      "articleBody": "Relacja między Jasonem a Lucią od dnia premiery uchodzi za jedną z najlepszych rzeczy w całym Grand Theft Auto 6 - ta dwójka ma między sobą taką chemię, że naprawdę zachowują się jak prawdziwa para, tyle że z kilkoma napadami na bank po dr..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "PSX Extreme 351 już w sprzedaży! Sekrety PlayStation, fenomen GTA Online i znacznie więcej",
-      "sourceUrl": "https://www.ppe.pl/news/435227/psx-extreme-351-juz-w-sprzedazy-sekrety-playstation-fenomen-gta-online-i-znacznie-wiecej.html",
-      "publishedAt": "2026-12-03T08:40+01:00",
-      "summary": "Redakcja PSX Extreme zaprasza na kolejny numer Szmatławca! Redaktorzy na 124 stronach proponują całą masę ciekawej publicystyki. Jesteście ciekawi, co skrywa najnowszy PE? Poznajcie szczegóły.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/43b60a022e2d2b81242c/43b60a022e2d2b81242c.jpg",
-      "articleSlug": "9bb561d3685a",
-      "articleBody": "Redakcja PSX Extreme zaprasza na kolejny numer Szmatławca! Redaktorzy na 124 stronach proponują całą masę ciekawej publicystyki. Jesteście ciekawi, co skrywa najnowszy PE? Poznajcie szczegóły."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Moskwa w ruinie dawno nie była tak piękna. Metro 2039 na długim gameplayu",
-      "sourceUrl": "https://cdaction.pl/newsy/moskwa-w-ruinie-dawno-nie-byla-tak-piekna-metro-2039-na-dlugim-gameplayu/",
-      "publishedAt": "2026-12-03T08:30+01:00",
-      "summary": "4A Games zaprezentowało gameplay z Metra 2039.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/metro-2039-3924.jpg",
-      "articleSlug": "03709bf98ca2",
-      "articleBody": "4A Games zaprezentowało gameplay z Metra 2039."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Netflix z legendarną historią. Ta nowość na podstawie bestsellera ma zachwycić wielu widzów",
-      "sourceUrl": "https://www.ppe.pl/news/435326/netflix-z-legendarna-historia-ta-nowosc-na-podstawie-bestsellera-ma-zachwycic-wielu-widzow.html",
-      "publishedAt": "2026-12-03T08:15+01:00",
-      "summary": "Netflix nie zamierza kończyć roku wyłącznie na wielkich widowiskach i głośnych produkcjach sensacyjnych. Platforma przygotowała również propozycję dla widzów, którzy cenią kostiumowe romanse, rodzinne intrygi i historie pełne emocji.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/ff7f83c9664c23716ba1/ff7f83c9664c23716ba1.jpg",
-      "articleSlug": "e2d73263f31f",
-      "articleBody": "Netflix nie zamierza kończyć roku wyłącznie na wielkich widowiskach i głośnych produkcjach sensacyjnych. Platforma przygotowała również propozycję dla widzów, którzy cenią kostiumowe romanse, rodzinne intrygi i historie pełne emocji."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "PS5 i PS4 z nowymi firmware! Co zapewnia nowa aktualizacja PlayStation?",
-      "sourceUrl": "https://www.ppe.pl/news/435377/ps5-i-ps4-z-nowymi-firmware-co-zapewnia-aktualizacja-playstation.html",
-      "publishedAt": "2026-12-03T08:09+01:00",
-      "summary": "Sony nie zapomina o bezpieczeństwie swoich konsol i właśnie udostępniło kolejne aktualizacje systemowe. Nowe oprogramowanie trafiło zarówno na PlayStation 5 oraz PlayStation 4.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/9b7762c9898626ea4dcc/9b7762c9898626ea4dcc.jpg",
-      "articleSlug": "652ba9f8f35b",
-      "articleBody": "Sony nie zapomina o bezpieczeństwie swoich konsol i właśnie udostępniło kolejne aktualizacje systemowe. Nowe oprogramowanie trafiło zarówno na PlayStation 5 oraz PlayStation 4."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Ile kosztowała licencjonowana muzyka w GTA 6? Rockstar sięgnął głęboko do kieszeni",
-      "sourceUrl": "https://cdaction.pl/newsy/ile-kosztowala-licencjonowana-muzyka-w-gta-6-rockstar-siegnal-gleboko-do-kieszeni/",
-      "publishedAt": "2026-12-03T08:04+01:00",
-      "summary": "Ponad 800 utworów nie było tanie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/gta-6-8452.jpg",
-      "articleSlug": "77a44394489a",
-      "articleBody": "Ponad 800 utworów nie było tanie."
     }
   ],
   "indie": [
