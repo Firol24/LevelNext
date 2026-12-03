@@ -1,18 +1,161 @@
 {
   "status": "rss-only",
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T10:01+01:00",
+  "updatedAt": "2026-12-03T11:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Nowa gra twórców Wuthering Waves zadziwia rozmachem. Pierwszy gameplayowy zwiastun Burn Nor Blaze",
-    "summary": "Autorzy Wuthering Waves nie zwalniają i po mocnych miesiącach szykują dla nas na aktualizację 4.0 z nowym regionem w WuWa. Równolegle powstaje zupełnie nowa gra, która została właśnie przedstawiona na pierwszym, gameplayowym zwiastunie.",
-    "sourceUrl": "https://www.ppe.pl/news/435391/nowa-gra-tworcow-wuthering-waves-zadziwia-rozmachem-pierwszy-gameplayowy-zwiastun-burn-nor-blaze.html",
-    "articleSlug": "9c8f136a4826",
-    "imageUrl": "https://pliki.ppe.pl/storage/9b1a36e54c82b6e95983/9b1a36e54c82b6e95983.jpg"
+    "title": "Cyberpunk 2077 wkroczył na podium najczęściej modowanych gier z historii i pokonał nawet jedną z wersji Skyrima",
+    "summary": "Stało się! Cyberpunk 2077 poniekąd zdetronizował Skyrima, jeżeli chodzi o kategorię najczęściej modowanych gier.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/cyberpunk-2077-wkroczyl-na-podium-najczesciej-modowanych-gier-z-h/z432564",
+    "articleSlug": "544c7f74eac9",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/533990503.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "Cyberpunk 2077 wkroczył na podium najczęściej modowanych gier z historii i pokonał nawet jedną z wersji Skyrima",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/cyberpunk-2077-wkroczyl-na-podium-najczesciej-modowanych-gier-z-h/z432564",
+      "publishedAt": "2026-12-03T11:42+01:00",
+      "summary": "Stało się! Cyberpunk 2077 poniekąd zdetronizował Skyrima, jeżeli chodzi o kategorię najczęściej modowanych gier.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533990503.jpg",
+      "articleSlug": "544c7f74eac9",
+      "articleBody": "Stało się! Cyberpunk 2077 poniekąd zdetronizował Skyrima, jeżeli chodzi o kategorię najczęściej modowanych gier."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Od 3 tygodni nie schodzi z top 10 i już dostał 2. sezon. Prime Video ma nowy hit, od którego widzowie nie mogą się oderwać",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/od-3-tygodni-nie-schodzi-z-top-10-i-juz-dostal-2-sezon-prime-vide/z232562",
+      "publishedAt": "2026-12-03T11:25+01:00",
+      "summary": "Nowy przebój od Prime Video nie musiał długo czekać na to, by zapadła decyzja o jego kontynuacji. Niecały miesiąc po premierze zapowiedziano drugi sezon młodzieżowego serialu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533989430.jpg",
+      "articleSlug": "71e6bc78898d",
+      "articleBody": "Nowy przebój od Prime Video nie musiał długo czekać na to, by zapadła decyzja o jego kontynuacji. Niecały miesiąc po premierze zapowiedziano drugi sezon młodzieżowego serialu."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "1,3 GB na „poprawki bezpieczeństwa”. Gracze PS5 wietrzą spisek i wskazują na walkę z hakerami po wycieku GTA 6",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/13-gb-na-poprawki-bezpieczenstwa-gracze-ps5-wietrza-spisek-i-wska/z132561",
+      "publishedAt": "2026-12-03T11:20+01:00",
+      "summary": "PlayStation 5 otrzymało nową aktualizację. Wzmianka o poprawkach zabezpieczeń sugeruje graczom, że Sony wciąż uszczelnia system przed hakerami po wycieku GTA 6.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533989246.jpg",
+      "articleSlug": "a3955d9e31cb",
+      "articleBody": "PlayStation 5 otrzymało nową aktualizację. Wzmianka o poprawkach zabezpieczeń sugeruje graczom, że Sony wciąż uszczelnia system przed hakerami po wycieku GTA 6."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "GTA 6 na PC przed oficjalną premierą. Piraci wykorzystali AI, ale nawet ich własna społeczność nie jest zachwycona efektem",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/gta-6-na-pc-przed-oficjalna-premiera-piraci-wykorzystali-ai-ale-n/z032560",
+      "publishedAt": "2026-12-03T11:20+01:00",
+      "summary": "Piraci dokonali rzeczy niespotykanej w przypadku tak dużej produkcji jak GTA 6. Z pomocą AI udostępnili nieautoryzowany port gry jeszcze przed premierą oficjalnej wersji pecetowej.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533989157.jpg",
+      "articleSlug": "ba8381f7bac9",
+      "articleBody": "Piraci dokonali rzeczy niespotykanej w przypadku tak dużej produkcji jak GTA 6. Z pomocą AI udostępnili nieautoryzowany port gry jeszcze przed premierą oficjalnej wersji pecetowej."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nowy król pecetowego grania. Dane ze Steam pokazują zmianę sprzętowego lidera",
+      "sourceUrl": "https://www.ppe.pl/news/435398/nowy-krol-pecetowego-grania-dane-ze-steam-pokazuja-zmiane-sprzetowego-lidera.html",
+      "publishedAt": "2026-12-03T10:55+01:00",
+      "summary": "Valve opublikowało wyniki najnowszej ankiety dotyczącej sprzętu używanego przez graczy na Steam.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/0e632d51a422d9d85254/0e632d51a422d9d85254.jpg",
+      "articleSlug": "251183a8eb70",
+      "articleBody": "Valve opublikowało wyniki najnowszej ankiety dotyczącej sprzętu używanego przez graczy na Steam."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "PS Plus to nie tylko gry. Ponad 100 pozycji do sprawdzenia dla subskrybentów",
+      "sourceUrl": "https://www.ppe.pl/news/435385/ps-plus-to-nie-tylko-gry-ponad-100-pozycji-do-sprawdzenia-dla-subskrybentow.html",
+      "publishedAt": "2026-12-03T10:54+01:00",
+      "summary": "Większość osób opłacających najwyższy próg abonamentu PlayStation Plus Premium robi to głównie dla klasyków z dawnych generacji konsol oraz comiesięcznego katalogu gier. Mało kto jednak pamięta, że Sony dorzuca do tego pakietu jeszcze jed...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/96976eed717bc5eda703/96976eed717bc5eda703.webp",
+      "articleSlug": "fc28b30ec70a",
+      "articleBody": "Większość osób opłacających najwyższy próg abonamentu PlayStation Plus Premium robi to głównie dla klasyków z dawnych generacji konsol oraz comiesięcznego katalogu gier. Mało kto jednak pamięta, że Sony dorzuca do tego pakietu jeszcze jed..."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Premie za GTA 6 albo związek zawodowy. Jason Schreier ujawnia kulisy głośnej porażki w Rockstar Games",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/premie-za-gta-6-albo-zwiazek-zawodowy-jason-schreier-ujawnia-kuli/z53255f",
+      "publishedAt": "2026-12-03T10:40+01:00",
+      "summary": "Jason Schreier wskazuje na kilka przyczyn porażki związkowców w Rockstar Games, po części z ich własnej winy.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533986527.jpg",
+      "articleSlug": "89882d957b27",
+      "articleBody": "Jason Schreier wskazuje na kilka przyczyn porażki związkowców w Rockstar Games, po części z ich własnej winy."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Jutro premiera Monster Hunter Wilds na Nintendo Switch 2. Pudełko dostaniecie już od 144 zł w polskich sklepach",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/jutro-premiera-monster-hunter-wilds-na-nintendo-switch-2-pudelko-dostaniecie-juz-od-144-zl-w-polskich-sklepach/",
+      "publishedAt": "2026-12-03T10:34+01:00",
+      "summary": "Na piątek, 4 grudnia, zaplanowana została premiera Monster Hunter Wilds na Nintendo Switch 2. Gra trafi w nasze ręce w pudełku, ale w środku nie znajdziecie standardowego kartridża, a Game-Key Card. Dodatkowo dostaniemy też kod na Zestaw Deluxe, który oferuje 15 kosmetycznych dodatków. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Monster-Hunter-Wilds-Switch-2-logo-224x224.jpg",
+      "articleSlug": "a0b9f8b768bf",
+      "articleBody": "Na piątek, 4 grudnia, zaplanowana została premiera Monster Hunter Wilds na Nintendo Switch 2. Gra trafi w nasze ręce w pudełku, ale w środku nie znajdziecie standardowego kartridża, a Game-Key Card. Dodatkowo dostaniemy też kod na Zestaw Deluxe, który oferuje 15 kosmetycznych dodatków. Czytaj więcej »"
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "LEGO Editions Lionel Messi Cieszynka za 299,99 zł (cena kat. 780 zł) na Allegro",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-editions-lionel-messi-cieszynka-za-29999-zl-cena-kat-780-zl-na-allegro/",
+      "publishedAt": "2026-12-03T10:28+01:00",
+      "summary": "Składający się z 1427 elementów zestaw LEGO Editions: Lionel Messi – Cieszynka, pojawił się w dobrej cenie na Allegro. Klocki, z których zbudujecie ikoniczną pozę argentyńskiego piłkarza, kosztują teraz 299,99 zł. To naszym zdaniem fajny prezent na święta lub Mikołajki dla fana piłki nożnej. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/07/lego-editions-lionel-messi-cieszynka-2b-224x224.jpg",
+      "articleSlug": "6ca4cfcb2543",
+      "articleBody": "Składający się z 1427 elementów zestaw LEGO Editions: Lionel Messi – Cieszynka, pojawił się w dobrej cenie na Allegro. Klocki, z których zbudujecie ikoniczną pozę argentyńskiego piłkarza, kosztują teraz 299,99 zł. To naszym zdaniem fajny prezent na święta lub Mikołajki dla fana piłki nożnej. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Dalej robią sobie kpiny z Nintendo. Twórcy podróbki Pokemon i Palworld nie boją się pozwów",
+      "sourceUrl": "https://www.ppe.pl/news/435393/dalej-robia-sobie-kpiny-z-nintendo-tworcy-podrobki-pokemon-i-palworld-nie-boja-sie-pozwow.html",
+      "publishedAt": "2026-12-03T10:28+01:00",
+      "summary": "Autorzy Pickmon, którzy zmienili ostatnio nazwę swojego projektu na \"Pickmos\" nie przestają urządzać sobie kpin z Nintendo i marki Pokemon.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/0b1556a517e8b6477751/0b1556a517e8b6477751.jpg",
+      "articleSlug": "a661f9a70e88",
+      "articleBody": "Autorzy Pickmon, którzy zmienili ostatnio nazwę swojego projektu na \"Pickmos\" nie przestają urządzać sobie kpin z Nintendo i marki Pokemon."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Lords of the Fallen 2 zdetronizuje Elden Ring? Polacy komentują niecodzienny element soulslike'ów",
+      "sourceUrl": "https://www.ppe.pl/news/435382/lords-of-the-fallen-2-zdetronizuje-elden-ring-polacy-komentuja-niecodzienny-element-soulslike-ow.html",
+      "publishedAt": "2026-12-03T10:28+01:00",
+      "summary": "Elden Ring od lat siedzi na tronie gier soulslike tak pewnie, że większość konkurencji nawet nie próbuje mu podskoczyć, tylko grzecznie kopiuje pomysły FromSoftware.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/a37db60d1815add2f36b/a37db60d1815add2f36b.jpg",
+      "articleSlug": "5b269afbe8bb",
+      "articleBody": "Elden Ring od lat siedzi na tronie gier soulslike tak pewnie, że większość konkurencji nawet nie próbuje mu podskoczyć, tylko grzecznie kopiuje pomysły FromSoftware."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Nowe studio współzałożyciela Rockstara pracuje pełną parą nad nową grą w stylu GTA. Na pokładzie jest kilka znanych nazwisk",
+      "sourceUrl": "https://cdaction.pl/newsy/nowe-studio-wspolzalozyciela-rockstara-pracuje-pelna-para-nad-nowa-gra-w-stylu-gta-na-pokladzie-jest-kilka-znanych-nazwisk/",
+      "publishedAt": "2026-12-03T10:17+01:00",
+      "summary": "Drugie GTA czy może Saints Row?",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Projekt-bez-nazwy-2026-12-03T101438.462-1260x709.jpg",
+      "articleSlug": "f1dcb18e06fd",
+      "articleBody": "Drugie GTA czy może Saints Row?"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nintendo idzie drogą Sony. Wyciekł koszt kartridży i fizycznych, nieopłacalnych wydań",
+      "sourceUrl": "https://www.ppe.pl/news/435381/nintendo-idzie-droga-sony-wyciekl-koszt-kartridzy-i-fizycznych-nieoplacalnych-wydan.html",
+      "publishedAt": "2026-12-03T10:02+01:00",
+      "summary": "Wydawało się, że akurat Nintendo będzie bronić tradycyjnych pudełek do ostatniej kropli krwi, ale rzeczywistość na Switchu 2 szybko weryfikuje te marzenia. Wygląda na to, że Japończycy sami zaczynają powoli odchodzić od prawdziwych kartrid�...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/77100648381da325ac1f/77100648381da325ac1f.webp",
+      "articleSlug": "9dc2f62967c2",
+      "articleBody": "Wydawało się, że akurat Nintendo będzie bronić tradycyjnych pudełek do ostatniej kropli krwi, ale rzeczywistość na Switchu 2 szybko weryfikuje te marzenia. Wygląda na to, że Japończycy sami zaczynają powoli odchodzić od prawdziwych kartrid�..."
+    },
     {
       "sourceName": "PPE",
       "title": "Nowa gra twórców Wuthering Waves zadziwia rozmachem. Pierwszy gameplayowy zwiastun Burn Nor Blaze",
@@ -199,149 +342,6 @@
       "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/gta-6-8452.jpg",
       "articleSlug": "77a44394489a",
       "articleBody": "Ponad 800 utworów nie było tanie."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "GTA 6 na PSVR2 wygląda FANTASTYCZNIE! Gracz pokazał rozgrywkę",
-      "sourceUrl": "https://www.ppe.pl/news/435334/gta-6-na-psvr2-wyglada-fantastycznie-gracz-pokazal-rozgrywke.html",
-      "publishedAt": "2026-12-03T07:50+01:00",
-      "summary": "Rockstar Games wciąż nie udostępniło oficjalnego trybu pierwszoosobowego w GTA 6, ale gracze nie zamierzają czekać na decyzję deweloperów. Najnowsza prezentacja pokazuje, jak najnowsza przygoda Jasona i Lucii może wyglądać na PlayStation VR2.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/ea1558446549fa4873e2/ea1558446549fa4873e2.png",
-      "articleSlug": "111bb4afce79",
-      "articleBody": "Rockstar Games wciąż nie udostępniło oficjalnego trybu pierwszoosobowego w GTA 6, ale gracze nie zamierzają czekać na decyzję deweloperów. Najnowsza prezentacja pokazuje, jak najnowsza przygoda Jasona i Lucii może wyglądać na PlayStation VR2."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "PlayStation z nowym rekordem Guinnessa. Firma chwali się wynikiem, a gracze narzekają",
-      "sourceUrl": "https://www.ppe.pl/news/435335/playstation-z-nowym-rekordem-guinnessa-firma-chwali-sie-wynikiem-a-gracze-narzekaja.html",
-      "publishedAt": "2026-12-03T07:25+01:00",
-      "summary": "PlayStation ma kolejny powód do świętowania. Japoński oddział marki poinformował, że Sony ponownie trafiło do Księgi rekordów Guinnessa, potwierdzając swoją wyjątkową pozycję na rynku konsol. Wydawałoby się, że takie osiągnięcie powi...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/ea2b05177f7cba096af2/ea2b05177f7cba096af2.jpg",
-      "articleSlug": "3abcc861cd68",
-      "articleBody": "PlayStation ma kolejny powód do świętowania. Japoński oddział marki poinformował, że Sony ponownie trafiło do Księgi rekordów Guinnessa, potwierdzając swoją wyjątkową pozycję na rynku konsol. Wydawałoby się, że takie osiągnięcie powi..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Diuna 3 to „MONUMENTALNA EPOPEJA”. Są pierwsze opinie o filmie, który „na nowo definiuje science fiction”",
-      "sourceUrl": "https://www.ppe.pl/news/435336/diuna-3-to-monumentalna-epopeja-sa-pierwsze-opinie-o-filmie-ktory-na-nowo-definiuje-science-fiction.html",
-      "publishedAt": "2026-12-03T07:07+01:00",
-      "summary": "Denis Villeneuve może szykować jedno z największych filmowych wydarzeń ostatnich lat. W Los Angeles odbyła się światowa premiera „Diuny: Części trzeciej”, a pierwsi widzowie już podzielili się swoimi wrażeniami. Reakcje są niezwykle ent...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/385097f64d41cd26bf85/385097f64d41cd26bf85.jpg",
-      "articleSlug": "eae2a2796ca5",
-      "articleBody": "Denis Villeneuve może szykować jedno z największych filmowych wydarzeń ostatnich lat. W Los Angeles odbyła się światowa premiera „Diuny: Części trzeciej”, a pierwsi widzowie już podzielili się swoimi wrażeniami. Reakcje są niezwykle ent..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "GTA 6 w 60 FPS na PS5 i Xboksach! Jest poradnik, ale czy warto?",
-      "sourceUrl": "https://www.ppe.pl/news/435333/gta-6-w-60-fps-na-ps5-i-xboksach-jest-poradnik-ale-czy-warto.html",
-      "publishedAt": "2026-12-03T06:40+01:00",
-      "summary": "GTA 6 zachwyca oprawą graficzną i ogromnym światem, ale od premiery jeden element produkcji Rockstar Games regularnie wywołuje dyskusje. Gra na działa na konsolach w 30 klatkach na sekundę, co dla wielu graczy jest sporym rozczarowaniem. Nic więc...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/2cea28ebf38bc7fd15a2/2cea28ebf38bc7fd15a2.jpg",
-      "articleSlug": "32c3bf7ac3bd",
-      "articleBody": "GTA 6 zachwyca oprawą graficzną i ogromnym światem, ale od premiery jeden element produkcji Rockstar Games regularnie wywołuje dyskusje. Gra na działa na konsolach w 30 klatkach na sekundę, co dla wielu graczy jest sporym rozczarowaniem. Nic więc..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "GTA 6 otrzyma NOWĄ ZAWARTOŚĆ? Gracze znaleźli poszlakę",
-      "sourceUrl": "https://www.ppe.pl/news/435297/gta-6-otrzyma-nowa-zawartosc-gracze-znalezli-poszlake.html",
-      "publishedAt": "2026-12-03T06:15+01:00",
-      "summary": "Rockstar Games może szykować kolejną niespodziankę dla fanów GTA 6. Gracze odkryli nietypowy szczegół, który sugeruje, że twórcy zamierzają rozwijać otwarty świat również poprzez wydarzenia związane z prawdziwym kalendarzem. Wszystko zac...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/6c0c394aabdfd59e7afd/6c0c394aabdfd59e7afd.jpg",
-      "articleSlug": "754438bd53b5",
-      "articleBody": "Rockstar Games może szykować kolejną niespodziankę dla fanów GTA 6. Gracze odkryli nietypowy szczegół, który sugeruje, że twórcy zamierzają rozwijać otwarty świat również poprzez wydarzenia związane z prawdziwym kalendarzem. Wszystko zac..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Nowy James Bond „narodził się w tej serii”. Wszystkie 5 filmów z Robertem Pattinsonem już dostępnych",
-      "sourceUrl": "https://www.ppe.pl/news/435325/nowy-james-bond-narodzil-sie-w-tej-serii-wszystkie-5-filmow-z-robertem-pattinsonem-juz-dostepnych.html",
-      "publishedAt": "2026-12-03T05:43+01:00",
-      "summary": "Robert Pattinson ma przed sobą kolejne wielkie wyzwania. Aktor udowodnił już, że potrafi odnaleźć się w wymagających rolach, ale dla milionów widzów na całym świecie pozostanie przede wszystkim bohaterem pewnej kultowej sagi. To właśnie ta...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/f33585c4d480d21f6cef/f33585c4d480d21f6cef.webp",
-      "articleSlug": "cf2a46dd9317",
-      "articleBody": "Robert Pattinson ma przed sobą kolejne wielkie wyzwania. Aktor udowodnił już, że potrafi odnaleźć się w wymagających rolach, ale dla milionów widzów na całym świecie pozostanie przede wszystkim bohaterem pewnej kultowej sagi. To właśnie ta..."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Świat wita PlayStation Vita, wielkie gwiezdnowojenne MMO oraz pożegnanie twórców Stalkera. Co działo się w grudniu 15 lat temu? [RetroKalendarium]",
-      "sourceUrl": "https://cdaction.pl/retro/swiat-wita-playstation-vita-wielkie-gwiezdnowojenne-mmo-oraz-pozegnanie-tworcow-stalkera-co-dzialo-sie-w-grudniu-15-lat-temu-retrokalendarium/",
-      "publishedAt": "2026-12-02T17:58+01:00",
-      "summary": "Przypomnijmy sobie, jakie informacje i wydarzenia budziły nasze emocje dokładnie 15 lat temu.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/old_republic-1260x709.webp",
-      "articleSlug": "820e8cd8ab09",
-      "articleBody": "Przypomnijmy sobie, jakie informacje i wydarzenia budziły nasze emocje dokładnie 15 lat temu."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Dwustronna podkładka na biurko (80 x 40 cm), pod mysz i klawiaturę, za 22,99 zł w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/dwustronna-podkladka-na-biurko-80-x-40-cm-pod-mysz-i-klawiature-za-2299-zl-w-amazon-pl/",
-      "publishedAt": "2026-12-02T17:51+01:00",
-      "summary": "Jeśli szukacie taniej podkładki na biurko, Amazon przychodzi z pomocą. Teraz macie okazję zakupić dużą wodoodporną i antypoślizgową matę (80 x 40 cm) już za 22,99 zł. Jest dwustronna, z jednej strony czarna, a z drugiej brązowa. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Podkladka-na-biurko-logo-224x224.jpg",
-      "articleSlug": "2962f79fcba1",
-      "articleBody": "Jeśli szukacie taniej podkładki na biurko, Amazon przychodzi z pomocą. Teraz macie okazję zakupić dużą wodoodporną i antypoślizgową matę (80 x 40 cm) już za 22,99 zł. Jest dwustronna, z jednej strony czarna, a z drugiej brązowa. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Elden Ring bez limitu 60 FPS i DLSS 5? Teraz to możliwe i za darmo",
-      "sourceUrl": "https://www.ppe.pl/news/435272/elden-ring-bez-limitu-60-fps-i-dlss-5-teraz-to-mozliwe-i-za-darmo.html",
-      "publishedAt": "2026-12-02T17:45+01:00",
-      "summary": "Gracze pecetowi otrzymali kolejny powód, aby wrócić do Elden Ring. Darmowy mod GPC-Upscaler autorstwa GPC-Surgeon znacząco rozszerza możliwości techniczne produkcji FromSoftware.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/b09cb6208562a4fcd06a/b09cb6208562a4fcd06a.webp",
-      "articleSlug": "0a02a9ca2bd6",
-      "articleBody": "Gracze pecetowi otrzymali kolejny powód, aby wrócić do Elden Ring. Darmowy mod GPC-Upscaler autorstwa GPC-Surgeon znacząco rozszerza możliwości techniczne produkcji FromSoftware."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Cities: Skylines 2 dostało dodatek z parkami. Ważniejsze może być jednak to, co gracze dostaną za darmo",
-      "sourceUrl": "https://cdaction.pl/newsy/cities-skylines-2-dostalo-dodatek-z-parkami-wazniejsze-moze-byc-jednak-to-co-gracze-dostana-za-darmo/",
-      "publishedAt": "2026-12-02T17:45+01:00",
-      "summary": "Spacerek po parku.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/cities-skylines-2-park-1260x709.jpg",
-      "articleSlug": "a56940614f01",
-      "articleBody": "Spacerek po parku."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Metro 2039 zapowiada się znakomicie. 4A Games pokazało długi, 18-minutowy gameplay",
-      "sourceUrl": "https://www.ppe.pl/news/435278/metro-2039-zapowiada-sie-znakomicie-4a-games-pokazalo-dlugi-18-minutowy-gameplay.html",
-      "publishedAt": "2026-12-02T17:30+01:00",
-      "summary": "Metro 2039 ukaże się na początku przyszłego roku, ale gracze mogą już na własne oczy zobaczyć, jak nowe dzieło 4A Games prezentuje się w akcji.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/ea2fabf31c47b76c9c42/ea2fabf31c47b76c9c42.jpg",
-      "articleSlug": "7aec8ab241c9",
-      "articleBody": "Metro 2039 ukaże się na początku przyszłego roku, ale gracze mogą już na własne oczy zobaczyć, jak nowe dzieło 4A Games prezentuje się w akcji."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Ring Fit Adventure na Nintendo Switch za 229 zł w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/ring-fit-adventure-na-nintendo-switch-za-229-zl-w-amazon-pl/",
-      "publishedAt": "2026-12-02T17:23+01:00",
-      "summary": "To ostatni moment na to, by rozpocząć robienie formy na lato w przyszłym roku! Pomoże Wam w tym Ring Fit Adventure, którego dorwiecie obecnie najtaniej w polskim oddziale Amazonu. Za grę fitness zapłacicie 229 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/11/Promocja-na-Ring-Fit-Adventure-na-Allegro.-Fitness-na-Nintendo-Switch-dostepny-juz-za-219-zl_miniaturka-224x224.jpg",
-      "articleSlug": "f45f45b5b386",
-      "articleBody": "To ostatni moment na to, by rozpocząć robienie formy na lato w przyszłym roku! Pomoże Wam w tym Ring Fit Adventure, którego dorwiecie obecnie najtaniej w polskim oddziale Amazonu. Za grę fitness zapłacicie 229 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Marvel’s Iron Man powraca! EA zapowiedziało nowy zwiastun gry",
-      "sourceUrl": "https://www.ppe.pl/news/435282/marvel-s-iron-man-powraca-ea-zapowiedzialo-nowy-zwiastun-gry.html",
-      "publishedAt": "2026-12-02T17:20+01:00",
-      "summary": "Electronic Arts szykuje prezentację gry Marvel’s Iron Man.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/658483a853316dcf5746/658483a853316dcf5746.jpg",
-      "articleSlug": "3aa91df68bf5",
-      "articleBody": "Electronic Arts szykuje prezentację gry Marvel’s Iron Man."
     }
   ],
   "indie": [
