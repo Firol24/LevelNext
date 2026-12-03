@@ -1,18 +1,51 @@
 {
   "status": "rss-only",
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T21:01+01:00",
+  "updatedAt": "2026-12-03T22:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "2 gry do odebrania w Amazon Prime Gaming. To świetnie oceniane strzelanki, jedna z kultowego uniwersum Warhammera 40K",
-    "summary": "Amazon nic sobie nie robi ze zbliżających się Świąt Bożego Narodzenia, ale pierwsze 2 gry w grudniowej ofercie Amazon Luna Standard (dawniej Amazon Prime Gaming) są naprawdę niezłe.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/2-gry-do-odebrania-w-amazon-prime-gaming-to-swietnie-oceniane-str/z932587",
-    "articleSlug": "44bb9bcb0487",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/534027063.jpg"
+    "title": "Obiecujący survival horror z Polski wreszcie ma okno premiery. W mrocznym Holstin „groza nadejdzie z każdej perspektywy”",
+    "summary": "Nowy zwiastun Holstin zdradził okno premiery polskiej produkcji. W nadchodzącym survival horrorze „groza nadejdzie z każdej perspektywy”.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/obiecujacy-survival-horror-z-polski-wreszcie-ma-okno-premiery-w-m/za32588",
+    "articleSlug": "1c27bc0f350b",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/534029230.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "Obiecujący survival horror z Polski wreszcie ma okno premiery. W mrocznym Holstin „groza nadejdzie z każdej perspektywy”",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/obiecujacy-survival-horror-z-polski-wreszcie-ma-okno-premiery-w-m/za32588",
+      "publishedAt": "2026-12-03T22:27+01:00",
+      "summary": "Nowy zwiastun Holstin zdradził okno premiery polskiej produkcji. W nadchodzącym survival horrorze „groza nadejdzie z każdej perspektywy”.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534029230.jpg",
+      "articleSlug": "1c27bc0f350b",
+      "articleBody": "Nowy zwiastun Holstin zdradził okno premiery polskiej produkcji. W nadchodzącym survival horrorze „groza nadejdzie z każdej perspektywy”."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Prawie 70 tysięcy graczy w jednym momencie na premierę. Dawn of War 4 podbija Steama",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/prawie-43-tysiace-graczy-w-jednym-momencie-a-to-dopiero-wczesny-s/z13251f",
+      "publishedAt": "2026-12-03T22:11+01:00",
+      "summary": "Warhammer 40,000: Dawn of War 4 zaliczył imponują premierę na Steamie, zarówno pod względem wyników aktywności, jak i opinii graczy.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533829349.jpg",
+      "articleSlug": "843bb0fce569",
+      "articleBody": "Warhammer 40,000: Dawn of War 4 zaliczył imponują premierę na Steamie, zarówno pod względem wyników aktywności, jak i opinii graczy."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Disney+ z MEGA NIESPODZIANKĄ! Najnowszy thriller sci-fi Ridleya Scotta już w streamingu",
+      "sourceUrl": "https://www.ppe.pl/news/435475/disney-plus-z-mega-niespodzianka-najnowszy-thriller-sci-fi-ridleya-scotta-juz-w-streamingu.html",
+      "publishedAt": "2026-12-03T21:55+01:00",
+      "summary": "Disney+ sprawiło widzom sporą niespodziankę. Bez wcześniejszych zapowiedzi i wielkiej kampanii promocyjnej do katalogu platformy trafił najnowszy film Ridleya Scotta.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/75724c99765826975ec2/75724c99765826975ec2.jpg",
+      "articleSlug": "070e8e862d2a",
+      "articleBody": "Disney+ sprawiło widzom sporą niespodziankę. Bez wcześniejszych zapowiedzi i wielkiej kampanii promocyjnej do katalogu platformy trafił najnowszy film Ridleya Scotta."
+    },
     {
       "sourceName": "GRY-Online",
       "title": "2 gry do odebrania w Amazon Prime Gaming. To świetnie oceniane strzelanki, jedna z kultowego uniwersum Warhammera 40K",
@@ -23,6 +56,72 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/534027063.jpg",
       "articleSlug": "44bb9bcb0487",
       "articleBody": "Amazon nic sobie nie robi ze zbliżających się Świąt Bożego Narodzenia, ale pierwsze 2 gry w grudniowej ofercie Amazon Luna Standard (dawniej Amazon Prime Gaming) są naprawdę niezłe."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "FromSoftware robi hybrydę Dark Souls z Armored Core? Produkcja ma zostać ujawniona już za moment",
+      "sourceUrl": "https://cdaction.pl/newsy/fromsoftware-robi-hybryde-dark-souls-z-armored-core-produkcja-ma-zostac-ujawniona-juz-za-moment/",
+      "publishedAt": "2026-12-03T21:45+01:00",
+      "summary": "Ghostlights miałoby być kolejną serią twórców Dark Souls.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/elden-ring-3293.jpg",
+      "articleSlug": "219d5dc7fe88",
+      "articleBody": "Ghostlights miałoby być kolejną serią twórców Dark Souls."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Holstin niczym klasyczny Resident Evil, ale z genialnym pomysłem. Znamy termin premiery",
+      "sourceUrl": "https://www.ppe.pl/news/435474/holstin-niczym-klasyczny-resident-evil-ale-z-genialnym-pomyslem-znamy-termin-premiery.html",
+      "publishedAt": "2026-12-03T21:34+01:00",
+      "summary": "Polscy deweloperzy ponownie przyciągają uwagę zagranicznych mediów, a tym razem powodem jest wyjątkowo klimatyczny survival horror. Holstin zabierze graczy do Polski lat 90., gdzie w niewielkiej miejscowości rozgrywają się przerażające wydarze...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/61b217aecca2bf02ef5d/61b217aecca2bf02ef5d.jpg",
+      "articleSlug": "1597da4044af",
+      "articleBody": "Polscy deweloperzy ponownie przyciągają uwagę zagranicznych mediów, a tym razem powodem jest wyjątkowo klimatyczny survival horror. Holstin zabierze graczy do Polski lat 90., gdzie w niewielkiej miejscowości rozgrywają się przerażające wydarze..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Co oglądać w weekend - Netflix, Disney+, Amazon Prime, Apple TV+, SkyShowtime, kina",
+      "sourceUrl": "https://www.ppe.pl/publicystyka/435126/co-ogladac-w-weekend-netflix-disney-amazon-prime-apple-tv-skyshowtime-kina-5.html",
+      "publishedAt": "2026-12-03T21:30+01:00",
+      "summary": "Netflix stawia w tym tygodniu na nowe seriale: z jednej strony polityczny thriller, a z drugiej nową interpretację klasycznej powieści. Z drugim sezonem powraca lekko niedoceniany serial komediowy Apple TV+, a z kolei SkyShowtime stawia w tym tygodni...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/c13735516b848e8b829a/c13735516b848e8b829a.jpg",
+      "articleSlug": "b7f37ec19370",
+      "articleBody": "Netflix stawia w tym tygodniu na nowe seriale: z jednej strony polityczny thriller, a z drugiej nową interpretację klasycznej powieści. Z drugim sezonem powraca lekko niedoceniany serial komediowy Apple TV+, a z kolei SkyShowtime stawia w tym tygodni..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Jeden z najstraszniejszych FPS-ów lat 90. powraca! Twórcy odświeżą legendarną grę z PS1",
+      "sourceUrl": "https://www.ppe.pl/news/435473/jeden-z-najstraszniejszych-fps-ow-lat-90-powraca-tworcy-odswieza-legendarna-gre-z-ps1.html",
+      "publishedAt": "2026-12-03T21:25+01:00",
+      "summary": "Nightdive Studios ponownie sięga po klasykę i tym razem przygotowuje prawdziwą niespodziankę dla fanów horrorów. Studio odpowiedzialne za przywracanie do życia kultowych produkcji zapowiedziało odświeżenie strzelanki, która w latach 90. potra...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/a2f2627d506959eb2b32/a2f2627d506959eb2b32.jpg",
+      "articleSlug": "05b7662af166",
+      "articleBody": "Nightdive Studios ponownie sięga po klasykę i tym razem przygotowuje prawdziwą niespodziankę dla fanów horrorów. Studio odpowiedzialne za przywracanie do życia kultowych produkcji zapowiedziało odświeżenie strzelanki, która w latach 90. potra..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Prawie 4000 zł za kurtkę i 62 zł za „darmową mapę”. Nowe ubrania i gadżety dla fanów GTA 6",
+      "sourceUrl": "https://www.ppe.pl/news/435451/prawie-4000-zl-za-kurtke-i-62-zl-za-darmowa-mape-nowe-ubrania-i-gadzety-dla-fanow-gta-6.html",
+      "publishedAt": "2026-12-03T21:20+01:00",
+      "summary": "Rockstar Games doskonale wie, jak wykorzystać ogromną popularność GTA 6. Firma właśnie rozbudowała swój oficjalny sklep o kolejne ubrania i gadżety inspirowane najnowszą odsłoną serii, ale niektóre ceny mogą przyprawić graczy o zawrót g�...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/eab04699f237a74ca3c1/eab04699f237a74ca3c1.jpg",
+      "articleSlug": "e808ea1dfbb9",
+      "articleBody": "Rockstar Games doskonale wie, jak wykorzystać ogromną popularność GTA 6. Firma właśnie rozbudowała swój oficjalny sklep o kolejne ubrania i gadżety inspirowane najnowszą odsłoną serii, ale niektóre ceny mogą przyprawić graczy o zawrót g�..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Preorder LEGO ICONS Diuna Szej-Hulud czerw pustyni za 551,90 zł (możliwe 511,90 zł przy cenie kat. 669,99 zł) na Allegro",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/preorder-lego-icons-diuna-szej-hulud-czerw-pustyni-za-55190-zl-mozliwe-51190-zl-przy-cenie-kat-66999-zl-na-allegro/",
+      "publishedAt": "2026-12-03T21:15+01:00",
+      "summary": "Początkiem przyszłego roku na rynek trafi zestaw LEGO ICONS 11392 Diuna: Szej-Hulud — czerw pustyni z Arrakis. Już teraz możecie złożyć na niego preorder w dużo niższej cenie, niż wynosi oficjalna kwota w sklepie LEGO. Na Allegro zamówienia przyjmowane są już za 551,90 zł, a jeśli nie użyliście jeszcze kodu rabatowego PREZENT, możecie liczyć na dodatkowe 40 zł zniżki. Zestaw składa się z 1837 elementów. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/LEGO-Icons-11392-Diuna-Szej-Hulud-czerw-pustyni-z-Arrakis-logo-224x224.jpg",
+      "articleSlug": "84e951081954",
+      "articleBody": "Początkiem przyszłego roku na rynek trafi zestaw LEGO ICONS 11392 Diuna: Szej-Hulud — czerw pustyni z Arrakis. Już teraz możecie złożyć na niego preorder w dużo niższej cenie, niż wynosi oficjalna kwota w sklepie LEGO. Na Allegro zamówienia przyjmowane są już za 551,90 zł, a jeśli nie użyliście jeszcze kodu rabatowego PREZENT, możecie liczyć na dodatkowe 40 zł zniżki. Zestaw składa się z 1837 elementów. Czytaj więcej »"
     },
     {
       "sourceName": "Łowcy Gier",
@@ -243,105 +342,6 @@
       "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/iron-man-2913.jpg",
       "articleSlug": "6d6e91d7ab33",
       "articleBody": "Po 4 latach od zapowiedzi udostępniono pierwszy trailer Iron Mana."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "EA Motive ujawnia pierwsze szczegóły fabuły i rozgrywki Marvel's Iron Man. Gra ma spełnić marzenia fanów",
-      "sourceUrl": "https://www.ppe.pl/news/435445/ea-motive-ujawnia-pierwsze-szczegoly-fabuly-i-rozgrywki-marvel-s-iron-man-gra-ma-spelnic-marzenia-fanow.html",
-      "publishedAt": "2026-12-03T18:02+01:00",
-      "summary": "Marvel's Iron Man żyje i wygląda na to, że ma się dobrze. EA Motive nie tylko podzieliło się pierwszym oficjalnym materiałem ukazującym grę w akcji, ale też kilkoma ciekawymi informacjami.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/9b8f635284345bd2e395/9b8f635284345bd2e395.jpg",
-      "articleSlug": "17c7391d05b1",
-      "articleBody": "Marvel's Iron Man żyje i wygląda na to, że ma się dobrze. EA Motive nie tylko podzieliło się pierwszym oficjalnym materiałem ukazującym grę w akcji, ale też kilkoma ciekawymi informacjami."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Premiera wyczekiwanego dodatku do polskiego hitu science fiction. Cena Cronos: Lazarus jest zaskakująco niska [Aktualizacja]",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/ujawniono-date-premiery-wyczekiwanego-dodatku-do-polskiego-hitu-s/zc3212d",
-      "publishedAt": "2026-12-03T17:55+01:00",
-      "summary": "Bloober Team wypuściło Cronos: Lazarus. Fabularne rozszerzenie „jedynki” jest dostępne w dość niskiej cenie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/530899211.jpg",
-      "articleSlug": "7646335ddfee",
-      "articleBody": "Bloober Team wypuściło Cronos: Lazarus. Fabularne rozszerzenie „jedynki” jest dostępne w dość niskiej cenie."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "EA Motive zdradza, jak wygląda Marvel’s Iron Man w akcji. Premiera w przyszłym roku!",
-      "sourceUrl": "https://lowcygier.pl/aktualnosci/ea-motive-zdradza-jak-wyglada-marvels-iron-man-w-akcji-premiera-w-przyszlym-roku/",
-      "publishedAt": "2026-12-03T17:46+01:00",
-      "summary": "O istnieniu Marvel’s Iron Man po raz pierwszy usłyszeliśmy w 2023 r. Od tamtej pory panowała cisza, aż do wakacji tego roku, kiedy to wyciekły fragmenty gameplayu. Dziś w końcu dane nam było oficjalnie ujrzeć grę w akcji. Zwiastun zawierał krótkie elementy rozgrywki, a więc ujrzeliśmy, jak prezentuje się poruszanie, walka, czy kreacja poszczególnych postaci. Dzieło studia EA Motive zadebiutuje na PC oraz konsolach PlayStation 5 i Xbox Series X|S w przyszłym roku. Dzięki temu posiadacze sprzętu Sony będą mieli jeszcze okazję zakupić Marvel’s Iron Man w pudełku. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Marvels-Iron-Man-logo-224x224.jpg",
-      "articleSlug": "92fa50278341",
-      "articleBody": "O istnieniu Marvel’s Iron Man po raz pierwszy usłyszeliśmy w 2023 r. Od tamtej pory panowała cisza, aż do wakacji tego roku, kiedy to wyciekły fragmenty gameplayu. Dziś w końcu dane nam było oficjalnie ujrzeć grę w akcji. Zwiastun zawierał krótkie elementy rozgrywki, a więc ujrzeliśmy, jak prezentuje się poruszanie, walka, czy kreacja poszczególnych postaci. Dzieło studia EA Motive zadebiutuje na PC oraz konsolach PlayStation 5 i Xbox Series X|S w przyszłym roku. Dzięki temu posiadacze sprzętu Sony będą mieli jeszcze okazję zakupić Marvel’s Iron Man w pudełku. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Gothic 3 dostało zupełnie nowy silnik! Ray Tracing, DLSS i nowoczesna grafika po 20 latach",
-      "sourceUrl": "https://www.ppe.pl/news/435432/gothic-3-dostalo-zupelnie-nowy-silnik-ray-tracing-dlss-i-nowoczesna-grafika-po-20-latach.html",
-      "publishedAt": "2026-12-03T17:44+01:00",
-      "summary": "Dwadzieścia lat po premierze Gothic 3 otrzymało jedną z najbardziej ambitnych fanowskich modyfikacji w swojej historii.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/8823c0c59597b042561a/8823c0c59597b042561a.jpg",
-      "articleSlug": "477a3212e6c7",
-      "articleBody": "Dwadzieścia lat po premierze Gothic 3 otrzymało jedną z najbardziej ambitnych fanowskich modyfikacji w swojej historii."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Tajemnicze gry PC za darmo powracają do Epic Games. Świąteczne rozdawnictwo pełne niespodzianek",
-      "sourceUrl": "https://lowcygier.pl/darmowe/tajemnicze-gry-pc-za-darmo-powracaja-do-epic-games-swiateczne-rozdawnictwo-pelne-niespodzianek/",
-      "publishedAt": "2026-12-03T17:30+01:00",
-      "summary": "Udawajcie zaskoczonych! Co roku w okresie świątecznym w Epic Games Store rozpoczyna się świąteczne rozdawnictwo tajemniczych gier. Nie inaczej będzie i tym razem. Pierwsza z nich wpadnie w nasze ręce już za tydzień (10 grudnia). Na ten moment nie ujawniono jeszcze czy, zgodnie z tradycją, co dzień dostaniemy nową darmówkę, i tak przez dwa tygodnie, lecz można zakładać, że tak właśnie będzie. Prawdopodobnie termin ten to również dzień rozpoczęcia wielkiej wyprzedaży w sklepie. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Epic-Mystery-Game-logo-224x224.jpg",
-      "articleSlug": "b4121d762142",
-      "articleBody": "Udawajcie zaskoczonych! Co roku w okresie świątecznym w Epic Games Store rozpoczyna się świąteczne rozdawnictwo tajemniczych gier. Nie inaczej będzie i tym razem. Pierwsza z nich wpadnie w nasze ręce już za tydzień (10 grudnia). Na ten moment nie ujawniono jeszcze czy, zgodnie z tradycją, co dzień dostaniemy nową darmówkę, i tak przez dwa tygodnie, lecz można zakładać, że tak właśnie będzie. Prawdopodobnie termin ten to również dzień rozpoczęcia wielkiej wyprzedaży w sklepie. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Marvel's Iron Man oficjalnie nadlatuje. Mamy zwiastun, termin premiery i zapowiedź pełnej prezentacji",
-      "sourceUrl": "https://www.ppe.pl/news/435443/marvel-s-iron-man-oficjalnie-nadlatuje-mamy-zwiastun-termin-premiery-i-zapowiedz-pelnej-prezentacji.html",
-      "publishedAt": "2026-12-03T17:20+01:00",
-      "summary": "Doczekaliśmy się. EA Motive wreszcie jest gotowe, by zaprezentować światu grę Marvel's Iron Man.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/fcd067d311f40a896e41/fcd067d311f40a896e41.jpg",
-      "articleSlug": "ba7826231a8f",
-      "articleBody": "Doczekaliśmy się. EA Motive wreszcie jest gotowe, by zaprezentować światu grę Marvel's Iron Man."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Tak kręcono „Diunę 3”. Denis Villeneuve ujawnia kulisy zdjęć na pustyni",
-      "sourceUrl": "https://www.ppe.pl/news/435430/tak-krecono-diune-3-denis-villeneuve-ujawnia-kulisy-zdjec-na-pustyni.html",
-      "publishedAt": "2026-12-03T17:15+01:00",
-      "summary": "Denis Villeneuve zadbał o to, aby realizacja „Diuny: Części trzeciej” nie pozostawiła śladów w naturalnym środowisku.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/ecbe26ecc7c2134af0d6/ecbe26ecc7c2134af0d6.jpg",
-      "articleSlug": "81796fb44324",
-      "articleBody": "Denis Villeneuve zadbał o to, aby realizacja „Diuny: Części trzeciej” nie pozostawiła śladów w naturalnym środowisku."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "To już pewne, za tydzień zobaczymy Wiedźmina 4 w akcji. CD Projekt Red potwierdza nowy materiał na The Game Awards 2026",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/to-juz-pewne-za-tydzien-zobaczymy-wiedzmina-4-w-akcji-cd-projekt/z332581",
-      "publishedAt": "2026-12-03T17:14+01:00",
-      "summary": "Na nadciągającej gali The Game Awards 2026 niemal na pewno zobaczymy nowe materiały z Wiedźmina 4, a być może także Pieśni przeszłości. Geoff Keighley i CD Projekt Red nakręcają graczy.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534010271.jpg",
-      "articleSlug": "a3cb01722012",
-      "articleBody": "Na nadciągającej gali The Game Awards 2026 niemal na pewno zobaczymy nowe materiały z Wiedźmina 4, a być może także Pieśni przeszłości. Geoff Keighley i CD Projekt Red nakręcają graczy."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Test telewizora Samsung OLED 42S90F - czyli jak po latach wróciłem na kanapę [KONKURS SAMSUNG]",
-      "sourceUrl": "https://www.ppe.pl/publicystyka/435436/test-telewizora-samsung-oled-42s90f-czyli-jak-po-latach-wrocilem-na-kanape-konkurs-samsung.html",
-      "publishedAt": "2026-12-03T17:05+01:00",
-      "summary": "Jeszcze niedawno byłem przekonany, że mój 42-calowy Philips zostanie ze mną do końca świata. Ma już 16 lat i jest ze mną od czasów PS3. Z pragmatycznego punktu widzenia nie było większego powodu, żeby go wymieniać. Nie sprawiał problemów,...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/aa9142a4a0a8043076d8/aa9142a4a0a8043076d8.jpg",
-      "articleSlug": "511deae3d8ed",
-      "articleBody": "Jeszcze niedawno byłem przekonany, że mój 42-calowy Philips zostanie ze mną do końca świata. Ma już 16 lat i jest ze mną od czasów PS3. Z pragmatycznego punktu widzenia nie było większego powodu, żeby go wymieniać. Nie sprawiał problemów,..."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -529,5 +529,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "d03cfd2604e72ad158cfd8de7c7f5845db40dd528a1c153a87fec920c7af6469"
+  "editorialHash": "0f0368aad7f11559bce19391901ed3670a68b02ea6e9500df42c7ded2ae229de"
 }
