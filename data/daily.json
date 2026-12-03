@@ -1,18 +1,29 @@
 {
   "status": "rss-only",
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T05:01+01:00",
+  "updatedAt": "2026-12-03T06:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Świat wita PlayStation Vita, wielkie gwiezdnowojenne MMO oraz pożegnanie twórców Stalkera. Co działo się w grudniu 15 lat temu? [RetroKalendarium]",
-    "summary": "Przypomnijmy sobie, jakie informacje i wydarzenia budziły nasze emocje dokładnie 15 lat temu.",
-    "sourceUrl": "https://cdaction.pl/retro/swiat-wita-playstation-vita-wielkie-gwiezdnowojenne-mmo-oraz-pozegnanie-tworcow-stalkera-co-dzialo-sie-w-grudniu-15-lat-temu-retrokalendarium/",
-    "articleSlug": "820e8cd8ab09",
-    "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/old_republic-1260x709.webp"
+    "title": "Nowy James Bond „narodził się w tej serii”. Wszystkie 5 filmów z Robertem Pattinsonem już dostępnych",
+    "summary": "Robert Pattinson ma przed sobą kolejne wielkie wyzwania. Aktor udowodnił już, że potrafi odnaleźć się w wymagających rolach, ale dla milionów widzów na całym świecie pozostanie przede wszystkim bohaterem pewnej kultowej sagi. To właśnie ta...",
+    "sourceUrl": "https://www.ppe.pl/news/435325/nowy-james-bond-narodzil-sie-w-tej-serii-wszystkie-5-filmow-z-robertem-pattinsonem-juz-dostepnych.html",
+    "articleSlug": "cf2a46dd9317",
+    "imageUrl": "https://pliki.ppe.pl/storage/f33585c4d480d21f6cef/f33585c4d480d21f6cef.webp"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Nowy James Bond „narodził się w tej serii”. Wszystkie 5 filmów z Robertem Pattinsonem już dostępnych",
+      "sourceUrl": "https://www.ppe.pl/news/435325/nowy-james-bond-narodzil-sie-w-tej-serii-wszystkie-5-filmow-z-robertem-pattinsonem-juz-dostepnych.html",
+      "publishedAt": "2026-12-03T05:43+01:00",
+      "summary": "Robert Pattinson ma przed sobą kolejne wielkie wyzwania. Aktor udowodnił już, że potrafi odnaleźć się w wymagających rolach, ale dla milionów widzów na całym świecie pozostanie przede wszystkim bohaterem pewnej kultowej sagi. To właśnie ta...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/f33585c4d480d21f6cef/f33585c4d480d21f6cef.webp",
+      "articleSlug": "cf2a46dd9317",
+      "articleBody": "Robert Pattinson ma przed sobą kolejne wielkie wyzwania. Aktor udowodnił już, że potrafi odnaleźć się w wymagających rolach, ale dla milionów widzów na całym świecie pozostanie przede wszystkim bohaterem pewnej kultowej sagi. To właśnie ta..."
+    },
     {
       "sourceName": "CD-Action",
       "title": "Świat wita PlayStation Vita, wielkie gwiezdnowojenne MMO oraz pożegnanie twórców Stalkera. Co działo się w grudniu 15 lat temu? [RetroKalendarium]",
@@ -296,7 +307,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -304,7 +315,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -312,7 +323,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -320,7 +331,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -339,7 +350,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -349,7 +360,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -387,7 +398,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -475,5 +486,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "91569687512a1d22e020e4f98ef3aec0cd642cd808901cb1a705b36bfe8bc8e7"
+  "editorialHash": "75a83a1cc9585127dee4ca36b2041fc703d3785c80a5338e2e09399723b58a3a"
 }
