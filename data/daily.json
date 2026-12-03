@@ -1,18 +1,51 @@
 {
   "status": "rss-only",
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T19:01+01:00",
+  "updatedAt": "2026-12-03T20:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "W ramach walki o 200 milionów dolarów twórcy po cichu usunęli z gry kontrowersyjną misję. Gracze MindsEye zachowali jednak czujność",
-    "summary": "Z MindsEye po cichu usunięto kontrowersyjną misję Blacklisted. Niewykluczone, że decyzja twórców gry ma związek z wielomilionową batalią sądową z youtuberem Cyberboiem.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/w-ramach-walki-o-200-milionow-dolarow-tworcy-po-cichu-usuneli-z-g/z532583",
-    "articleSlug": "7ab5906216c5",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/534019536.jpg"
+    "title": "Legendarna seria została uratowana i trafiła w ręce weteranów strzelanek. Activision chce stworzyć „najlepsze Halo w historii”",
+    "summary": "Activision przejmuje kolejne studio i powierza mu przyszłość marki Halo. Wydawca ma ambitne plany wobec kultowej serii, a przy okazji udało mu się zażegnać widmo strajku pracowników.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/legendarna-seria-zostala-uratowana-i-trafila-w-rece-weteranow-str/z732585",
+    "articleSlug": "8a97c0d4b4b4",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/534022896.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "Legendarna seria została uratowana i trafiła w ręce weteranów strzelanek. Activision chce stworzyć „najlepsze Halo w historii”",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/legendarna-seria-zostala-uratowana-i-trafila-w-rece-weteranow-str/z732585",
+      "publishedAt": "2026-12-03T20:42+01:00",
+      "summary": "Activision przejmuje kolejne studio i powierza mu przyszłość marki Halo. Wydawca ma ambitne plany wobec kultowej serii, a przy okazji udało mu się zażegnać widmo strajku pracowników.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534022896.jpg",
+      "articleSlug": "8a97c0d4b4b4",
+      "articleBody": "Activision przejmuje kolejne studio i powierza mu przyszłość marki Halo. Wydawca ma ambitne plany wobec kultowej serii, a przy okazji udało mu się zażegnać widmo strajku pracowników."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "2 tygodnie po premierze GTA 6 przebija niesamowitą barierę i ani myśli się zatrzymać. Rockstar ujawnił, ilu NPC zamieszkuje Leonidę",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/2-tygodnie-po-premierze-gta-6-przebija-niesamowita-bariere-i-ani/z632584",
+      "publishedAt": "2026-12-03T20:25+01:00",
+      "summary": "GTA 6 przekroczyło ponoć kolejną finansową granicę, a Sony ma szczególne powody do świętowania. Rockstar zdradził również, jak wiele pracy włożono w zaludnienie i wypełnienie świata gry.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534021873.jpg",
+      "articleSlug": "48e2bd87a2dc",
+      "articleBody": "GTA 6 przekroczyło ponoć kolejną finansową granicę, a Sony ma szczególne powody do świętowania. Rockstar zdradził również, jak wiele pracy włożono w zaludnienie i wypełnienie świata gry."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Ubisoft ma wielki plan na Raymana. Najpierw jednak ważny test, czyli premiera Rayman Legends Retold [Aktualizacja]",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/ubisoft-ma-wielki-plan-na-raymana-najpierw-jednak-wazny-test-3-gr/z5324e7",
+      "publishedAt": "2026-12-03T20:10+01:00",
+      "summary": "Tuż przed premierą Rayman Legends Retold firma Ubisoft odsłoniła karty dotyczące długofalowej strategii rozwoju swojej kultowej platformówki. Zobaczymy, jak wpłynie na nie dzisiejszy debiut gry.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533733212.jpg",
+      "articleSlug": "e1f6bd108a6c",
+      "articleBody": "Tuż przed premierą Rayman Legends Retold firma Ubisoft odsłoniła karty dotyczące długofalowej strategii rozwoju swojej kultowej platformówki. Zobaczymy, jak wpłynie na nie dzisiejszy debiut gry."
+    },
     {
       "sourceName": "GRY-Online",
       "title": "W ramach walki o 200 milionów dolarów twórcy po cichu usunęli z gry kontrowersyjną misję. Gracze MindsEye zachowali jednak czujność",
@@ -25,6 +58,28 @@
       "articleBody": "Z MindsEye po cichu usunięto kontrowersyjną misję Blacklisted. Niewykluczone, że decyzja twórców gry ma związek z wielomilionową batalią sądową z youtuberem Cyberboiem."
     },
     {
+      "sourceName": "Łowcy Gier",
+      "title": "Grudzień z Amazon Luna. Dziś Warhammer 40,000 Space Marine za darmo. Wracają kody do GOG!",
+      "sourceUrl": "https://lowcygier.pl/subskrypcje/grudzien-z-amazon-luna-dzis-warhammer-40000-space-marine-za-darmo-wracaja-kody-do-gog/",
+      "publishedAt": "2026-12-03T19:35+01:00",
+      "summary": "Amazon zdradził nam właśnie, co zaoferuje graczom w ostatnim miesiącu tego roku. Lista darmowych gier Prime Gaming nie jest zbyt długa, ale wiele osób z pewnością ucieszy się z faktu, iż w rozpisce znów pojawił się tytuł, który będzie można przypisać do konta GOG. Po więcej szczegółów zapraszamy do dalszej części wpisu. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/05/warhammer-space-marine-40000-master-crafted-edition-miniaturka-224x224.jpg",
+      "articleSlug": "e76494e7f775",
+      "articleBody": "Amazon zdradził nam właśnie, co zaoferuje graczom w ostatnim miesiącu tego roku. Lista darmowych gier Prime Gaming nie jest zbyt długa, ale wiele osób z pewnością ucieszy się z faktu, iż w rozpisce znów pojawił się tytuł, który będzie można przypisać do konta GOG. Po więcej szczegółów zapraszamy do dalszej części wpisu. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "GTA 6 trafi do Biblioteki Narodowej w Paryżu. Rockstar przekaże bezcenne archiwum gry",
+      "sourceUrl": "https://www.ppe.pl/news/435454/gta-6-trafi-do-biblioteki-narodowej-w-paryzu-rockstar-przekaze-bezcenne-archiwum-gry.html",
+      "publishedAt": "2026-12-03T19:28+01:00",
+      "summary": "Rockstar Games przekazało Bibliotece Narodowej Francji (BnF) w Paryżu część cyfrowych archiwów związanych z powstawaniem „Grand Theft Auto VI”. Zbiór obejmuje niepublikowane wcześniej materiały dokumentujące proces twórczy, w tym szkice,...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/e31d3bf23c0e6e1c83b2/e31d3bf23c0e6e1c83b2.jpg",
+      "articleSlug": "7f0408624667",
+      "articleBody": "Rockstar Games przekazało Bibliotece Narodowej Francji (BnF) w Paryżu część cyfrowych archiwów związanych z powstawaniem „Grand Theft Auto VI”. Zbiór obejmuje niepublikowane wcześniej materiały dokumentujące proces twórczy, w tym szkice,..."
+    },
+    {
       "sourceName": "GRY-Online",
       "title": "Próbował przenieść GTA 6 na PC. Miał zostać aresztowany, bo naciągnął giganta AI na 600 tysięcy dolarów",
       "sourceUrl": "https://www.gry-online.pl/newsroom/probowal-przeniesc-gta-6-na-pc-mial-zostac-aresztowany-bo-naciagn/z432582",
@@ -34,6 +89,28 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/534018040.jpg",
       "articleSlug": "94df792d635f",
       "articleBody": "Problemy dosięgnęły kolejny nieoficjalny port GTA 6 na PC. Twórca Leonida Legacy miał zostać aresztowany za korzystanie z exploita Claude.ai, generującego szkody na kwotę 600 tysięcy dolarów."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Wiedźmin 4 już w przyszłym tygodniu. Na The Game Awards zobaczymy kolejny zwiastun wyczekiwanej gry",
+      "sourceUrl": "https://cdaction.pl/newsy/wiedzmin-4-juz-w-przyszlym-tygodniu-na-the-game-awards-zobaczymy-kolejny-zwiastun-wyczekiwanej-gry/",
+      "publishedAt": "2026-12-03T19:15+01:00",
+      "summary": "Do premiery jeszcze daleko, ale w tej kwestii może uratuje nas dodatek do Wiedźmina 3.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/wiedzmin-4-1991.jpg",
+      "articleSlug": "67f8f7e4f3ca",
+      "articleBody": "Do premiery jeszcze daleko, ale w tej kwestii może uratuje nas dodatek do Wiedźmina 3."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Bot AI może już nie udawać twojego kumpla z drużyny. Unia wprowadza nowe prawo",
+      "sourceUrl": "https://cdaction.pl/newsy/bot-ai-moze-juz-nie-udawac-twojego-kumpla-z-druzyny-unia-wprowadza-nowe-prawo/",
+      "publishedAt": "2026-12-03T18:59+01:00",
+      "summary": "Jest pan aresztowany, panie bocie.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/uniaeuropejska.jpg",
+      "articleSlug": "2bebb537840e",
+      "articleBody": "Jest pan aresztowany, panie bocie."
     },
     {
       "sourceName": "Łowcy Gier",
@@ -265,83 +342,6 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/samsung-odyssey-g9-2b-224x224.jpg",
       "articleSlug": "181c571d6320",
       "articleBody": "Zakrzywiony, ultrapanoramiczny Samsung Odyssey G9 S49DG910SUX G91SD, pojawił się w promocyjnej cenie w ofercie sklepu x-kom. Model z zakrzywioną matrycą QD-OLED o przekątnej 49 cali, proporcjach 32:9, regulacji wysokości i kąta nachylenia, czy też wsparciu dla AMD FreeSync Premium Pro i G-Sync, kosztuje 2999 złotych. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "LEGO SMART Play trafia do sprzedaży w Polsce! Nowy zestaw pozwoli ożywić samolot czy ciężarówkę",
-      "sourceUrl": "https://www.ppe.pl/news/435429/lego-smart-play-trafia-do-sprzedazy-w-polsce-nowy-zestaw-pozwoli-ozywic-samolot-czy-ciezarowke.html",
-      "publishedAt": "2026-12-03T16:44+01:00",
-      "summary": "Grupa LEGO zaprezentowała dwa nowe produkty z linii SMART Play, które rozszerzą możliwości interaktywnej zabawy. Najważniejsza wiadomość dla fanów jest taka, że po raz pierwszy SMART klocek LEGO będzie można kupić również osobno.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/b77d155d7ec540d0f6ba/b77d155d7ec540d0f6ba.jpg",
-      "articleSlug": "48087862d487",
-      "articleBody": "Grupa LEGO zaprezentowała dwa nowe produkty z linii SMART Play, które rozszerzą możliwości interaktywnej zabawy. Najważniejsza wiadomość dla fanów jest taka, że po raz pierwszy SMART klocek LEGO będzie można kupić również osobno."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Sony poszerza zasięg PlayStation Link. Technologia trafi na nowe urządzenia – pierwsze jest już dostępne",
-      "sourceUrl": "https://www.ppe.pl/news/435439/sony-poszerza-zasieg-playstation-link-technologia-trafi-na-nowe-urzadzenia-pierwsze-jest-juz-dostepne.html",
-      "publishedAt": "2026-12-03T16:31+01:00",
-      "summary": "Sony nie zapomniało o swojej autorskiej technologii bezstratnego połączenia bezprzewodowego. Po 3 latach od premiery PlayStation Link zostanie udostępnione na kolejnych sprzętach od firm partnerskich.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/875666f40467927a8c03/875666f40467927a8c03.webp",
-      "articleSlug": "1d11356d3c9d",
-      "articleBody": "Sony nie zapomniało o swojej autorskiej technologii bezstratnego połączenia bezprzewodowego. Po 3 latach od premiery PlayStation Link zostanie udostępnione na kolejnych sprzętach od firm partnerskich."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "103-letnia Japonka bierze udział w turnieju Tekkena 8. „Nawet jeśli przegram, to będzie to dobra zabawa”",
-      "sourceUrl": "https://cdaction.pl/newsy/103-letnia-japonka-bierze-udzial-w-turnieju-tekkena-8-nawet-jesli-przegram-to-bedzie-to-dobra-zabawa/",
-      "publishedAt": "2026-12-03T16:30+01:00",
-      "summary": "Godne podziwu to mało powiedziane.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Tekken-8-103-latka.jpg",
-      "articleSlug": "8a1df2fc8e05",
-      "articleBody": "Godne podziwu to mało powiedziane."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Vought Rising już niebawem na Prime Video! Zobacz jak Soldier Boy i Stormfront wracają w nowej odsłonie",
-      "sourceUrl": "https://www.ppe.pl/news/435426/vought-rising-juz-niebawem-na-prime-video-zobacz-jak-soldier-boy-i-stormfront-wracaja-w-nowej-odslonie.html",
-      "publishedAt": "2026-12-03T16:16+01:00",
-      "summary": "Uniwersum „The Boys” nie zniknie z Prime Video po zakończeniu głównej serii.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/c249a825861a09044dcb/c249a825861a09044dcb.avif",
-      "articleSlug": "2528133c25c4",
-      "articleBody": "Uniwersum „The Boys” nie zniknie z Prime Video po zakończeniu głównej serii."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Zgarnij 50 zł rabatu przy zakupie za min. 400 zł w MediaMarkt! Polecane zestawy gier Nintendo Switch 2",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/zgarnij-50-zl-rabatu-przy-zakupie-za-min-400-zl-w-mediamarkt-polecane-zestawy-gier-nintendo-switch-2/",
-      "publishedAt": "2026-12-03T16:07+01:00",
-      "summary": "Rozpoczęła się nowa promocja w MediaMarkt, która pozwoli Wam na dodatkowe oszczędności, jeśli decydujecie się na zakupy za co najmniej 400 zł. Możecie w ten sposób obniżyć koszt o 50 zł, które otrzymacie jako rabat w koszyku. To moment, w którym warto przyjrzeć się grom na Nintendo Switch 2, zwłaszcza, że zbliżają się Mikołajki i Gwiazdka, czyli czas prezentów. W dalszej części wpisu znajdziecie przykładowe, przygotowane przez nas zestawy. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/media-markt-50-za-400-switch-2-gry-grudzien-2026-1b-224x224.jpg",
-      "articleSlug": "783029daa020",
-      "articleBody": "Rozpoczęła się nowa promocja w MediaMarkt, która pozwoli Wam na dodatkowe oszczędności, jeśli decydujecie się na zakupy za co najmniej 400 zł. Możecie w ten sposób obniżyć koszt o 50 zł, które otrzymacie jako rabat w koszyku. To moment, w którym warto przyjrzeć się grom na Nintendo Switch 2, zwłaszcza, że zbliżają się Mikołajki i Gwiazdka, czyli czas prezentów. W dalszej części wpisu znajdziecie przykładowe, przygotowane przez nas zestawy. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "To największe filmowe hity, które zdeklasowały konkurencję w 2026 roku. Spędziły setki dni w top 10 w streamingu",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/to-najwieksze-filmowe-hity-ktore-zdeklasowaly-konkurencje-w-2026/z532574",
-      "publishedAt": "2026-12-03T16:02+01:00",
-      "summary": "Pojawiają się pierwsze podsumowania 2026 roku. Z jednego z nich dowiedzieliśmy się, po które filmy widzowie najchętniej sięgali w streamingu.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533998684.jpg",
-      "articleSlug": "121bdb91ae16",
-      "articleBody": "Pojawiają się pierwsze podsumowania 2026 roku. Z jednego z nich dowiedzieliśmy się, po które filmy widzowie najchętniej sięgali w streamingu."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Świetna promocja na niemal wyprzedane Indiana Jones i Wielki Krąg na PS5! Grę w pudełku kupicie za 209,99 zł w Media Expert",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/swietna-promocja-na-niemal-wyprzedane-indiana-jones-i-wielki-krag-na-ps5-gre-w-pudelku-kupicie-za-20999-zl-w-media-expert/",
-      "publishedAt": "2026-12-03T15:58+01:00",
-      "summary": "Trudno dostępne w rozsądnej cenie Indiana Jones i Wielki Krąg, pojawiło się w ofercie sklepu Media Expert. Promocja na pudełkowe wydanie gry studia Machinegames to już duża rzadkość, więc bardziej naszym zdaniem warto dorzucić do swojej kolekcji fizyczną kopię pierwszoosobowej przygodówki. Zapłacicie za nią 209,99 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/03/indiana-jones-i-wielki-krag-ps5-miniaturka-224x224.jpg",
-      "articleSlug": "f43b3f4cfa33",
-      "articleBody": "Trudno dostępne w rozsądnej cenie Indiana Jones i Wielki Krąg, pojawiło się w ofercie sklepu Media Expert. Promocja na pudełkowe wydanie gry studia Machinegames to już duża rzadkość, więc bardziej naszym zdaniem warto dorzucić do swojej kolekcji fizyczną kopię pierwszoosobowej przygodówki. Zapłacicie za nią 209,99 zł. Czytaj więcej »"
     }
   ],
   "indie": [
@@ -450,8 +450,7 @@
       "platform": "PC, PlayStation 5, Xbox Series X|S, Nintendo Switch 2",
       "status": "confirmed",
       "note": "Przygodówka z otwartym światem inspirowanym północną Szwecją. Wydawca Knights Peak i studio Windup potwierdzają 1 grudnia; gra zaoferuje tryb solo i kooperację.",
-      "sourceUrl": "https://www.gamespress.com/pt/Hela-of-Mice-Magic-will-enchant-players-worldwide-on-December-1st-2026",
-      "summary": "Press releases and assets from across the games industry - screenshots, videos, logos, packshots, artwork, PR contacts, release dates"
+      "sourceUrl": "https://www.gamespress.com/pt/Hela-of-Mice-Magic-will-enchant-players-worldwide-on-December-1st-2026"
     }
   ],
   "cinema": [
@@ -530,5 +529,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "6d3ce918e84de7a998cf2c54de2c3aec617c772b17bc3728360a37ffc917e25b"
+  "editorialHash": "d03cfd2604e72ad158cfd8de7c7f5845db40dd528a1c153a87fec920c7af6469"
 }
