@@ -1,18 +1,73 @@
 {
   "status": "rss-only",
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T14:01+01:00",
+  "updatedAt": "2026-12-03T15:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Zmiana warty na Steamie. GeForce RTX 5070 wyprzedził kultowego RTX 3060, ale gracze nadal najczęściej korzystają z 8 GB VRAM",
-    "summary": "RTX 5070 stał się najpopularniejszym modelem wśród kart graficznych na Steamie. Zepchnął z pierwszego miejsca RTX-a 3060, a Valve prawdopodobnie zmieniło metodę kategoryzacji danych dotyczących pamięci VRAM.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/zmiana-warty-na-steamie-geforce-rtx-5070-wyprzedzil-kultowego-rtx/za32579",
-    "articleSlug": "bfcd6bc853cb",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/534001101.jpg"
+    "title": "Cronos: Lazarus - recenzja dodatku do gry. Szybszy, nastawiony na akcję origin story",
+    "summary": "Zanim został Opiekunem, Przepatrywacz siedział w swojej bazie, starając się przywrócić do życia - czegoś, co efektywnie można by nazwać życiem - swoją ukochaną. W Cronos: Lazarus, gracz przekona się na własnej skórze, jak doszło do prze...",
+    "sourceUrl": "https://www.ppe.pl/recenzje/435418/cronos-lazarus-recenzja-dodatku-do-gry-szybszy-nastawiony-na-akcje-origin-story.html",
+    "articleSlug": "b729f8ffbd62",
+    "imageUrl": "https://pliki.ppe.pl/storage/0961b515d38d46487a02/0961b515d38d46487a02.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Cronos: Lazarus - recenzja dodatku do gry. Szybszy, nastawiony na akcję origin story",
+      "sourceUrl": "https://www.ppe.pl/recenzje/435418/cronos-lazarus-recenzja-dodatku-do-gry-szybszy-nastawiony-na-akcje-origin-story.html",
+      "publishedAt": "2026-12-03T15:00+01:00",
+      "summary": "Zanim został Opiekunem, Przepatrywacz siedział w swojej bazie, starając się przywrócić do życia - czegoś, co efektywnie można by nazwać życiem - swoją ukochaną. W Cronos: Lazarus, gracz przekona się na własnej skórze, jak doszło do prze...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/0961b515d38d46487a02/0961b515d38d46487a02.jpg",
+      "articleSlug": "b729f8ffbd62",
+      "articleBody": "Zanim został Opiekunem, Przepatrywacz siedział w swojej bazie, starając się przywrócić do życia - czegoś, co efektywnie można by nazwać życiem - swoją ukochaną. W Cronos: Lazarus, gracz przekona się na własnej skórze, jak doszło do prze..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Recenzja Cronos Lazarus. Historia pełna niedopowiedzeń",
+      "sourceUrl": "https://lowcygier.pl/recenzje-gier/recenzja-cronos-lazarus-historia-pelna-niedopowiedzen/",
+      "publishedAt": "2026-12-03T15:00+01:00",
+      "summary": "Polski survival-horror osadzony w postapokaliptycznym Krakowie lat 80. ubiegłego wieku powraca, by poszerzyć swoją historię o pełnoprawny rozdział. Dla znawców oryginału powinna to być niezła zachęta na ponowną wycieczkę do Nowego Świtu. Ale czy na pewno? Przekonacie się o tym dzięki niniejszej recenzji. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Cronos-Lazarus-recenzja-logo-224x224.jpg",
+      "articleSlug": "bd710afdaa00",
+      "articleBody": "Polski survival-horror osadzony w postapokaliptycznym Krakowie lat 80. ubiegłego wieku powraca, by poszerzyć swoją historię o pełnoprawny rozdział. Dla znawców oryginału powinna to być niezła zachęta na ponowną wycieczkę do Nowego Świtu. Ale czy na pewno? Przekonacie się o tym dzięki niniejszej recenzji. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Rockstar wydał MAJĄTEK na prawa do muzyki w GTA 6. Konkurencja może jedynie pozazdrościć",
+      "sourceUrl": "https://www.ppe.pl/news/435422/rockstar-wydal-majatek-na-prawa-do-muzyki-w-gta-6-konkurencja-moze-jedynie-pozazdroscic.html",
+      "publishedAt": "2026-12-03T14:56+01:00",
+      "summary": "Rockstar Games miało przeznaczyć od 11 do 16 milionów dolarów na licencje muzyczne wykorzystane w GTA 6. Takie szacunki przedstawił serwis The Ankler, powołując się na rozmowy z przedstawicielami branży wydawniczej i rynku licencjonowania muzyki.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/1c7a72e5dd6736cc81fc/1c7a72e5dd6736cc81fc.jpg",
+      "articleSlug": "54d0f7e2b903",
+      "articleBody": "Rockstar Games miało przeznaczyć od 11 do 16 milionów dolarów na licencje muzyczne wykorzystane w GTA 6. Takie szacunki przedstawił serwis The Ankler, powołując się na rozmowy z przedstawicielami branży wydawniczej i rynku licencjonowania muzyki."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Powerbank Baseus EnerCore CR11 10000 mAh 45W z wbudowanym kablem USB-C za 79,99 zł (71 zł taniej) w Media Expert",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/powerbank-baseus-enercore-cr11-10000-mah-45w-z-wbudowanym-kablem-usb-c-za-7999-zl-71-zl-taniej-w-media-expert/",
+      "publishedAt": "2026-12-03T14:47+01:00",
+      "summary": "W sklepie Media Expert możecie znaleźć promocję Baseus EnerCore CR11. Korzystając z kodu rabatowego, powerbank o mocy 45W i pojemności 10000 mAh, będzie Was kosztował 79,99 zł. Urządzenie posiada zintegrowany, chowany kabel USB-C oraz port również tego typu. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/powerbank-baseus-enerfill-cr11-1b-224x224.jpg",
+      "articleSlug": "197c1d2c7cf1",
+      "articleBody": "W sklepie Media Expert możecie znaleźć promocję Baseus EnerCore CR11. Korzystając z kodu rabatowego, powerbank o mocy 45W i pojemności 10000 mAh, będzie Was kosztował 79,99 zł. Urządzenie posiada zintegrowany, chowany kabel USB-C oraz port również tego typu. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Apple nie radzi sobie z naprawami iPhone Duo. Użytkownicy zgłaszają nowe usterki",
+      "sourceUrl": "https://www.ppe.pl/news/435424/apple-nie-radzi-sobie-z-naprawami-iphone-duo-uzytkownicy-zglaszaja-nowe-usterki.html",
+      "publishedAt": "2026-12-03T14:42+01:00",
+      "summary": "Składany iPhone Duo zaczyna sprawiać Apple coraz więcej problemów. I to nie tylko użytkownikom.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/ee156a16008683eda1fb/ee156a16008683eda1fb.jpg",
+      "articleSlug": "d1d72e5f29ae",
+      "articleBody": "Składany iPhone Duo zaczyna sprawiać Apple coraz więcej problemów. I to nie tylko użytkownikom."
+    },
     {
       "sourceName": "GRY-Online",
       "title": "Zmiana warty na Steamie. GeForce RTX 5070 wyprzedził kultowego RTX 3060, ale gracze nadal najczęściej korzystają z 8 GB VRAM",
@@ -23,6 +78,28 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/534001101.jpg",
       "articleSlug": "bfcd6bc853cb",
       "articleBody": "RTX 5070 stał się najpopularniejszym modelem wśród kart graficznych na Steamie. Zepchnął z pierwszego miejsca RTX-a 3060, a Valve prawdopodobnie zmieniło metodę kategoryzacji danych dotyczących pamięci VRAM."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Dlaczego Kirby and the World Beyond zostało wydane na Game-Key Cardzie? Nintendo udziela mętnego wyjaśnienia",
+      "sourceUrl": "https://cdaction.pl/newsy/dlaczego-kirby-and-the-world-beyond-zostalo-wydane-na-game-key-cardzie-nintendo-udziela-metnego-wyjasnienia/",
+      "publishedAt": "2026-12-03T14:30+01:00",
+      "summary": "Jak odpowiedzieć, żeby nic nie powiedzieć.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/kirby-1260x708.jpg",
+      "articleSlug": "2bb4eb6c35d9",
+      "articleBody": "Jak odpowiedzieć, żeby nic nie powiedzieć."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "PlayStation Partner Awards 2026 rozdane! Sony wyróżniło największe hity ostatnich miesięcy",
+      "sourceUrl": "https://www.ppe.pl/news/435419/playstation-partner-awards-2026-rozdane-sony-wyroznilo-najwieksze-hity-ostatnich-miesiecy.html",
+      "publishedAt": "2026-12-03T14:30+01:00",
+      "summary": "Sony ogłosiło laureatów PlayStation Partner Awards 2026 Japan Asia, czyli corocznego wydarzenia wyróżniającego najważniejsze produkcje przygotowane przez studia z Japonii i pozostałych krajów Azji.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/ed5a5e16e8e74e52ffd0/ed5a5e16e8e74e52ffd0.webp",
+      "articleSlug": "fc9151dcaf1e",
+      "articleBody": "Sony ogłosiło laureatów PlayStation Partner Awards 2026 Japan Asia, czyli corocznego wydarzenia wyróżniającego najważniejsze produkcje przygotowane przez studia z Japonii i pozostałych krajów Azji."
     },
     {
       "sourceName": "GRY-Online",
@@ -36,6 +113,28 @@
       "articleBody": "Fan Hitmana postanowił sprawdzić, jak wielkim wyzwaniem będzie ukończenie GTA 6 praktycznie bez zabójstw."
     },
     {
+      "sourceName": "Łowcy Gier",
+      "title": "Płyta winylowa Linkin Park – Hybrid Theory za 73 zł w Amazon PL",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/plyta-winylowa-linkin-park-hybrid-theory-za-73-zl-w-amazon-pl/",
+      "publishedAt": "2026-12-03T14:19+01:00",
+      "summary": "W polskim oddziale sklepu Amazon możecie kupić taniej debiutancki album Linkin Park taniej. Płyta winylowa Hybrid Theory, z takimi hitami jak In The End, czy też Crawling, kosztuje teraz 73,19 zł. Jeśli jesteście w trakcie uzupełniania swojej kolekcji winyli bądź też chcecie komuś sprawić fajny prezent, oferta naszym zdaniem jest warta rozważenia. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/linkin-park-hybrid-theory-2b-224x224.jpg",
+      "articleSlug": "e6e5cc135a83",
+      "articleBody": "W polskim oddziale sklepu Amazon możecie kupić taniej debiutancki album Linkin Park taniej. Płyta winylowa Hybrid Theory, z takimi hitami jak In The End, czy też Crawling, kosztuje teraz 73,19 zł. Jeśli jesteście w trakcie uzupełniania swojej kolekcji winyli bądź też chcecie komuś sprawić fajny prezent, oferta naszym zdaniem jest warta rozważenia. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "GTA 6 na PS5 może działać nawet w 120 FPS. Nowa technologia generowania klatek robi różnicę",
+      "sourceUrl": "https://www.ppe.pl/news/435417/gta-6-na-ps5-moze-dzialac-nawet-w-120-fps-nowa-technologia-generowania-klatek-robi-roznice.html",
+      "publishedAt": "2026-12-03T14:15+01:00",
+      "summary": "Modderzy nie przestają eksperymentować z GTA 6 na PlayStation 5 i PS5 Pro. Rozwijana przez społeczność technologia natywnego generowania klatek otrzyma kolejną aktualizację, która pozwoli jeszcze mocniej ingerować w płynność rozgrywki.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/c051cd305661da48c837/c051cd305661da48c837.jpg",
+      "articleSlug": "32507fc19700",
+      "articleBody": "Modderzy nie przestają eksperymentować z GTA 6 na PlayStation 5 i PS5 Pro. Rozwijana przez społeczność technologia natywnego generowania klatek otrzyma kolejną aktualizację, która pozwoli jeszcze mocniej ingerować w płynność rozgrywki."
+    },
+    {
       "sourceName": "GRY-Online",
       "title": "Nowy projekt twórców Elden Ring ma połączyć Dark Souls z mechami. Pierwsze nieoficjalne szczegóły Ghostlights",
       "sourceUrl": "https://www.gry-online.pl/newsroom/wielkie-marzenie-hidetaki-miyazakiego-nowy-projekt-fromsoftware-p/z832577",
@@ -45,6 +144,17 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533999374.jpg",
       "articleSlug": "97ea651b56de",
       "articleBody": "Do sieci trafiły intrygujące doniesienia na temat kolejnej produkcji od japońskiego studia FromSoftware, odpowiedzialnego za Elden Ring oraz serię Dark Souls."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Wiemy, kiedy rozpocznie się wczesny dostęp State of Decay 3. Undead Labs stawia na społeczność",
+      "sourceUrl": "https://cdaction.pl/newsy/wiemy-kiedy-rozpocznie-sie-wczesny-dostep-state-of-decay-3-undead-labs-stawia-na-spolecznosc/",
+      "publishedAt": "2026-12-03T14:00+01:00",
+      "summary": "Oby tylko ich nie zawiodła.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Projekt-bez-nazwy-2026-12-03T113338.259-1260x709.jpg",
+      "articleSlug": "46bf2df15d66",
+      "articleBody": "Oby tylko ich nie zawiodła."
     },
     {
       "sourceName": "GRY-Online",
@@ -232,116 +342,6 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/joy-con-2-kirby-edition-2b-224x224.jpg",
       "articleSlug": "d92bace6e626",
       "articleBody": "W ofercie niemieckiego oddziału sklepu Amazon pojawiła się para uroczych kontrolerów dedykowanych konsoli Nintendo Switch 2. Cena Joy-Con 2 Kirby Edition, będących w różowym kolorze jak okrąglutki protagonista, wynosi około 459 złotych. Akcesorium pojawi się na rynku z początkiem marca. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Najpiękniejsze gry 2026 roku na PC z technikami RTX",
-      "sourceUrl": "https://www.ppe.pl/publicystyka/435259/najpiekniejsze-gry-2026-roku-na-pc-z-technikami-rtx.html",
-      "publishedAt": "2026-12-03T12:15+01:00",
-      "summary": "W 2026 roku naprawdę trudno było narzekać na brak dobrych gier. Znacznie łatwiej na brak czasu, żeby je wszystkie skończyć. James Bond wrócił z nową przygodą, Capcom dostarczył kolejną odsłonę Resident Evil i zupełnie nową Pragmatę, Re...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/90cfb00b376832e1290d/90cfb00b376832e1290d.jpg",
-      "articleSlug": "6d305ffafdf0",
-      "articleBody": "W 2026 roku naprawdę trudno było narzekać na brak dobrych gier. Znacznie łatwiej na brak czasu, żeby je wszystkie skończyć. James Bond wrócił z nową przygodą, Capcom dostarczył kolejną odsłonę Resident Evil i zupełnie nową Pragmatę, Re..."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Gwiazdka z HP i serią HyperX. Najlepsze prezenty dla gracza w różnych budżetach",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/gwiazdka-z-hp-i-seria-hyperx-najlepsze-prezenty-dla-gracza-w-roznych-budzetach/",
-      "publishedAt": "2026-12-03T12:12+01:00",
-      "summary": "Święta coraz bliżej, ale jako że po drodze mamy jeszcze Mikołajki, to najwyższy czas, by zacząć kompletować prezenty, zarówno dla siebie, jak i dla bliskich. Jeśli stoicie przed koniecznością zakupu sprzętu gamingowego, HP i HyperX spieszą z pomocą, proponując akcesoria dla graczy w różnych przedziałach cenowych, zależnie od tego, ile chcecie na to przeznaczyć. Tym poradnikiem prezentowym spróbujemy Wam nieco ułatwić zadanie. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/hyperx-poradnik-prezentowy-kwadrat-224x224.jpg",
-      "articleSlug": "9db980794b4a",
-      "articleBody": "Święta coraz bliżej, ale jako że po drodze mamy jeszcze Mikołajki, to najwyższy czas, by zacząć kompletować prezenty, zarówno dla siebie, jak i dla bliskich. Jeśli stoicie przed koniecznością zakupu sprzętu gamingowego, HP i HyperX spieszą z pomocą, proponując akcesoria dla graczy w różnych przedziałach cenowych, zależnie od tego, ile chcecie na to przeznaczyć. Tym poradnikiem prezentowym spróbujemy Wam nieco ułatwić zadanie. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Rockstar rozważał trzecią grywalną postać w GTA 6. Gracze odkryli jej ślady w plikach gry i spekulują, że może chodzić o Tommy’ego Vercettiego",
-      "sourceUrl": "https://cdaction.pl/newsy/rockstar-rozwazal-trzecia-grywalna-postac-w-gta-6-gracze-odkryli-jej-slady-w-plikach-gry-i-spekuluja-ze-moze-chodzic-o-tommyego-vercettiego/",
-      "publishedAt": "2026-12-03T12:00+01:00",
-      "summary": "Rob Nelson z Rockstara ujawnił, że twórcy GTA 6 eksperymentowali z różnymi pomysłami, zanim postawili na Jasona i Lucię.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Zrzut-ekranu-2026-12-3-o-10.56.39-1260x662.jpg",
-      "articleSlug": "70515cb58a67",
-      "articleBody": "Rob Nelson z Rockstara ujawnił, że twórcy GTA 6 eksperymentowali z różnymi pomysłami, zanim postawili na Jasona i Lucię."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Ta gra wygląda czasami lepiej od GTA 6. Kolejny świetny materiał",
-      "sourceUrl": "https://www.ppe.pl/news/435399/ta-gra-wyglada-czasami-lepiej-od-gta-6-kolejny-swietny-material.html",
-      "publishedAt": "2026-12-03T11:57+01:00",
-      "summary": "Studio Mundfish nie pozwala graczom o sobie zapomnieć i podkręca atmosferę kolejną zajawką Atomic Heart: The Cube. Wystarczy kilka sekund nowego teasera, żeby rzuciła się w oczy jedna rzecz - ta gra ma po prostu nieziemską grafikę.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/26d1d079bb25d5ddf27d/26d1d079bb25d5ddf27d.png",
-      "articleSlug": "582ed9e81020",
-      "articleBody": "Studio Mundfish nie pozwala graczom o sobie zapomnieć i podkręca atmosferę kolejną zajawką Atomic Heart: The Cube. Wystarczy kilka sekund nowego teasera, żeby rzuciła się w oczy jedna rzecz - ta gra ma po prostu nieziemską grafikę."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Ten easter egg z GTA 6 zachwyci fanów Nintendo. Co za motyw!",
-      "sourceUrl": "https://www.ppe.pl/news/435404/ten-easter-egg-z-gta-6-zachwyci-fanow-nintendo-co-za-motyw.html",
-      "publishedAt": "2026-12-03T11:56+01:00",
-      "summary": "W GTA 6 aż roi się od motywów, które czekają na odkrycie przez miłośników dokładnego eksplorowania przepastnej mapy. Dziś przedstawiamy kolejny taki smaczek.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/06246ad7064df4848abc/06246ad7064df4848abc.png",
-      "articleSlug": "0c8bc2959d16",
-      "articleBody": "W GTA 6 aż roi się od motywów, które czekają na odkrycie przez miłośników dokładnego eksplorowania przepastnej mapy. Dziś przedstawiamy kolejny taki smaczek."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Cyberpunk 2077 wkroczył na podium najczęściej modowanych gier z historii i pokonał nawet jedną z wersji Skyrima",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/cyberpunk-2077-wkroczyl-na-podium-najczesciej-modowanych-gier-z-h/z432564",
-      "publishedAt": "2026-12-03T11:42+01:00",
-      "summary": "Stało się! Cyberpunk 2077 poniekąd zdetronizował Skyrima, jeżeli chodzi o kategorię najczęściej modowanych gier.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533990503.jpg",
-      "articleSlug": "544c7f74eac9",
-      "articleBody": "Stało się! Cyberpunk 2077 poniekąd zdetronizował Skyrima, jeżeli chodzi o kategorię najczęściej modowanych gier."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Wander Stars na PC za jedyne 17,44 zł w Kinguinie. Tak tanio jeszcze nie było",
-      "sourceUrl": "https://lowcygier.pl/keyshopy/wander-stars-na-pc-za-jedyne-1744-zl-w-kinguinie-tak-tanio-jeszcze-nie-bylo/",
-      "publishedAt": "2026-12-03T11:42+01:00",
-      "summary": "Jeśli lubicie turowy system walki w RPG oraz stylistykę rodem z mangi i anime, Wander Stars powinno Wam przypaść do gustu. Produkcja niezależnego studia Paper Castle, w której wcielicie się w Ringo, ruszającą w poszukiwaniu brata mistrzynię sztuk walki, kosztuje 17,44 zł w wersji na pecety. Gra jest możliwa do kupienia w tej cenie w sklepie Kinguin. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/wander-stars-kwadrat-224x224.jpg",
-      "articleSlug": "c493a58de5ce",
-      "articleBody": "Jeśli lubicie turowy system walki w RPG oraz stylistykę rodem z mangi i anime, Wander Stars powinno Wam przypaść do gustu. Produkcja niezależnego studia Paper Castle, w której wcielicie się w Ringo, ruszającą w poszukiwaniu brata mistrzynię sztuk walki, kosztuje 17,44 zł w wersji na pecety. Gra jest możliwa do kupienia w tej cenie w sklepie Kinguin. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Trzech bohaterów GTA 6! Wyciekły plany Rockstar Games",
-      "sourceUrl": "https://www.ppe.pl/news/435397/trzech-bohaterow-gta-6-wyciekly-plany-rockstar-games.html",
-      "publishedAt": "2026-12-03T11:38+01:00",
-      "summary": "Dziś trudno sobie wyobrazić Grand Theft Auto 6 bez Jasona i Lucii, bo ta dwójka kompletnie skradła serca graczy. Okazuje się jednak, że na wczesnym etapie prac nowa gra Rockstara mogła pójść zupełnie inną drogą. W rozmowie z magazynem Slant...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/3a3d5ed0ec5ec0c980a0/3a3d5ed0ec5ec0c980a0.png",
-      "articleSlug": "ac4f71e169f1",
-      "articleBody": "Dziś trudno sobie wyobrazić Grand Theft Auto 6 bez Jasona i Lucii, bo ta dwójka kompletnie skradła serca graczy. Okazuje się jednak, że na wczesnym etapie prac nowa gra Rockstara mogła pójść zupełnie inną drogą. W rozmowie z magazynem Slant..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Szkoda nie brać! Zestaw LEGO Lionel Messi za 299 zł zamiast prawie 800 zł!",
-      "sourceUrl": "https://www.ppe.pl/promocje/tech/technologie-1/435402/szkoda-nie-brac-zestaw-lego-lionel-messi-za-299-zl-zamiast-prawie-800-zl.html",
-      "publishedAt": "2026-12-03T11:33+01:00",
-      "summary": "Osoby będące fanem Leo Messiego mogą zainteresować się bardzo ciekawym zestawem LEGO.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/b18d2e2871a513393c63/b18d2e2871a513393c63.jpg",
-      "articleSlug": "50c8281d37b8",
-      "articleBody": "Osoby będące fanem Leo Messiego mogą zainteresować się bardzo ciekawym zestawem LEGO."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Uniwersum „The Boys” wchodzi w lata 50.! Prime Video pokazało plakat „Vought Rising” z nowymi supkami",
-      "sourceUrl": "https://cdaction.pl/kultura/uniwersum-the-boys-wchodzi-w-lata-50-prime-video-pokazalo-plakat-vought-rising-z-nowymi-supkami/",
-      "publishedAt": "2026-12-03T11:30+01:00",
-      "summary": "Styl retro i powrót do korzeni korporacji Vought.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/The-Boys.jpg",
-      "articleSlug": "1bc77bd12819",
-      "articleBody": "Styl retro i powrót do korzeni korporacji Vought."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -530,5 +530,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "91569687512a1d22e020e4f98ef3aec0cd642cd808901cb1a705b36bfe8bc8e7"
+  "editorialHash": "75a83a1cc9585127dee4ca36b2041fc703d3785c80a5338e2e09399723b58a3a"
 }
