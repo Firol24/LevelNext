@@ -1,18 +1,51 @@
 {
   "status": "rss-only",
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T20:01+01:00",
+  "updatedAt": "2026-12-03T21:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Legendarna seria została uratowana i trafiła w ręce weteranów strzelanek. Activision chce stworzyć „najlepsze Halo w historii”",
-    "summary": "Activision przejmuje kolejne studio i powierza mu przyszłość marki Halo. Wydawca ma ambitne plany wobec kultowej serii, a przy okazji udało mu się zażegnać widmo strajku pracowników.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/legendarna-seria-zostala-uratowana-i-trafila-w-rece-weteranow-str/z732585",
-    "articleSlug": "8a97c0d4b4b4",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/534022896.jpg"
+    "title": "2 gry do odebrania w Amazon Prime Gaming. To świetnie oceniane strzelanki, jedna z kultowego uniwersum Warhammera 40K",
+    "summary": "Amazon nic sobie nie robi ze zbliżających się Świąt Bożego Narodzenia, ale pierwsze 2 gry w grudniowej ofercie Amazon Luna Standard (dawniej Amazon Prime Gaming) są naprawdę niezłe.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/2-gry-do-odebrania-w-amazon-prime-gaming-to-swietnie-oceniane-str/z932587",
+    "articleSlug": "44bb9bcb0487",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/534027063.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "2 gry do odebrania w Amazon Prime Gaming. To świetnie oceniane strzelanki, jedna z kultowego uniwersum Warhammera 40K",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/2-gry-do-odebrania-w-amazon-prime-gaming-to-swietnie-oceniane-str/z932587",
+      "publishedAt": "2026-12-03T21:51+01:00",
+      "summary": "Amazon nic sobie nie robi ze zbliżających się Świąt Bożego Narodzenia, ale pierwsze 2 gry w grudniowej ofercie Amazon Luna Standard (dawniej Amazon Prime Gaming) są naprawdę niezłe.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534027063.jpg",
+      "articleSlug": "44bb9bcb0487",
+      "articleBody": "Amazon nic sobie nie robi ze zbliżających się Świąt Bożego Narodzenia, ale pierwsze 2 gry w grudniowej ofercie Amazon Luna Standard (dawniej Amazon Prime Gaming) są naprawdę niezłe."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Odkryj świat z Epic Games. Mobilna wesja Hidden Around the World za darmo",
+      "sourceUrl": "https://lowcygier.pl/darmowe/odkryj-swiat-z-epic-games-mobilna-wesja-hidden-around-the-world-za-darmo/",
+      "publishedAt": "2026-12-03T20:44+01:00",
+      "summary": "Lubicie gry typu hidden object? Epic Games ma dla Was mały upominek. Przez najbliższy tydzień możecie odbierać mobilną wersję gry Hidden Around the World. Produkcja meksykańskiego studia Ogre Pixel dostępna jest dla osób korzystających z urządzeń opartych o systemy iOS i Android. Kolejny zestaw mobilnych darmówek pojawi się w Epic Games Store już 10 grudnia, punktualnie o godzinie 17:00. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Hidden-Around-the-world-logo-224x224.jpg",
+      "articleSlug": "7dd41abe0b31",
+      "articleBody": "Lubicie gry typu hidden object? Epic Games ma dla Was mały upominek. Przez najbliższy tydzień możecie odbierać mobilną wersję gry Hidden Around the World. Produkcja meksykańskiego studia Ogre Pixel dostępna jest dla osób korzystających z urządzeń opartych o systemy iOS i Android. Kolejny zestaw mobilnych darmówek pojawi się w Epic Games Store już 10 grudnia, punktualnie o godzinie 17:00. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Gry na Nintendo Switcha 2 i Switcha 1 w Action jeszcze taniej! Produkcje kupicie już za 37 zł",
+      "sourceUrl": "https://www.ppe.pl/news/435447/gry-na-nintendo-switcha-2-i-switcha-1-w-action-jeszcze-taniej-produkcje-kupicie-juz-za-37-zl.html",
+      "publishedAt": "2026-12-03T20:43+01:00",
+      "summary": "Action ponownie przygotował interesującą ofertę dla graczy. Sieć rozpoczęła kolejną „Promocję Tygodnia”, dzięki której posiadacze Nintendo Switcha 2 oraz pierwszego Switcha mogą kupić wybrane produkcje w jeszcze niższych cenach.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/25f5d91e7b52a7b7dfe9/25f5d91e7b52a7b7dfe9.png",
+      "articleSlug": "22485b26781b",
+      "articleBody": "Action ponownie przygotował interesującą ofertę dla graczy. Sieć rozpoczęła kolejną „Promocję Tygodnia”, dzięki której posiadacze Nintendo Switcha 2 oraz pierwszego Switcha mogą kupić wybrane produkcje w jeszcze niższych cenach."
+    },
     {
       "sourceName": "GRY-Online",
       "title": "Legendarna seria została uratowana i trafiła w ręce weteranów strzelanek. Activision chce stworzyć „najlepsze Halo w historii”",
@@ -34,6 +67,28 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/534021873.jpg",
       "articleSlug": "48e2bd87a2dc",
       "articleBody": "GTA 6 przekroczyło ponoć kolejną finansową granicę, a Sony ma szczególne powody do świętowania. Rockstar zdradził również, jak wiele pracy włożono w zaludnienie i wypełnienie świata gry."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Tysiące osób trafi na bruk! Fuzja Skydance i Warner Bros. przyniesie rekordową redukcję zatrudnienia",
+      "sourceUrl": "https://www.ppe.pl/news/435470/tysiace-osob-trafi-na-bruk-fuzja-skydance-i-warner-bros-przyniesie-rekordowa-redukcje-zatrudnienia.html",
+      "publishedAt": "2026-12-03T20:11+01:00",
+      "summary": "Skydance przygotowuje się do ogromnej redukcji zatrudnienia po wartej 111 miliardów dolarów fuzji z Warner Bros. Jak informuje „Los Angeles Times”, liczba zwolnień może sięgnąć nawet 8000 osób, czyli około połowy pracowników Warner Bros....",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/a497d1a4ee59070c54b5/a497d1a4ee59070c54b5.png",
+      "articleSlug": "69b286bdcbe7",
+      "articleBody": "Skydance przygotowuje się do ogromnej redukcji zatrudnienia po wartej 111 miliardów dolarów fuzji z Warner Bros. Jak informuje „Los Angeles Times”, liczba zwolnień może sięgnąć nawet 8000 osób, czyli około połowy pracowników Warner Bros...."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Buduj z Humble Bundle! Powrót pakietu Built Differently Builder Games z Frostpunkiem",
+      "sourceUrl": "https://lowcygier.pl/bundle/buduj-z-humble-bundle-powrot-pakietu-built-differently-builder-games-z-frostpunkiem/",
+      "publishedAt": "2026-12-03T20:11+01:00",
+      "summary": "Lubicie budować, rządzić i walczyć z wszelkiego rodzaju przeciwnościami losu? W takim razie dziś Humble Bundle ma coś dla Was. Przez najbliższe trzy dni dostępna będzie paczucha z grami z gatunku city builder. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/08/Built-Differently_-Builder-Games-Bundle_miniaturka-224x224.jpg",
+      "articleSlug": "2ff754760798",
+      "articleBody": "Lubicie budować, rządzić i walczyć z wszelkiego rodzaju przeciwnościami losu? W takim razie dziś Humble Bundle ma coś dla Was. Przez najbliższe trzy dni dostępna będzie paczucha z grami z gatunku city builder. Czytaj więcej »"
     },
     {
       "sourceName": "GRY-Online",
@@ -287,61 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/aa9142a4a0a8043076d8/aa9142a4a0a8043076d8.jpg",
       "articleSlug": "511deae3d8ed",
       "articleBody": "Jeszcze niedawno byłem przekonany, że mój 42-calowy Philips zostanie ze mną do końca świata. Ma już 16 lat i jest ze mną od czasów PS3. Z pragmatycznego punktu widzenia nie było większego powodu, żeby go wymieniać. Nie sprawiał problemów,..."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Nie zapomnij pogłaskać kota! Strange Antiquities to nowa darmowa gra w Epic Games Store",
-      "sourceUrl": "https://lowcygier.pl/darmowe/nie-zapomnij-poglaskac-kota-strange-antiquities-to-nowa-darmowa-gra-w-epic-games-store/",
-      "publishedAt": "2026-12-03T17:01+01:00",
-      "summary": "Jeśli zawsze marzyliście o spokojnej pracy w sklepie Strange Antiquities spełni Wasze marzenia. No, może nie do końca, bo miasteczko, w którym przyjdzie nam spędzać czas, kryje mroczną tajemnicę. Jesteście gotowi, by ją odkryć? I pogłaskać kotka? Produkcja mogąca się pochwalić prawie 3500 recenzji na Steam, z czego aż 95% to opinie pozytywne, dostępna będzie zupełnie bezpłatnie od 3 do 10 grudnia 2026 roku. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Poprowadz-wlasny-_Sklepik-z-Marzeniami_-dzieki-Epic-Games.-Znamy-tytul-nowej-gry-PC-za-darmo_miniaturka-224x224.jpg",
-      "articleSlug": "494f12533f19",
-      "articleBody": "Jeśli zawsze marzyliście o spokojnej pracy w sklepie Strange Antiquities spełni Wasze marzenia. No, może nie do końca, bo miasteczko, w którym przyjdzie nam spędzać czas, kryje mroczną tajemnicę. Jesteście gotowi, by ją odkryć? I pogłaskać kotka? Produkcja mogąca się pochwalić prawie 3500 recenzji na Steam, z czego aż 95% to opinie pozytywne, dostępna będzie zupełnie bezpłatnie od 3 do 10 grudnia 2026 roku. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Obrońcy Super Ziemi otrzymają wsparcie z Arrakis. Nadciąga crossover Helldivers 2 z Diuną",
-      "sourceUrl": "https://www.ppe.pl/news/435431/obroncy-super-ziemi-otrzymaja-wsparcie-z-arrakis-nadciaga-crossover-helldivers-2-z-diuna.html",
-      "publishedAt": "2026-12-03T17:00+01:00",
-      "summary": "Helldivers 2 za chwilę dosłownie pokryje się pustynnym piaskiem. Twórcy zapowiedzieli crossover z Diuną.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/3088043e932b8ec3cef2/3088043e932b8ec3cef2.jpg",
-      "articleSlug": "b75d3a72722f",
-      "articleBody": "Helldivers 2 za chwilę dosłownie pokryje się pustynnym piaskiem. Twórcy zapowiedzieli crossover z Diuną."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Twórcy remastera Thiefa odkryli, że kod legendarnej gry działał niemal cudem. \"Nie wiemy, jak to działa, ale działa, więc zostawmy\"",
-      "sourceUrl": "https://www.gry-online.pl/opinie/thief-wrocil-po-28-latach-dzieki-ludziom-ktorzy-nigdy-o-nim-nie-z/za49e8",
-      "publishedAt": "2026-12-03T17:00+01:00",
-      "summary": "Z Danielem Grayshonem z Nightdive Studios rozmawiamy o grze Thief: The Dark Project Remastered, nowej kampanii The Tarnished Mirror, powrocie głosu Garretta i o tym, dlaczego misje tworzone przez fanów są tak ważne dla przyszłości serii.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534008949.jpg",
-      "articleSlug": "c046c0b9cd16",
-      "articleBody": "Z Danielem Grayshonem z Nightdive Studios rozmawiamy o grze Thief: The Dark Project Remastered, nowej kampanii The Tarnished Mirror, powrocie głosu Garretta i o tym, dlaczego misje tworzone przez fanów są tak ważne dla przyszłości serii."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Świetnie oceniany symulator antykwariusza za darmo w Epic Games Storze. Taumaturdzy, magicy i inni kultyści już na was czekają",
-      "sourceUrl": "https://cdaction.pl/newsy/swietnie-oceniany-symulator-antykwariusza-za-darmo-w-epic-games-storze-taumaturdzy-magicy-i-inni-kultysci-juz-na-was-czekaja/",
-      "publishedAt": "2026-12-03T17:00+01:00",
-      "summary": "*W rytm ostrego disco rodem z lat 80.*",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/06/epic-games.jpg",
-      "articleSlug": "b479733cc232",
-      "articleBody": "*W rytm ostrego disco rodem z lat 80.*"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Samsung Odyssey G9 G91SD QD-OLED 144 Hz za 2999 zł (200 zł taniej) w x-kom",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/samsung-odyssey-g9-g91sd-qd-oled-144-hz-za-2999-zl-200-zl-taniej-w-x-kom/",
-      "publishedAt": "2026-12-03T16:49+01:00",
-      "summary": "Zakrzywiony, ultrapanoramiczny Samsung Odyssey G9 S49DG910SUX G91SD, pojawił się w promocyjnej cenie w ofercie sklepu x-kom. Model z zakrzywioną matrycą QD-OLED o przekątnej 49 cali, proporcjach 32:9, regulacji wysokości i kąta nachylenia, czy też wsparciu dla AMD FreeSync Premium Pro i G-Sync, kosztuje 2999 złotych. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/samsung-odyssey-g9-2b-224x224.jpg",
-      "articleSlug": "181c571d6320",
-      "articleBody": "Zakrzywiony, ultrapanoramiczny Samsung Odyssey G9 S49DG910SUX G91SD, pojawił się w promocyjnej cenie w ofercie sklepu x-kom. Model z zakrzywioną matrycą QD-OLED o przekątnej 49 cali, proporcjach 32:9, regulacji wysokości i kąta nachylenia, czy też wsparciu dla AMD FreeSync Premium Pro i G-Sync, kosztuje 2999 złotych. Czytaj więcej »"
     }
   ],
   "indie": [
