@@ -1,18 +1,150 @@
 {
   "status": "rss-only",
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T13:01+01:00",
+  "updatedAt": "2026-12-03T14:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Brad Pitt, George Clooney i Matt Damon znów połączą siły! Kultowa ekipa złodziei wraca po 19 latach",
-    "summary": "Po latach plotek, opóźnień i problemów z ustaleniem terminów Ocean's 14 wreszcie nabiera rozpędu. Za kamerą filmu stanie David Leitch, reżyser znany między innymi z serii „John Wick” i „Bullet Train”.",
-    "sourceUrl": "https://www.ppe.pl/news/435412/brad-pitt-george-clooney-i-matt-damon-znow-polacza-sily-kultowa-ekipa-zlodziei-wraca-po-19-latach.html",
-    "articleSlug": "36dc34a98dd0",
-    "imageUrl": "https://pliki.ppe.pl/storage/c5677596771b7f455ba5/c5677596771b7f455ba5.png"
+    "title": "Zmiana warty na Steamie. GeForce RTX 5070 wyprzedził kultowego RTX 3060, ale gracze nadal najczęściej korzystają z 8 GB VRAM",
+    "summary": "RTX 5070 stał się najpopularniejszym modelem wśród kart graficznych na Steamie. Zepchnął z pierwszego miejsca RTX-a 3060, a Valve prawdopodobnie zmieniło metodę kategoryzacji danych dotyczących pamięci VRAM.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/zmiana-warty-na-steamie-geforce-rtx-5070-wyprzedzil-kultowego-rtx/za32579",
+    "articleSlug": "bfcd6bc853cb",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/534001101.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "Zmiana warty na Steamie. GeForce RTX 5070 wyprzedził kultowego RTX 3060, ale gracze nadal najczęściej korzystają z 8 GB VRAM",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/zmiana-warty-na-steamie-geforce-rtx-5070-wyprzedzil-kultowego-rtx/za32579",
+      "publishedAt": "2026-12-03T14:40+01:00",
+      "summary": "RTX 5070 stał się najpopularniejszym modelem wśród kart graficznych na Steamie. Zepchnął z pierwszego miejsca RTX-a 3060, a Valve prawdopodobnie zmieniło metodę kategoryzacji danych dotyczących pamięci VRAM.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534001101.jpg",
+      "articleSlug": "bfcd6bc853cb",
+      "articleBody": "RTX 5070 stał się najpopularniejszym modelem wśród kart graficznych na Steamie. Zepchnął z pierwszego miejsca RTX-a 3060, a Valve prawdopodobnie zmieniło metodę kategoryzacji danych dotyczących pamięci VRAM."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Zero zabójstw po 45 godzinach gry. Gracz przeszedł GTA 6 jako pacyfista i pobił poprzedni rekord o 96 ofiar",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/zero-zabojstw-po-45-godzinach-gry-gracz-przeszedl-gta-6-jako-pacy/z732576",
+      "publishedAt": "2026-12-03T14:25+01:00",
+      "summary": "Fan Hitmana postanowił sprawdzić, jak wielkim wyzwaniem będzie ukończenie GTA 6 praktycznie bez zabójstw.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533999121.jpg",
+      "articleSlug": "f591ab171e91",
+      "articleBody": "Fan Hitmana postanowił sprawdzić, jak wielkim wyzwaniem będzie ukończenie GTA 6 praktycznie bez zabójstw."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Nowy projekt twórców Elden Ring ma połączyć Dark Souls z mechami. Pierwsze nieoficjalne szczegóły Ghostlights",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/wielkie-marzenie-hidetaki-miyazakiego-nowy-projekt-fromsoftware-p/z832577",
+      "publishedAt": "2026-12-03T14:07+01:00",
+      "summary": "Do sieci trafiły intrygujące doniesienia na temat kolejnej produkcji od japońskiego studia FromSoftware, odpowiedzialnego za Elden Ring oraz serię Dark Souls.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533999374.jpg",
+      "articleSlug": "97ea651b56de",
+      "articleBody": "Do sieci trafiły intrygujące doniesienia na temat kolejnej produkcji od japońskiego studia FromSoftware, odpowiedzialnego za Elden Ring oraz serię Dark Souls."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "1 dzień wystarczył, by polska wersja światowego hitu zdominowała top 10 SkyShowtime. Komediowo-kryminalna nowość jest już numerem 1 w Polsce",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/1-dzien-wystarczyl-by-polska-wersja-swiatowego-hitu-zdominowala-t/z432573",
+      "publishedAt": "2026-12-03T13:56+01:00",
+      "summary": "SkyShowtime zaprezentowało wczoraj swym subskrybentom nowy serial będący polską wersją Genialnej Morgan. Widowisko nie potrzebowało dużo czasu, by znaleźć się na samym szczycie top 10 w naszym kraju.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533998188.jpg",
+      "articleSlug": "24a58bce92a8",
+      "articleBody": "SkyShowtime zaprezentowało wczoraj swym subskrybentom nowy serial będący polską wersją Genialnej Morgan. Widowisko nie potrzebowało dużo czasu, by znaleźć się na samym szczycie top 10 w naszym kraju."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Anders Bell, dyrektor techniczny Volvo: Problemem samochodów elektrycznych nie jest zasięg, lecz „lęk przed hot dogiem”",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/anders-bell-dyrektor-techniczny-volvo-problemem-samochodow-elektr/z332572",
+      "publishedAt": "2026-12-03T13:55+01:00",
+      "summary": "Kierowcy zainteresowani kupnem auta elektrycznego coraz rzadziej patrzą na zasięg samochodu. Według szefa inżynierii Volvo, Andersa Bella, problemem jest zjawisko, które nazwał „lękiem przed hot dogiem”.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533998327.jpg",
+      "articleSlug": "745ddf36b150",
+      "articleBody": "Kierowcy zainteresowani kupnem auta elektrycznego coraz rzadziej patrzą na zasięg samochodu. Według szefa inżynierii Volvo, Andersa Bella, problemem jest zjawisko, które nazwał „lękiem przed hot dogiem”."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Kryzys uderza w graczy. GeForce RTX 5090 kosztuje już tyle, co używany samochód",
+      "sourceUrl": "https://www.ppe.pl/news/435416/kryzys-uderza-w-graczy-geforce-rtx-5090-kosztuje-juz-tyle-co-uzywany-samochod.html",
+      "publishedAt": "2026-12-03T13:54+01:00",
+      "summary": "Ceny kart graficznych NVIDIA GeForce RTX 5090 osiągają poziomy, które jeszcze niedawno trudno byłoby traktować poważnie.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/688be86d8515064a9858/688be86d8515064a9858.webp",
+      "articleSlug": "91a7b0740549",
+      "articleBody": "Ceny kart graficznych NVIDIA GeForce RTX 5090 osiągają poziomy, które jeszcze niedawno trudno byłoby traktować poważnie."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Pudełkowe Monster Hunter Wilds na PS5 za jedyne 46,50 zł (+ wysyłka) w Perfect Blue",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-monster-hunter-wilds-na-ps5-za-jedyne-4650-zl-wysylka-w-perfect-blue/",
+      "publishedAt": "2026-12-03T13:47+01:00",
+      "summary": "Sklep Perfect Blue znacznie obniżył cenę Monster Hunter Wilds, co pozwoli Wam skorzystać ze świetnej oferty na action RPG studia Capcom. Pudełkowe wydanie pełnej wielkich potworów produkcji, przeznaczone na konsolę Sony PlayStation 5, kosztuje zaledwie 46,50 zł, pod warunkiem, że nie straszna Wam skandynawska okładka. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/03/monster-hunter-wilds-ps5-miniaturka-224x224.jpg",
+      "articleSlug": "b8fba78e93fd",
+      "articleBody": "Sklep Perfect Blue znacznie obniżył cenę Monster Hunter Wilds, co pozwoli Wam skorzystać ze świetnej oferty na action RPG studia Capcom. Pudełkowe wydanie pełnej wielkich potworów produkcji, przeznaczone na konsolę Sony PlayStation 5, kosztuje zaledwie 46,50 zł, pod warunkiem, że nie straszna Wam skandynawska okładka. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "FromSoftware szykuje nową grę! Twórcy Elden Ring pokażą ją na TGA 2026",
+      "sourceUrl": "https://www.ppe.pl/news/435415/fromsoftware-szykuje-nowa-gre-tworcy-elden-ring-pokaza-nowa-produkcje-na-tga-2026.html",
+      "publishedAt": "2026-12-03T13:36+01:00",
+      "summary": "FromSoftware może przygotowywać zupełnie nową markę, która połączy charakterystyczną dla studia walkę w stylu Soulslike z potężnymi maszynami bojowymi.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/b61ec2a467802a2ed2ad/b61ec2a467802a2ed2ad.png",
+      "articleSlug": "1a99d0b732be",
+      "articleBody": "FromSoftware może przygotowywać zupełnie nową markę, która połączy charakterystyczną dla studia walkę w stylu Soulslike z potężnymi maszynami bojowymi."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Zaoszczędź 40 zł na zakupie produktów z kategorii zabawki na Allegro! Pojawił się nowy kupon rabatowy",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/zaoszczedz-40-zl-na-zakupie-produktow-z-kategorii-zabawki-na-allegro-pojawil-sie-nowy-kupon-rabatowy/",
+      "publishedAt": "2026-12-03T13:36+01:00",
+      "summary": "W serwisie Allegro pojawia się co rusz jakaś forma możliwości zaoszczędzenia na zakupach, na przykład kody rabatowe, dzięki którym obniżacie cenę produktów w danej kategorii. Po w zasadzie dniu świętowania bonu na 30 zł, pojawił się kolejny. Wpisując kod PREZENT , możecie bowiem zaoszczędzić 40 zł. Spieszymy z odpowiedzią, jak możecie z niego skorzystać. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/kupon-rabatowy-allegro-miniaturka-224x224.jpg",
+      "articleSlug": "0b8be7741081",
+      "articleBody": "W serwisie Allegro pojawia się co rusz jakaś forma możliwości zaoszczędzenia na zakupach, na przykład kody rabatowe, dzięki którym obniżacie cenę produktów w danej kategorii. Po w zasadzie dniu świętowania bonu na 30 zł, pojawił się kolejny. Wpisując kod PREZENT , możecie bowiem zaoszczędzić 40 zł. Spieszymy z odpowiedzią, jak możecie z niego skorzystać. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Xbox przechodzi rewolucję. Konsole stają się devkitami, a gry zyskują FSR i aż 16% wydajności",
+      "sourceUrl": "https://cdaction.pl/newsy/xbox-przechodzi-rewolucje-konsole-staja-sie-devkitami-a-gry-zyskuja-fsr-i-az-16-wydajnosci/",
+      "publishedAt": "2026-12-03T13:30+01:00",
+      "summary": "To naprawdę duże zmiany, które pomogą przede wszystkim developerom indie.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/09/xbox-1-1260x709.jpg",
+      "articleSlug": "e220a1917bee",
+      "articleBody": "To naprawdę duże zmiany, które pomogą przede wszystkim developerom indie."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Remake Obliviona zalicza kolejne opóźnienie! Twórcy potrzebują więcej czasu",
+      "sourceUrl": "https://www.ppe.pl/news/435413/remake-obliviona-zalicza-kolejne-opoznienie-tworcy-potrzebuja-wiecej-czasu.html",
+      "publishedAt": "2026-12-03T13:19+01:00",
+      "summary": "Fani The Elder Scrolls IV: Oblivion będą musieli poczekać jeszcze dłużej na ambitny projekt Skyblivion.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/841b10b6147460ac165c/841b10b6147460ac165c.webp",
+      "articleSlug": "4e37c3d4e3c5",
+      "articleBody": "Fani The Elder Scrolls IV: Oblivion będą musieli poczekać jeszcze dłużej na ambitny projekt Skyblivion."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Wielka niespodzianka w Xbox Game Pass. Hit, który znalazł 17 milionów fanów, od dziś w subskrypcji",
+      "sourceUrl": "https://www.ppe.pl/news/435414/wielka-niespodzianka-w-xbox-game-pass-hit-ktory-znalazl-17-milionow-fanow-od-dzis-w-subskrypcji.html",
+      "publishedAt": "2026-12-03T13:09+01:00",
+      "summary": "Microsoft jak chce, to potrafi zaskoczyć fanów Xbox Game Pass. Bez większej zapowiedzi do usługi trafiła jedna z bardziej oczekiwanych gier zeszłego roku, która spotkała się z dużym zainteresowaniem.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/3891dc7229ca053bdeef/3891dc7229ca053bdeef.jpg",
+      "articleSlug": "25ae37083b63",
+      "articleBody": "Microsoft jak chce, to potrafi zaskoczyć fanów Xbox Game Pass. Bez większej zapowiedzi do usługi trafiła jedna z bardziej oczekiwanych gier zeszłego roku, która spotkała się z dużym zainteresowaniem."
+    },
     {
       "sourceName": "PPE",
       "title": "Brad Pitt, George Clooney i Matt Damon znów połączą siły! Kultowa ekipa złodziei wraca po 19 latach",
@@ -210,138 +342,6 @@
       "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/The-Boys.jpg",
       "articleSlug": "1bc77bd12819",
       "articleBody": "Styl retro i powrót do korzeni korporacji Vought."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Od 3 tygodni nie schodzi z top 10 i już dostał 2. sezon. Prime Video ma nowy hit, od którego widzowie nie mogą się oderwać",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/od-3-tygodni-nie-schodzi-z-top-10-i-juz-dostal-2-sezon-prime-vide/z232562",
-      "publishedAt": "2026-12-03T11:25+01:00",
-      "summary": "Nowy przebój od Prime Video nie musiał długo czekać na to, by zapadła decyzja o jego kontynuacji. Niecały miesiąc po premierze zapowiedziano drugi sezon młodzieżowego serialu.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533989430.jpg",
-      "articleSlug": "71e6bc78898d",
-      "articleBody": "Nowy przebój od Prime Video nie musiał długo czekać na to, by zapadła decyzja o jego kontynuacji. Niecały miesiąc po premierze zapowiedziano drugi sezon młodzieżowego serialu."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Ostatnie godziny, by odebrać gry za darmo. Nowy gratis to chwalona produkcja ze średnią 95%",
-      "sourceUrl": "https://www.ppe.pl/news/435400/ostatnie-godziny-by-odebrac-gry-za-darmo-nowy-gratis-to-chwalona-produkcja-ze-srednia-95.html",
-      "publishedAt": "2026-12-03T11:24+01:00",
-      "summary": "Mamy już tylko ostatnie godziny na odebranie dwóch gier za darmo z Epic Games Store.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/42d021084475ff02c4e2/42d021084475ff02c4e2.webp",
-      "articleSlug": "41bf0dc0b93e",
-      "articleBody": "Mamy już tylko ostatnie godziny na odebranie dwóch gier za darmo z Epic Games Store."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "1,3 GB na „poprawki bezpieczeństwa”. Gracze PS5 wietrzą spisek i wskazują na walkę z hakerami po wycieku GTA 6",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/13-gb-na-poprawki-bezpieczenstwa-gracze-ps5-wietrza-spisek-i-wska/z132561",
-      "publishedAt": "2026-12-03T11:20+01:00",
-      "summary": "PlayStation 5 otrzymało nową aktualizację. Wzmianka o poprawkach zabezpieczeń sugeruje graczom, że Sony wciąż uszczelnia system przed hakerami po wycieku GTA 6.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533989246.jpg",
-      "articleSlug": "a3955d9e31cb",
-      "articleBody": "PlayStation 5 otrzymało nową aktualizację. Wzmianka o poprawkach zabezpieczeń sugeruje graczom, że Sony wciąż uszczelnia system przed hakerami po wycieku GTA 6."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "GTA 6 na PC przed oficjalną premierą. Piraci wykorzystali AI, ale nawet ich własna społeczność nie jest zachwycona efektem",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/gta-6-na-pc-przed-oficjalna-premiera-piraci-wykorzystali-ai-ale-n/z032560",
-      "publishedAt": "2026-12-03T11:20+01:00",
-      "summary": "Piraci dokonali rzeczy niespotykanej w przypadku tak dużej produkcji jak GTA 6. Z pomocą AI udostępnili nieautoryzowany port gry jeszcze przed premierą oficjalnej wersji pecetowej.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533989157.jpg",
-      "articleSlug": "ba8381f7bac9",
-      "articleBody": "Piraci dokonali rzeczy niespotykanej w przypadku tak dużej produkcji jak GTA 6. Z pomocą AI udostępnili nieautoryzowany port gry jeszcze przed premierą oficjalnej wersji pecetowej."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "MAD DOG Neutron Pro Intel Core Ultra 5 250KF Plus 32GB RAM DDR5 RTX 5070 za 9299 zł (1000 zł taniej) w Media Expert",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/mad-dog-neutron-pro-intel-core-ultra-5-250kf-plus-32gb-ram-ddr5-rtx-5070-za-9299-zl-1000-zl-taniej-w-media-expert/",
-      "publishedAt": "2026-12-03T11:05+01:00",
-      "summary": "Gotowa jednostka MAD DOG Neutron Pro, jest teraz dostępna w promocyjnej cenie w sklepie Media Expert. Model posiadający w swojej konfiguracji 32GB RAM, kartę graficzną Nvidia GeForce RTX 5070, dysk SSD o pojemności 1TB oraz procesor Intel Core Ultra 5-250KF Plus, kosztuje 9299 złotych. Wszystko zamknięto w obudowie XYZ Neutron X Pro, która jest wyposażona w ekran. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/mad-dog-neutron-pro-1b-224x224.jpg",
-      "articleSlug": "b2a2e84c540d",
-      "articleBody": "Gotowa jednostka MAD DOG Neutron Pro, jest teraz dostępna w promocyjnej cenie w sklepie Media Expert. Model posiadający w swojej konfiguracji 32GB RAM, kartę graficzną Nvidia GeForce RTX 5070, dysk SSD o pojemności 1TB oraz procesor Intel Core Ultra 5-250KF Plus, kosztuje 9299 złotych. Wszystko zamknięto w obudowie XYZ Neutron X Pro, która jest wyposażona w ekran. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Sony trafiło do księgi rekordów Guinnessa i znów oburzyło graczy. Wyróżnienie nie należy się PlayStation?",
-      "sourceUrl": "https://cdaction.pl/newsy/sony-trafilo-do-ksiegi-rekordow-guinnessa-i-znow-oburzylo-graczy-wyroznienie-nie-nalezy-sie-playstation/",
-      "publishedAt": "2026-12-03T11:00+01:00",
-      "summary": "Jest na co się oburzać?",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/03/PlayStation-5.jpg",
-      "articleSlug": "67c75dd9713e",
-      "articleBody": "Jest na co się oburzać?"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Nowy król pecetowego grania. Dane ze Steam pokazują zmianę sprzętowego lidera",
-      "sourceUrl": "https://www.ppe.pl/news/435398/nowy-krol-pecetowego-grania-dane-ze-steam-pokazuja-zmiane-sprzetowego-lidera.html",
-      "publishedAt": "2026-12-03T10:55+01:00",
-      "summary": "Valve opublikowało wyniki najnowszej ankiety dotyczącej sprzętu używanego przez graczy na Steam.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/0e632d51a422d9d85254/0e632d51a422d9d85254.jpg",
-      "articleSlug": "251183a8eb70",
-      "articleBody": "Valve opublikowało wyniki najnowszej ankiety dotyczącej sprzętu używanego przez graczy na Steam."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "PS Plus to nie tylko gry. Ponad 100 pozycji do sprawdzenia dla subskrybentów",
-      "sourceUrl": "https://www.ppe.pl/news/435385/ps-plus-to-nie-tylko-gry-ponad-100-pozycji-do-sprawdzenia-dla-subskrybentow.html",
-      "publishedAt": "2026-12-03T10:54+01:00",
-      "summary": "Większość osób opłacających najwyższy próg abonamentu PlayStation Plus Premium robi to głównie dla klasyków z dawnych generacji konsol oraz comiesięcznego katalogu gier. Mało kto jednak pamięta, że Sony dorzuca do tego pakietu jeszcze jed...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/96976eed717bc5eda703/96976eed717bc5eda703.webp",
-      "articleSlug": "fc28b30ec70a",
-      "articleBody": "Większość osób opłacających najwyższy próg abonamentu PlayStation Plus Premium robi to głównie dla klasyków z dawnych generacji konsol oraz comiesięcznego katalogu gier. Mało kto jednak pamięta, że Sony dorzuca do tego pakietu jeszcze jed..."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Premie za GTA 6 albo związek zawodowy. Jason Schreier ujawnia kulisy głośnej porażki w Rockstar Games",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/premie-za-gta-6-albo-zwiazek-zawodowy-jason-schreier-ujawnia-kuli/z53255f",
-      "publishedAt": "2026-12-03T10:40+01:00",
-      "summary": "Jason Schreier wskazuje na kilka przyczyn porażki związkowców w Rockstar Games, po części z ich własnej winy.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533986527.jpg",
-      "articleSlug": "89882d957b27",
-      "articleBody": "Jason Schreier wskazuje na kilka przyczyn porażki związkowców w Rockstar Games, po części z ich własnej winy."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Jutro premiera Monster Hunter Wilds na Nintendo Switch 2. Pudełko dostaniecie już od 144 zł w polskich sklepach",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/jutro-premiera-monster-hunter-wilds-na-nintendo-switch-2-pudelko-dostaniecie-juz-od-144-zl-w-polskich-sklepach/",
-      "publishedAt": "2026-12-03T10:34+01:00",
-      "summary": "Na piątek, 4 grudnia, zaplanowana została premiera Monster Hunter Wilds na Nintendo Switch 2. Gra trafi w nasze ręce w pudełku, ale w środku nie znajdziecie standardowego kartridża, a Game-Key Card. Dodatkowo dostaniemy też kod na Zestaw Deluxe, który oferuje 15 kosmetycznych dodatków. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Monster-Hunter-Wilds-Switch-2-logo-224x224.jpg",
-      "articleSlug": "a0b9f8b768bf",
-      "articleBody": "Na piątek, 4 grudnia, zaplanowana została premiera Monster Hunter Wilds na Nintendo Switch 2. Gra trafi w nasze ręce w pudełku, ale w środku nie znajdziecie standardowego kartridża, a Game-Key Card. Dodatkowo dostaniemy też kod na Zestaw Deluxe, który oferuje 15 kosmetycznych dodatków. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "LEGO Editions Lionel Messi Cieszynka za 299,99 zł (cena kat. 780 zł) na Allegro",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-editions-lionel-messi-cieszynka-za-29999-zl-cena-kat-780-zl-na-allegro/",
-      "publishedAt": "2026-12-03T10:28+01:00",
-      "summary": "Składający się z 1427 elementów zestaw LEGO Editions: Lionel Messi – Cieszynka, pojawił się w dobrej cenie na Allegro. Klocki, z których zbudujecie ikoniczną pozę argentyńskiego piłkarza, kosztują teraz 299,99 zł. To naszym zdaniem fajny prezent na święta lub Mikołajki dla fana piłki nożnej. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/07/lego-editions-lionel-messi-cieszynka-2b-224x224.jpg",
-      "articleSlug": "6ca4cfcb2543",
-      "articleBody": "Składający się z 1427 elementów zestaw LEGO Editions: Lionel Messi – Cieszynka, pojawił się w dobrej cenie na Allegro. Klocki, z których zbudujecie ikoniczną pozę argentyńskiego piłkarza, kosztują teraz 299,99 zł. To naszym zdaniem fajny prezent na święta lub Mikołajki dla fana piłki nożnej. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Dalej robią sobie kpiny z Nintendo. Twórcy podróbki Pokemon i Palworld nie boją się pozwów",
-      "sourceUrl": "https://www.ppe.pl/news/435393/dalej-robia-sobie-kpiny-z-nintendo-tworcy-podrobki-pokemon-i-palworld-nie-boja-sie-pozwow.html",
-      "publishedAt": "2026-12-03T10:28+01:00",
-      "summary": "Autorzy Pickmon, którzy zmienili ostatnio nazwę swojego projektu na \"Pickmos\" nie przestają urządzać sobie kpin z Nintendo i marki Pokemon.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/0b1556a517e8b6477751/0b1556a517e8b6477751.jpg",
-      "articleSlug": "a661f9a70e88",
-      "articleBody": "Autorzy Pickmon, którzy zmienili ostatnio nazwę swojego projektu na \"Pickmos\" nie przestają urządzać sobie kpin z Nintendo i marki Pokemon."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -530,5 +530,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "75a83a1cc9585127dee4ca36b2041fc703d3785c80a5338e2e09399723b58a3a"
+  "editorialHash": "91569687512a1d22e020e4f98ef3aec0cd642cd808901cb1a705b36bfe8bc8e7"
 }
