@@ -1,18 +1,51 @@
 {
   "status": "rss-only",
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T07:01+01:00",
+  "updatedAt": "2026-12-03T08:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "GTA 6 w 60 FPS na PS5 i Xboksach! Jest poradnik, ale czy warto?",
-    "summary": "GTA 6 zachwyca oprawą graficzną i ogromnym światem, ale od premiery jeden element produkcji Rockstar Games regularnie wywołuje dyskusje. Gra na działa na konsolach w 30 klatkach na sekundę, co dla wielu graczy jest sporym rozczarowaniem. Nic więc...",
-    "sourceUrl": "https://www.ppe.pl/news/435333/gta-6-w-60-fps-na-ps5-i-xboksach-jest-poradnik-ale-czy-warto.html",
-    "articleSlug": "32c3bf7ac3bd",
-    "imageUrl": "https://pliki.ppe.pl/storage/2cea28ebf38bc7fd15a2/2cea28ebf38bc7fd15a2.jpg"
+    "title": "GTA 6 na PSVR2 wygląda FANTASTYCZNIE! Gracz pokazał rozgrywkę",
+    "summary": "Rockstar Games wciąż nie udostępniło oficjalnego trybu pierwszoosobowego w GTA 6, ale gracze nie zamierzają czekać na decyzję deweloperów. Najnowsza prezentacja pokazuje, jak najnowsza przygoda Jasona i Lucii może wyglądać na PlayStation VR2.",
+    "sourceUrl": "https://www.ppe.pl/news/435334/gta-6-na-psvr2-wyglada-fantastycznie-gracz-pokazal-rozgrywke.html",
+    "articleSlug": "111bb4afce79",
+    "imageUrl": "https://pliki.ppe.pl/storage/ea1558446549fa4873e2/ea1558446549fa4873e2.png"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "GTA 6 na PSVR2 wygląda FANTASTYCZNIE! Gracz pokazał rozgrywkę",
+      "sourceUrl": "https://www.ppe.pl/news/435334/gta-6-na-psvr2-wyglada-fantastycznie-gracz-pokazal-rozgrywke.html",
+      "publishedAt": "2026-12-03T07:50+01:00",
+      "summary": "Rockstar Games wciąż nie udostępniło oficjalnego trybu pierwszoosobowego w GTA 6, ale gracze nie zamierzają czekać na decyzję deweloperów. Najnowsza prezentacja pokazuje, jak najnowsza przygoda Jasona i Lucii może wyglądać na PlayStation VR2.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/ea1558446549fa4873e2/ea1558446549fa4873e2.png",
+      "articleSlug": "111bb4afce79",
+      "articleBody": "Rockstar Games wciąż nie udostępniło oficjalnego trybu pierwszoosobowego w GTA 6, ale gracze nie zamierzają czekać na decyzję deweloperów. Najnowsza prezentacja pokazuje, jak najnowsza przygoda Jasona i Lucii może wyglądać na PlayStation VR2."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "PlayStation z nowym rekordem Guinnessa. Firma chwali się wynikiem, a gracze narzekają",
+      "sourceUrl": "https://www.ppe.pl/news/435335/playstation-z-nowym-rekordem-guinnessa-firma-chwali-sie-wynikiem-a-gracze-narzekaja.html",
+      "publishedAt": "2026-12-03T07:25+01:00",
+      "summary": "PlayStation ma kolejny powód do świętowania. Japoński oddział marki poinformował, że Sony ponownie trafiło do Księgi rekordów Guinnessa, potwierdzając swoją wyjątkową pozycję na rynku konsol. Wydawałoby się, że takie osiągnięcie powi...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/ea2b05177f7cba096af2/ea2b05177f7cba096af2.jpg",
+      "articleSlug": "3abcc861cd68",
+      "articleBody": "PlayStation ma kolejny powód do świętowania. Japoński oddział marki poinformował, że Sony ponownie trafiło do Księgi rekordów Guinnessa, potwierdzając swoją wyjątkową pozycję na rynku konsol. Wydawałoby się, że takie osiągnięcie powi..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Diuna 3 to „MONUMENTALNA EPOPEJA”. Są pierwsze opinie o filmie, który „na nowo definiuje science fiction”",
+      "sourceUrl": "https://www.ppe.pl/news/435336/diuna-3-to-monumentalna-epopeja-sa-pierwsze-opinie-o-filmie-ktory-na-nowo-definiuje-science-fiction.html",
+      "publishedAt": "2026-12-03T07:07+01:00",
+      "summary": "Denis Villeneuve może szykować jedno z największych filmowych wydarzeń ostatnich lat. W Los Angeles odbyła się światowa premiera „Diuny: Części trzeciej”, a pierwsi widzowie już podzielili się swoimi wrażeniami. Reakcje są niezwykle ent...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/385097f64d41cd26bf85/385097f64d41cd26bf85.jpg",
+      "articleSlug": "eae2a2796ca5",
+      "articleBody": "Denis Villeneuve może szykować jedno z największych filmowych wydarzeń ostatnich lat. W Los Angeles odbyła się światowa premiera „Diuny: Części trzeciej”, a pierwsi widzowie już podzielili się swoimi wrażeniami. Reakcje są niezwykle ent..."
+    },
     {
       "sourceName": "PPE",
       "title": "GTA 6 w 60 FPS na PS5 i Xboksach! Jest poradnik, ale czy warto?",
@@ -309,17 +342,6 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533482725.jpg",
       "articleSlug": "af31f8ca1b67",
       "articleBody": "Kradzieże samochodów to wizytówka serii GTA, jednak szósta część sprawiła, że musiałem zmienić nawyki. „Pożyczanie” cudzych fur stało się biznesem, a do jazdy zacząłem używać swoich własnych – bo w końcu mogę je naprawdę mieć! Zawsze kradłem samochody w GTA bez zastanowienia. W GTA 6 Rockstar dał mi kilka powodów, by wreszcie traktować auto jak swoje został opublikowany przez gry-online.pl 27 listopada 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "Sprawdziłem GTA 6 na PS5 i PS5 Pro. Droższa konsola oferuje lepszą grafikę, ale zdecydowanie odradzam przesiadkę",
-      "sourceUrl": "https://www.gry-online.pl/opinie/chcesz-wydac-kilka-tysiecy-zlotych-by-gta-6-wygladalo-lepiej-spra/z749df",
-      "publishedAt": "2026-11-25T16:30+01:00",
-      "summary": "GTA 6 zachwyca grafiką już na podstawowym PS5, ale wersja na PS5 Pro potrafi dorzucić kilka wizualnych usprawnień. Czy różnice są warte dopłaty do mocniejszej konsoli? Sprawdziłem obie wersje i wiem, w co lepiej zainwestować. Sprawdziłem GTA 6 na PS5 i PS5 Pro. Droższa konsola oferuje lepszą grafikę, ale zdecydowanie odradzam przesiadkę został opublikowany przez gry-online.pl 25 listopada 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533393707.jpg",
-      "articleSlug": "7b780d789f46",
-      "articleBody": "GTA 6 zachwyca grafiką już na podstawowym PS5, ale wersja na PS5 Pro potrafi dorzucić kilka wizualnych usprawnień. Czy różnice są warte dopłaty do mocniejszej konsoli? Sprawdziłem obie wersje i wiem, w co lepiej zainwestować. Sprawdziłem GTA 6 na PS5 i PS5 Pro. Droższa konsola oferuje lepszą grafikę, ale zdecydowanie odradzam przesiadkę został opublikowany przez gry-online.pl 25 listopada 2026. Zobacz zasady korzystania z naszych treści ."
     }
   ],
   "indie": [
