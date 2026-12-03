@@ -1,18 +1,160 @@
 {
   "status": "rss-only",
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T15:01+01:00",
+  "updatedAt": "2026-12-03T16:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Cronos: Lazarus - recenzja dodatku do gry. Szybszy, nastawiony na akcję origin story",
-    "summary": "Zanim został Opiekunem, Przepatrywacz siedział w swojej bazie, starając się przywrócić do życia - czegoś, co efektywnie można by nazwać życiem - swoją ukochaną. W Cronos: Lazarus, gracz przekona się na własnej skórze, jak doszło do prze...",
-    "sourceUrl": "https://www.ppe.pl/recenzje/435418/cronos-lazarus-recenzja-dodatku-do-gry-szybszy-nastawiony-na-akcje-origin-story.html",
-    "articleSlug": "b729f8ffbd62",
-    "imageUrl": "https://pliki.ppe.pl/storage/0961b515d38d46487a02/0961b515d38d46487a02.jpg"
+    "title": "To największe filmowe hity, które zdeklasowały konkurencję w 2026 roku. Spędziły setki dni w top 10 w streamingu",
+    "summary": "Pojawiają się pierwsze podsumowania 2026 roku. Z jednego z nich dowiedzieliśmy się, po które filmy widzowie najchętniej sięgali w streamingu.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/to-najwieksze-filmowe-hity-ktore-zdeklasowaly-konkurencje-w-2026/z532574",
+    "articleSlug": "121bdb91ae16",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/533998684.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "To największe filmowe hity, które zdeklasowały konkurencję w 2026 roku. Spędziły setki dni w top 10 w streamingu",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/to-najwieksze-filmowe-hity-ktore-zdeklasowaly-konkurencje-w-2026/z532574",
+      "publishedAt": "2026-12-03T16:02+01:00",
+      "summary": "Pojawiają się pierwsze podsumowania 2026 roku. Z jednego z nich dowiedzieliśmy się, po które filmy widzowie najchętniej sięgali w streamingu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533998684.jpg",
+      "articleSlug": "121bdb91ae16",
+      "articleBody": "Pojawiają się pierwsze podsumowania 2026 roku. Z jednego z nich dowiedzieliśmy się, po które filmy widzowie najchętniej sięgali w streamingu."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Świetna promocja na niemal wyprzedane Indiana Jones i Wielki Krąg na PS5! Grę w pudełku kupicie za 209,99 zł w Media Expert",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/swietna-promocja-na-niemal-wyprzedane-indiana-jones-i-wielki-krag-na-ps5-gre-w-pudelku-kupicie-za-20999-zl-w-media-expert/",
+      "publishedAt": "2026-12-03T15:58+01:00",
+      "summary": "Trudno dostępne w rozsądnej cenie Indiana Jones i Wielki Krąg, pojawiło się w ofercie sklepu Media Expert. Promocja na pudełkowe wydanie gry studia Machinegames to już duża rzadkość, więc bardziej naszym zdaniem warto dorzucić do swojej kolekcji fizyczną kopię pierwszoosobowej przygodówki. Zapłacicie za nią 209,99 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/03/indiana-jones-i-wielki-krag-ps5-miniaturka-224x224.jpg",
+      "articleSlug": "f43b3f4cfa33",
+      "articleBody": "Trudno dostępne w rozsądnej cenie Indiana Jones i Wielki Krąg, pojawiło się w ofercie sklepu Media Expert. Promocja na pudełkowe wydanie gry studia Machinegames to już duża rzadkość, więc bardziej naszym zdaniem warto dorzucić do swojej kolekcji fizyczną kopię pierwszoosobowej przygodówki. Zapłacicie za nią 209,99 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Klasyka z 1998 roku wraca z dodatkową kampanią i zbiera wysokie oceny. Premiera Thief: The Dark Project Remastered już dziś",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/klasyka-z-1998-roku-wraca-z-dodatkowa-kampania-i-zbiera-wysokie-o/z53257d",
+      "publishedAt": "2026-12-03T15:56+01:00",
+      "summary": "Thief: The Dark Project Remastered debiutuje dziś na rynku. Według recenzji jest to najlepszy remaster w dorobku studia Nightdive.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534005783.jpg",
+      "articleSlug": "8be941a8aa7b",
+      "articleBody": "Thief: The Dark Project Remastered debiutuje dziś na rynku. Według recenzji jest to najlepszy remaster w dorobku studia Nightdive."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "GOG.com zachęca do pochwalenia się kolekcjami pudełkowych gier. Wasze zdjęcia trafią na interaktywną mapę",
+      "sourceUrl": "https://cdaction.pl/newsy/gog-com-zacheca-do-pochwalenia-sie-kolekcjami-pudelkowych-gier-wasze-zdjecia-trafia-na-interaktywna-mape/",
+      "publishedAt": "2026-12-03T15:45+01:00",
+      "summary": "Wyjątkowo sympatyczna inicjatywa.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/GOG-pudelkowa-inicjatywa.jpg",
+      "articleSlug": "c49391abb330",
+      "articleBody": "Wyjątkowo sympatyczna inicjatywa."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Twórca portu GTA 6 na PC został aresztowany. Wyciekły zaskakujące szczegóły sprawy",
+      "sourceUrl": "https://www.ppe.pl/news/435425/tworca-portu-gta-6-na-pc-zostal-aresztowany-wyciekly-zaskakujace-szczegoly-sprawy.html",
+      "publishedAt": "2026-12-03T15:45+01:00",
+      "summary": "Osoba znana jako Orkan, stojąca za nieoficjalnymi projektami przenoszącymi GTA 6 na PC, miała zostać aresztowana.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/6f6dec2350d5979daf49/6f6dec2350d5979daf49.webp",
+      "articleSlug": "c487d60e4f76",
+      "articleBody": "Osoba znana jako Orkan, stojąca za nieoficjalnymi projektami przenoszącymi GTA 6 na PC, miała zostać aresztowana."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "LEGO Creator 3w1 – Kultowy Diabelski Młyn za 249,98 zł (cena katalogowa 379,99 zł) w Empiku",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-creator-3w1-kultowy-diabelski-mlyn-za-24998-zl-cena-katalogowa-37999-zl-w-empiku/",
+      "publishedAt": "2026-12-03T15:41+01:00",
+      "summary": "Składający się z 916 elementów zestaw LEGO Creator 3w1 – Kultowy Diabelski Młyn, jest dostępny w niemal rekordowej cenie w sklepie internetowym Empik.com. Klocki, które pozwolą Wam zbudować jedną z trzech atrakcji z parku rozrywki, czyli wspomniany diabelski młyn, kręciołka ufo i karuzelę z krzesełkami, kosztują 249,98 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/lego-creator-3w1-kultowy-diabelski-mlyn-prostokat-224x224.jpg",
+      "articleSlug": "b9345b09458a",
+      "articleBody": "Składający się z 916 elementów zestaw LEGO Creator 3w1 – Kultowy Diabelski Młyn, jest dostępny w niemal rekordowej cenie w sklepie internetowym Empik.com. Klocki, które pozwolą Wam zbudować jedną z trzech atrakcji z parku rozrywki, czyli wspomniany diabelski młyn, kręciołka ufo i karuzelę z krzesełkami, kosztują 249,98 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Czas rozpocząć show w starym, japońskim stylu. Twórcy Yakuzy opublikowali mocny zwiastun Stranger Than Heaven",
+      "sourceUrl": "https://www.ppe.pl/news/435433/czas-rozpoczac-show-w-starym-japonskim-stylu-tworcy-yakuzy-opublikowali-mocny-zwiastun-stranger-than-heaven.html",
+      "publishedAt": "2026-12-03T15:35+01:00",
+      "summary": "Ryu Ga Gotoku Studio podkręca tempo i stopień oczekiwania na Stranger Than Heaven. Zespół wypuścił zwiastun, który zachęca do wejścia w świat rozrywki w Japonii z dawnych lat.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/9632824037daaaeeac80/9632824037daaaeeac80.jpg",
+      "articleSlug": "e9a8936b4979",
+      "articleBody": "Ryu Ga Gotoku Studio podkręca tempo i stopień oczekiwania na Stranger Than Heaven. Zespół wypuścił zwiastun, który zachęca do wejścia w świat rozrywki w Japonii z dawnych lat."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Przegapiłem kilka najważniejszych momentów w historii gier. Premiera GTA 6 przypomniała mi, dlaczego niektórych zaległości nie da się nadrobić",
+      "sourceUrl": "https://www.gry-online.pl/opinie/czekajac-na-gta-6-na-pc-prawdopodobnie-dostaniecie-lepsza-gre-moz/z949e7",
+      "publishedAt": "2026-12-03T15:32+01:00",
+      "summary": "Dziś bez trudu nadrobisz zaległości dzięki remake’om czy remasterom, ale ulotnej magii premiery nie zapiszesz na żadnej płycie czy kartridżu. Skąd więc taka siła FOMO, skoro szanse, że przegapimy coś ważnego są nieporównywalnie mniejsze niż kiedyś?",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534003218.jpg",
+      "articleSlug": "36c1192a2958",
+      "articleBody": "Dziś bez trudu nadrobisz zaległości dzięki remake’om czy remasterom, ale ulotnej magii premiery nie zapiszesz na żadnej płycie czy kartridżu. Skąd więc taka siła FOMO, skoro szanse, że przegapimy coś ważnego są nieporównywalnie mniejsze niż kiedyś?"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Polski sklep nie zapomina o starych, dobrych grach na półkach. Tak działa nowy projekt GOG-a",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/polski-sklep-nie-zapomina-o-starych-dobrych-grach-na-polkach-tak/z43257c",
+      "publishedAt": "2026-12-03T15:25+01:00",
+      "summary": "Pudełkowa mapa świata to kolejna inicjatywa sklepu GOG.com związana z zachowaniem gier wideo.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534003091.jpg",
+      "articleSlug": "6a233941650c",
+      "articleBody": "Pudełkowa mapa świata to kolejna inicjatywa sklepu GOG.com związana z zachowaniem gier wideo."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Marvel’s Blade żyje mimo problemów Arkane. Gra może otrzymać gościnne występy znanych bohaterów z MCU",
+      "sourceUrl": "https://www.ppe.pl/news/435420/marvel-s-blade-zyje-mimo-problemow-arkane-gra-moze-otrzymac-goscinne-wystepy-znanych-bohaterow-z-mcu.html",
+      "publishedAt": "2026-12-03T15:21+01:00",
+      "summary": "Marvel’s Blade może być znacznie mocniej powiązany z filmowym uniwersum Marvela, niż dotychczas zakładano. Według informacji Toma Warrena z The Verge produkcja Arkane Lyon ma zachować związki z MCU, mimo że planowany film o łowcy wampirów z...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/7c161c10f88f2655f43d/7c161c10f88f2655f43d.jpg",
+      "articleSlug": "f526e6da17e5",
+      "articleBody": "Marvel’s Blade może być znacznie mocniej powiązany z filmowym uniwersum Marvela, niż dotychczas zakładano. Według informacji Toma Warrena z The Verge produkcja Arkane Lyon ma zachować związki z MCU, mimo że planowany film o łowcy wampirów z..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "WIEDŹMIN 4 z pokazem! CD Projekt RED potwierdza ZNAKOMITĄ wiadomość",
+      "sourceUrl": "https://www.ppe.pl/news/435437/wiedzmin-4-z-pokazem-za-7-dni-cd-projekt-red-potwierdza-znakomita-wiadomosc.html",
+      "publishedAt": "2026-12-03T15:20+01:00",
+      "summary": "Właśnie potwierdzono pokaz Wiedźmina 4 na tegorocznej, najważniejsze imprezy graczy - czyli The Game Awards 2026!",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/64b535122669753a2723/64b535122669753a2723.png",
+      "articleSlug": "0f7f0706912c",
+      "articleBody": "Właśnie potwierdzono pokaz Wiedźmina 4 na tegorocznej, najważniejsze imprezy graczy - czyli The Game Awards 2026!"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nowe sterowniki NVIDIA sprawiają ogromne problemy. Lepiej ich nie instaluj!",
+      "sourceUrl": "https://www.ppe.pl/news/435434/nowe-sterowniki-nvidia-sprawiaja-ogromne-problemy-lepiej-ich-nie-instaluj.html",
+      "publishedAt": "2026-12-03T15:16+01:00",
+      "summary": "Najnowsze sterowniki NVIDIA GeForce Game Ready 621.47, udostępnione 1 grudnia 2026 roku, wywołały falę zgłoszeń dotyczących problemów ze stabilnością. Użytkownicy skarżą się między innymi na awarie ray tracingu, czarne ekrany, migotanie o...",
+      "category": "WIADOMOŚCI",
+      "articleSlug": "b1b5ee8219bd",
+      "articleBody": "Najnowsze sterowniki NVIDIA GeForce Game Ready 621.47, udostępnione 1 grudnia 2026 roku, wywołały falę zgłoszeń dotyczących problemów ze stabilnością. Użytkownicy skarżą się między innymi na awarie ray tracingu, czarne ekrany, migotanie o..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "ARC Raiders w Xbox Game Pass! Extraction shooter niespodziewanie trafia do usługi razem z FreeStyle Football 2",
+      "sourceUrl": "https://lowcygier.pl/subskrypcje/arc-raiders-w-xbox-game-pass-extraction-shooter-niespodziewanie-trafia-do-uslugi-razem-z-freestyle-football-2/",
+      "publishedAt": "2026-12-03T15:15+01:00",
+      "summary": "Dwie gry, zamiast jednej, zapowiedzianej na dziś FreeStyle Football 2, trafiły do abonamentu giganta z Redmond. Niespodzianką jest bowiem ARC Raiders, czyli trzecioosobowy extraction shooter, za stworzeniem którego stoi Embark Studios. Akcja rozgrywa się w postapokaliptycznym świecie, na powierzchni którego przyjdzie Wam zmierzyć się z dronami, maszynami oraz innymi poszukiwaczami najlepszego lootu. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/10/arc-raiders-miniaturka-cyfra-224x224.jpg",
+      "articleSlug": "b7158fb8bea5",
+      "articleBody": "Dwie gry, zamiast jednej, zapowiedzianej na dziś FreeStyle Football 2, trafiły do abonamentu giganta z Redmond. Niespodzianką jest bowiem ARC Raiders, czyli trzecioosobowy extraction shooter, za stworzeniem którego stoi Embark Studios. Akcja rozgrywa się w postapokaliptycznym świecie, na powierzchni którego przyjdzie Wam zmierzyć się z dronami, maszynami oraz innymi poszukiwaczami najlepszego lootu. Czytaj więcej »"
+    },
     {
       "sourceName": "PPE",
       "title": "Cronos: Lazarus - recenzja dodatku do gry. Szybszy, nastawiony na akcję origin story",
@@ -36,6 +178,17 @@
       "articleBody": "Polski survival-horror osadzony w postapokaliptycznym Krakowie lat 80. ubiegłego wieku powraca, by poszerzyć swoją historię o pełnoprawny rozdział. Dla znawców oryginału powinna to być niezła zachęta na ponowną wycieczkę do Nowego Świtu. Ale czy na pewno? Przekonacie się o tym dzięki niniejszej recenzji. Czytaj więcej »"
     },
     {
+      "sourceName": "CD-Action",
+      "title": "CD-Action co dwa miesiące!",
+      "sourceUrl": "https://cdaction.pl/newsy/cd-action-co-dwa-miesiace/",
+      "publishedAt": "2026-12-03T15:00+01:00",
+      "summary": "Nowy rok, nowy rytm wydawniczy. Od 2027 roku CD-Action będzie ukazywać się co dwa miesiące, ale w kalendarzu jest też miejsce na Retro i wydania specjalne. Co się zmieni, co pozostanie po staremu i dlaczego uznaliśmy, że to dobry moment na taki krok?",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/DWUMIESIECZNIK-CDA.png",
+      "articleSlug": "d27598f8c341",
+      "articleBody": "Nowy rok, nowy rytm wydawniczy. Od 2027 roku CD-Action będzie ukazywać się co dwa miesiące, ale w kalendarzu jest też miejsce na Retro i wydania specjalne. Co się zmieni, co pozostanie po staremu i dlaczego uznaliśmy, że to dobry moment na taki krok?"
+    },
+    {
       "sourceName": "PPE",
       "title": "Rockstar wydał MAJĄTEK na prawa do muzyki w GTA 6. Konkurencja może jedynie pozazdrościć",
       "sourceUrl": "https://www.ppe.pl/news/435422/rockstar-wydal-majatek-na-prawa-do-muzyki-w-gta-6-konkurencja-moze-jedynie-pozazdroscic.html",
@@ -56,6 +209,17 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/powerbank-baseus-enerfill-cr11-1b-224x224.jpg",
       "articleSlug": "197c1d2c7cf1",
       "articleBody": "W sklepie Media Expert możecie znaleźć promocję Baseus EnerCore CR11. Korzystając z kodu rabatowego, powerbank o mocy 45W i pojemności 10000 mAh, będzie Was kosztował 79,99 zł. Urządzenie posiada zintegrowany, chowany kabel USB-C oraz port również tego typu. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Polskie studio szykuje wielki finał prac nad Witchfire. W wersji 1.0 pojawi się tryb Nowej Gry Plus i potężne ulepszenia broni",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/polskie-studio-szykuje-wielki-final-prac-nad-witchfire-w-wersji-1/z932578",
+      "publishedAt": "2026-12-03T14:45+01:00",
+      "summary": "Rodzime studio The Astronauts opowiedziało o trybie Nowej Gry Plus oraz ulepszeniach uzbrojenia, które zaoferuje wersja 1.0 strzelanki RPG Witchfire.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534001026.jpg",
+      "articleSlug": "475e19f90103",
+      "articleBody": "Rodzime studio The Astronauts opowiedziało o trybie Nowej Gry Plus oraz ulepszeniach uzbrojenia, które zaoferuje wersja 1.0 strzelanki RPG Witchfire."
     },
     {
       "sourceName": "PPE",
@@ -177,171 +341,6 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/533998327.jpg",
       "articleSlug": "745ddf36b150",
       "articleBody": "Kierowcy zainteresowani kupnem auta elektrycznego coraz rzadziej patrzą na zasięg samochodu. Według szefa inżynierii Volvo, Andersa Bella, problemem jest zjawisko, które nazwał „lękiem przed hot dogiem”."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Kryzys uderza w graczy. GeForce RTX 5090 kosztuje już tyle, co używany samochód",
-      "sourceUrl": "https://www.ppe.pl/news/435416/kryzys-uderza-w-graczy-geforce-rtx-5090-kosztuje-juz-tyle-co-uzywany-samochod.html",
-      "publishedAt": "2026-12-03T13:54+01:00",
-      "summary": "Ceny kart graficznych NVIDIA GeForce RTX 5090 osiągają poziomy, które jeszcze niedawno trudno byłoby traktować poważnie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/688be86d8515064a9858/688be86d8515064a9858.webp",
-      "articleSlug": "91a7b0740549",
-      "articleBody": "Ceny kart graficznych NVIDIA GeForce RTX 5090 osiągają poziomy, które jeszcze niedawno trudno byłoby traktować poważnie."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Pudełkowe Monster Hunter Wilds na PS5 za jedyne 46,50 zł (+ wysyłka) w Perfect Blue",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-monster-hunter-wilds-na-ps5-za-jedyne-4650-zl-wysylka-w-perfect-blue/",
-      "publishedAt": "2026-12-03T13:47+01:00",
-      "summary": "Sklep Perfect Blue znacznie obniżył cenę Monster Hunter Wilds, co pozwoli Wam skorzystać ze świetnej oferty na action RPG studia Capcom. Pudełkowe wydanie pełnej wielkich potworów produkcji, przeznaczone na konsolę Sony PlayStation 5, kosztuje zaledwie 46,50 zł, pod warunkiem, że nie straszna Wam skandynawska okładka. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/03/monster-hunter-wilds-ps5-miniaturka-224x224.jpg",
-      "articleSlug": "b8fba78e93fd",
-      "articleBody": "Sklep Perfect Blue znacznie obniżył cenę Monster Hunter Wilds, co pozwoli Wam skorzystać ze świetnej oferty na action RPG studia Capcom. Pudełkowe wydanie pełnej wielkich potworów produkcji, przeznaczone na konsolę Sony PlayStation 5, kosztuje zaledwie 46,50 zł, pod warunkiem, że nie straszna Wam skandynawska okładka. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "FromSoftware szykuje nową grę! Twórcy Elden Ring pokażą ją na TGA 2026",
-      "sourceUrl": "https://www.ppe.pl/news/435415/fromsoftware-szykuje-nowa-gre-tworcy-elden-ring-pokaza-nowa-produkcje-na-tga-2026.html",
-      "publishedAt": "2026-12-03T13:36+01:00",
-      "summary": "FromSoftware może przygotowywać zupełnie nową markę, która połączy charakterystyczną dla studia walkę w stylu Soulslike z potężnymi maszynami bojowymi.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/b61ec2a467802a2ed2ad/b61ec2a467802a2ed2ad.png",
-      "articleSlug": "1a99d0b732be",
-      "articleBody": "FromSoftware może przygotowywać zupełnie nową markę, która połączy charakterystyczną dla studia walkę w stylu Soulslike z potężnymi maszynami bojowymi."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Zaoszczędź 40 zł na zakupie produktów z kategorii zabawki na Allegro! Pojawił się nowy kupon rabatowy",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/zaoszczedz-40-zl-na-zakupie-produktow-z-kategorii-zabawki-na-allegro-pojawil-sie-nowy-kupon-rabatowy/",
-      "publishedAt": "2026-12-03T13:36+01:00",
-      "summary": "W serwisie Allegro pojawia się co rusz jakaś forma możliwości zaoszczędzenia na zakupach, na przykład kody rabatowe, dzięki którym obniżacie cenę produktów w danej kategorii. Po w zasadzie dniu świętowania bonu na 30 zł, pojawił się kolejny. Wpisując kod PREZENT , możecie bowiem zaoszczędzić 40 zł. Spieszymy z odpowiedzią, jak możecie z niego skorzystać. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/kupon-rabatowy-allegro-miniaturka-224x224.jpg",
-      "articleSlug": "0b8be7741081",
-      "articleBody": "W serwisie Allegro pojawia się co rusz jakaś forma możliwości zaoszczędzenia na zakupach, na przykład kody rabatowe, dzięki którym obniżacie cenę produktów w danej kategorii. Po w zasadzie dniu świętowania bonu na 30 zł, pojawił się kolejny. Wpisując kod PREZENT , możecie bowiem zaoszczędzić 40 zł. Spieszymy z odpowiedzią, jak możecie z niego skorzystać. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Xbox przechodzi rewolucję. Konsole stają się devkitami, a gry zyskują FSR i aż 16% wydajności",
-      "sourceUrl": "https://cdaction.pl/newsy/xbox-przechodzi-rewolucje-konsole-staja-sie-devkitami-a-gry-zyskuja-fsr-i-az-16-wydajnosci/",
-      "publishedAt": "2026-12-03T13:30+01:00",
-      "summary": "To naprawdę duże zmiany, które pomogą przede wszystkim developerom indie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/09/xbox-1-1260x709.jpg",
-      "articleSlug": "e220a1917bee",
-      "articleBody": "To naprawdę duże zmiany, które pomogą przede wszystkim developerom indie."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Remake Obliviona zalicza kolejne opóźnienie! Twórcy potrzebują więcej czasu",
-      "sourceUrl": "https://www.ppe.pl/news/435413/remake-obliviona-zalicza-kolejne-opoznienie-tworcy-potrzebuja-wiecej-czasu.html",
-      "publishedAt": "2026-12-03T13:19+01:00",
-      "summary": "Fani The Elder Scrolls IV: Oblivion będą musieli poczekać jeszcze dłużej na ambitny projekt Skyblivion.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/841b10b6147460ac165c/841b10b6147460ac165c.webp",
-      "articleSlug": "4e37c3d4e3c5",
-      "articleBody": "Fani The Elder Scrolls IV: Oblivion będą musieli poczekać jeszcze dłużej na ambitny projekt Skyblivion."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Wielka niespodzianka w Xbox Game Pass. Hit, który znalazł 17 milionów fanów, od dziś w subskrypcji",
-      "sourceUrl": "https://www.ppe.pl/news/435414/wielka-niespodzianka-w-xbox-game-pass-hit-ktory-znalazl-17-milionow-fanow-od-dzis-w-subskrypcji.html",
-      "publishedAt": "2026-12-03T13:09+01:00",
-      "summary": "Microsoft jak chce, to potrafi zaskoczyć fanów Xbox Game Pass. Bez większej zapowiedzi do usługi trafiła jedna z bardziej oczekiwanych gier zeszłego roku, która spotkała się z dużym zainteresowaniem.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/3891dc7229ca053bdeef/3891dc7229ca053bdeef.jpg",
-      "articleSlug": "25ae37083b63",
-      "articleBody": "Microsoft jak chce, to potrafi zaskoczyć fanów Xbox Game Pass. Bez większej zapowiedzi do usługi trafiła jedna z bardziej oczekiwanych gier zeszłego roku, która spotkała się z dużym zainteresowaniem."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Brad Pitt, George Clooney i Matt Damon znów połączą siły! Kultowa ekipa złodziei wraca po 19 latach",
-      "sourceUrl": "https://www.ppe.pl/news/435412/brad-pitt-george-clooney-i-matt-damon-znow-polacza-sily-kultowa-ekipa-zlodziei-wraca-po-19-latach.html",
-      "publishedAt": "2026-12-03T13:01+01:00",
-      "summary": "Po latach plotek, opóźnień i problemów z ustaleniem terminów Ocean's 14 wreszcie nabiera rozpędu. Za kamerą filmu stanie David Leitch, reżyser znany między innymi z serii „John Wick” i „Bullet Train”.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/c5677596771b7f455ba5/c5677596771b7f455ba5.png",
-      "articleSlug": "36dc34a98dd0",
-      "articleBody": "Po latach plotek, opóźnień i problemów z ustaleniem terminów Ocean's 14 wreszcie nabiera rozpędu. Za kamerą filmu stanie David Leitch, reżyser znany między innymi z serii „John Wick” i „Bullet Train”."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Promocje na słuchawki gamingowe w Media Expert. Wybrane modele dostępne już od 149 zł",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/promocje-na-sluchawki-gamingowe-w-media-expert-wybrane-modele-dostepne-juz-od-149-zl/",
-      "publishedAt": "2026-12-03T13:00+01:00",
-      "summary": "Szukacie pomysłu na prezent mikołajkowy lub świąteczny? Jeśli macie gracza w rodzinie, możecie obdarować kogoś słuchawkami. Przyjrzeliśmy się ofercie sklepu Media Expert i wybraliśmy dla Was najlepsze promocje. Ceny rozpoczynają się od 149 zł za SteelSeries Arctis Nova 1. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/sluchawki-media-expert-grudzien-2026-3b-224x224.jpg",
-      "articleSlug": "0b02469be4af",
-      "articleBody": "Szukacie pomysłu na prezent mikołajkowy lub świąteczny? Jeśli macie gracza w rodzinie, możecie obdarować kogoś słuchawkami. Przyjrzeliśmy się ofercie sklepu Media Expert i wybraliśmy dla Was najlepsze promocje. Ceny rozpoczynają się od 149 zł za SteelSeries Arctis Nova 1. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Szef Twitcha odchodzi po 4 latach zarządzania platformą. „To rola, która pochłaniała większość mojego czasu i energii”",
-      "sourceUrl": "https://cdaction.pl/newsy/szef-twitcha-odchodzi-po-4-latach-zarzadzania-platforma-to-rola-ktora-pochlaniala-wiekszosc-mojego-czasu-i-energii/",
-      "publishedAt": "2026-12-03T12:45+01:00",
-      "summary": "Dan Clancy pożegnał się ze społecznością streamerską.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/twitch.jpg",
-      "articleSlug": "11b43097f10f",
-      "articleBody": "Dan Clancy pożegnał się ze społecznością streamerską."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "GTA 6 na PC coraz bliżej? Take-Two chce powstrzymać fanowskie porty",
-      "sourceUrl": "https://www.ppe.pl/news/435411/gta-6-na-pc-coraz-blizej-take-two-chce-powstrzymac-fanowskie-porty.html",
-      "publishedAt": "2026-12-03T12:41+01:00",
-      "summary": "Take-Two rozpoczęło zdecydowaną walkę z nieoficjalnymi projektami, których twórcy próbują przenieść GTA 6 na komputery PC, zanim zrobi to samo Rockstar Games.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/bcdf26eef85e3af8edcc/bcdf26eef85e3af8edcc.webp",
-      "articleSlug": "62f591d05788",
-      "articleBody": "Take-Two rozpoczęło zdecydowaną walkę z nieoficjalnymi projektami, których twórcy próbują przenieść GTA 6 na komputery PC, zanim zrobi to samo Rockstar Games."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Elite Box Pokemon TCG Mega Evolution Acended Heroes z 9 boosterami za 459,99 zł na Allegro",
-      "sourceUrl": "https://lowcygier.pl/edycje-kolekcjonerskie/elite-box-pokemon-tcg-mega-evolution-acended-heroes-z-9-boosterami-za-45999-zl-na-allegro/",
-      "publishedAt": "2026-12-03T12:34+01:00",
-      "summary": "Jeśli kolekcjonujecie karty z kieszonkowymi stworkami, może Was zainteresować aktualna oferta serwisu Allegro. Z kodem rabatowym PREZENT możecie bowiem kupić taniej Pokemon TCG Elite Box Mega Evolution – Ascended Heroes taniej. Zestaw zawierający 9 boosterów, countery, monetę i koszulki na karty, kosztuje 459,99 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/elite-box-pokemon-tcg-mega-evolution-ascended-heroes-2b-224x224.jpg",
-      "articleSlug": "bba675d7b8a0",
-      "articleBody": "Jeśli kolekcjonujecie karty z kieszonkowymi stworkami, może Was zainteresować aktualna oferta serwisu Allegro. Z kodem rabatowym PREZENT możecie bowiem kupić taniej Pokemon TCG Elite Box Mega Evolution – Ascended Heroes taniej. Zestaw zawierający 9 boosterów, countery, monetę i koszulki na karty, kosztuje 459,99 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Microsoft nie nadąża z produkcją Xbox po premierze GTA 6. Brak konsol w sklepach i chore ceny",
-      "sourceUrl": "https://www.ppe.pl/news/435403/microsoft-nie-nadaza-z-produkcja-xbox-po-premierze-gta-6-brak-konsol-w-sklepach-i-chore-ceny.html",
-      "publishedAt": "2026-12-03T12:27+01:00",
-      "summary": "Do problemów z dostępnością konsol Xbox Series X w Polsce już się niestety przyzwyczailiśmy (piszemy na ten temat od wielu miesięcy). Teraz okazuje się, że konsole bardzo trudno znaleźć również m.in. w Wielkiej Brytanii, Kanadzie i Stanach...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/9e5195df5613379e3147/9e5195df5613379e3147.jpg",
-      "articleSlug": "cf3ee3fc7f9c",
-      "articleBody": "Do problemów z dostępnością konsol Xbox Series X w Polsce już się niestety przyzwyczailiśmy (piszemy na ten temat od wielu miesięcy). Teraz okazuje się, że konsole bardzo trudno znaleźć również m.in. w Wielkiej Brytanii, Kanadzie i Stanach..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "100 godzin w GTA 6 to rozgrzewka. Statystyka mówi, ile osób poznało zakończenie GTA 6",
-      "sourceUrl": "https://www.ppe.pl/news/435408/100-godzin-w-gta-6-to-rozgrzewka-statystyka-mowi-ile-osob-poznalo-zakonczenie-gta-6.html",
-      "publishedAt": "2026-12-03T12:19+01:00",
-      "summary": "Od premiery Grand Theft Auto 6 minęło dopiero kilkanaście dni, a gracze już wykręcają w nim wyniki, od których może zakręcić się w głowie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/63e7f6ce753eadda21ed/63e7f6ce753eadda21ed-jpg-1600w.jpg",
-      "articleSlug": "85761459e739",
-      "articleBody": "Od premiery Grand Theft Auto 6 minęło dopiero kilkanaście dni, a gracze już wykręcają w nim wyniki, od których może zakręcić się w głowie."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Preorder Joy-Con 2 Kirby Edition do Nintendo Switch 2 za 459 zł w Amazon DE",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/preorder-joy-con-2-kirby-edition-do-nintendo-switch-2-za-459-zl-w-amazon-de/",
-      "publishedAt": "2026-12-03T12:18+01:00",
-      "summary": "W ofercie niemieckiego oddziału sklepu Amazon pojawiła się para uroczych kontrolerów dedykowanych konsoli Nintendo Switch 2. Cena Joy-Con 2 Kirby Edition, będących w różowym kolorze jak okrąglutki protagonista, wynosi około 459 złotych. Akcesorium pojawi się na rynku z początkiem marca. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/joy-con-2-kirby-edition-2b-224x224.jpg",
-      "articleSlug": "d92bace6e626",
-      "articleBody": "W ofercie niemieckiego oddziału sklepu Amazon pojawiła się para uroczych kontrolerów dedykowanych konsoli Nintendo Switch 2. Cena Joy-Con 2 Kirby Edition, będących w różowym kolorze jak okrąglutki protagonista, wynosi około 459 złotych. Akcesorium pojawi się na rynku z początkiem marca. Czytaj więcej »"
     }
   ],
   "indie": [
