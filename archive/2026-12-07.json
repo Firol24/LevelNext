@@ -1,18 +1,161 @@
 {
   "status": "rss-only",
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T01:55+01:00",
+  "updatedAt": "2026-12-07T10:24+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Marszandka (2026) - recenzja filmu [Netflix]. Wielka sztuka nowoczesna to nieśmieszny żart",
-    "summary": "Polina Polinski jest właścicielką podupadającej galerii sztuki. Kiedy do jej drzwi puka dawny znajomy, obecnie sławny influencer, ta nie chce mieć z nim nic do czynienia. Lecz kiedy przez omyłkę staje się on częścią jednego z wystawianych dz...",
-    "sourceUrl": "https://www.ppe.pl/recenzje/435712/marszandka-2026-recenzja-filmu-netflix-wielka-sztuka-nowoczesna-to-niesmieszny-zart.html",
-    "articleSlug": "0ab1cd509580",
-    "imageUrl": "https://pliki.ppe.pl/storage/22ae4550e98275d66e88/22ae4550e98275d66e88.jpg"
+    "title": "GTA 6 to piaskownica. Nie uwierzycie, co zrobił jeden z graczy",
+    "summary": "Świat Grand Theft Auto 6 jest tak ogromny i pełen drobnych możliwości, że fabuła i napady to właściwie tylko wierzchołek góry lodowej. W przerwach od uciekania przed policją można tam spokojnie poobserwować ptaki, porwać samolot albo po pr...",
+    "sourceUrl": "https://www.ppe.pl/news/435738/gta-6-to-piaskownica-nie-uwierzycie-co-zrobil-jeden-z-graczy.html",
+    "articleSlug": "ecfb76fdaade",
+    "imageUrl": "https://pliki.ppe.pl/storage/d44f955126f636342d61/d44f955126f636342d61.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "GTA 6 to piaskownica. Nie uwierzycie, co zrobił jeden z graczy",
+      "sourceUrl": "https://www.ppe.pl/news/435738/gta-6-to-piaskownica-nie-uwierzycie-co-zrobil-jeden-z-graczy.html",
+      "publishedAt": "2026-12-07T10:22+01:00",
+      "summary": "Świat Grand Theft Auto 6 jest tak ogromny i pełen drobnych możliwości, że fabuła i napady to właściwie tylko wierzchołek góry lodowej. W przerwach od uciekania przed policją można tam spokojnie poobserwować ptaki, porwać samolot albo po pr...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/d44f955126f636342d61/d44f955126f636342d61.jpg",
+      "articleSlug": "ecfb76fdaade",
+      "articleBody": "Świat Grand Theft Auto 6 jest tak ogromny i pełen drobnych możliwości, że fabuła i napady to właściwie tylko wierzchołek góry lodowej. W przerwach od uciekania przed policją można tam spokojnie poobserwować ptaki, porwać samolot albo po pr..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nawet stacje TV mówią o problemach z konsolami po premierze GTA 6. Totalnie oblężone serwisy",
+      "sourceUrl": "https://www.ppe.pl/news/435746/nawet-stacje-tv-mowia-o-problemach-z-konsolami-po-premierze-gta-6-totalnie-oblezone-serwisy.html",
+      "publishedAt": "2026-12-07T10:12+01:00",
+      "summary": "GTA 6 jest jednym z mocniej obciążających hardware tytułów tej generacji. To obnaża sprzętowe słabości, które występują w konsolach.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/2ad343f137e5201b8d60/2ad343f137e5201b8d60.png",
+      "articleSlug": "0a581aba9d23",
+      "articleBody": "GTA 6 jest jednym z mocniej obciążających hardware tytułów tej generacji. To obnaża sprzętowe słabości, które występują w konsolach."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "The Game Awards 2026 powinno się wstydzić? Nienominowana gra zdobyła już 4 nagrody",
+      "sourceUrl": "https://www.ppe.pl/news/435737/the-game-awards-2026-powinno-sie-wstydzic-nienominowana-gra-zdobyla-juz-4-nagrody.html",
+      "publishedAt": "2026-12-07T10:01+01:00",
+      "summary": "Kiedy ogłoszono nominacje do tegorocznej gali The Game Awards, wielu graczy przecierało oczy ze zdumienia. W stawce zdominowanej przez GTA 6, Resident Evil Requiem czy odświeżoną Zeldę zabrakło miejsca dla Crimson Desert.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/b58db6c183b2db66b299/b58db6c183b2db66b299.jpg",
+      "articleSlug": "2cc1ae87571d",
+      "articleBody": "Kiedy ogłoszono nominacje do tegorocznej gali The Game Awards, wielu graczy przecierało oczy ze zdumienia. W stawce zdominowanej przez GTA 6, Resident Evil Requiem czy odświeżoną Zeldę zabrakło miejsca dla Crimson Desert."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Seria Batman: Arkham będzie kontynuowana. Kolejna część podobno już powstaje",
+      "sourceUrl": "https://cdaction.pl/newsy/seria-batman-arkham-bedzie-kontynuowana-kolejna-czesc-podobno-juz-powstaje/",
+      "publishedAt": "2026-12-07T09:58+01:00",
+      "summary": "Batman już dawno nie dostał żadnej gry na konsole i pecety, co może się w końcu zmienić.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Batman-Arkham.jpg",
+      "articleSlug": "0c2741974e5c",
+      "articleBody": "Batman już dawno nie dostał żadnej gry na konsole i pecety, co może się w końcu zmienić."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Motorola Edge 70 fusion 12/256GB + Moto Buds 2 za 1417,99 zł w promocji 50 zł za każde 400 zł w MediaMarkt",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/motorola-edge-70-fusion-12-256gb-moto-buds-2-za-141799-zl-w-promocji-50-zl-za-kazde-400-zl-w-mediamarkt/",
+      "publishedAt": "2026-12-07T09:58+01:00",
+      "summary": "W ramach trwającej w sklepie MediaMarkt akcji, możecie zaoszczędzić na zakupie Motorola Edge 70 fusion w zestawie ze słuchawkami Moto Buds 2. Posiadając w koszyku dwa produkty, czyli wspomniany zestaw oraz przykładowo, syrop do Sodastream, otrzymacie 200 zł rabatu, dzięki czemu za telefon w wersji z 12GB RAM, z ekranem AMOLED o przekątnej 6,78 cala, zapłacicie 1417,99 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/motorola-edge-70-fusion-moto-buds-2-2b-224x224.jpg",
+      "articleSlug": "96424273d395",
+      "articleBody": "W ramach trwającej w sklepie MediaMarkt akcji, możecie zaoszczędzić na zakupie Motorola Edge 70 fusion w zestawie ze słuchawkami Moto Buds 2. Posiadając w koszyku dwa produkty, czyli wspomniany zestaw oraz przykładowo, syrop do Sodastream, otrzymacie 200 zł rabatu, dzięki czemu za telefon w wersji z 12GB RAM, z ekranem AMOLED o przekątnej 6,78 cala, zapłacicie 1417,99 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "The Game Awards 2026 już w tym tygodniu! Geoff podgrzewa atmosferę przed wielkim pokazem",
+      "sourceUrl": "https://lowcygier.pl/aktualnosci/the-game-awards-2026-juz-w-tym-tygodniu-geoff-podgrzewa-atmosfere-przed-wielkim-pokazem/",
+      "publishedAt": "2026-12-07T09:42+01:00",
+      "summary": "Przed nami ostatnie wielkie wydarzenie w branży w tym roku. W piątek o godzinie 1:30 rozpocznie się The Game Awards 2026. Jak w każdej edycji, poza wręczeniem nagród dla najlepszych gier 2026 r., możemy też liczyć na zapowiedzi i gameplaye nadchodzących produkcji, w tym, co już oficjalnie potwierdzono, świeże materiały dotyczące Wiedźmina 4. Po raz pierwszy w historii eventu mamy być też świadkami demonstracji nowej technologii o kodowej nazwie Soul. Jeśli wierzyć słowom Geoffa, ma ona „zmienić naszą przyszłość” Dodatkową atrakcją będzie też specjalny występ z muzyką z GTA VI. Całość potrwa zapewne około 3 godzin. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/08/Kiedy-i-gdzie-obejrzec-The-Game-Awards-2026_-Do-TGA-2026-pozostaly-juz-tylko-cztery-miesiace_miniaturka-224x224.jpg",
+      "articleSlug": "2bae7336cf47",
+      "articleBody": "Przed nami ostatnie wielkie wydarzenie w branży w tym roku. W piątek o godzinie 1:30 rozpocznie się The Game Awards 2026. Jak w każdej edycji, poza wręczeniem nagród dla najlepszych gier 2026 r., możemy też liczyć na zapowiedzi i gameplaye nadchodzących produkcji, w tym, co już oficjalnie potwierdzono, świeże materiały dotyczące Wiedźmina 4. Po raz pierwszy w historii eventu mamy być też świadkami demonstracji nowej technologii o kodowej nazwie Soul. Jeśli wierzyć słowom Geoffa, ma ona „zmienić naszą przyszłość” Dodatkową atrakcją będzie też specjalny występ z muzyką z GTA VI. Całość potrwa zapewne około 3 godzin. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Ulubione misje w GTA 6 wybrane. Gryzie się to z główną domeną Grand Theft Auto",
+      "sourceUrl": "https://www.ppe.pl/news/435736/ulubione-misje-w-gta-6-wybrane-gryzie-sie-to-z-glowna-domena-grand-theft-auto.html",
+      "publishedAt": "2026-12-07T09:39+01:00",
+      "summary": "Kiedy myślimy o serii Grand Theft Auto, niemal wszyscy gracze mają przed oczami dokładnie ten sam obrazek - szalone pościgi policyjne, wielkie napady i strzelaniny, w których ołów lata gęsto w powietrzu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/2cea28ebf38bc7fd15a2/2cea28ebf38bc7fd15a2.jpg",
+      "articleSlug": "e21eac32d0bb",
+      "articleBody": "Kiedy myślimy o serii Grand Theft Auto, niemal wszyscy gracze mają przed oczami dokładnie ten sam obrazek - szalone pościgi policyjne, wielkie napady i strzelaniny, w których ołów lata gęsto w powietrzu."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "W tej cenie szkoda nie poznać tej mocnej historii - Mafia: The Old Country na PS5 i XSX za 89 zł",
+      "sourceUrl": "https://www.ppe.pl/promocje/gry/promocje/435745/w-tej-cenie-szkoda-nie-poznac-tej-mocnej-historii-mafia-the-old-country-na-ps5-i-xsx-za-89-zl.html",
+      "publishedAt": "2026-12-07T09:32+01:00",
+      "summary": "Mafia: The Old Country została teraz wyceniona w elektromarkecie RTV Euro AGD na rekordowo niską cenę.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/7ab1b896c965f0ee02e4/7ab1b896c965f0ee02e4.jpg",
+      "articleSlug": "0036dd757a44",
+      "articleBody": "Mafia: The Old Country została teraz wyceniona w elektromarkecie RTV Euro AGD na rekordowo niską cenę."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Adanos Engine to odpowiedź pecetowców na konsolowy port Gothica 3",
+      "sourceUrl": "https://cdaction.pl/newsy/adanos-engine-to-odpowiedz-pecetowcow-na-konsolowy-port-gothica-3/",
+      "publishedAt": "2026-12-07T09:30+01:00",
+      "summary": "I to bardzo piękna odpowiedź.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/AdanosEngine1-1260x709.webp",
+      "articleSlug": "c25baa29265c",
+      "articleBody": "I to bardzo piękna odpowiedź."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Laptop Gigabyte Gaming A16 AMD Ryzen 7 260 16GB RAM RTX 5050 za 4599 zł (418 zł taniej) w Media Expert",
+      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/laptop-gigabyte-gaming-a16-amd-ryzen-7-260-16gb-ram-rtx-5050-za-4599-zl-418-zl-taniej-w-media-expert/",
+      "publishedAt": "2026-12-07T09:27+01:00",
+      "summary": "W Hicie Dnia sklep Media Expert oferuje dziś Gigabyte Gaming A16 w niższej cenie. Laptop z 16-calową matrycą IPS o częstotliwości odświeżania 165 Hz, w konfiguracji z procesorem AMD Ryzen 7 260, kartą graficzną Nvidia GeForce RTX 5050 i 16GB RAM, może być wasz za 4599 złotych. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/08/gigabyte-gaming-a16-3b-224x224.jpg",
+      "articleSlug": "dfef1c10fc17",
+      "articleBody": "W Hicie Dnia sklep Media Expert oferuje dziś Gigabyte Gaming A16 w niższej cenie. Laptop z 16-calową matrycą IPS o częstotliwości odświeżania 165 Hz, w konfiguracji z procesorem AMD Ryzen 7 260, kartą graficzną Nvidia GeForce RTX 5050 i 16GB RAM, może być wasz za 4599 złotych. Czytaj więcej »"
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Świąteczny prezent, który zmieni zasady gry. Technologie NVIDIA napędzają zimowe rozgrywki i kreatywność",
+      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/swiateczny-prezent-ktory-zmieni-zasady-gry-technologie-nvidia-napedzaja-zimowe-rozgrywki-i-kreatywnosc/",
+      "publishedAt": "2026-12-07T09:22+01:00",
+      "summary": "Zima to okres, w którym komputer w domu przestaje być tylko narzędziem do wykonywania codziennych obowiązków. Długie wieczory i mróz za oknem sprzyjają spędzaniu czasu przed ekranem i szukaniu rozrywki w wirtualnym świecie. Posiadany sprzęt coraz częściej staje się także własnym studiem kreatywnym i asystentem, a wszystko to dzięki rozwojowi LLM. Jeśli w tym roku planujecie jeszcze ulepszyć swoje stanowisko bądź też rozglądacie się za prezentem pod choinkę dla bliskiej osoby, wybór laptopa lub komputera z układem NVIDIA GeForce RTX, to decyzja, która przyniesie korzyści już od pierwszego uruchomienia. W dalszej części wpisu sprawdzimy, dlaczego tak jest, i rzucimy okiem na urządzenia dostępne w ofercie sklepu Media Expert. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Nvidia-Media-Expert-logo-224x224.jpg",
+      "articleSlug": "195d140024aa",
+      "articleBody": "Zima to okres, w którym komputer w domu przestaje być tylko narzędziem do wykonywania codziennych obowiązków. Długie wieczory i mróz za oknem sprzyjają spędzaniu czasu przed ekranem i szukaniu rozrywki w wirtualnym świecie. Posiadany sprzęt coraz częściej staje się także własnym studiem kreatywnym i asystentem, a wszystko to dzięki rozwojowi LLM. Jeśli w tym roku planujecie jeszcze ulepszyć swoje stanowisko bądź też rozglądacie się za prezentem pod choinkę dla bliskiej osoby, wybór laptopa lub komputera z układem NVIDIA GeForce RTX, to decyzja, która przyniesie korzyści już od pierwszego uruchomienia. W dalszej części wpisu sprawdzimy, dlaczego tak jest, i rzucimy okiem na urządzenia dostępne w ofercie sklepu Media Expert. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Bał się, że nie dożyje premiery The Elder Scrolls 6. Bethesda zaprosiła go do studia i dała mu zagrać w Sentinela",
+      "sourceUrl": "https://cdaction.pl/newsy/bal-sie-ze-nie-dozyje-premiery-the-elder-scrolls-6-bethesda-zaprosila-go-do-studia-i-dala-mu-zagrac-w-sentinela/",
+      "publishedAt": "2026-12-07T09:02+01:00",
+      "summary": "Światełko w mroku.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/sentinel2-1260x631.jpg",
+      "articleSlug": "d78ce287b25e",
+      "articleBody": "Światełko w mroku."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "11 gier Nintendo Switch za darmo w ramach Switchmas Giveaway 2026! No Gravity Games rozdaje Catlord",
+      "sourceUrl": "https://lowcygier.pl/darmowe/11-gier-nintendo-switch-za-darmo-w-ramach-switchmas-giveaway-2026-no-gravity-games-rozdaje-catlord/",
+      "publishedAt": "2026-12-07T09:02+01:00",
+      "summary": "Może i nie mamy kalendarza adwentowego giganta z Kioto, ale studio No Gravity Games ponownie nie zawodzi, startując z kolejną edycją Switchmas Giveaway. W tym roku przygotowano dla Was aż 11 gier, które odbierzecie na amerykańskich kontach Nintendo. Jeśli do tej pory korzystaliście z akcji, nie będziecie mieli problemu z wystartowaniem łańcuszka. Zasady pozostają niezmienne. Co więcej, zapisując się do newslettera, otrzymacie kod na grę Pirates: All Aboard! za darmo. Pamiętajcie o wybraniu USA jako lokalizację waszego konta. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/switchmas-giveaway-2026-miniaturka-224x224.jpg",
+      "articleSlug": "78a52e0efbb7",
+      "articleBody": "Może i nie mamy kalendarza adwentowego giganta z Kioto, ale studio No Gravity Games ponownie nie zawodzi, startując z kolejną edycją Switchmas Giveaway. W tym roku przygotowano dla Was aż 11 gier, które odbierzecie na amerykańskich kontach Nintendo. Jeśli do tej pory korzystaliście z akcji, nie będziecie mieli problemu z wystartowaniem łańcuszka. Zasady pozostają niezmienne. Co więcej, zapisując się do newslettera, otrzymacie kod na grę Pirates: All Aboard! za darmo. Pamiętajcie o wybraniu USA jako lokalizację waszego konta. Czytaj więcej »"
+    },
     {
       "sourceName": "PPE",
       "title": "Marszandka (2026) - recenzja filmu [Netflix]. Wielka sztuka nowoczesna to nieśmieszny żart",
@@ -199,83 +342,6 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/534083957.jpg",
       "articleSlug": "6f79287672a1",
       "articleBody": "Minione siedem dni upłynęło pod znakiem prezentacji zwiastuna Marvel&apos;s Iron Man, a także pokazu PC Gaming Show: Most Wanted, który przyniósł mnóstwo zapowiedzi oraz szereg innych ogłoszeń. Ponadto gra Tbone&apos;a ukaże się już niebawem."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Pojawia się we Władcy Pierścieni zaledwie na jedną sekundę. Rozpoznaliście tę legendę kina w filmowej sadze?",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/pojawia-sie-we-wladcy-pierscieni-zaledwie-na-jedna-sekunde-rozpoz/z0324f1",
-      "publishedAt": "2026-12-06T14:02+01:00",
-      "summary": "W filmie Władca Pierścieni: Powrót Króla na chwilę pojawia się legenda kina, której występ mógł umknąć wielu widzom.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533739618.jpg",
-      "articleSlug": "3d5a1eb21dd9",
-      "articleBody": "W filmie Władca Pierścieni: Powrót Króla na chwilę pojawia się legenda kina, której występ mógł umknąć wielu widzom."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Fallout: New Vegas miał pozwalać szwendać się po pustkowiach po ukończeniu fabuły. „To zawsze było naszą intencją”",
-      "sourceUrl": "https://cdaction.pl/newsy/fallout-new-vegas-mial-pozwalac-szwendac-sie-po-pustkowiach-po-ukonczeniu-fabuly-to-zawsze-bylo-nasza-intencja/",
-      "publishedAt": "2026-12-04T20:30+01:00",
-      "summary": "Jak się nie ma, co się lubi, to trzeba zremasterować to, co się ma.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/fallout-new-vegas-8862.jpg",
-      "articleSlug": "9909cb9c9e62",
-      "articleBody": "Jak się nie ma, co się lubi, to trzeba zremasterować to, co się ma."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "Recenzja Thief: The Dark Project Remaster. Znam tę grę od podszewki, a mimo to wielokrotnie dałam się zaskoczyć",
-      "sourceUrl": "https://www.gry-online.pl/recenzje/recenzja-thief-the-dark-project-remaster-legenda-z-1998-roku-wcia/zb49e9",
-      "publishedAt": "2026-12-04T15:43+01:00",
-      "summary": "Choć po cichu liczyłam na pełnoprawny remake, zwłaszcza po tym, jak dobrze Nightdive poradziło sobie z System Shockiem, to Thief: The Dark Project Remaster okazuje się bardzo udanym projektem. Robi dokładnie to, co powinien - i robi to świetnie. Recenzja Thief: The Dark Project Remaster. Znam tę grę od podszewki, a mimo to wielokrotnie dałam się zaskoczyć został opublikowany przez gry-online.pl 4 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534090348.jpg",
-      "articleSlug": "290a47f0e8ff",
-      "articleBody": "Choć po cichu liczyłam na pełnoprawny remake, zwłaszcza po tym, jak dobrze Nightdive poradziło sobie z System Shockiem, to Thief: The Dark Project Remaster okazuje się bardzo udanym projektem. Robi dokładnie to, co powinien - i robi to świetnie. Recenzja Thief: The Dark Project Remaster. Znam tę grę od podszewki, a mimo to wielokrotnie dałam się zaskoczyć został opublikowany przez gry-online.pl 4 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "Twórcy remastera Thiefa odkryli, że kod legendarnej gry działał niemal cudem. \"Nie wiemy, jak to działa, ale działa, więc zostawmy\"",
-      "sourceUrl": "https://www.gry-online.pl/opinie/thief-wrocil-po-28-latach-dzieki-ludziom-ktorzy-nigdy-o-nim-nie-z/za49e8",
-      "publishedAt": "2026-12-03T17:00+01:00",
-      "summary": "Z Danielem Grayshonem z Nightdive Studios rozmawiamy o grze Thief: The Dark Project Remastered, nowej kampanii The Tarnished Mirror, powrocie głosu Garretta i o tym, dlaczego misje tworzone przez fanów są tak ważne dla przyszłości serii. Twórcy remastera Thiefa odkryli, że kod legendarnej gry działał niemal cudem. &quot;Nie wiemy, jak to działa, ale działa, więc zostawmy&quot; został opublikowany przez gry-online.pl 3 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534008949.jpg",
-      "articleSlug": "c046c0b9cd16",
-      "articleBody": "Z Danielem Grayshonem z Nightdive Studios rozmawiamy o grze Thief: The Dark Project Remastered, nowej kampanii The Tarnished Mirror, powrocie głosu Garretta i o tym, dlaczego misje tworzone przez fanów są tak ważne dla przyszłości serii. Twórcy remastera Thiefa odkryli, że kod legendarnej gry działał niemal cudem. &quot;Nie wiemy, jak to działa, ale działa, więc zostawmy&quot; został opublikowany przez gry-online.pl 3 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "Przegapiłem kilka najważniejszych momentów w historii gier. Premiera GTA 6 przypomniała mi, dlaczego niektórych zaległości nie da się nadrobić",
-      "sourceUrl": "https://www.gry-online.pl/opinie/czekajac-na-gta-6-na-pc-prawdopodobnie-dostaniecie-lepsza-gre-moz/z949e7",
-      "publishedAt": "2026-12-03T15:32+01:00",
-      "summary": "Dziś bez trudu nadrobisz zaległości dzięki remake’om czy remasterom, ale ulotnej magii premiery nie zapiszesz na żadnej płycie czy kartridżu. Skąd więc taka siła FOMO, skoro szanse, że przegapimy coś ważnego są nieporównywalnie mniejsze niż kiedyś? Przegapiłem kilka najważniejszych momentów w historii gier. Premiera GTA 6 przypomniała mi, dlaczego niektórych zaległości nie da się nadrobić został opublikowany przez gry-online.pl 3 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534003218.jpg",
-      "articleSlug": "36c1192a2958",
-      "articleBody": "Dziś bez trudu nadrobisz zaległości dzięki remake’om czy remasterom, ale ulotnej magii premiery nie zapiszesz na żadnej płycie czy kartridżu. Skąd więc taka siła FOMO, skoro szanse, że przegapimy coś ważnego są nieporównywalnie mniejsze niż kiedyś? Przegapiłem kilka najważniejszych momentów w historii gier. Premiera GTA 6 przypomniała mi, dlaczego niektórych zaległości nie da się nadrobić został opublikowany przez gry-online.pl 3 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "Path of Exile 2 szykuje największe zmiany w swojej historii. Już wiem, która klasa pochłonie mi życie od 11 grudnia",
-      "sourceUrl": "https://www.gry-online.pl/opinie/24-lokacje-18-nowych-bossow-i-dwie-klasy-sprawdzilem-jak-path-of/z849e6",
-      "publishedAt": "2026-12-02T15:36+01:00",
-      "summary": "Path of Exile 2 wychodzi z wczesnego dostępu 11 grudnia i od tego dnia staje się grą free-to-play. Zapowiedzi zapowiedziami, a ja chciałem sprawdzić, jak to wszystko faktycznie działa. Path of Exile 2 szykuje największe zmiany w swojej historii. Już wiem, która klasa pochłonie mi życie od 11 grudnia został opublikowany przez gry-online.pl 2 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533917694.jpg",
-      "articleSlug": "f461ba29f9b2",
-      "articleBody": "Path of Exile 2 wychodzi z wczesnego dostępu 11 grudnia i od tego dnia staje się grą free-to-play. Zapowiedzi zapowiedziami, a ja chciałem sprawdzić, jak to wszystko faktycznie działa. Path of Exile 2 szykuje największe zmiany w swojej historii. Już wiem, która klasa pochłonie mi życie od 11 grudnia został opublikowany przez gry-online.pl 2 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "Recenzja Rayman Legends Retold. Po 13 latach Rayman wciąż zachwyca, ale jego wielki powrót obnaża problemy współczesnego gamingu",
-      "sourceUrl": "https://www.gry-online.pl/recenzje/recenzja-rayman-legends-retold-po-13-latach-rayman-wciaz-zachwyca/z749e5",
-      "publishedAt": "2026-12-02T13:00+01:00",
-      "summary": "Po trzynastu latach Rayman Legends doczekało się kompletnego remake’u z nową zawartością i kompletnie odświeżonym wyglądem. Rayman Legends Retold to bardzo dobra gra, ale nie jest to powrót serii, którego się spodziewaliśmy. Recenzja Rayman Legends Retold. Po 13 latach Rayman wciąż zachwyca, ale jego wielki powrót obnaża problemy współczesnego gamingu został opublikowany przez gry-online.pl 2 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533904883.jpg",
-      "articleSlug": "4650e2ba693d",
-      "articleBody": "Po trzynastu latach Rayman Legends doczekało się kompletnego remake’u z nową zawartością i kompletnie odświeżonym wyglądem. Rayman Legends Retold to bardzo dobra gra, ale nie jest to powrót serii, którego się spodziewaliśmy. Recenzja Rayman Legends Retold. Po 13 latach Rayman wciąż zachwyca, ale jego wielki powrót obnaża problemy współczesnego gamingu został opublikowany przez gry-online.pl 2 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
     }
   ],
   "indie": [
