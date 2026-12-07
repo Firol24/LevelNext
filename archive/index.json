@@ -1,6 +1,11 @@
 {
   "editions": [
     {
+      "date": "2026-12-07",
+      "headline": "Wiadomości ze świata gier",
+      "path": "2026-12-07.json"
+    },
+    {
       "date": "2026-12-06",
       "headline": "Wiadomości ze świata gier",
       "path": "2026-12-06.json"
