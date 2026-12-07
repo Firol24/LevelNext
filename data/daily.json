@@ -1,347 +1,292 @@
 {
   "status": "rss-only",
-  "date": "2026-12-07",
-  "updatedAt": "2026-12-07T10:24+01:00",
+  "date": "2026-12-08",
+  "updatedAt": "2026-12-08T00:33+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "GTA 6 to piaskownica. Nie uwierzycie, co zrobił jeden z graczy",
-    "summary": "Świat Grand Theft Auto 6 jest tak ogromny i pełen drobnych możliwości, że fabuła i napady to właściwie tylko wierzchołek góry lodowej. W przerwach od uciekania przed policją można tam spokojnie poobserwować ptaki, porwać samolot albo po pr...",
-    "sourceUrl": "https://www.ppe.pl/news/435738/gta-6-to-piaskownica-nie-uwierzycie-co-zrobil-jeden-z-graczy.html",
-    "articleSlug": "ecfb76fdaade",
-    "imageUrl": "https://pliki.ppe.pl/storage/d44f955126f636342d61/d44f955126f636342d61.jpg"
+    "title": "Zbrodnie po sąsiedzku (2021) - recenzja 7 odcinków 6. sezonu serialu [Disney]. Londyńska sprawa",
+    "summary": "Charles, Oliver i Mabel już od kilku lat prowadzą swój truecrime'owy podcast \"Only murders in the buildings\", raz za razem (zastanawiająco często) mierząc się z kolejnymi zagadkowymi morderstwami dokonanymi w Arconii - apartamentowcu, w którym m...",
+    "sourceUrl": "https://www.ppe.pl/recenzje/435830/zbrodnie-po-sasiedzku-2021-recenzja-7-odcinkow-6-sezonu-serialu-disney-londynska-sprawa.html",
+    "articleSlug": "d63e948cc424",
+    "imageUrl": "https://pliki.ppe.pl/storage/ce2090b744bb8f459837/ce2090b744bb8f459837.jpg"
   },
   "news": [
     {
       "sourceName": "PPE",
-      "title": "GTA 6 to piaskownica. Nie uwierzycie, co zrobił jeden z graczy",
-      "sourceUrl": "https://www.ppe.pl/news/435738/gta-6-to-piaskownica-nie-uwierzycie-co-zrobil-jeden-z-graczy.html",
-      "publishedAt": "2026-12-07T10:22+01:00",
-      "summary": "Świat Grand Theft Auto 6 jest tak ogromny i pełen drobnych możliwości, że fabuła i napady to właściwie tylko wierzchołek góry lodowej. W przerwach od uciekania przed policją można tam spokojnie poobserwować ptaki, porwać samolot albo po pr...",
+      "title": "Zbrodnie po sąsiedzku (2021) - recenzja 7 odcinków 6. sezonu serialu [Disney]. Londyńska sprawa",
+      "sourceUrl": "https://www.ppe.pl/recenzje/435830/zbrodnie-po-sasiedzku-2021-recenzja-7-odcinkow-6-sezonu-serialu-disney-londynska-sprawa.html",
+      "publishedAt": "2026-12-07T23:00+01:00",
+      "summary": "Charles, Oliver i Mabel już od kilku lat prowadzą swój truecrime'owy podcast \"Only murders in the buildings\", raz za razem (zastanawiająco często) mierząc się z kolejnymi zagadkowymi morderstwami dokonanymi w Arconii - apartamentowcu, w którym m...",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/d44f955126f636342d61/d44f955126f636342d61.jpg",
-      "articleSlug": "ecfb76fdaade",
-      "articleBody": "Świat Grand Theft Auto 6 jest tak ogromny i pełen drobnych możliwości, że fabuła i napady to właściwie tylko wierzchołek góry lodowej. W przerwach od uciekania przed policją można tam spokojnie poobserwować ptaki, porwać samolot albo po pr..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Nawet stacje TV mówią o problemach z konsolami po premierze GTA 6. Totalnie oblężone serwisy",
-      "sourceUrl": "https://www.ppe.pl/news/435746/nawet-stacje-tv-mowia-o-problemach-z-konsolami-po-premierze-gta-6-totalnie-oblezone-serwisy.html",
-      "publishedAt": "2026-12-07T10:12+01:00",
-      "summary": "GTA 6 jest jednym z mocniej obciążających hardware tytułów tej generacji. To obnaża sprzętowe słabości, które występują w konsolach.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/2ad343f137e5201b8d60/2ad343f137e5201b8d60.png",
-      "articleSlug": "0a581aba9d23",
-      "articleBody": "GTA 6 jest jednym z mocniej obciążających hardware tytułów tej generacji. To obnaża sprzętowe słabości, które występują w konsolach."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "The Game Awards 2026 powinno się wstydzić? Nienominowana gra zdobyła już 4 nagrody",
-      "sourceUrl": "https://www.ppe.pl/news/435737/the-game-awards-2026-powinno-sie-wstydzic-nienominowana-gra-zdobyla-juz-4-nagrody.html",
-      "publishedAt": "2026-12-07T10:01+01:00",
-      "summary": "Kiedy ogłoszono nominacje do tegorocznej gali The Game Awards, wielu graczy przecierało oczy ze zdumienia. W stawce zdominowanej przez GTA 6, Resident Evil Requiem czy odświeżoną Zeldę zabrakło miejsca dla Crimson Desert.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/b58db6c183b2db66b299/b58db6c183b2db66b299.jpg",
-      "articleSlug": "2cc1ae87571d",
-      "articleBody": "Kiedy ogłoszono nominacje do tegorocznej gali The Game Awards, wielu graczy przecierało oczy ze zdumienia. W stawce zdominowanej przez GTA 6, Resident Evil Requiem czy odświeżoną Zeldę zabrakło miejsca dla Crimson Desert."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Seria Batman: Arkham będzie kontynuowana. Kolejna część podobno już powstaje",
-      "sourceUrl": "https://cdaction.pl/newsy/seria-batman-arkham-bedzie-kontynuowana-kolejna-czesc-podobno-juz-powstaje/",
-      "publishedAt": "2026-12-07T09:58+01:00",
-      "summary": "Batman już dawno nie dostał żadnej gry na konsole i pecety, co może się w końcu zmienić.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Batman-Arkham.jpg",
-      "articleSlug": "0c2741974e5c",
-      "articleBody": "Batman już dawno nie dostał żadnej gry na konsole i pecety, co może się w końcu zmienić."
+      "imageUrl": "https://pliki.ppe.pl/storage/ce2090b744bb8f459837/ce2090b744bb8f459837.jpg",
+      "articleSlug": "d63e948cc424",
+      "articleBody": "Charles, Oliver i Mabel już od kilku lat prowadzą swój truecrime'owy podcast \"Only murders in the buildings\", raz za razem (zastanawiająco często) mierząc się z kolejnymi zagadkowymi morderstwami dokonanymi w Arconii - apartamentowcu, w którym m..."
     },
     {
       "sourceName": "Łowcy Gier",
-      "title": "Motorola Edge 70 fusion 12/256GB + Moto Buds 2 za 1417,99 zł w promocji 50 zł za każde 400 zł w MediaMarkt",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/motorola-edge-70-fusion-12-256gb-moto-buds-2-za-141799-zl-w-promocji-50-zl-za-kazde-400-zl-w-mediamarkt/",
-      "publishedAt": "2026-12-07T09:58+01:00",
-      "summary": "W ramach trwającej w sklepie MediaMarkt akcji, możecie zaoszczędzić na zakupie Motorola Edge 70 fusion w zestawie ze słuchawkami Moto Buds 2. Posiadając w koszyku dwa produkty, czyli wspomniany zestaw oraz przykładowo, syrop do Sodastream, otrzymacie 200 zł rabatu, dzięki czemu za telefon w wersji z 12GB RAM, z ekranem AMOLED o przekątnej 6,78 cala, zapłacicie 1417,99 zł. Czytaj więcej »",
+      "title": "Wyjątkowo tanie figurki Masters Of The Universe. Retro modele już od 20,49 zł w Media Expert!",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/wyjatkowo-tanie-figurki-masters-of-the-universe-retro-modele-juz-od-2049-zl-w-media-expert/",
+      "publishedAt": "2026-12-07T22:45+01:00",
+      "summary": "Łowcy, jeśli macie na karku ponad 30 lat i doskonale pamiętacie serial animowany „He-Man i Władcy Wszechświata” z lat 80. XX wieku, to w internetowym sklepie Media Expert pojawiła się świetna promocja na figurki Masters Of The Universe z serii Origins 200X Cartoon Collection. Poszczególne modele z kolekcji, nawiązującą swoją retro estetyką do linii zabawek wydanej w 2002 roku, dostępne są już od 20,49 zł. Czytaj więcej »",
       "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/motorola-edge-70-fusion-moto-buds-2-2b-224x224.jpg",
-      "articleSlug": "96424273d395",
-      "articleBody": "W ramach trwającej w sklepie MediaMarkt akcji, możecie zaoszczędzić na zakupie Motorola Edge 70 fusion w zestawie ze słuchawkami Moto Buds 2. Posiadając w koszyku dwa produkty, czyli wspomniany zestaw oraz przykładowo, syrop do Sodastream, otrzymacie 200 zł rabatu, dzięki czemu za telefon w wersji z 12GB RAM, z ekranem AMOLED o przekątnej 6,78 cala, zapłacicie 1417,99 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "The Game Awards 2026 już w tym tygodniu! Geoff podgrzewa atmosferę przed wielkim pokazem",
-      "sourceUrl": "https://lowcygier.pl/aktualnosci/the-game-awards-2026-juz-w-tym-tygodniu-geoff-podgrzewa-atmosfere-przed-wielkim-pokazem/",
-      "publishedAt": "2026-12-07T09:42+01:00",
-      "summary": "Przed nami ostatnie wielkie wydarzenie w branży w tym roku. W piątek o godzinie 1:30 rozpocznie się The Game Awards 2026. Jak w każdej edycji, poza wręczeniem nagród dla najlepszych gier 2026 r., możemy też liczyć na zapowiedzi i gameplaye nadchodzących produkcji, w tym, co już oficjalnie potwierdzono, świeże materiały dotyczące Wiedźmina 4. Po raz pierwszy w historii eventu mamy być też świadkami demonstracji nowej technologii o kodowej nazwie Soul. Jeśli wierzyć słowom Geoffa, ma ona „zmienić naszą przyszłość” Dodatkową atrakcją będzie też specjalny występ z muzyką z GTA VI. Całość potrwa zapewne około 3 godzin. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/08/Kiedy-i-gdzie-obejrzec-The-Game-Awards-2026_-Do-TGA-2026-pozostaly-juz-tylko-cztery-miesiace_miniaturka-224x224.jpg",
-      "articleSlug": "2bae7336cf47",
-      "articleBody": "Przed nami ostatnie wielkie wydarzenie w branży w tym roku. W piątek o godzinie 1:30 rozpocznie się The Game Awards 2026. Jak w każdej edycji, poza wręczeniem nagród dla najlepszych gier 2026 r., możemy też liczyć na zapowiedzi i gameplaye nadchodzących produkcji, w tym, co już oficjalnie potwierdzono, świeże materiały dotyczące Wiedźmina 4. Po raz pierwszy w historii eventu mamy być też świadkami demonstracji nowej technologii o kodowej nazwie Soul. Jeśli wierzyć słowom Geoffa, ma ona „zmienić naszą przyszłość” Dodatkową atrakcją będzie też specjalny występ z muzyką z GTA VI. Całość potrwa zapewne około 3 godzin. Czytaj więcej »"
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/04/Promocja-na-figurki-Masters-Of-The-Universe.-Retro-modele-po-7499-zl-w-Media-Expert_miniaturka-224x224.jpg",
+      "articleSlug": "ad212330a3c7",
+      "articleBody": "Łowcy, jeśli macie na karku ponad 30 lat i doskonale pamiętacie serial animowany „He-Man i Władcy Wszechświata” z lat 80. XX wieku, to w internetowym sklepie Media Expert pojawiła się świetna promocja na figurki Masters Of The Universe z serii Origins 200X Cartoon Collection. Poszczególne modele z kolekcji, nawiązującą swoją retro estetyką do linii zabawek wydanej w 2002 roku, dostępne są już od 20,49 zł. Czytaj więcej »"
     },
     {
       "sourceName": "PPE",
-      "title": "Ulubione misje w GTA 6 wybrane. Gryzie się to z główną domeną Grand Theft Auto",
-      "sourceUrl": "https://www.ppe.pl/news/435736/ulubione-misje-w-gta-6-wybrane-gryzie-sie-to-z-glowna-domena-grand-theft-auto.html",
-      "publishedAt": "2026-12-07T09:39+01:00",
-      "summary": "Kiedy myślimy o serii Grand Theft Auto, niemal wszyscy gracze mają przed oczami dokładnie ten sam obrazek - szalone pościgi policyjne, wielkie napady i strzelaniny, w których ołów lata gęsto w powietrzu.",
+      "title": "Xbox przyspiesza i otwiera drzwi. Microsoft wprowadza duże ułatwienie dla graczy",
+      "sourceUrl": "https://www.ppe.pl/news/435795/xbox-przyspiesza-i-otwiera-drzwi-microsoft-wprowadza-duze-ulatwienie-dla-graczy.html",
+      "publishedAt": "2026-12-07T22:21+01:00",
+      "summary": "Microsoft kontynuuje rozwijanie ekosystemu Xbox i tym razem nie chodzi o nowe gry, konsole czy kolejne funkcje abonamentu Xbox Game Pass. Amerykańska korporacja postanowiła zająć się czymś znacznie bardziej podstawowym, ale jednocześnie niezwykle...",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/2cea28ebf38bc7fd15a2/2cea28ebf38bc7fd15a2.jpg",
-      "articleSlug": "e21eac32d0bb",
-      "articleBody": "Kiedy myślimy o serii Grand Theft Auto, niemal wszyscy gracze mają przed oczami dokładnie ten sam obrazek - szalone pościgi policyjne, wielkie napady i strzelaniny, w których ołów lata gęsto w powietrzu."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "W tej cenie szkoda nie poznać tej mocnej historii - Mafia: The Old Country na PS5 i XSX za 89 zł",
-      "sourceUrl": "https://www.ppe.pl/promocje/gry/promocje/435745/w-tej-cenie-szkoda-nie-poznac-tej-mocnej-historii-mafia-the-old-country-na-ps5-i-xsx-za-89-zl.html",
-      "publishedAt": "2026-12-07T09:32+01:00",
-      "summary": "Mafia: The Old Country została teraz wyceniona w elektromarkecie RTV Euro AGD na rekordowo niską cenę.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/7ab1b896c965f0ee02e4/7ab1b896c965f0ee02e4.jpg",
-      "articleSlug": "0036dd757a44",
-      "articleBody": "Mafia: The Old Country została teraz wyceniona w elektromarkecie RTV Euro AGD na rekordowo niską cenę."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Adanos Engine to odpowiedź pecetowców na konsolowy port Gothica 3",
-      "sourceUrl": "https://cdaction.pl/newsy/adanos-engine-to-odpowiedz-pecetowcow-na-konsolowy-port-gothica-3/",
-      "publishedAt": "2026-12-07T09:30+01:00",
-      "summary": "I to bardzo piękna odpowiedź.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/AdanosEngine1-1260x709.webp",
-      "articleSlug": "c25baa29265c",
-      "articleBody": "I to bardzo piękna odpowiedź."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Laptop Gigabyte Gaming A16 AMD Ryzen 7 260 16GB RAM RTX 5050 za 4599 zł (418 zł taniej) w Media Expert",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/laptop-gigabyte-gaming-a16-amd-ryzen-7-260-16gb-ram-rtx-5050-za-4599-zl-418-zl-taniej-w-media-expert/",
-      "publishedAt": "2026-12-07T09:27+01:00",
-      "summary": "W Hicie Dnia sklep Media Expert oferuje dziś Gigabyte Gaming A16 w niższej cenie. Laptop z 16-calową matrycą IPS o częstotliwości odświeżania 165 Hz, w konfiguracji z procesorem AMD Ryzen 7 260, kartą graficzną Nvidia GeForce RTX 5050 i 16GB RAM, może być wasz za 4599 złotych. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/08/gigabyte-gaming-a16-3b-224x224.jpg",
-      "articleSlug": "dfef1c10fc17",
-      "articleBody": "W Hicie Dnia sklep Media Expert oferuje dziś Gigabyte Gaming A16 w niższej cenie. Laptop z 16-calową matrycą IPS o częstotliwości odświeżania 165 Hz, w konfiguracji z procesorem AMD Ryzen 7 260, kartą graficzną Nvidia GeForce RTX 5050 i 16GB RAM, może być wasz za 4599 złotych. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Świąteczny prezent, który zmieni zasady gry. Technologie NVIDIA napędzają zimowe rozgrywki i kreatywność",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/swiateczny-prezent-ktory-zmieni-zasady-gry-technologie-nvidia-napedzaja-zimowe-rozgrywki-i-kreatywnosc/",
-      "publishedAt": "2026-12-07T09:22+01:00",
-      "summary": "Zima to okres, w którym komputer w domu przestaje być tylko narzędziem do wykonywania codziennych obowiązków. Długie wieczory i mróz za oknem sprzyjają spędzaniu czasu przed ekranem i szukaniu rozrywki w wirtualnym świecie. Posiadany sprzęt coraz częściej staje się także własnym studiem kreatywnym i asystentem, a wszystko to dzięki rozwojowi LLM. Jeśli w tym roku planujecie jeszcze ulepszyć swoje stanowisko bądź też rozglądacie się za prezentem pod choinkę dla bliskiej osoby, wybór laptopa lub komputera z układem NVIDIA GeForce RTX, to decyzja, która przyniesie korzyści już od pierwszego uruchomienia. W dalszej części wpisu sprawdzimy, dlaczego tak jest, i rzucimy okiem na urządzenia dostępne w ofercie sklepu Media Expert. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Nvidia-Media-Expert-logo-224x224.jpg",
-      "articleSlug": "195d140024aa",
-      "articleBody": "Zima to okres, w którym komputer w domu przestaje być tylko narzędziem do wykonywania codziennych obowiązków. Długie wieczory i mróz za oknem sprzyjają spędzaniu czasu przed ekranem i szukaniu rozrywki w wirtualnym świecie. Posiadany sprzęt coraz częściej staje się także własnym studiem kreatywnym i asystentem, a wszystko to dzięki rozwojowi LLM. Jeśli w tym roku planujecie jeszcze ulepszyć swoje stanowisko bądź też rozglądacie się za prezentem pod choinkę dla bliskiej osoby, wybór laptopa lub komputera z układem NVIDIA GeForce RTX, to decyzja, która przyniesie korzyści już od pierwszego uruchomienia. W dalszej części wpisu sprawdzimy, dlaczego tak jest, i rzucimy okiem na urządzenia dostępne w ofercie sklepu Media Expert. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Bał się, że nie dożyje premiery The Elder Scrolls 6. Bethesda zaprosiła go do studia i dała mu zagrać w Sentinela",
-      "sourceUrl": "https://cdaction.pl/newsy/bal-sie-ze-nie-dozyje-premiery-the-elder-scrolls-6-bethesda-zaprosila-go-do-studia-i-dala-mu-zagrac-w-sentinela/",
-      "publishedAt": "2026-12-07T09:02+01:00",
-      "summary": "Światełko w mroku.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/sentinel2-1260x631.jpg",
-      "articleSlug": "d78ce287b25e",
-      "articleBody": "Światełko w mroku."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "11 gier Nintendo Switch za darmo w ramach Switchmas Giveaway 2026! No Gravity Games rozdaje Catlord",
-      "sourceUrl": "https://lowcygier.pl/darmowe/11-gier-nintendo-switch-za-darmo-w-ramach-switchmas-giveaway-2026-no-gravity-games-rozdaje-catlord/",
-      "publishedAt": "2026-12-07T09:02+01:00",
-      "summary": "Może i nie mamy kalendarza adwentowego giganta z Kioto, ale studio No Gravity Games ponownie nie zawodzi, startując z kolejną edycją Switchmas Giveaway. W tym roku przygotowano dla Was aż 11 gier, które odbierzecie na amerykańskich kontach Nintendo. Jeśli do tej pory korzystaliście z akcji, nie będziecie mieli problemu z wystartowaniem łańcuszka. Zasady pozostają niezmienne. Co więcej, zapisując się do newslettera, otrzymacie kod na grę Pirates: All Aboard! za darmo. Pamiętajcie o wybraniu USA jako lokalizację waszego konta. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/switchmas-giveaway-2026-miniaturka-224x224.jpg",
-      "articleSlug": "78a52e0efbb7",
-      "articleBody": "Może i nie mamy kalendarza adwentowego giganta z Kioto, ale studio No Gravity Games ponownie nie zawodzi, startując z kolejną edycją Switchmas Giveaway. W tym roku przygotowano dla Was aż 11 gier, które odbierzecie na amerykańskich kontach Nintendo. Jeśli do tej pory korzystaliście z akcji, nie będziecie mieli problemu z wystartowaniem łańcuszka. Zasady pozostają niezmienne. Co więcej, zapisując się do newslettera, otrzymacie kod na grę Pirates: All Aboard! za darmo. Pamiętajcie o wybraniu USA jako lokalizację waszego konta. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Marszandka (2026) - recenzja filmu [Netflix]. Wielka sztuka nowoczesna to nieśmieszny żart",
-      "sourceUrl": "https://www.ppe.pl/recenzje/435712/marszandka-2026-recenzja-filmu-netflix-wielka-sztuka-nowoczesna-to-niesmieszny-zart.html",
-      "publishedAt": "2026-12-06T22:30+01:00",
-      "summary": "Polina Polinski jest właścicielką podupadającej galerii sztuki. Kiedy do jej drzwi puka dawny znajomy, obecnie sławny influencer, ta nie chce mieć z nim nic do czynienia. Lecz kiedy przez omyłkę staje się on częścią jednego z wystawianych dz...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/22ae4550e98275d66e88/22ae4550e98275d66e88.jpg",
-      "articleSlug": "0ab1cd509580",
-      "articleBody": "Polina Polinski jest właścicielką podupadającej galerii sztuki. Kiedy do jej drzwi puka dawny znajomy, obecnie sławny influencer, ta nie chce mieć z nim nic do czynienia. Lecz kiedy przez omyłkę staje się on częścią jednego z wystawianych dz..."
+      "imageUrl": "https://pliki.ppe.pl/storage/c666c39450bce662be50/c666c39450bce662be50.webp",
+      "articleSlug": "e05e2099e293",
+      "articleBody": "Microsoft kontynuuje rozwijanie ekosystemu Xbox i tym razem nie chodzi o nowe gry, konsole czy kolejne funkcje abonamentu Xbox Game Pass. Amerykańska korporacja postanowiła zająć się czymś znacznie bardziej podstawowym, ale jednocześnie niezwykle..."
     },
     {
       "sourceName": "GRY-Online",
-      "title": "Dysk WD Red Plus 8 TB za 1569 zł. Dobry do NAS-a i dużego archiwum",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/dysk-wd-red-plus-8-tb-za-1569-zl-dobry-wybor-do-domowego-nas-a-i/z1325c4",
-      "publishedAt": "2026-12-06T21:57+01:00",
-      "summary": "WD Red Plus 8 TB kosztuje 1569 zł na Allegro. To sensowny zakup do domowego NAS-a: ma zapis CMR, możliwość pracy 24/7, a testy pokazują wydajność przekraczającą 200 MB/s.",
+      "title": "Po 7 latach miała zniknąć ze sprzedaży i być dostępna offline. Dziwna sytuacja z Power Rangers: Battle for the Grid",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/po-7-latach-miala-zniknac-ze-sprzedazy-i-byc-dostepna-offline-dzi/z2325ec",
+      "publishedAt": "2026-12-07T22:06+01:00",
+      "summary": "Power Rangers: Battle for the Grid zniknie ze sprzedaży, a serwery gry zostaną wyłączone. Posiadacze produkcji będą mogli bawić się tylko w trybie offline.",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534286823.jpg",
-      "articleSlug": "55156e56a084",
-      "articleBody": "WD Red Plus 8 TB kosztuje 1569 zł na Allegro. To sensowny zakup do domowego NAS-a: ma zapis CMR, możliwość pracy 24/7, a testy pokazują wydajność przekraczającą 200 MB/s."
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534371354.jpg",
+      "articleSlug": "25fd12fa8986",
+      "articleBody": "Power Rangers: Battle for the Grid zniknie ze sprzedaży, a serwery gry zostaną wyłączone. Posiadacze produkcji będą mogli bawić się tylko w trybie offline."
     },
     {
       "sourceName": "PPE",
-      "title": "Aż 2700 gier w REKORDOWYCH obniżkach na Nintendo Switch. Wielkie hity do 95% taniej",
-      "sourceUrl": "https://www.ppe.pl/news/435701/az-2700-gier-w-rekordowych-obnizkach-na-nintendo-switch-wielkie-hity-do-95-taniej.html",
-      "publishedAt": "2026-12-06T21:32+01:00",
-      "summary": "Końcówka roku zbliża się wielkimi krokami, a wraz z nią przysłowiowe \"wietrzenie magazynów\", które tym razem odbywa się na cyfrowym sklepie Nintendo, gdzie możemy znaleźć tysiące gier w okazyjnych cenach.",
+      "title": "Jake Gyllenhaal powraca w genialnej produkcji Amazon Prime Video. Zobaczcie pierwszy zwiastun Road House 2",
+      "sourceUrl": "https://www.ppe.pl/news/435797/jake-gyllenhaal-powraca-w-genialnej-produkcji-amazon-prime-video-zobaczcie-pierwszy-zwiastun-road-house-2.html",
+      "publishedAt": "2026-12-07T21:49+01:00",
+      "summary": "Amazon Prime Video nie zamierza rezygnować z jednej ze swoich najgłośniejszych produkcji akcji. Pierwszy „Road House” z 2024 roku przyciągnął uwagę widzów na tyle skutecznie, że decyzja o przygotowaniu kontynuacji zapadła zaledwie dwa mies...",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/77100648381da325ac1f/77100648381da325ac1f.webp",
-      "articleSlug": "1fb272c9af6d",
-      "articleBody": "Końcówka roku zbliża się wielkimi krokami, a wraz z nią przysłowiowe \"wietrzenie magazynów\", które tym razem odbywa się na cyfrowym sklepie Nintendo, gdzie możemy znaleźć tysiące gier w okazyjnych cenach."
+      "imageUrl": "https://pliki.ppe.pl/storage/625c22bb49f255973014/625c22bb49f255973014.jpg",
+      "articleSlug": "5529c601c295",
+      "articleBody": "Amazon Prime Video nie zamierza rezygnować z jednej ze swoich najgłośniejszych produkcji akcji. Pierwszy „Road House” z 2024 roku przyciągnął uwagę widzów na tyle skutecznie, że decyzja o przygotowaniu kontynuacji zapadła zaledwie dwa mies..."
     },
     {
       "sourceName": "GRY-Online",
-      "title": "Wyjątkowa starożytna strategia z wielkimi bitwami dla fanów Total War spełni ważną obietnicę. Strategos zachwyca punktualnością",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/wyjatkowa-starozytna-strategia-z-wielkimi-bitwami-dla-fanow-total/zf325c2",
-      "publishedAt": "2026-12-06T21:05+01:00",
-      "summary": "Poznaliśmy datę premiery pełnej wersji gry Strategos. Twórcy unikalnego RTS-a wypełnili zobowiązanie wobec graczy z iście diabelską precyzją.",
+      "title": "BlizzCon 2028 oficjalnie zapowiedziany. Na krótko przed premierą Diablo 5 odbędzie się wielki pokaz Blizzarda",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/blizzcon-2028-oficjalnie-zapowiedziany-na-krotko-przed-premiera-d/z3325ed",
+      "publishedAt": "2026-12-07T21:33+01:00",
+      "summary": "Blizzard ogłosił datę następnego BlizzConu. Fani muszą trochę poczekać na nową edycję wydarzenia organizowanego przez twórców Diablo i World of Warcraft.",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534283840.jpg",
-      "articleSlug": "d1a63df6fe02",
-      "articleBody": "Poznaliśmy datę premiery pełnej wersji gry Strategos. Twórcy unikalnego RTS-a wypełnili zobowiązanie wobec graczy z iście diabelską precyzją."
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534371716.jpg",
+      "articleSlug": "9710d3561cc5",
+      "articleBody": "Blizzard ogłosił datę następnego BlizzConu. Fani muszą trochę poczekać na nową edycję wydarzenia organizowanego przez twórców Diablo i World of Warcraft."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Prezent pod choinkę dla małego gracza? Zestaw 11 gier dla dzieci za 73 zł w Humble Bundle!",
+      "sourceUrl": "https://lowcygier.pl/bundle/prezent-pod-choinke-dla-malego-gracza-zestaw-11-gier-dla-dzieci-za-73-zl-w-humble-bundle/",
+      "publishedAt": "2026-12-07T21:27+01:00",
+      "summary": "Łowcy, zgodnie z tradycją, zespół Humble Bundle przygotował coś specjalnego dla dzieci. W ramach zestawu Humble Outright Games x GameMill BIG Family Fun Bundle otrzymacie maksymalnie 11 gier Steam dedykowanych młodszym graczom, w których pojawiają się bohaterowie znani z kreskówek i seriali dla dzieci. Całość dostępna jest w trzech progach cenowych, a najdroższy z nich może być Wasz za nieco ponad 73 zł. Warto podkreślić, że większość pozycji oferowana jest w historycznie najniższych cenach. Jeśli macie w domu fanów takich serii jak Bluey, Psi Patrol czy SpongeBob to zestaw ten zaliczyć można do kategorii absolutnie niezbędnych zakupów 🙂 Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Prezent-pod-choinke-dla-malego-gracza_-Zestaw-11-gier-dla-dzieci-za-73-zl-w-Humble-Bundle_miniaturka-224x224.jpg",
+      "articleSlug": "e2a77af0263d",
+      "articleBody": "Łowcy, zgodnie z tradycją, zespół Humble Bundle przygotował coś specjalnego dla dzieci. W ramach zestawu Humble Outright Games x GameMill BIG Family Fun Bundle otrzymacie maksymalnie 11 gier Steam dedykowanych młodszym graczom, w których pojawiają się bohaterowie znani z kreskówek i seriali dla dzieci. Całość dostępna jest w trzech progach cenowych, a najdroższy z nich może być Wasz za nieco ponad 73 zł. Warto podkreślić, że większość pozycji oferowana jest w historycznie najniższych cenach. Jeśli macie w domu fanów takich serii jak Bluey, Psi Patrol czy SpongeBob to zestaw ten zaliczyć można do kategorii absolutnie niezbędnych zakupów 🙂 Czytaj więcej »"
     },
     {
       "sourceName": "PPE",
-      "title": "Oddworld powróci? Twórcy kultowej serii zapowiadają remake jej najciekawszej odsłony?",
-      "sourceUrl": "https://www.ppe.pl/news/435700/oddworld-powroci-tworcy-kultowej-serii-zapowiadaja-remake-jej-najciekawszej-odslony.html",
-      "publishedAt": "2026-12-06T20:39+01:00",
-      "summary": "Oddworld jest jedną z tych marek, które wychowały całe pokolenia graczy, w tym wielu posiadaczy pierwszego PlayStation, Xboksa, a nawet i ostatnio PlayStation 5. Jednakże od dawna nie widzieliśmy żadnej nowej produkcji z tej serii.",
+      "title": "GTA 6 na celowniku reklamodawców. Chcą zarobić miliardy na graczach",
+      "sourceUrl": "https://www.ppe.pl/news/435821/gta-6-na-celowniku-reklamodawcow-chca-zarobic-miliardy-na-graczach.html",
+      "publishedAt": "2026-12-07T21:14+01:00",
+      "summary": "GTA 6 to jeden z największych fenomenów w historii branży gier, ale okazuje się, że nie wszyscy są zachwyceni sposobem, w jaki Rockstar Games wykorzystuje potencjał swojej produkcji. Choć tytuł wygenerował już gigantyczne przychody, przedstaw...",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/ede6b25eca51955bf0d3/ede6b25eca51955bf0d3.jpg",
-      "articleSlug": "612304353c58",
-      "articleBody": "Oddworld jest jedną z tych marek, które wychowały całe pokolenia graczy, w tym wielu posiadaczy pierwszego PlayStation, Xboksa, a nawet i ostatnio PlayStation 5. Jednakże od dawna nie widzieliśmy żadnej nowej produkcji z tej serii."
+      "imageUrl": "https://pliki.ppe.pl/storage/a57f146d8d6ef7410ae3/a57f146d8d6ef7410ae3.jpg",
+      "articleSlug": "abdb135ce0c6",
+      "articleBody": "GTA 6 to jeden z największych fenomenów w historii branży gier, ale okazuje się, że nie wszyscy są zachwyceni sposobem, w jaki Rockstar Games wykorzystuje potencjał swojej produkcji. Choć tytuł wygenerował już gigantyczne przychody, przedstaw..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Wyprzedaż Oferta Weekendowa na Steam. Doskonała gra Gothic-like za rekordowe 44,99 zł!",
+      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/wyprzedaz-oferta-weekendowa-na-steam-doskonala-gra-gothic-like-za-rekordowe-4499-zl/",
+      "publishedAt": "2026-12-07T20:49+01:00",
+      "summary": "Łowcy, przedstawiamy Wam pierwszą w grudniu promocję z cyklu Oferta Weekendowa na Steam. W ramach wyprzedaży, w sklepie Valve wybrane gry na PC oferowane są w cenach niższych o nawet -90%. Na szczególną uwagę zasługuje tutaj gra Drova – Forsaken Kin w historycznie najniższej cenie. Produkcję inspirowaną pierwszymi odsłonami serii Gothic zakupicie za niecałe 45 zł! Życzmy udanych zakupów 🙂 Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Wyprzedaz-Oferta-Weekendowa-na-Steam.-Doskonala-gra-Gothic-like-za-rekordowe-4499-zl_minaturka-224x224.jpg",
+      "articleSlug": "d67a9023e7d6",
+      "articleBody": "Łowcy, przedstawiamy Wam pierwszą w grudniu promocję z cyklu Oferta Weekendowa na Steam. W ramach wyprzedaży, w sklepie Valve wybrane gry na PC oferowane są w cenach niższych o nawet -90%. Na szczególną uwagę zasługuje tutaj gra Drova – Forsaken Kin w historycznie najniższej cenie. Produkcję inspirowaną pierwszymi odsłonami serii Gothic zakupicie za niecałe 45 zł! Życzmy udanych zakupów 🙂 Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "PS Plus Extra z pierwszą DUŻĄ gra na grudzień! To świetnie oceniana produkcja",
+      "sourceUrl": "https://www.ppe.pl/news/435801/ps-plus-extra-z-pierwsza-duza-gra-na-grudzien-to-swietnie-oceniana-produkcja.html",
+      "publishedAt": "2026-12-07T20:39+01:00",
+      "summary": "Sony dopiero przygotowuje się do oficjalnej prezentacji grudniowej oferty PlayStation Plus Extra i Premium, ale już teraz wiemy, że abonenci otrzymają przynajmniej jedną naprawdę interesującą produkcję. Japońska korporacja postanowiła wcześn...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/a812cf7944c21d5c5bbf/a812cf7944c21d5c5bbf.jpg",
+      "articleSlug": "22c5300ce3ec",
+      "articleBody": "Sony dopiero przygotowuje się do oficjalnej prezentacji grudniowej oferty PlayStation Plus Extra i Premium, ale już teraz wiemy, że abonenci otrzymają przynajmniej jedną naprawdę interesującą produkcję. Japońska korporacja postanowiła wcześn..."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Jutro premiera strzelanki o końcu świata, która może mocno podzielić graczy. Legendarny twórca zachwycił w swoim ostatnim dziele",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/jutro-premiera-strzelanki-o-koncu-swiata-ktora-moze-mocno-podziel/z1325eb",
+      "publishedAt": "2026-12-07T20:38+01:00",
+      "summary": "Na dzień przed premierą Guns of Eschaton do sieci trafiły pierwsze recenzje gry. Westernowy soulslike zachwyca krytyków swoim światem i oryginalnymi pomysłami, ale nie wszystkie rozwiązania przypadły im do gustu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534367978.jpg",
+      "articleSlug": "ed9343ee95ad",
+      "articleBody": "Na dzień przed premierą Guns of Eschaton do sieci trafiły pierwsze recenzje gry. Westernowy soulslike zachwyca krytyków swoim światem i oryginalnymi pomysłami, ale nie wszystkie rozwiązania przypadły im do gustu."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Ładowarka Anker Nano GaN II tanio w Amazon PL. Model o mocy 65W dostępny od 70,97 zł!",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/ladowarka-anker-nano-gan-ii-tanio-w-amazon-pl-model-o-mocy-65w-dostepny-od-7097-zl/",
+      "publishedAt": "2026-12-07T20:21+01:00",
+      "summary": "Do oferty polskiego oddziału sklepu Amazon, w ramach oferty Błyskawiczna Okazja , powróciła świetna promocja na Anker Nano GaN II, czyli urządzenia stworzonego w oparciu o azotek galu. Ładowarka o mocy 65W, wyposażona w gniazdo USB-C, może być Wasza za 70,97 zł! Warto zaznaczyć, że model ten obsługuje szybkie ładowanie. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/10/Promocja-na-Anker-Nano-GaN-II-w-Amazon-PL.-Ladowarka-o-mocy-65W-dostepna-od-7098-zl_minaiturka-224x224.jpg",
+      "articleSlug": "6a870dec46c3",
+      "articleBody": "Do oferty polskiego oddziału sklepu Amazon, w ramach oferty Błyskawiczna Okazja , powróciła świetna promocja na Anker Nano GaN II, czyli urządzenia stworzonego w oparciu o azotek galu. Ładowarka o mocy 65W, wyposażona w gniazdo USB-C, może być Wasza za 70,97 zł! Warto zaznaczyć, że model ten obsługuje szybkie ładowanie. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "2 miesiące po premierze mroczne RPG akcji z Polski, Valor Mortis, otrzyma pierwszą dużą aktualizację i lubiany tryb",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/2-tygodnie-po-premierze-mroczne-rpg-akcji-z-polski-valor-mortis-o/z13215f",
+      "publishedAt": "2026-12-07T20:08+01:00",
+      "summary": "Twórcy Valor Mortis nie zwalniają tempa. Dwa miesiące po premierze udanego soulslike’a gracze otrzymają nową porcję zawartości, w tym tryb Nowa Gra+.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/530999509.jpg",
+      "articleSlug": "46c9c4acee13",
+      "articleBody": "Twórcy Valor Mortis nie zwalniają tempa. Dwa miesiące po premierze udanego soulslike’a gracze otrzymają nową porcję zawartości, w tym tryb Nowa Gra+."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Steam tonie w zalewie AI Slopu, ale gracze mówią zdecydowanie „nie”. Dane nie zostawiają złudzeń",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/steam-tonie-w-zalewie-ai-slopu-a-gracze-mowia-nie-83-listopadowyc/z0325ea",
+      "publishedAt": "2026-12-07T19:56+01:00",
+      "summary": "Ponad 11 tysięcy nowości w jednym miesiącu. Z tego mniej niż 2000 zdołały w szczytowym momencie zgromadzić więcej niż 10 graczy naraz. Reszta przeszła bez echa. Gracze na Steam nie dają się nabrać na masówkę robioną przez AI.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534366500.jpg",
+      "articleSlug": "e44ddaca5cb9",
+      "articleBody": "Ponad 11 tysięcy nowości w jednym miesiącu. Z tego mniej niż 2000 zdołały w szczytowym momencie zgromadzić więcej niż 10 graczy naraz. Reszta przeszła bez echa. Gracze na Steam nie dają się nabrać na masówkę robioną przez AI."
     },
     {
       "sourceName": "CD-Action",
-      "title": "Wiedźmiński szlak na warszawskiej Pradze. Geralt z Rivii dostanie własną ulicę w stolicy",
-      "sourceUrl": "https://cdaction.pl/newsy/wiedzminski-szlak-na-warszawskiej-pradze-geralt-z-rivii-dostanie-wlasna-ulice-w-stolicy/",
-      "publishedAt": "2026-12-06T20:20+01:00",
-      "summary": "Rzut beretem od CD Projektu być może pojawi się najsławniejszy z wiedźminów w niespodziewanej formie.",
+      "title": "Ogłoszono finałową piątkę Wyboru Graczy na The Game Awards 2026. Odpadły trzy tytuły nominowane do Gry roku",
+      "sourceUrl": "https://cdaction.pl/newsy/ogloszono-finalowa-piatke-wyboru-graczy-na-the-game-awards-2026-odpadly-trzy-tytuly-nominowane-do-gry-roku/",
+      "publishedAt": "2026-12-07T19:54+01:00",
+      "summary": "Pięciu wspaniałych.",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/ulica-geralta-3982.jpg",
-      "articleSlug": "d0b1c8197709",
-      "articleBody": "Rzut beretem od CD Projektu być może pojawi się najsławniejszy z wiedźminów w niespodziewanej formie."
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/the-game-awards-2026-1260x709.jpg",
+      "articleSlug": "2d1eceef0c6b",
+      "articleBody": "Pięciu wspaniałych."
     },
     {
       "sourceName": "Łowcy Gier",
-      "title": "Tygodniowe podsumowanie promocji Steam. Mikołajkowe okazje od 3,95 zł i rabaty do -93%!",
-      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/tygodniowe-podsumowanie-promocji-steam-mikolajkowe-okazje-od-395-zl-i-rabaty-do-93/",
-      "publishedAt": "2026-12-06T19:59+01:00",
-      "summary": "Łowcy, czas na pierwsze w tym miesiącu, tygodniowe podsumowanie promocji na Steamie, które notabene zbiegło się idealnie w czasie z Mikołajkami! Przygotowaliśmy dla Was przegląd ofert z rabatami sięgającymi 93% i cenami już od 3,95 zł, obejmujący zarówno głośne produkcje, jak i niezależne perełki oraz nieco zapomniane gry. Wśród propozycji znajdziecie między innymi Soundfall za 3,95 zł, Resident Evil 4 za 42,25 zł, Slay the Spire za 18,74 zł oraz Invisible, Inc. za 9,43 zł. Czytaj więcej »",
+      "title": "Promocja na zestaw Red Dead Redemption Bundle. Dwie gry PC za 148,50 zł na Steam!",
+      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/promocja-na-zestaw-red-dead-redemption-bundle-dwie-gry-pc-za-14850-zl-na-steam/",
+      "publishedAt": "2026-12-07T19:41+01:00",
+      "summary": "HOWDY Łowcy! Z okazji najnowszej wyprzedaży Steam, w ofercie sklepu Gabe’a Newella ponownie dostępna jest bardzo dobra promocja na zestaw Red Dead Redemption Bundle. Jeśli nie skorzystaliście z ostatniej okazji na zbiorczy pakiet obu produkcji od studia Rockstar w wersjach na platformę Valve, to aktualna oferta pozwala zakupić specjalną paczkę w historycznie najniższej cenie. Tym razem za Red Dead Redemption i Red Dead Redemption 2 zapłacicie 148,50 zł! Czytaj więcej »",
       "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Tygodniowe-podsumowanie-promocji-Steam.-Wyprzedaz-Black-Friday-2026-ruszyla-Najlepsze-okazje-z-rabatami-do-90_miniaturka-224x224.jpg",
-      "articleSlug": "dbfff3675bfc",
-      "articleBody": "Łowcy, czas na pierwsze w tym miesiącu, tygodniowe podsumowanie promocji na Steamie, które notabene zbiegło się idealnie w czasie z Mikołajkami! Przygotowaliśmy dla Was przegląd ofert z rabatami sięgającymi 93% i cenami już od 3,95 zł, obejmujący zarówno głośne produkcje, jak i niezależne perełki oraz nieco zapomniane gry. Wśród propozycji znajdziecie między innymi Soundfall za 3,95 zł, Resident Evil 4 za 42,25 zł, Slay the Spire za 18,74 zł oraz Invisible, Inc. za 9,43 zł. Czytaj więcej »"
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Promocja-na-zestaw-Red-Dead-Redemption-Bundle.-Dwie-gry-PC-za-15199-zl-na-Steam_miniaturka-224x224.jpg",
+      "articleSlug": "60e7c0296e18",
+      "articleBody": "HOWDY Łowcy! Z okazji najnowszej wyprzedaży Steam, w ofercie sklepu Gabe’a Newella ponownie dostępna jest bardzo dobra promocja na zestaw Red Dead Redemption Bundle. Jeśli nie skorzystaliście z ostatniej okazji na zbiorczy pakiet obu produkcji od studia Rockstar w wersjach na platformę Valve, to aktualna oferta pozwala zakupić specjalną paczkę w historycznie najniższej cenie. Tym razem za Red Dead Redemption i Red Dead Redemption 2 zapłacicie 148,50 zł! Czytaj więcej »"
     },
     {
       "sourceName": "CD-Action",
-      "title": "Nowa gra twórców No Man’s Sky nadchodzi. Hello Games zapewnia, że będzie to ich najbardziej ambitny projekt",
-      "sourceUrl": "https://cdaction.pl/newsy/nowa-gra-tworcow-no-mans-sky-nadchodzi-hello-games-zapewnia-ze-bedzie-to-ich-najbardziej-ambitny-projekt/",
-      "publishedAt": "2026-12-06T19:50+01:00",
-      "summary": "Powtórka ze startu No Man’s Sky czy może zbliżający się dowód na to, że można się uczyć na własnych błędach?",
+      "title": "Szef Epica znowu grasuje na Twitterze, broniąc AI w Fortnicie. Publicznie też zaprzecza słowom własnego pracownika",
+      "sourceUrl": "https://cdaction.pl/newsy/szef-epica-znowu-grasuje-na-twitterze-broniac-ai-w-fortnicie-publicznie-tez-zaprzecza-slowom-wlasnego-pracownika/",
+      "publishedAt": "2026-12-07T18:39+01:00",
+      "summary": "Jest w całej branży jedna osoba, która nie ma zamiaru zwalniać tempa z tweetowaniem i jest to szef Epica, Tim Sweeney. Ostatnio gracze zarzucili Forntnite’owi Infinite, czyli nowemu sezonowi tejże gry, że grafiki wyglądają na wygenerowane przez AI. Odpowiedź Sweeneya dałoby się sprowadzić do „tak, a o co chodzi?”. Tweeta wysłał na kilka godzin po...",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/light-no-fire-7743.jpg",
-      "articleSlug": "c09ec76d7f0c",
-      "articleBody": "Powtórka ze startu No Man’s Sky czy może zbliżający się dowód na to, że można się uczyć na własnych błędach?"
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/fortnite-1260x709.jpeg",
+      "articleSlug": "f3b9eb3c1ecd",
+      "articleBody": "Jest w całej branży jedna osoba, która nie ma zamiaru zwalniać tempa z tweetowaniem i jest to szef Epica, Tim Sweeney. Ostatnio gracze zarzucili Forntnite’owi Infinite, czyli nowemu sezonowi tejże gry, że grafiki wyglądają na wygenerowane przez AI. Odpowiedź Sweeneya dałoby się sprowadzić do „tak, a o co chodzi?”. Tweeta wysłał na kilka godzin po..."
     },
     {
-      "sourceName": "Gamerweb",
-      "title": "Ski-E-O! Symulator Ośrodka Narciarskiego – świetny tycoon na zimowe wieczory",
-      "sourceUrl": "https://gamerweb.pl/ski-e-o-symulator-osrodka-narciarskiego-swietny-tycoon-na-zimowe-wieczory/",
-      "publishedAt": "2026-12-06T19:31+01:00",
-      "summary": "Własny ośrodek narciarski brzmi jak całkiem przyjemny pomysł na biznes. Trochę śniegu, wyciąg, budka z czymś ciepłym i pieniądze powinny",
+      "sourceName": "CD-Action",
+      "title": "Gracz wziął sprawy w swoje ręce i sam odnawia Diablo 1. Klasyk Blizzarda został przeniesiony na silnik Diablo 2: Resurrected",
+      "sourceUrl": "https://cdaction.pl/newsy/gracz-wzial-sprawy-w-swoje-rece-i-sam-odnawia-diablo-1-klasyk-blizzarda-zostal-przeniesiony-na-silnik-diablo-2-resurrected/",
+      "publishedAt": "2026-12-07T18:00+01:00",
+      "summary": "Projekt wygląda naprawdę imponująco.",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://gamerweb.pl/wp-content/uploads/2026/12/ski-e-o-art.jpg",
-      "articleSlug": "928fc23394fb",
-      "articleBody": "Własny ośrodek narciarski brzmi jak całkiem przyjemny pomysł na biznes. Trochę śniegu, wyciąg, budka z czymś ciepłym i pieniądze powinny"
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Diablo-1-Resurrected-fanowskie.jpg",
+      "articleSlug": "1b61fe1f27ec",
+      "articleBody": "Projekt wygląda naprawdę imponująco."
     },
     {
-      "sourceName": "GRY-Online",
-      "title": "Forza zdusiła chwilowy przypływ entuzjazmu fanów, podczas gdy Gran Turismo znów triumfuje. Motoprzegląd Drauga",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/forza-zdusila-chwilowy-przyplyw-entuzjazmu-fanow-podczas-gdy-gran/ze325c1",
-      "publishedAt": "2026-12-06T18:09+01:00",
-      "summary": "Główne tematy dzisiejszego Motoprzeglądu to start Serii 8 w grze Forza Horizon 6 oraz odliczanie ostatnich dni do wypuszczenia otwartego świata w AC Evo, drugiej części wielkiej aktualizacji Spec IV do Gran Turismo 7 i trybu kariery w iRacing.",
+      "sourceName": "CD-Action",
+      "title": "Brakuje wam nowych gier w świecie „Conana Barbarzyńcy”? Ruszyły testy roguelite’a w stylu Hadesa",
+      "sourceUrl": "https://cdaction.pl/newsy/brakuje-wam-gry-w-swiecie-conana-barbarzyncy-ruszyly-testy-diablopodobnego-roguelitea/",
+      "publishedAt": "2026-12-07T17:15+01:00",
+      "summary": "Conan: The Black Pyramid zaoferuje tryb dla pojedynczego gracza i kooperacyjny.",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534272876.jpg",
-      "articleSlug": "2c58c6b5e1f1",
-      "articleBody": "Główne tematy dzisiejszego Motoprzeglądu to start Serii 8 w grze Forza Horizon 6 oraz odliczanie ostatnich dni do wypuszczenia otwartego świata w AC Evo, drugiej części wielkiej aktualizacji Spec IV do Gran Turismo 7 i trybu kariery w iRacing."
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Conan-The-Black-Pyramid.jpg",
+      "articleSlug": "933d0f423aa6",
+      "articleBody": "Conan: The Black Pyramid zaoferuje tryb dla pojedynczego gracza i kooperacyjny."
     },
     {
-      "sourceName": "Łowcy Gier",
-      "title": "Kontroler DualSense Nocna Czerń v3 za 249 zł w polskich sklepach",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/kontroler-dualsense-nocna-czern-v3-za-249-zl-w-polskich-sklepach/",
-      "publishedAt": "2026-12-06T16:59+01:00",
-      "summary": "Jeśli szukacie nowego pada dla siebie lub dla kogoś bliskiego, by grać wspólnie w ulubione tytuły przed konsolą czy też PC, to być może zainteresuje Was oferta sklepów Media Expert i Media Markt. Kupicie tam teraz kontroler DualSense Nocna Czerń v3, który w ramach obniżki kosztuje obecnie już 249 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/04/dualsense-midnight-black-1b-224x224.jpg",
-      "articleSlug": "a3be0efbe2f0",
-      "articleBody": "Jeśli szukacie nowego pada dla siebie lub dla kogoś bliskiego, by grać wspólnie w ulubione tytuły przed konsolą czy też PC, to być może zainteresuje Was oferta sklepów Media Expert i Media Markt. Kupicie tam teraz kontroler DualSense Nocna Czerń v3, który w ramach obniżki kosztuje obecnie już 249 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Wiedźmiński pomysł na prezent! Gwint: Legendarna Gra karciana za 131,99 zł w Empiku",
-      "sourceUrl": "https://lowcygier.pl/gry-planszowe/wiedzminski-pomysl-na-prezent-gwint-legendarna-gra-karciana-za-13199-zl-w-empiku/",
-      "publishedAt": "2026-12-06T16:30+01:00",
-      "summary": "Łowcy, czy szukacie prezentu dla kogoś, kto w Wiedźminie 3 nigdy nie odmawiał partyjki ukochanej karcianki? W Empiku kupicie teraz Gwint: Legendarna Gra karciana za 131,99 zł. Pudełkowa wersja pozwoli przenieść karciane pojedynki z Kontynentu prosto na Wasz stół i sprawdzić, kto wśród bliskich jest mistrzem tej wiedźmińskiej rozrywki. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/04/Promocja-na-Gra-planszowa-Gwint_-Legendarna-Gra-karciana_miniaturka-224x224.jpg",
-      "articleSlug": "fd44775cea7f",
-      "articleBody": "Łowcy, czy szukacie prezentu dla kogoś, kto w Wiedźminie 3 nigdy nie odmawiał partyjki ukochanej karcianki? W Empiku kupicie teraz Gwint: Legendarna Gra karciana za 131,99 zł. Pudełkowa wersja pozwoli przenieść karciane pojedynki z Kontynentu prosto na Wasz stół i sprawdzić, kto wśród bliskich jest mistrzem tej wiedźmińskiej rozrywki. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Fortnite z niesamowitym rekordem. Nowe wydarzenie przyciągnęło więcej graczy niż cały Steam",
-      "sourceUrl": "https://www.ppe.pl/news/435683/fortnite-z-niesamowitym-rekordem-nowe-wydarzenie-przyciagnelo-wiecej-graczy-niz-caly-steam.html",
-      "publishedAt": "2026-12-06T16:17+01:00",
-      "summary": "Epic Games jest obecnie jedną z największych firm w naszej branży i naprawdę mało kto jest w stanie rywalizować z potęgą jaką zbudował Tim Sweeney wraz ze swoją ekipą. Nawet sam Steam i Valve, miewają gorsze wyniki niż sam Fortnite.",
+      "sourceName": "CD-Action",
+      "title": "Nie tylko Wiedźmin 4 i Resident Evil Veronica. Co jeszcze może przynieść nam The Game Awards 2026?",
+      "sourceUrl": "https://cdaction.pl/newsy/nie-tylko-wiedzmin-4-i-resident-evil-veronica-co-jeszcze-moze-przyniesc-nam-the-game-awards-2026/",
+      "publishedAt": "2026-12-07T16:30+01:00",
+      "summary": "Lista spekulacji jest oczywiście bardzo długa, ale niektóre tytuły wyraźnie wiodą w niej prym.",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/e84fa935ad81702b3a32/e84fa935ad81702b3a32.avif",
-      "articleSlug": "f17974f97058",
-      "articleBody": "Epic Games jest obecnie jedną z największych firm w naszej branży i naprawdę mało kto jest w stanie rywalizować z potęgą jaką zbudował Tim Sweeney wraz ze swoją ekipą. Nawet sam Steam i Valve, miewają gorsze wyniki niż sam Fortnite."
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/the-game-awards-2026-1-1260x709.jpg",
+      "articleSlug": "d8e90996cea1",
+      "articleBody": "Lista spekulacji jest oczywiście bardzo długa, ale niektóre tytuły wyraźnie wiodą w niej prym."
     },
     {
-      "sourceName": "Łowcy Gier",
-      "title": "Zestaw LEGO ICONS Stranger Things: Dom Creelów za 829 zł (cena kat. 1199,99 zł) w Media Expert",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/zestaw-lego-icons-stranger-things-dom-creelow-za-829-zl-cena-kat-119999-zl-w-media-expert/",
-      "publishedAt": "2026-12-06T15:59+01:00",
-      "summary": "Liczący aż 2593 elementów, zestaw LEGO ICONS Stranger Things: Dom Creelów, dostępny jest aktualnie w historycznie najniższej cenie, korzystając z oferty dostępnej w Media Expert. Klocki pozwolą Wam na zbudowanie modelu gotyckiej rezydencji oraz samochodu Steve’a i furgonetki WSQK. Zestaw kupicie za 829 zł, a znajdziecie w nim również 13 minifigurek z postaciami z serialu. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/01/LEGO-ICONS-Stranger-Things-Dom-Creelow_miniaturka-224x224.jpg",
-      "articleSlug": "6be82c810c6d",
-      "articleBody": "Liczący aż 2593 elementów, zestaw LEGO ICONS Stranger Things: Dom Creelów, dostępny jest aktualnie w historycznie najniższej cenie, korzystając z oferty dostępnej w Media Expert. Klocki pozwolą Wam na zbudowanie modelu gotyckiej rezydencji oraz samochodu Steve’a i furgonetki WSQK. Zestaw kupicie za 829 zł, a znajdziecie w nim również 13 minifigurek z postaciami z serialu. Czytaj więcej »"
+      "sourceName": "GRY-Online / Publicystyka",
+      "title": "10 najlepszych RPG 2026 roku. Powrót Gothica, nowe dzieło twórców Wiedźmina 3 i kilka wielkich niespodzianek",
+      "sourceUrl": "https://www.gry-online.pl/opinie/10-najlepszych-rpg-2026-roku-od-wyczekiwanego-powrotu-do-gornicze/z449eb",
+      "publishedAt": "2026-12-05T09:00+01:00",
+      "summary": "Rok 2026 udowodnił, że fani RPG-ów nie mają powodów do narzekania – od wielkich powrotów kultowych serii, przez ambitne produkcje niezależne, aż po zupełnie nowe marki. Oto 10 najlepszych gier RPG 2026 roku, obok których trudno przejść obojętnie. 10 najlepszych RPG 2026 roku. Powrót Gothica, nowe dzieło twórców Wiedźmina 3 i kilka wielkich niespodzianek został opublikowany przez gry-online.pl 5 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
+      "category": "PUBLICYSTYKA",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534107160.jpg",
+      "articleSlug": "4a5dc66a8448",
+      "articleBody": "Rok 2026 udowodnił, że fani RPG-ów nie mają powodów do narzekania – od wielkich powrotów kultowych serii, przez ambitne produkcje niezależne, aż po zupełnie nowe marki. Oto 10 najlepszych gier RPG 2026 roku, obok których trudno przejść obojętnie. 10 najlepszych RPG 2026 roku. Powrót Gothica, nowe dzieło twórców Wiedźmina 3 i kilka wielkich niespodzianek został opublikowany przez gry-online.pl 5 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
     },
     {
-      "sourceName": "PPE",
-      "title": "GTA 6 dalej rządzi w Japonii! Kolejny tydzień na szczycie listy sprzedaży w Kraju Kwitnącej Wiśni",
-      "sourceUrl": "https://www.ppe.pl/news/435677/gta-6-dalej-rzadzi-w-japonii-kolejny-tydzien-na-szczycie-listy-sprzedazy-w-kraju-kwitnacej-wisni.html",
-      "publishedAt": "2026-12-06T15:30+01:00",
-      "summary": "Minione tygodnie przyniosły producentom i wydawcom gier wiele powodów do zadowolenia. Końcówka roku obfituje w głośne premiery, a gracze chętnie sięgają zarówno po największe nowości, jak i tytuły obecne na rynku już od dłuższego czasu. ...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/e31d3bf23c0e6e1c83b2/e31d3bf23c0e6e1c83b2.jpg",
-      "articleSlug": "cb529ca3b8f3",
-      "articleBody": "Minione tygodnie przyniosły producentom i wydawcom gier wiele powodów do zadowolenia. Końcówka roku obfituje w głośne premiery, a gracze chętnie sięgają zarówno po największe nowości, jak i tytuły obecne na rynku już od dłuższego czasu. ..."
+      "sourceName": "GRY-Online / Publicystyka",
+      "title": "Recenzja Thief: The Dark Project Remaster. Znam tę grę od podszewki, a mimo to wielokrotnie dałam się zaskoczyć",
+      "sourceUrl": "https://www.gry-online.pl/recenzje/recenzja-thief-the-dark-project-remaster-legenda-z-1998-roku-wcia/zb49e9",
+      "publishedAt": "2026-12-04T15:43+01:00",
+      "summary": "Choć po cichu liczyłam na pełnoprawny remake, zwłaszcza po tym, jak dobrze Nightdive poradziło sobie z System Shockiem, to Thief: The Dark Project Remaster okazuje się bardzo udanym projektem. Robi dokładnie to, co powinien - i robi to świetnie. Recenzja Thief: The Dark Project Remaster. Znam tę grę od podszewki, a mimo to wielokrotnie dałam się zaskoczyć został opublikowany przez gry-online.pl 4 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
+      "category": "PUBLICYSTYKA",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534090348.jpg",
+      "articleSlug": "290a47f0e8ff",
+      "articleBody": "Choć po cichu liczyłam na pełnoprawny remake, zwłaszcza po tym, jak dobrze Nightdive poradziło sobie z System Shockiem, to Thief: The Dark Project Remaster okazuje się bardzo udanym projektem. Robi dokładnie to, co powinien - i robi to świetnie. Recenzja Thief: The Dark Project Remaster. Znam tę grę od podszewki, a mimo to wielokrotnie dałam się zaskoczyć został opublikowany przez gry-online.pl 4 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
     },
     {
-      "sourceName": "Łowcy Gier",
-      "title": "Gorące ceny, idealne na zimowe wieczory! Top 200 okazji na tanie gry Steam (do 10 zł) w Instant Gaming",
-      "sourceUrl": "https://lowcygier.pl/keyshopy/gorace-ceny-idealne-na-zimowe-wieczory-top-200-okazji-na-tanie-gry-steam-do-10-zl-w-instant-gaming/",
-      "publishedAt": "2026-12-06T15:29+01:00",
-      "summary": "Łowcy, na długie zimowe wieczory przygotowaliśmy dla Was zestawienie gorących okazji ze sklepu Instant Gaming. Tym razem znajdziecie w nim tanie klucze Steam do gier PC w cenach poniżej 10 zł za sztukę. Wśród najciekawszych propozycji czekają RoboCop: Rogue City, Batman: Arkham Knight i Mad Max, a także świetne indyki, takie jak StarVaders, GRIS oraz Cataclismo. Ceny zaczynają się już od 4,41 zł, a najlepsze oferty oznaczyliśmy dla Was serduszkami. Udanych łowów! 🙂 Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Gorace-ceny-idealne-na-zimowe-wieczory-Top-100-okazji-na-tanie-gry-Steam-do-10-zl-w-Instant-Gaming_miniaturka-224x224.jpg",
-      "articleSlug": "a04c26b777b9",
-      "articleBody": "Łowcy, na długie zimowe wieczory przygotowaliśmy dla Was zestawienie gorących okazji ze sklepu Instant Gaming. Tym razem znajdziecie w nim tanie klucze Steam do gier PC w cenach poniżej 10 zł za sztukę. Wśród najciekawszych propozycji czekają RoboCop: Rogue City, Batman: Arkham Knight i Mad Max, a także świetne indyki, takie jak StarVaders, GRIS oraz Cataclismo. Ceny zaczynają się już od 4,41 zł, a najlepsze oferty oznaczyliśmy dla Was serduszkami. Udanych łowów! 🙂 Czytaj więcej »"
+      "sourceName": "GRY-Online / Publicystyka",
+      "title": "Twórcy remastera Thiefa odkryli, że kod legendarnej gry działał niemal cudem. \"Nie wiemy, jak to działa, ale działa, więc zostawmy\"",
+      "sourceUrl": "https://www.gry-online.pl/opinie/thief-wrocil-po-28-latach-dzieki-ludziom-ktorzy-nigdy-o-nim-nie-z/za49e8",
+      "publishedAt": "2026-12-03T17:00+01:00",
+      "summary": "Z Danielem Grayshonem z Nightdive Studios rozmawiamy o grze Thief: The Dark Project Remastered, nowej kampanii The Tarnished Mirror, powrocie głosu Garretta i o tym, dlaczego misje tworzone przez fanów są tak ważne dla przyszłości serii. Twórcy remastera Thiefa odkryli, że kod legendarnej gry działał niemal cudem. &quot;Nie wiemy, jak to działa, ale działa, więc zostawmy&quot; został opublikowany przez gry-online.pl 3 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
+      "category": "PUBLICYSTYKA",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534008949.jpg",
+      "articleSlug": "c046c0b9cd16",
+      "articleBody": "Z Danielem Grayshonem z Nightdive Studios rozmawiamy o grze Thief: The Dark Project Remastered, nowej kampanii The Tarnished Mirror, powrocie głosu Garretta i o tym, dlaczego misje tworzone przez fanów są tak ważne dla przyszłości serii. Twórcy remastera Thiefa odkryli, że kod legendarnej gry działał niemal cudem. &quot;Nie wiemy, jak to działa, ale działa, więc zostawmy&quot; został opublikowany przez gry-online.pl 3 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
     },
     {
-      "sourceName": "GRY-Online",
-      "title": "Polskie Perfect Hosts przeniesie nas do postapokaliptycznej Norwegii, a gra Tbone'a zadebiutuje jutro",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/nowosci-w-encyklopedii-gier-6122026/z0324b5",
-      "publishedAt": "2026-12-06T15:00+01:00",
-      "summary": "Minione siedem dni upłynęło pod znakiem prezentacji zwiastuna Marvel&apos;s Iron Man, a także pokazu PC Gaming Show: Most Wanted, który przyniósł mnóstwo zapowiedzi oraz szereg innych ogłoszeń. Ponadto gra Tbone&apos;a ukaże się już niebawem.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534083957.jpg",
-      "articleSlug": "6f79287672a1",
-      "articleBody": "Minione siedem dni upłynęło pod znakiem prezentacji zwiastuna Marvel&apos;s Iron Man, a także pokazu PC Gaming Show: Most Wanted, który przyniósł mnóstwo zapowiedzi oraz szereg innych ogłoszeń. Ponadto gra Tbone&apos;a ukaże się już niebawem."
+      "sourceName": "GRY-Online / Publicystyka",
+      "title": "Przegapiłem kilka najważniejszych momentów w historii gier. Premiera GTA 6 przypomniała mi, dlaczego niektórych zaległości nie da się nadrobić",
+      "sourceUrl": "https://www.gry-online.pl/opinie/czekajac-na-gta-6-na-pc-prawdopodobnie-dostaniecie-lepsza-gre-moz/z949e7",
+      "publishedAt": "2026-12-03T15:32+01:00",
+      "summary": "Dziś bez trudu nadrobisz zaległości dzięki remake’om czy remasterom, ale ulotnej magii premiery nie zapiszesz na żadnej płycie czy kartridżu. Skąd więc taka siła FOMO, skoro szanse, że przegapimy coś ważnego są nieporównywalnie mniejsze niż kiedyś? Przegapiłem kilka najważniejszych momentów w historii gier. Premiera GTA 6 przypomniała mi, dlaczego niektórych zaległości nie da się nadrobić został opublikowany przez gry-online.pl 3 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
+      "category": "PUBLICYSTYKA",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534003218.jpg",
+      "articleSlug": "36c1192a2958",
+      "articleBody": "Dziś bez trudu nadrobisz zaległości dzięki remake’om czy remasterom, ale ulotnej magii premiery nie zapiszesz na żadnej płycie czy kartridżu. Skąd więc taka siła FOMO, skoro szanse, że przegapimy coś ważnego są nieporównywalnie mniejsze niż kiedyś? Przegapiłem kilka najważniejszych momentów w historii gier. Premiera GTA 6 przypomniała mi, dlaczego niektórych zaległości nie da się nadrobić został opublikowany przez gry-online.pl 3 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
+    },
+    {
+      "sourceName": "GRY-Online / Publicystyka",
+      "title": "Path of Exile 2 szykuje największe zmiany w swojej historii. Już wiem, która klasa pochłonie mi życie od 11 grudnia",
+      "sourceUrl": "https://www.gry-online.pl/opinie/24-lokacje-18-nowych-bossow-i-dwie-klasy-sprawdzilem-jak-path-of/z849e6",
+      "publishedAt": "2026-12-02T15:36+01:00",
+      "summary": "Path of Exile 2 wychodzi z wczesnego dostępu 11 grudnia i od tego dnia staje się grą free-to-play. Zapowiedzi zapowiedziami, a ja chciałem sprawdzić, jak to wszystko faktycznie działa. Path of Exile 2 szykuje największe zmiany w swojej historii. Już wiem, która klasa pochłonie mi życie od 11 grudnia został opublikowany przez gry-online.pl 2 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
+      "category": "PUBLICYSTYKA",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533917694.jpg",
+      "articleSlug": "f461ba29f9b2",
+      "articleBody": "Path of Exile 2 wychodzi z wczesnego dostępu 11 grudnia i od tego dnia staje się grą free-to-play. Zapowiedzi zapowiedziami, a ja chciałem sprawdzić, jak to wszystko faktycznie działa. Path of Exile 2 szykuje największe zmiany w swojej historii. Już wiem, która klasa pochłonie mi życie od 11 grudnia został opublikowany przez gry-online.pl 2 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
     }
   ],
   "indie": [
@@ -351,7 +296,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +304,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1793353788"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +312,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +320,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +339,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +349,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +387,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -529,5 +474,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "0f0368aad7f11559bce19391901ed3670a68b02ea6e9500df42c7ded2ae229de"
+  "editorialHash": "d03cfd2604e72ad158cfd8de7c7f5845db40dd528a1c153a87fec920c7af6469"
 }
