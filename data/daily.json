@@ -1,303 +1,292 @@
 {
   "status": "rss-only",
-  "date": "2026-12-10",
-  "updatedAt": "2026-12-10T11:18+01:00",
+  "date": "2026-12-11",
+  "updatedAt": "2026-12-11T05:07+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
-    "category": "PROMOCJE",
-    "title": "Zaoszczędź 30 zł na zakupie wybranych produktów na Allegro! Pojawił się nowy kupon rabatowy",
-    "summary": "W serwisie Allegro pojawia się co rusz jakaś forma możliwości zaoszczędzenia na zakupach, na przykład kody rabatowe, dzięki którym obniżacie cenę produktów w danej kategorii. Po zakończeniu bonu na 40 zł, pojawił się kolejny. Wpisując kod GIFT30 , możecie tym razem zaoszczędzić 30 zł. Spieszymy z odpowiedzią, jak możecie z niego skorzystać, szczególnie, że jest ważny tylko jeden dzień. Czytaj więcej »",
-    "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/zaoszczedz-30-zl-na-zakupie-wybranych-produktow-na-allegro-pojawil-sie-nowy-kupon-rabatowy/",
-    "articleSlug": "855940776a2c",
-    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/kupon-rabatowy-allegro-miniaturka-224x224.jpg"
+    "category": "WIADOMOŚCI",
+    "title": "Racers Paradise na The Game Awards! Nadjeżdża pierwszy dodatek do Forza Horizon 6",
+    "summary": "Pierwszy duży dodatek do Forza Horizon 6 został zaprezentowany podczas The Game Awards. Racers Paradise przeniesie wyścigi na tropikalną Okinawę, gdzie przyjdzie nam zmierzyć się z rywalem granym przez Sunga Kanga. Tak, filmowy Han z Szybkich i w...",
+    "sourceUrl": "https://www.ppe.pl/news/436264/racers-paradise-na-the-game-awards-nadjezdza-pierwszy-dodatek-do-forza-horizon-6.html",
+    "articleSlug": "ae71957700ea",
+    "imageUrl": "https://pliki.ppe.pl/storage/9a3cebede93a9119c9bf/9a3cebede93a9119c9bf.png"
   },
   "news": [
     {
-      "sourceName": "Łowcy Gier",
-      "title": "Zaoszczędź 30 zł na zakupie wybranych produktów na Allegro! Pojawił się nowy kupon rabatowy",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/zaoszczedz-30-zl-na-zakupie-wybranych-produktow-na-allegro-pojawil-sie-nowy-kupon-rabatowy/",
-      "publishedAt": "2026-12-10T11:13+01:00",
-      "summary": "W serwisie Allegro pojawia się co rusz jakaś forma możliwości zaoszczędzenia na zakupach, na przykład kody rabatowe, dzięki którym obniżacie cenę produktów w danej kategorii. Po zakończeniu bonu na 40 zł, pojawił się kolejny. Wpisując kod GIFT30 , możecie tym razem zaoszczędzić 30 zł. Spieszymy z odpowiedzią, jak możecie z niego skorzystać, szczególnie, że jest ważny tylko jeden dzień. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/kupon-rabatowy-allegro-miniaturka-224x224.jpg",
-      "articleSlug": "855940776a2c",
-      "articleBody": "W serwisie Allegro pojawia się co rusz jakaś forma możliwości zaoszczędzenia na zakupach, na przykład kody rabatowe, dzięki którym obniżacie cenę produktów w danej kategorii. Po zakończeniu bonu na 40 zł, pojawił się kolejny. Wpisując kod GIFT30 , możecie tym razem zaoszczędzić 30 zł. Spieszymy z odpowiedzią, jak możecie z niego skorzystać, szczególnie, że jest ważny tylko jeden dzień. Czytaj więcej »"
-    },
-    {
       "sourceName": "PPE",
-      "title": "EA wbiło sobie właśnie gwoździa w stopę. Współzałożyciel firmy wyznał coś, czego nie powinien",
-      "sourceUrl": "https://www.ppe.pl/news/436147/ea-wbilo-sobie-wlasnie-gwozdzia-w-stope-wspolzalozyciel-firmy-wyznal-cos-czego-nie-powinien.html",
-      "publishedAt": "2026-12-10T11:04+01:00",
-      "summary": "Electronic Arts od dawna nie ma wśród graczy najlepszej prasy, a w 2026 roku wydawca robi chyba wszystko, żeby jeszcze bardziej podpaść swojej społeczności.",
+      "title": "Racers Paradise na The Game Awards! Nadjeżdża pierwszy dodatek do Forza Horizon 6",
+      "sourceUrl": "https://www.ppe.pl/news/436264/racers-paradise-na-the-game-awards-nadjezdza-pierwszy-dodatek-do-forza-horizon-6.html",
+      "publishedAt": "2026-12-11T05:06+01:00",
+      "summary": "Pierwszy duży dodatek do Forza Horizon 6 został zaprezentowany podczas The Game Awards. Racers Paradise przeniesie wyścigi na tropikalną Okinawę, gdzie przyjdzie nam zmierzyć się z rywalem granym przez Sunga Kanga. Tak, filmowy Han z Szybkich i w...",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/c973acfdbfbeb4e30ac5/c973acfdbfbeb4e30ac5.png",
-      "articleSlug": "32bc1f96b81a",
-      "articleBody": "Electronic Arts od dawna nie ma wśród graczy najlepszej prasy, a w 2026 roku wydawca robi chyba wszystko, żeby jeszcze bardziej podpaść swojej społeczności."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "NVIDIA Reflex 2 oficjalnie debiutuje! Mnóstwo informacji i ogromne różnice. Znamy pierwszą wspieraną grę",
-      "sourceUrl": "https://www.ppe.pl/news/436170/nvidia-reflex-2-oficjalnie-debiutuje-mnostwo-informacji-i-ogromne-roznice-znamy-pierwsza-wspierana-gre.html",
-      "publishedAt": "2026-12-10T11:00+01:00",
-      "summary": "50 ms przy wyłączonym Reflexie, 26 ms po uruchomieniu pierwszej generacji i 13 ms z dodatkowym Frame Warp. Tak wyglądają wyniki, którymi NVIDIA otwiera premierę Reflex 2 w THE FINALS. Redukcja opóźnienia PC sięga w tym porównaniu 74%, a nowa t...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/a61beb27f98924e82f9f/a61beb27f98924e82f9f.png",
-      "articleSlug": "49ba074b611f",
-      "articleBody": "50 ms przy wyłączonym Reflexie, 26 ms po uruchomieniu pierwszej generacji i 13 ms z dodatkowym Frame Warp. Tak wyglądają wyniki, którymi NVIDIA otwiera premierę Reflex 2 w THE FINALS. Redukcja opóźnienia PC sięga w tym porównaniu 74%, a nowa t..."
-    },
-    {
-      "sourceName": "Gamerweb",
-      "title": "Czy używany komputer gamingowy to dobry wybór dla gracza?",
-      "sourceUrl": "https://gamerweb.pl/czy-uzywany-komputer-gamingowy-to-dobry-wybor-dla-gracza/",
-      "publishedAt": "2026-12-10T10:51+01:00",
-      "summary": "Gry wymagają coraz mocniejszego sprzętu, a nowe karty graficzne i procesory drożeją. Nie każdy gracz chce wydawać na komputer kilka",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://gamerweb.pl/wp-content/uploads/2026/12/gamerweb.jpg",
-      "articleSlug": "b1b7d353e679",
-      "articleBody": "Gry wymagają coraz mocniejszego sprzętu, a nowe karty graficzne i procesory drożeją. Nie każdy gracz chce wydawać na komputer kilka"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Tego nigdy nie rób. Serwisant radzi, jak uniknąć bardzo częstej awarii konsol PS5 i XSX",
-      "sourceUrl": "https://www.ppe.pl/news/436163/tego-nigdy-nie-rob-serwisant-radzi-jak-uniknac-bardzo-czestej-awarii-konsol-ps5-i-xsx.html",
-      "publishedAt": "2026-12-10T10:50+01:00",
-      "summary": "Po premierze GTA 6 znów głośno zrobiło się na temat awarii sprzętowych konsol. Z przegrzewaniem APU tak naprawdę trudno cokolwiek zrobić (oprócz korekty nałożenia ciekłego metalu). Kolejnemu najczęstszemu problemowi konsol łatwo jednak zap...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/c09f45665f4a8e44d622/c09f45665f4a8e44d622.png",
-      "articleSlug": "ceeb4681be02",
-      "articleBody": "Po premierze GTA 6 znów głośno zrobiło się na temat awarii sprzętowych konsol. Z przegrzewaniem APU tak naprawdę trudno cokolwiek zrobić (oprócz korekty nałożenia ciekłego metalu). Kolejnemu najczęstszemu problemowi konsol łatwo jednak zap..."
+      "imageUrl": "https://pliki.ppe.pl/storage/9a3cebede93a9119c9bf/9a3cebede93a9119c9bf.png",
+      "articleSlug": "ae71957700ea",
+      "articleBody": "Pierwszy duży dodatek do Forza Horizon 6 został zaprezentowany podczas The Game Awards. Racers Paradise przeniesie wyścigi na tropikalną Okinawę, gdzie przyjdzie nam zmierzyć się z rywalem granym przez Sunga Kanga. Tak, filmowy Han z Szybkich i w..."
     },
     {
       "sourceName": "CD-Action",
-      "title": "Zmarł twórca klasycznych przygodówek z Indianą Jonesem. Hal Barwood miał 86 lat",
-      "sourceUrl": "https://cdaction.pl/newsy/zmarl-tworca-klasycznych-przygodowek-z-indiana-jonesem-hal-barwood-mial-86-lat/",
-      "publishedAt": "2026-12-10T10:45+01:00",
-      "summary": "Twórca na stałe zapisał się w historii LucasArts.",
+      "title": "Resident Evil Veronica na nowym zwiastunie. Premiera pod koniec 2027 roku",
+      "sourceUrl": "https://cdaction.pl/newsy/resident-evil-veronica-na-nowym-zwiastunie-premiera-pod-koniec-2027-roku/",
+      "publishedAt": "2026-12-11T05:02+01:00",
+      "summary": "Wciąż nie znamy daty premiery, ale wiemy, że Resident Evil Veronica ukaże się jesienią.",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Projekt-bez-nazwy-2026-12-10T095758.575-1260x709.jpg",
-      "articleSlug": "1053f6ec3cd7",
-      "articleBody": "Twórca na stałe zapisał się w historii LucasArts."
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Zrzut-ekranu-2026-12-11-o-05.02.10-1260x662.jpg",
+      "articleSlug": "a67098692f00",
+      "articleBody": "Wciąż nie znamy daty premiery, ale wiemy, że Resident Evil Veronica ukaże się jesienią."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Przecieki okazały się prawdziwe. Injustice 3 już do nas zmierza",
+      "sourceUrl": "https://cdaction.pl/newsy/przecieki-okazaly-sie-prawdziwe-injustice-3-juz-do-nas-zmierza/",
+      "publishedAt": "2026-12-11T05:00+01:00",
+      "summary": "Fani bijatyk mogą zacierać ręce.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Projekt-bez-nazwy-2026-12-10T225915.015-1260x709.jpg",
+      "articleSlug": "d852ff8ee651",
+      "articleBody": "Fani bijatyk mogą zacierać ręce."
     },
     {
       "sourceName": "PPE",
-      "title": "Dragon Age The Veilguard to \"3 gry w 1\". Rook miał być komandorem Shepardem",
-      "sourceUrl": "https://www.ppe.pl/news/436146/dragon-age-the-veilguard-to-3-gry-w-1-rook-mial-byc-komandorem-shepardem.html",
-      "publishedAt": "2026-12-10T10:43+01:00",
-      "summary": "Historia powstawania Dragon Age: The Veilguard była wyjątkowo burzliwa, ale dopiero teraz wychodzą na jaw szczegóły pokazujące, jak zupełnie inaczej mogła potoczyć się cała seria.",
+      "title": "Mali twórcy, wielkie ambicje. Dawnfire zabierze nas na magiczną przygodę",
+      "sourceUrl": "https://www.ppe.pl/news/436262/mali-tworcy-wielkie-ambicje-dawnfire-zabierze-nas-na-magiczna-przygode.html",
+      "publishedAt": "2026-12-11T04:57+01:00",
+      "summary": "The Game Awards stara się doceniać nie tylko tych największych, ale też i mniejszych twórców, którzy niekoniecznie mają budżety i sposobność ku temu, aby wykupić sobie miejsce reklamowe na takiej imprezie.",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/f08b637acebe08623066/f08b637acebe08623066.jpg",
-      "articleSlug": "beb5c42e0e1d",
-      "articleBody": "Historia powstawania Dragon Age: The Veilguard była wyjątkowo burzliwa, ale dopiero teraz wychodzą na jaw szczegóły pokazujące, jak zupełnie inaczej mogła potoczyć się cała seria."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Ładowarka GaN z wyświetlaczem Anker Nano USB-C 45W za 99 zł w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/ladowarka-gan-z-wyswietlaczem-anker-nano-usb-c-45w-za-99-zl-w-amazon-pl/",
-      "publishedAt": "2026-12-10T10:42+01:00",
-      "summary": "W polskim oddziale sklepu Amazon znajdziecie kompaktowych rozmiarów ładowarkę firmy Anker. Model z serii Nano, wyposażony w wyświetlacz i jeden port USB-C ze wsparciem mocy ładowania 45W, kosztuje 99 złotych. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/anker-nano-45W-wyswietlacz-2b-224x224.jpg",
-      "articleSlug": "828eeb577de2",
-      "articleBody": "W polskim oddziale sklepu Amazon znajdziecie kompaktowych rozmiarów ładowarkę firmy Anker. Model z serii Nano, wyposażony w wyświetlacz i jeden port USB-C ze wsparciem mocy ładowania 45W, kosztuje 99 złotych. Czytaj więcej »"
+      "imageUrl": "https://pliki.ppe.pl/storage/e762a0cc2d5a88e06fbf/e762a0cc2d5a88e06fbf.png",
+      "articleSlug": "877f0e1999a6",
+      "articleBody": "The Game Awards stara się doceniać nie tylko tych największych, ale też i mniejszych twórców, którzy niekoniecznie mają budżety i sposobność ku temu, aby wykupić sobie miejsce reklamowe na takiej imprezie."
     },
     {
       "sourceName": "PPE",
-      "title": "Assassin's Creed Odyssey to najgorsza odsłona serii. Gracze zadecydowali",
-      "sourceUrl": "https://www.ppe.pl/news/436145/assassin-s-creed-odyssey-to-najgorsza-odslona-serii-gracze-zadecydowali.html",
-      "publishedAt": "2026-12-10T10:21+01:00",
-      "summary": "Seria Assassin’s Creed towarzyszy graczom już niemal od dwudziestu lat i przez ten czas przeszła gigantyczną przemianę - od skradanek w wielkich miastach po olbrzymie gry fabularne w otwartym świecie.",
+      "title": "Star Wars KotOR wygląda nieziemsko! Klasyk został potraktowany z wielkim szacunkiem",
+      "sourceUrl": "https://www.ppe.pl/news/436172/star-wars-kotor-wyglada-nieziemsko-klasyk-zostal-potraktowany-z-wielkim-szacunkiem.html",
+      "publishedAt": "2026-12-11T04:56+01:00",
+      "summary": "Jedną z największych niespodzianek tegorocznej edycji The Game Awards zdradzono przez wyciek, ale Star Wars KotOR Remake i tak zrobił wielkie show.",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/6da1e74708e7cfa7f73f/6da1e74708e7cfa7f73f.jpg",
-      "articleSlug": "3a460c951e12",
-      "articleBody": "Seria Assassin’s Creed towarzyszy graczom już niemal od dwudziestu lat i przez ten czas przeszła gigantyczną przemianę - od skradanek w wielkich miastach po olbrzymie gry fabularne w otwartym świecie."
+      "imageUrl": "https://pliki.ppe.pl/storage/028706fea1305a36b2a9/028706fea1305a36b2a9.jpg",
+      "articleSlug": "1da6f1c17237",
+      "articleBody": "Jedną z największych niespodzianek tegorocznej edycji The Game Awards zdradzono przez wyciek, ale Star Wars KotOR Remake i tak zrobił wielkie show."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Halo, Warcraft i Metal Slug w Secret Level 2! Jest zwiastun i termin premiery od Amazon Prime",
+      "sourceUrl": "https://www.ppe.pl/news/436263/halo-warcraft-i-metal-slug-w-secret-level-2-jest-zwiastun-i-termin-premiery-od-amazon-prime.html",
+      "publishedAt": "2026-12-11T04:53+01:00",
+      "summary": "Secret Level wraca z drugim sezonem, a Amazon pokazał oficjalny teaser i ujawnił zestaw gier, które zainspirują nowe historie. Na liście znalazły się między innymi Halo, Warcraft oraz Metal Slug. Premiera na Prime Video odbędzie się latem 2027...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/71356e78f565893b7f48/71356e78f565893b7f48.webp",
+      "articleSlug": "79f6d61af9ba",
+      "articleBody": "Secret Level wraca z drugim sezonem, a Amazon pokazał oficjalny teaser i ujawnił zestaw gier, które zainspirują nowe historie. Na liście znalazły się między innymi Halo, Warcraft oraz Metal Slug. Premiera na Prime Video odbędzie się latem 2027..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Obok tego zwiastuna Injustice 3 nie da się przejść obojętnie. Nieziemski materiał z gry",
+      "sourceUrl": "https://www.ppe.pl/news/436188/obok-tego-zwiastuna-injustice-3-nie-da-sie-przejsc-obojetnie-nieziemski-material-z-gry.html",
+      "publishedAt": "2026-12-11T04:51+01:00",
+      "summary": "Leakerzy popsuli ciekawą niespodziankę tegorocznej edycji The Game Awards 2026, ale w końcu mogliśmy spojrzeć dokładniej na materiał promujący Injustice 3.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/6971a98e5945c506f77e/6971a98e5945c506f77e.jpg",
+      "articleSlug": "5c5e28f42b6c",
+      "articleBody": "Leakerzy popsuli ciekawą niespodziankę tegorocznej edycji The Game Awards 2026, ale w końcu mogliśmy spojrzeć dokładniej na materiał promujący Injustice 3."
     },
     {
       "sourceName": "CD-Action",
-      "title": "Oczekiwanie na GTA 6 Online może się przedłużyć. Nieoficjalne źródła nie są optymistyczne wobec okna premiery",
-      "sourceUrl": "https://cdaction.pl/newsy/oczekiwanie-na-gta-6-online-moze-sie-przedluzyc-nieoficjalne-zrodla-nie-sa-optymistyczne-wobec-okna-premiery/",
-      "publishedAt": "2026-12-10T10:00+01:00",
-      "summary": "Chwilę zajmie, zanim będziemy mogli pohasać po Leonidzie ze znajomymi.",
+      "title": "Tak wygląda nowa gra twórcy BioShocka. Judas na kolejnych fragmentach rozgrywki",
+      "sourceUrl": "https://cdaction.pl/newsy/tak-wyglada-nowa-gra-tworcy-bioshocka-judas-na-kolejnych-fragmentach-rozgrywki/",
+      "publishedAt": "2026-12-11T04:38+01:00",
+      "summary": "Podczas The Game Award zaprezentowano nowy zwiastun Judasa.",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Jason_and_Lucia_15-1260x709.jpg",
-      "articleSlug": "f93311b8db4a",
-      "articleBody": "Chwilę zajmie, zanim będziemy mogli pohasać po Leonidzie ze znajomymi."
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Zrzut-ekranu-2026-12-11-o-04.44.25-1260x662.jpg",
+      "articleSlug": "4c75e3232aaa",
+      "articleBody": "Podczas The Game Award zaprezentowano nowy zwiastun Judasa."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Nowa animowana antologia ze świata Cyberpunka zmierza na Netfliksa. „Night City Stories” zostało zapowiedziane podczas TGA",
+      "sourceUrl": "https://cdaction.pl/newsy/nowa-animowana-antologia-ze-swiata-cyberpunka-zmierza-na-netfliksa-night-city-stories-zostalo-zapowiedziane-podczas-tga/",
+      "publishedAt": "2026-12-11T04:36+01:00",
+      "summary": "Kolejna animacja z Cyberpunka, bo kto bogatemu zabroni?",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Projekt-bez-nazwy-2026-12-11T043116.675-1260x709.jpg",
+      "articleSlug": "20b68633ea09",
+      "articleBody": "Kolejna animacja z Cyberpunka, bo kto bogatemu zabroni?"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "FromSoftware zapowiedziało nową grę. Armored Core: Prisoner’s Vigil to kolejne dzieło studia, które postawi na coopa",
+      "sourceUrl": "https://cdaction.pl/newsy/fromsoftware-zapowiedzialo-nowa-gre-armored-core-prisoners-vigil-to-kolejne-dzielo-studia-ktore-postawi-na-coopa/",
+      "publishedAt": "2026-12-11T04:35+01:00",
+      "summary": "FromSoftware wciąż idzie w multiplayer.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Armored-Core-Prisoners-Vigil.jpg",
+      "articleSlug": "8628a3d99778",
+      "articleBody": "FromSoftware wciąż idzie w multiplayer."
     },
     {
       "sourceName": "Łowcy Gier",
-      "title": "Wycofany LEGO IDEAS Dungeons and Dragons: Opowieść czerwonego smoka za 1607 zł w Proshop",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/wycofany-lego-ideas-dungeons-and-dragons-opowiesc-czerwonego-smoka-za-1607-zl-w-proshop/",
-      "publishedAt": "2026-12-10T09:56+01:00",
-      "summary": "Niedostępny już w Oficjalnym sklepie LEGO zestaw LEGO Ideas: Dungeons & Dragons: Opowieść czerwonego smoka, możecie wciąż kupić w sklepie Proshop. Liczący 3745 elementów zestaw z sześcioma minifigurkami, w tym 4 bohaterów mierzących się z potworami i wspomnianym smokiem, kosztuje 1607 złotych. Czytaj więcej »",
+      "title": "Mamy trailer Wiedźmina 4! Geralt i Iorweth powracają z hukiem. Na premierę trochę poczekamy",
+      "sourceUrl": "https://lowcygier.pl/aktualnosci/mamy-trailer-wiedzmina-4-geralt-i-iorweth-powracaja-z-hukiem-na-premiere-troche-poczekamy/",
+      "publishedAt": "2026-12-11T02:30+01:00",
+      "summary": "Po raz pierwszy o czwartej odsłonie Wiedźmina usłyszeliśmy przed dwoma laty. Właśnie podczas The Game Awards. Dziś Redzi powrócili do Los Angeles z całkowicie nowym materiałem. Niestety nie doczekaliśmy się gameplayu, lecz zaprezentowany nam trailer z pewnością wzbudzi u fanów wiele emocji. Możemy bowiem dojrzeć na nim parę dobrze nam znanych twarzy! Film znajdziecie w dalszej części wpisu. Czytaj więcej »",
       "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2024/04/lego-dungeons-and-dragons-box-3b-224x224.jpg",
-      "articleSlug": "4fe722e52df7",
-      "articleBody": "Niedostępny już w Oficjalnym sklepie LEGO zestaw LEGO Ideas: Dungeons & Dragons: Opowieść czerwonego smoka, możecie wciąż kupić w sklepie Proshop. Liczący 3745 elementów zestaw z sześcioma minifigurkami, w tym 4 bohaterów mierzących się z potworami i wspomnianym smokiem, kosztuje 1607 złotych. Czytaj więcej »"
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Wiedzmin-4-logo-224x224.jpg",
+      "articleSlug": "bd006c9e5785",
+      "articleBody": "Po raz pierwszy o czwartej odsłonie Wiedźmina usłyszeliśmy przed dwoma laty. Właśnie podczas The Game Awards. Dziś Redzi powrócili do Los Angeles z całkowicie nowym materiałem. Niestety nie doczekaliśmy się gameplayu, lecz zaprezentowany nam trailer z pewnością wzbudzi u fanów wiele emocji. Możemy bowiem dojrzeć na nim parę dobrze nam znanych twarzy! Film znajdziecie w dalszej części wpisu. Czytaj więcej »"
     },
     {
       "sourceName": "Łowcy Gier",
-      "title": "Canal+ Pakiet Seriale i Filmy z Neflix i HBO Max taniej o 39 zł! Oglądaj za 49 zł/miesiąc",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/canal-pakiet-seriale-i-filmy-z-neflix-i-hbo-max-taniej-o-39-zl-ogladaj-za-49-zl-miesiac/",
-      "publishedAt": "2026-12-10T09:32+01:00",
-      "summary": "Canal+ wystartował właśnie ze świąteczną promocją, w ramach której za 49 zł miesięcznie przez kwartał możecie korzystać z pakietu Seriale i Filmy oraz serwisów streamingowych Netflix i HBO Max! Standardowa cena takiego zestawu to 88 zł. Po zakupie otrzymacie dostęp także do kilkudziesięciu kanałów telewizyjnych. Czytaj więcej »",
+      "title": "Motorola Edge 70 Fusion (12/256GB) + słuchawki Moto Buds 2 za 1421,99 zł w Media Expert",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/motorola-edge-70-fusion-12-256gb-sluchawki-moto-buds-2-za-142199-zl-w-media-expert/",
+      "publishedAt": "2026-12-10T22:53+01:00",
+      "summary": "W internetowym sklepie Media Expert możecie skorzystać ze specjalnej promocji „50 zł rabatu za wydane 400 zł” i zgarnąć smartfon Motorola Edge 70 Fusion (12/256GB) w zestawie ze słuchawkami Moto Buds 2 za jedyne 1421,99 zł. Aby otrzymać w podsumowaniu zamówienia 200 zł rabatu, musicie dodać do koszyka wybrany produkt objęty ofertą np.: zestaw baterii AA LR6 DURACELL (10 szt.) i wykorzystać limitowany kod znizkowy. Czytaj więcej »",
       "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/Canal-seriale-i-filmy-2-miesiace-logo-224x224.jpg",
-      "articleSlug": "78a03734bdb1",
-      "articleBody": "Canal+ wystartował właśnie ze świąteczną promocją, w ramach której za 49 zł miesięcznie przez kwartał możecie korzystać z pakietu Seriale i Filmy oraz serwisów streamingowych Netflix i HBO Max! Standardowa cena takiego zestawu to 88 zł. Po zakupie otrzymacie dostęp także do kilkudziesięciu kanałów telewizyjnych. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "„Kosmiczne jaja” wracają po 40 latach! Pierwszy zwiastun kontynuacji wyśmiewa nowe „Gwiezdne wojny” i „Diunę”",
-      "sourceUrl": "https://cdaction.pl/kultura/kosmiczne-jaja-wracaja-po-40-latach-pierwszy-zwiastun-kontynuacji-wysmiewa-nowe-gwiezdne-wojny-i-diune/",
-      "publishedAt": "2026-12-10T09:29+01:00",
-      "summary": "Jakimś sposobem Lord Hełmofon powrócił!",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Kosmiczne-jaja-1.jpg",
-      "articleSlug": "87d9fada7a99",
-      "articleBody": "Jakimś sposobem Lord Hełmofon powrócił!"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Sklep Xboksa zepsuł niespodziankę. Trailer Star Wars: Knights of the Old Republic Remake wyciekł przed The Game Awards",
-      "sourceUrl": "https://cdaction.pl/newsy/sklep-xboksa-zepsul-niespodzianke-trailer-star-wars-knights-of-the-old-republic-remake-wyciekl-przed-the-game-awards/",
-      "publishedAt": "2026-12-10T09:25+01:00",
-      "summary": "Kto by się spodziewał, doprawdy.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/kotor2-1260x709.jpg",
-      "articleSlug": "d7634a2c329f",
-      "articleBody": "Kto by się spodziewał, doprawdy."
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Motorola-Edge-70-Fusion-12-256GB-sluchawki-Moto-Buds-2-za-142199-zl-w-Media-Expert_miniaturka-224x224.jpg",
+      "articleSlug": "7558148fd428",
+      "articleBody": "W internetowym sklepie Media Expert możecie skorzystać ze specjalnej promocji „50 zł rabatu za wydane 400 zł” i zgarnąć smartfon Motorola Edge 70 Fusion (12/256GB) w zestawie ze słuchawkami Moto Buds 2 za jedyne 1421,99 zł. Aby otrzymać w podsumowaniu zamówienia 200 zł rabatu, musicie dodać do koszyka wybrany produkt objęty ofertą np.: zestaw baterii AA LR6 DURACELL (10 szt.) i wykorzystać limitowany kod znizkowy. Czytaj więcej »"
     },
     {
       "sourceName": "Łowcy Gier",
-      "title": "Dysk 3.5″ WD Red Plus 4TB do NAS, 256MB pamięci podręcznej za 708,99 zł w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/dysk-3-5-wd-red-plus-4tb-do-nas-256mb-pamieci-podrecznej-za-70899-zl-w-amazon-pl/",
-      "publishedAt": "2026-12-10T09:18+01:00",
-      "summary": "Macie domowy serwer danych i szukacie porządniejszego dysku do niego? Możecie sięgnąć po ofertę dostępną w polskim oddziale sklepu Amazon. Znajdziecie tam WD Red Plus, czyli 3,5″ dysk twardy zaprojektowany przez firmę Western Digital z myślą o takich zastosowaniach. Za 4TB pojemności, zapłacicie aktualnie 708,99 zł. Czytaj więcej »",
+      "title": "Wyprzedaż serii Assassin’s Creed na Steam. Kompletne wydanie AC: Valhalla za 58,49 zł!",
+      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/wyprzedaz-serii-assassins-creed-na-steam-kompletne-wydanie-ac-valhalla-za-5849-zl-2/",
+      "publishedAt": "2026-12-10T22:33+01:00",
+      "summary": "W sklepie Gabe’a Newella rozpoczęła się wyprzedaż serii Assassin’s Creed. W ramach oferty wybrane produkcje najpopularniejszego cyklu od firmy Ubisoft dostępne w cenach niższych o nawet rekordowe -90%. Na szczególne wyróżnienie zasługuje tutaj ostateczne wydanie Assassin’s Creed Valhalla ze wszystkimi dodatkami. Gra w wersji Complete Edition na Steam może być Wasza w bardzo korzystnej cenie 58,49 zł! Czytaj więcej »",
       "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/nas-wd-red-plus-4TB-3b-224x224.jpg",
-      "articleSlug": "26020b2d6f7a",
-      "articleBody": "Macie domowy serwer danych i szukacie porządniejszego dysku do niego? Możecie sięgnąć po ofertę dostępną w polskim oddziale sklepu Amazon. Znajdziecie tam WD Red Plus, czyli 3,5″ dysk twardy zaprojektowany przez firmę Western Digital z myślą o takich zastosowaniach. Za 4TB pojemności, zapłacicie aktualnie 708,99 zł. Czytaj więcej »"
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Wyprzedaz-serii-Assassins-Creed-na-Steam.-Kompletne-wydanie-AC_-Valhalla-za-5849-zl_minaturka-224x224.jpg",
+      "articleSlug": "60321e394652",
+      "articleBody": "W sklepie Gabe’a Newella rozpoczęła się wyprzedaż serii Assassin’s Creed. W ramach oferty wybrane produkcje najpopularniejszego cyklu od firmy Ubisoft dostępne w cenach niższych o nawet rekordowe -90%. Na szczególne wyróżnienie zasługuje tutaj ostateczne wydanie Assassin’s Creed Valhalla ze wszystkimi dodatkami. Gra w wersji Complete Edition na Steam może być Wasza w bardzo korzystnej cenie 58,49 zł! Czytaj więcej »"
     },
     {
-      "sourceName": "CD-Action",
-      "title": "CD-Action 01/2027 już w sprzedaży! Sprawdź zawartość numeru",
-      "sourceUrl": "https://cdaction.pl/newsy/cd-action-01-2027-juz-w-sprzedazy-sprawdz-zawartosc-numeru/",
-      "publishedAt": "2026-12-10T09:00+01:00",
-      "summary": "Na 148 stronach CDA 01/2027 (dostępnego jako magazyn drukowany i PDF) prezentujemy wielkie podsumowanie 2026 roku, recenzujemy głośne gry (np. Grand Theft Auto VI!), wracamy wspomnieniami do ery PS4 Pro, wyjaśniamy, jak mody przedłużyły życie Skryrimowi, omawiamy najgłośniejsze wycieki gier z ostatnich lat, świętujemy 40-lecie serii Castlevania oraz polecamy myszki i klawiatury pod choinkę. A to nie wszystko!",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/otwieracz_www.webp",
-      "articleSlug": "37ad4dbc396e",
-      "articleBody": "Na 148 stronach CDA 01/2027 (dostępnego jako magazyn drukowany i PDF) prezentujemy wielkie podsumowanie 2026 roku, recenzujemy głośne gry (np. Grand Theft Auto VI!), wracamy wspomnieniami do ery PS4 Pro, wyjaśniamy, jak mody przedłużyły życie Skryrimowi, omawiamy najgłośniejsze wycieki gier z ostatnich lat, świętujemy 40-lecie serii Castlevania oraz polecamy myszki i klawiatury pod choinkę. A to nie wszystko!"
+      "sourceName": "Łowcy Gier",
+      "title": "Rózga zamiast kuponu Epic? Na pocieszenie odbierzcie dodatki do popularnych gier za darmo!",
+      "sourceUrl": "https://lowcygier.pl/darmowe/rozga-zamiast-kuponu-epic-na-pocieszenie-odbierzcie-dodatki-do-popularnych-gier-za-darmo/",
+      "publishedAt": "2026-12-10T22:05+01:00",
+      "summary": "Łowcy, bez wątpienia Tim Sweeney nie jest tak dobroduszny jak Mikołaj, więc graczy przywitała kolejna Świąteczna Wyprzedaż bez ukochanego kuponu Epic. Jednak zgodnie z nową tradycją, sklep Epic Games zamiast bryłek węgla przygotował dla swoich użytkowników upominek na otarcie łez i postanowił rozdać dodatki do popularnych gier za darmo. Wśród dostępnych tytułów znalazły się takie produkcje jak: Fall Guys, Infinity Nikki, Neverwinter, Rocket League czy World of Warships. W dalszej części wpisu znajdziecie pełną listę bezpłatnych bonusów, w tym jeden miesiąc Discord Nitro za darmo . Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Rozga-zamiast-kuponu-Epic_-Na-pocieszenie-odbierzcie-dodatki-do-popularnych-gier-za-darmo_miniaturka-224x224.jpg",
+      "articleSlug": "286c6ab0a82b",
+      "articleBody": "Łowcy, bez wątpienia Tim Sweeney nie jest tak dobroduszny jak Mikołaj, więc graczy przywitała kolejna Świąteczna Wyprzedaż bez ukochanego kuponu Epic. Jednak zgodnie z nową tradycją, sklep Epic Games zamiast bryłek węgla przygotował dla swoich użytkowników upominek na otarcie łez i postanowił rozdać dodatki do popularnych gier za darmo. Wśród dostępnych tytułów znalazły się takie produkcje jak: Fall Guys, Infinity Nikki, Neverwinter, Rocket League czy World of Warships. W dalszej części wpisu znajdziecie pełną listę bezpłatnych bonusów, w tym jeden miesiąc Discord Nitro za darmo . Czytaj więcej »"
     },
     {
-      "sourceName": "GRY-Online",
-      "title": "GTA 6 zostało uznane za „szkodliwe treści cyfrowe”. Hit Rockstar Games dołączył do czarnej listy gier w Iraku",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/gta-6-zostalo-uznane-za-szkodliwe-tresci-cyfrowe-hit-rockstar-gam/z43263f",
-      "publishedAt": "2026-12-09T20:04+01:00",
-      "summary": "Mieszkańcy Iraku nie zagrają w GTA 6. Produkcja Rockstar Games została uznana za „szkodliwe treści cyfrowe”.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534539093.jpg",
-      "articleSlug": "2fffd2d942b0",
-      "articleBody": "Mieszkańcy Iraku nie zagrają w GTA 6. Produkcja Rockstar Games została uznana za „szkodliwe treści cyfrowe”."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "PlayStation Wrap-Up 2026 pojawi się już dziś. O której godzinie można spodziewać się podsumowania roku i prezentu od Sony? [Aktualizacja: już dostępne]",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/spotify-wrapped-2026-moze-pojawic-sie-juz-dzis-o-ktorej-godzinie-1/zd32620",
-      "publishedAt": "2026-12-09T19:46+01:00",
-      "summary": "Sony powraca z PlayStation Wrap-Up. Posiadacze PS5 i PS4 mogą przeanalizować swoje growe osiągnięcia z mijających dwunastu miesięcy.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534501062.jpg",
-      "articleSlug": "5f73cefe9fe9",
-      "articleBody": "Sony powraca z PlayStation Wrap-Up. Posiadacze PS5 i PS4 mogą przeanalizować swoje growe osiągnięcia z mijających dwunastu miesięcy."
+      "sourceName": "Łowcy Gier",
+      "title": "Zestaw BioShock: Legacy Collection za 29 zł na Steam. Aktualizacja daje nadzieję na nową grę!",
+      "sourceUrl": "https://lowcygier.pl/aktualnosci/zestaw-bioshock-legacy-collection-za-29-zl-na-steam-aktualizacja-daje-nadzieje-na-nowa-gre/",
+      "publishedAt": "2026-12-10T21:37+01:00",
+      "summary": "Łowcy, za nami niespodziewana premiera BioShock: Legacy Collection na PC, konsolach PlayStation 5 i Xbox Series X|S oraz w abonamencie Xbox Game Pass. W ramach specjalnej aktualizacji w grach z serii pojawiły się nowe przedmioty fabularne do zdobycia. Każda z pozycji otrzymała także po 3 dodatkowe osiągnięcia oraz ulepszenia rozgrywki. Aby otrzymać BioShock: Legacy Collection za darmo, wystarczy posiadać w swojej bibliotece wszystkie oryginalne wydania cyklu wraz z dodatkami. Nie ma co ukrywać, że taka aktualizacja przed galą The Game Awards 2026 daje duże nadzieje na zapowiedź nowej gry z serii BioShock. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Zestaw-BioShock_-Legacy-Collection-za-29-zl-na-Steam.-Aktualizacja-daje-nadzieje-na-nowa-gre_miniaturka-224x224.jpg",
+      "articleSlug": "c802f577bcfc",
+      "articleBody": "Łowcy, za nami niespodziewana premiera BioShock: Legacy Collection na PC, konsolach PlayStation 5 i Xbox Series X|S oraz w abonamencie Xbox Game Pass. W ramach specjalnej aktualizacji w grach z serii pojawiły się nowe przedmioty fabularne do zdobycia. Każda z pozycji otrzymała także po 3 dodatkowe osiągnięcia oraz ulepszenia rozgrywki. Aby otrzymać BioShock: Legacy Collection za darmo, wystarczy posiadać w swojej bibliotece wszystkie oryginalne wydania cyklu wraz z dodatkami. Nie ma co ukrywać, że taka aktualizacja przed galą The Game Awards 2026 daje duże nadzieje na zapowiedź nowej gry z serii BioShock. Czytaj więcej »"
     },
     {
       "sourceName": "GRY-Online",
-      "title": "Po 4 latach świetnie oceniana realistyczna sandboxowa strzelanka może doczekać się następcy. Rosną nadzieje na Sniper Elite 6",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/po-4-latach-swietnie-oceniana-realistyczna-sandboxowa-strzelanka/z33263e",
-      "publishedAt": "2026-12-09T19:23+01:00",
-      "summary": "Studio Rebellion pracuje nad „ekscytującym, niezapowiedzianym projektem”. Oferty pracy brytyjskiego dewelopera dają fanom nadzieję na powstanie Sniper Elite 6.",
+      "title": "Crimson Desert zwiększa ważny limit o 233%. Wykonywanie zadań w grze z ogromnym otwartym światem stało się dziecinnie proste",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/crimson-desert-zwieksza-wazny-limit-o-233-wykonywanie-zadan-w-grz/z732666",
+      "publishedAt": "2026-12-10T18:44+01:00",
+      "summary": "Crimson Desert otrzymało nową aktualizację. Gracze mogą od teraz zrekrutować więcej Szarogrzywych, a ceremonie ślubne stały się jeszcze okazalsze.",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534536536.jpg",
-      "articleSlug": "9d299b5537ec",
-      "articleBody": "Studio Rebellion pracuje nad „ekscytującym, niezapowiedzianym projektem”. Oferty pracy brytyjskiego dewelopera dają fanom nadzieję na powstanie Sniper Elite 6."
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534620698.jpg",
+      "articleSlug": "96a902d69816",
+      "articleBody": "Crimson Desert otrzymało nową aktualizację. Gracze mogą od teraz zrekrutować więcej Szarogrzywych, a ceremonie ślubne stały się jeszcze okazalsze."
     },
     {
       "sourceName": "GRY-Online",
-      "title": "Wydali 55 miliardów dolarów na zakup Electronic Arts, a teraz mogą chcieć dla giganta wielkiej fuzji",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/wydali-55-miliardow-dolarow-na-zakup-electronic-arts-a-teraz-moga/z23263d",
-      "publishedAt": "2026-12-09T17:51+01:00",
-      "summary": "Czy Electronic Arts połączy się z arabskim Savvy Games Group? Nowe przecieki sugerują, że umowa jest bliska podpisania.",
+      "title": "Brudne fantasy z bliska. Jaki świat czeka na graczy w Broken Ranks?",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/brudne-fantasy-z-bliska-jaki-swiat-czeka-na-graczy-w-broken-ranks/z832667",
+      "publishedAt": "2026-12-10T18:43+01:00",
+      "summary": "Mroczna rzeczywistość Broken Ranks otworzyła się dla mobilnych graczy z całego świata. Czeka na nich opowieść pełna odcieni szarości, bezkompromisowy język oraz turowa walka, w której zgranie drużyny decyduje o przetrwaniu.",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534531143.jpg",
-      "articleSlug": "36a23fb4ae1d",
-      "articleBody": "Czy Electronic Arts połączy się z arabskim Savvy Games Group? Nowe przecieki sugerują, że umowa jest bliska podpisania."
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534620606.jpg",
+      "articleSlug": "7fac47853e9c",
+      "articleBody": "Mroczna rzeczywistość Broken Ranks otworzyła się dla mobilnych graczy z całego świata. Czeka na nich opowieść pełna odcieni szarości, bezkompromisowy język oraz turowa walka, w której zgranie drużyny decyduje o przetrwaniu."
     },
     {
       "sourceName": "GRY-Online",
-      "title": "„Uczyliśmy twoją mamę klikania prawym przyciskiem myszy”. Współtwórca Windowsa o prawdziwej roli Sapera, Pasjansa i innych gier",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/uczylismy-twoja-mame-klikania-prawym-przyciskiem-myszy-wspoltworc/zf3263a",
-      "publishedAt": "2026-12-09T15:20+01:00",
-      "summary": "Gry ze starych Windowsów miały być czymś więcej niż tylko pożeraczami czasu i sposobem na relaks dla użytkowników systemu operacyjnego Microsoftu.",
+      "title": "Jeden z najlepszych seriali tego roku szykuje się do powrotu. 2. sezon hitu HBO Max na pierwszym zwiastunie",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/jeden-z-najlepszych-seriali-tego-roku-szykuje-sie-do-powrotu-2-se/z632665",
+      "publishedAt": "2026-12-10T18:11+01:00",
+      "summary": "To był jeden z największych przebojów HBO Max tego roku. I mamy już zwiastun drugiego sezonu, który zapowiada powrót na początku 2027 roku.",
       "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534521657.jpg",
-      "articleSlug": "bc577c936405",
-      "articleBody": "Gry ze starych Windowsów miały być czymś więcej niż tylko pożeraczami czasu i sposobem na relaks dla użytkowników systemu operacyjnego Microsoftu."
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534618844.jpg",
+      "articleSlug": "9e81d892545b",
+      "articleBody": "To był jeden z największych przebojów HBO Max tego roku. I mamy już zwiastun drugiego sezonu, który zapowiada powrót na początku 2027 roku."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "1. gra za darmo na Święta 2026 w Epic Games Store",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/1-gra-za-darmo-na-swieta-2026-w-epic-games-store/z532664",
+      "publishedAt": "2026-12-10T18:00+01:00",
+      "summary": "Poznaliśmy pierwszą z tajemniczych gier przygotowanych przez Epic Games z okazji świąt. Tym razem bez wydawania ani złotówki możemy sprawdzić produkcję Ubisoftu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534618012.jpg",
+      "articleSlug": "229c5690b397",
+      "articleBody": "Poznaliśmy pierwszą z tajemniczych gier przygotowanych przez Epic Games z okazji świąt. Tym razem bez wydawania ani złotówki możemy sprawdzić produkcję Ubisoftu."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Wartość CD Projekt Red ma rosnąć w oczach przed premierą Wiedźmina 4. Wszystko dzięki wielkiemu sukcesowi GTA 6",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/wartosc-ma-cd-projekt-red-rosnac-w-oczach-przed-premiera-wiedzmin/z432663",
+      "publishedAt": "2026-12-10T17:23+01:00",
+      "summary": "Analitycy widzą coraz większy potencjał w CD Projekt Red. Podwyższyli prognozy sprzedaży przyszłych gier studia i zmienili rekomendację dla akcji spółki na „kupuj”.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534615738.jpg",
+      "articleSlug": "26281c54706e",
+      "articleBody": "Analitycy widzą coraz większy potencjał w CD Projekt Red. Podwyższyli prognozy sprzedaży przyszłych gier studia i zmienili rekomendację dla akcji spółki na „kupuj”."
     },
     {
       "sourceName": "GRY-Online / Publicystyka",
-      "title": "Recenzja World of Warcraft Forever. Blizzard zrobił wielki krok wstecz i właśnie tego potrzebowały współczesne MMORPG",
-      "sourceUrl": "https://www.gry-online.pl/recenzje/recenzja-world-of-warcraft-forever-po-30-dniach-w-azeroth-coraz-l/z549ec",
-      "publishedAt": "2026-12-07T17:51+01:00",
-      "summary": "World of Warcraft Forever przypomina, że MMORPG to coś więcej niż ekwipunek, poziomy i dungeony. To przede wszystkim ludzie, wspólne przygody i historie, których nie da się zaplanować. Największą atrakcją gry Blizzarda nie są bowiem mechaniki, lecz osoby. Recenzja World of Warcraft Forever. Blizzard zrobił wielki krok wstecz i właśnie tego potrzebowały współczesne MMORPG został opublikowany przez gry-online.pl 7 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
+      "title": "Path of Exile 2 szykuje największe zmiany w swojej historii. Już wiem, która klasa pochłonie mi życie od 11 grudnia",
+      "sourceUrl": "https://www.gry-online.pl/opinie/24-lokacje-18-nowych-bossow-i-dwie-klasy-sprawdzilem-jak-path-of/z849e6",
+      "publishedAt": "2026-12-02T15:36+01:00",
+      "summary": "Path of Exile 2 wychodzi z wczesnego dostępu 11 grudnia i od tego dnia staje się grą free-to-play. Zapowiedzi zapowiedziami, a ja chciałem sprawdzić, jak to wszystko faktycznie działa. Path of Exile 2 szykuje największe zmiany w swojej historii. Już wiem, która klasa pochłonie mi życie od 11 grudnia został opublikowany przez gry-online.pl 2 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
       "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534356286.jpg",
-      "articleSlug": "4439bf8ec9a3",
-      "articleBody": "World of Warcraft Forever przypomina, że MMORPG to coś więcej niż ekwipunek, poziomy i dungeony. To przede wszystkim ludzie, wspólne przygody i historie, których nie da się zaplanować. Największą atrakcją gry Blizzarda nie są bowiem mechaniki, lecz osoby. Recenzja World of Warcraft Forever. Blizzard zrobił wielki krok wstecz i właśnie tego potrzebowały współczesne MMORPG został opublikowany przez gry-online.pl 7 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533917694.jpg",
+      "articleSlug": "f461ba29f9b2",
+      "articleBody": "Path of Exile 2 wychodzi z wczesnego dostępu 11 grudnia i od tego dnia staje się grą free-to-play. Zapowiedzi zapowiedziami, a ja chciałem sprawdzić, jak to wszystko faktycznie działa. Path of Exile 2 szykuje największe zmiany w swojej historii. Już wiem, która klasa pochłonie mi życie od 11 grudnia został opublikowany przez gry-online.pl 2 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
     },
     {
       "sourceName": "GRY-Online / Publicystyka",
-      "title": "10 najlepszych RPG 2026 roku. Powrót Gothica, nowe dzieło twórców Wiedźmina 3 i kilka wielkich niespodzianek",
-      "sourceUrl": "https://www.gry-online.pl/opinie/10-najlepszych-rpg-2026-roku-od-wyczekiwanego-powrotu-do-gornicze/z449eb",
-      "publishedAt": "2026-12-05T09:00+01:00",
-      "summary": "Rok 2026 udowodnił, że fani RPG-ów nie mają powodów do narzekania – od wielkich powrotów kultowych serii, przez ambitne produkcje niezależne, aż po zupełnie nowe marki. Oto 10 najlepszych gier RPG 2026 roku, obok których trudno przejść obojętnie. 10 najlepszych RPG 2026 roku. Powrót Gothica, nowe dzieło twórców Wiedźmina 3 i kilka wielkich niespodzianek został opublikowany przez gry-online.pl 5 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
+      "title": "Recenzja Rayman Legends Retold. Po 13 latach Rayman wciąż zachwyca, ale jego wielki powrót obnaża problemy współczesnego gamingu",
+      "sourceUrl": "https://www.gry-online.pl/recenzje/recenzja-rayman-legends-retold-po-13-latach-rayman-wciaz-zachwyca/z749e5",
+      "publishedAt": "2026-12-02T13:00+01:00",
+      "summary": "Po trzynastu latach Rayman Legends doczekało się kompletnego remake’u z nową zawartością i kompletnie odświeżonym wyglądem. Rayman Legends Retold to bardzo dobra gra, ale nie jest to powrót serii, którego się spodziewaliśmy. Recenzja Rayman Legends Retold. Po 13 latach Rayman wciąż zachwyca, ale jego wielki powrót obnaża problemy współczesnego gamingu został opublikowany przez gry-online.pl 2 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
       "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534107160.jpg",
-      "articleSlug": "4a5dc66a8448",
-      "articleBody": "Rok 2026 udowodnił, że fani RPG-ów nie mają powodów do narzekania – od wielkich powrotów kultowych serii, przez ambitne produkcje niezależne, aż po zupełnie nowe marki. Oto 10 najlepszych gier RPG 2026 roku, obok których trudno przejść obojętnie. 10 najlepszych RPG 2026 roku. Powrót Gothica, nowe dzieło twórców Wiedźmina 3 i kilka wielkich niespodzianek został opublikowany przez gry-online.pl 5 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533904883.jpg",
+      "articleSlug": "4650e2ba693d",
+      "articleBody": "Po trzynastu latach Rayman Legends doczekało się kompletnego remake’u z nową zawartością i kompletnie odświeżonym wyglądem. Rayman Legends Retold to bardzo dobra gra, ale nie jest to powrót serii, którego się spodziewaliśmy. Recenzja Rayman Legends Retold. Po 13 latach Rayman wciąż zachwyca, ale jego wielki powrót obnaża problemy współczesnego gamingu został opublikowany przez gry-online.pl 2 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
     },
     {
       "sourceName": "GRY-Online / Publicystyka",
-      "title": "Recenzja Thief: The Dark Project Remaster. Znam tę grę od podszewki, a mimo to wielokrotnie dałam się zaskoczyć",
-      "sourceUrl": "https://www.gry-online.pl/recenzje/recenzja-thief-the-dark-project-remaster-legenda-z-1998-roku-wcia/zb49e9",
-      "publishedAt": "2026-12-04T15:43+01:00",
-      "summary": "Choć po cichu liczyłam na pełnoprawny remake, zwłaszcza po tym, jak dobrze Nightdive poradziło sobie z System Shockiem, to Thief: The Dark Project Remaster okazuje się bardzo udanym projektem. Robi dokładnie to, co powinien - i robi to świetnie. Recenzja Thief: The Dark Project Remaster. Znam tę grę od podszewki, a mimo to wielokrotnie dałam się zaskoczyć został opublikowany przez gry-online.pl 4 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
+      "title": "Gry grudnia 2026 pod znakiem wielkich powrotów. Dawn of War 4, Thief i Rayman przypomną graczom złote lata PC, a Path of Exile 2 stanie się darmowe",
+      "sourceUrl": "https://www.gry-online.pl/opinie/na-koniec-roku-dostaniemy-wielki-powrot-rts-ow-i-klasycznych-rpg/z649e4",
+      "publishedAt": "2026-12-01T10:00+01:00",
+      "summary": "Grudzień wcale nie zamierza być spokojnym miesiącem dla graczy. Na koniec 2026 roku szykuje się kilka naprawdę interesujących premier, a wśród nich znajdziemy zarówno powroty dobrze znanych marek, jak i nowe produkcje, które mogą nieźle namieszać. Gry grudnia 2026 pod znakiem wielkich powrotów. Dawn of War 4, Thief i Rayman przypomną graczom złote lata PC, a Path of Exile 2 stanie się darmowe został opublikowany przez gry-online.pl 1 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
       "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534090348.jpg",
-      "articleSlug": "290a47f0e8ff",
-      "articleBody": "Choć po cichu liczyłam na pełnoprawny remake, zwłaszcza po tym, jak dobrze Nightdive poradziło sobie z System Shockiem, to Thief: The Dark Project Remaster okazuje się bardzo udanym projektem. Robi dokładnie to, co powinien - i robi to świetnie. Recenzja Thief: The Dark Project Remaster. Znam tę grę od podszewki, a mimo to wielokrotnie dałam się zaskoczyć został opublikowany przez gry-online.pl 4 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533753275.jpg",
+      "articleSlug": "98732447fa91",
+      "articleBody": "Grudzień wcale nie zamierza być spokojnym miesiącem dla graczy. Na koniec 2026 roku szykuje się kilka naprawdę interesujących premier, a wśród nich znajdziemy zarówno powroty dobrze znanych marek, jak i nowe produkcje, które mogą nieźle namieszać. Gry grudnia 2026 pod znakiem wielkich powrotów. Dawn of War 4, Thief i Rayman przypomną graczom złote lata PC, a Path of Exile 2 stanie się darmowe został opublikowany przez gry-online.pl 1 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
     },
     {
       "sourceName": "GRY-Online / Publicystyka",
-      "title": "Twórcy remastera Thiefa odkryli, że kod legendarnej gry działał niemal cudem. \"Nie wiemy, jak to działa, ale działa, więc zostawmy\"",
-      "sourceUrl": "https://www.gry-online.pl/opinie/thief-wrocil-po-28-latach-dzieki-ludziom-ktorzy-nigdy-o-nim-nie-z/za49e8",
-      "publishedAt": "2026-12-03T17:00+01:00",
-      "summary": "Z Danielem Grayshonem z Nightdive Studios rozmawiamy o grze Thief: The Dark Project Remastered, nowej kampanii The Tarnished Mirror, powrocie głosu Garretta i o tym, dlaczego misje tworzone przez fanów są tak ważne dla przyszłości serii. Twórcy remastera Thiefa odkryli, że kod legendarnej gry działał niemal cudem. &quot;Nie wiemy, jak to działa, ale działa, więc zostawmy&quot; został opublikowany przez gry-online.pl 3 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
+      "title": "Po 4 latach wróciłem do Hearthstone'a i nie mogłem przestać grać. Mimo to nie polecam nikomu powrotu",
+      "sourceUrl": "https://www.gry-online.pl/opinie/po-4-latach-wrocilem-do-hearthstonea-i-nie-moglem-przestac-grac-g/z449e2",
+      "publishedAt": "2026-11-29T09:00+01:00",
+      "summary": "Na przekór własnej poradzie – wróciłem do Hearthstone’a. Karcianka Blizzarda znów zapewniła mi kilkadziesiąt godzin dobrej zabawy, a jednocześnie nie potrafię pozbyć się poczucia zmarnowanego czasu. Po 4 latach wróciłem do Hearthstone&apos;a i nie mogłem przestać grać. Mimo to nie polecam nikomu powrotu został opublikowany przez gry-online.pl 29 listopada 2026. Zobacz zasady korzystania z naszych treści .",
       "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534008949.jpg",
-      "articleSlug": "c046c0b9cd16",
-      "articleBody": "Z Danielem Grayshonem z Nightdive Studios rozmawiamy o grze Thief: The Dark Project Remastered, nowej kampanii The Tarnished Mirror, powrocie głosu Garretta i o tym, dlaczego misje tworzone przez fanów są tak ważne dla przyszłości serii. Twórcy remastera Thiefa odkryli, że kod legendarnej gry działał niemal cudem. &quot;Nie wiemy, jak to działa, ale działa, więc zostawmy&quot; został opublikowany przez gry-online.pl 3 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533492425.jpg",
+      "articleSlug": "fef6dcfce11d",
+      "articleBody": "Na przekór własnej poradzie – wróciłem do Hearthstone’a. Karcianka Blizzarda znów zapewniła mi kilkadziesiąt godzin dobrej zabawy, a jednocześnie nie potrafię pozbyć się poczucia zmarnowanego czasu. Po 4 latach wróciłem do Hearthstone&apos;a i nie mogłem przestać grać. Mimo to nie polecam nikomu powrotu został opublikowany przez gry-online.pl 29 listopada 2026. Zobacz zasady korzystania z naszych treści ."
     },
     {
       "sourceName": "GRY-Online / Publicystyka",
-      "title": "Przegapiłem kilka najważniejszych momentów w historii gier. Premiera GTA 6 przypomniała mi, dlaczego niektórych zaległości nie da się nadrobić",
-      "sourceUrl": "https://www.gry-online.pl/opinie/czekajac-na-gta-6-na-pc-prawdopodobnie-dostaniecie-lepsza-gre-moz/z949e7",
-      "publishedAt": "2026-12-03T15:32+01:00",
-      "summary": "Dziś bez trudu nadrobisz zaległości dzięki remake’om czy remasterom, ale ulotnej magii premiery nie zapiszesz na żadnej płycie czy kartridżu. Skąd więc taka siła FOMO, skoro szanse, że przegapimy coś ważnego są nieporównywalnie mniejsze niż kiedyś? Przegapiłem kilka najważniejszych momentów w historii gier. Premiera GTA 6 przypomniała mi, dlaczego niektórych zaległości nie da się nadrobić został opublikowany przez gry-online.pl 3 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
+      "title": "Zawsze kradłem samochody w GTA bez zastanowienia. W GTA 6 Rockstar dał mi kilka powodów, by wreszcie traktować auto jak swoje",
+      "sourceUrl": "https://www.gry-online.pl/opinie/w-gta-6-zaczalem-zachowywac-sie-jak-odpowiedzialny-kierowca-wszys/z349e1",
+      "publishedAt": "2026-11-27T14:46+01:00",
+      "summary": "Kradzieże samochodów to wizytówka serii GTA, jednak szósta część sprawiła, że musiałem zmienić nawyki. „Pożyczanie” cudzych fur stało się biznesem, a do jazdy zacząłem używać swoich własnych – bo w końcu mogę je naprawdę mieć! Zawsze kradłem samochody w GTA bez zastanowienia. W GTA 6 Rockstar dał mi kilka powodów, by wreszcie traktować auto jak swoje został opublikowany przez gry-online.pl 27 listopada 2026. Zobacz zasady korzystania z naszych treści .",
       "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534003218.jpg",
-      "articleSlug": "36c1192a2958",
-      "articleBody": "Dziś bez trudu nadrobisz zaległości dzięki remake’om czy remasterom, ale ulotnej magii premiery nie zapiszesz na żadnej płycie czy kartridżu. Skąd więc taka siła FOMO, skoro szanse, że przegapimy coś ważnego są nieporównywalnie mniejsze niż kiedyś? Przegapiłem kilka najważniejszych momentów w historii gier. Premiera GTA 6 przypomniała mi, dlaczego niektórych zaległości nie da się nadrobić został opublikowany przez gry-online.pl 3 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533482725.jpg",
+      "articleSlug": "af31f8ca1b67",
+      "articleBody": "Kradzieże samochodów to wizytówka serii GTA, jednak szósta część sprawiła, że musiałem zmienić nawyki. „Pożyczanie” cudzych fur stało się biznesem, a do jazdy zacząłem używać swoich własnych – bo w końcu mogę je naprawdę mieć! Zawsze kradłem samochody w GTA bez zastanowienia. W GTA 6 Rockstar dał mi kilka powodów, by wreszcie traktować auto jak swoje został opublikowany przez gry-online.pl 27 listopada 2026. Zobacz zasady korzystania z naszych treści ."
     }
   ],
   "indie": [
@@ -307,7 +296,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -315,7 +304,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
     },
     {
       "title": "Nocturnal 2",
@@ -323,7 +312,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -331,7 +320,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1793628578"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -350,7 +339,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
     },
     {
       "date": "2026-11-16",
@@ -360,7 +349,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -398,7 +387,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -406,7 +395,8 @@
       "platform": "PC, PlayStation 5, Xbox Series X|S, Nintendo Switch 2",
       "status": "confirmed",
       "note": "Przygodówka z otwartym światem inspirowanym północną Szwecją. Wydawca Knights Peak i studio Windup potwierdzają 1 grudnia; gra zaoferuje tryb solo i kooperację.",
-      "sourceUrl": "https://www.gamespress.com/pt/Hela-of-Mice-Magic-will-enchant-players-worldwide-on-December-1st-2026"
+      "sourceUrl": "https://www.gamespress.com/pt/Hela-of-Mice-Magic-will-enchant-players-worldwide-on-December-1st-2026",
+      "summary": "Press releases and assets from across the games industry - screenshots, videos, logos, packshots, artwork, PR contacts, release dates"
     }
   ],
   "cinema": [
@@ -485,5 +475,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "051e1d22b0dfd325c587caff4d0da3c7bf8c947f70d3d8d8af782aa3249858fa"
+  "editorialHash": "90ab4817d1f82de2292ee520f79bb330141b464db0b9ad5e52c24e5c4615bb1b"
 }
