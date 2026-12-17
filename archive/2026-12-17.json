@@ -1,18 +1,238 @@
 {
   "status": "rss-only",
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T10:33+01:00",
+  "updatedAt": "2026-12-17T17:15+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Koreańczycy zmienili zasady gry w branży. Wielki powrót darmowego hitu na sam szczyt",
-    "summary": "AION 2 dopiero się rozkręca i tak naprawdę zaczyna swoją podróż. W grze właśnie pojawił się Sezon 2.",
-    "sourceUrl": "https://www.ppe.pl/news/436913/koreanczycy-zmienili-zasady-gry-w-branzy-wielki-powrot-darmowego-hitu-na-sam-szczyt.html",
-    "articleSlug": "378db65525b0",
-    "imageUrl": "https://pliki.ppe.pl/storage/cb9cba382976a0a22222/cb9cba382976a0a22222.jpg"
+    "title": "Donkey Kong Bananza działa na Switchu. Nowa gra Nintendo działa na starszej konsoli",
+    "summary": "Donkey Kong Bananza, jedna z produkcji przygotowanych z myślą o Nintendo Switch 2, została uruchomiona na pierwszym Switchu.",
+    "sourceUrl": "https://www.ppe.pl/news/436932/donkey-kong-bananza-dziala-na-switchu-nowa-gra-nintendo-dziala-na-starszej-konsoli.html",
+    "articleSlug": "e763b5bf6ae8",
+    "imageUrl": "https://pliki.ppe.pl/storage/c20ad97cd557abdc388a/c20ad97cd557abdc388a.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Donkey Kong Bananza działa na Switchu. Nowa gra Nintendo działa na starszej konsoli",
+      "sourceUrl": "https://www.ppe.pl/news/436932/donkey-kong-bananza-dziala-na-switchu-nowa-gra-nintendo-dziala-na-starszej-konsoli.html",
+      "publishedAt": "2026-12-17T17:04+01:00",
+      "summary": "Donkey Kong Bananza, jedna z produkcji przygotowanych z myślą o Nintendo Switch 2, została uruchomiona na pierwszym Switchu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/c20ad97cd557abdc388a/c20ad97cd557abdc388a.jpg",
+      "articleSlug": "e763b5bf6ae8",
+      "articleBody": "Donkey Kong Bananza, jedna z produkcji przygotowanych z myślą o Nintendo Switch 2, została uruchomiona na pierwszym Switchu."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Strategia Heroes of Might and Magic: Olden Era spełnia marzenia graczy. Twórcy przywrócili legendy kultowej serii",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/strategia-heroes-of-might-and-magic-olden-era-spelnia-marzenia-gr/z73275f",
+      "publishedAt": "2026-12-17T17:02+01:00",
+      "summary": "Studio Unfrozen kończy 2026 rok z przytupem. Najnowsza aktualizacja Heroes of Might and Magic: Olden Era dostarcza sporo świeżej zawartości i wprowadza zmiany, o które gracze prosili od dawna.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535223414.jpg",
+      "articleSlug": "d1b1246bf832",
+      "articleBody": "Studio Unfrozen kończy 2026 rok z przytupem. Najnowsza aktualizacja Heroes of Might and Magic: Olden Era dostarcza sporo świeżej zawartości i wprowadza zmiany, o które gracze prosili od dawna."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Odbierz My Time at Sandrock za darmo w Epic Games. Codzienne rozdawnictwo rozpoczęte!",
+      "sourceUrl": "https://lowcygier.pl/darmowe/odbierz-my-time-at-sandrock-za-darmo-w-epic-games-codzienne-rozdawnictwo-rozpoczete/",
+      "publishedAt": "2026-12-17T17:00+01:00",
+      "summary": "Łowcy, świąteczne rozdawnictwo zorganizowane przez sklep Epic Games przechodzi w drugą fazę. Od dziś nowe gry PC za darmo będą się pojawiać codziennie. Wydarzenie rozpoczynamy od przyjemnej produkcji niezależnego studia Pathea Games, stanowiącego udane połączenie symulatora życia i budowania. Przez najbliższe 24 godziny będziecie mogli dodać do swojego konta grę My Time at Sandrock za darmo. Kolejna Tajemnicza Gra pojawi się już jutro – 18 grudnia 🙂 Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Odbierz-My-Time-at-Sandrock-za-darmo-w-Epic-Games.-Codzienne-rozdawnictwo-rozpoczete_miniaturka-224x224.jpg",
+      "articleSlug": "11b7d853a746",
+      "articleBody": "Łowcy, świąteczne rozdawnictwo zorganizowane przez sklep Epic Games przechodzi w drugą fazę. Od dziś nowe gry PC za darmo będą się pojawiać codziennie. Wydarzenie rozpoczynamy od przyjemnej produkcji niezależnego studia Pathea Games, stanowiącego udane połączenie symulatora życia i budowania. Przez najbliższe 24 godziny będziecie mogli dodać do swojego konta grę My Time at Sandrock za darmo. Kolejna Tajemnicza Gra pojawi się już jutro – 18 grudnia 🙂 Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "2. gra za darmo na Święta 2026 w Epic Games Store",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/2-gra-za-darmo-na-swieta-2026-w-epic-games-store/z63275e",
+      "publishedAt": "2026-12-17T17:00+01:00",
+      "summary": "Epic Games Store udostępnił drugą grę w ramach tegorocznego świątecznego rozdawnictwa. Tym razem do zgarnięcia jest świetnie oceniane sandboksowe RPG.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535222816.jpg",
+      "articleSlug": "6b9028351836",
+      "articleBody": "Epic Games Store udostępnił drugą grę w ramach tegorocznego świątecznego rozdawnictwa. Tym razem do zgarnięcia jest świetnie oceniane sandboksowe RPG."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Weteran serii Halo pomoże Activision w stworzeniu nowej odsłony serii. Odpowiadał też za kultowy dodatek do Destiny",
+      "sourceUrl": "https://cdaction.pl/newsy/weteran-serii-halo-pomoze-activision-w-stworzeniu-nowej-odslony-serii-odpowiadal-tez-za-kultowy-dodatek-do-destiny/",
+      "publishedAt": "2026-12-17T16:45+01:00",
+      "summary": "Miejmy nadzieję, że z takim kapitanem statek obierze właściwy kurs.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/03/halo-otwieracz.jpg",
+      "articleSlug": "4f73af7d0d00",
+      "articleBody": "Miejmy nadzieję, że z takim kapitanem statek obierze właściwy kurs."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Ogromna wyprzedaż Holiday Deals 2026 w Nintendo eShop! Ponad 3000 gier z rabatem do -96%!",
+      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/ogromna-wyprzedaz-holiday-deals-2026-w-nintendo-eshop-ponad-3000-gier-z-rabatem-do-96/",
+      "publishedAt": "2026-12-17T16:42+01:00",
+      "summary": "Wystartowała duża i pewnie ostatnia, wielka wyprzedaż Holiday Deals w Nintendo eShop. Wśród polecanych gier, na które warto zwrócić uwagę podczas wertowania promocji, znajdziecie Hollow Knight wraz z Silksong, Kena: Bridge of Spirits, Sonic Racing: CrossWorlds, trylogię Kingdom Hearts i wiele innych hitów, które pojawiały się w ciągu roku w mniejszych lub większych promocjach. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/holiday-deals-2026-nintendo-eshop-miniaturka-224x224.jpg",
+      "articleSlug": "88b1fcaeb149",
+      "articleBody": "Wystartowała duża i pewnie ostatnia, wielka wyprzedaż Holiday Deals w Nintendo eShop. Wśród polecanych gier, na które warto zwrócić uwagę podczas wertowania promocji, znajdziecie Hollow Knight wraz z Silksong, Kena: Bridge of Spirits, Sonic Racing: CrossWorlds, trylogię Kingdom Hearts i wiele innych hitów, które pojawiały się w ciągu roku w mniejszych lub większych promocjach. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Netflix szykuje wielkie fantasy! Znamy datę premiery filmu z gwiazdorską obsadą",
+      "sourceUrl": "https://www.ppe.pl/news/436931/netflix-szykuje-wielkie-fantasy-znamy-date-premiery-filmu-z-gwiazdorska-obsada.html",
+      "publishedAt": "2026-12-17T16:40+01:00",
+      "summary": "Netflix zaprezentował pierwszy pełny zwiastun filmu „Narnia: Siostrzeniec czarodzieja”. Za nową ekranizację powieści C.S. Lewisa odpowiada Greta Gerwig, reżyserka „Barbie”.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/009086e7b257f9abfa29/009086e7b257f9abfa29.webp",
+      "articleSlug": "e3133d5cfc45",
+      "articleBody": "Netflix zaprezentował pierwszy pełny zwiastun filmu „Narnia: Siostrzeniec czarodzieja”. Za nową ekranizację powieści C.S. Lewisa odpowiada Greta Gerwig, reżyserka „Barbie”."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Honor Power 3 wygląda jak sprzęt na wyprawę. Dwa wielkie światła i największa na świecie bateria",
+      "sourceUrl": "https://www.ppe.pl/news/436910/honor-power-3-wyglada-jak-sprzet-na-wyprawe-dwa-wielkie-swiatla-i-najwieksza-na-swiecie-bateria.html",
+      "publishedAt": "2026-12-17T16:23+01:00",
+      "summary": "Honor pokazał wygląd nowego Power 3, czyli smartfona projektowanego z myślą o długim czasie pracy i zastosowaniach outdoorowych. Najbardziej rzuca się w oczy nietypowy moduł aparatów z dwoma dużymi, okrągłymi źródłami światła, ale jeszcz...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/2c57bca627a6acc803dd/2c57bca627a6acc803dd.png",
+      "articleSlug": "f23a5b15d9e1",
+      "articleBody": "Honor pokazał wygląd nowego Power 3, czyli smartfona projektowanego z myślą o długim czasie pracy i zastosowaniach outdoorowych. Najbardziej rzuca się w oczy nietypowy moduł aparatów z dwoma dużymi, okrągłymi źródłami światła, ale jeszcz..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Wystartowały preordery Injustice 3. Pudełko na PS5, XSX i Switcha 2 kupicie za 318,89 zł w Empiku",
+      "sourceUrl": "https://lowcygier.pl/preordery/wystartowaly-preordery-injustice-3-pudelko-na-ps5-xsx-lub-switcha-2-kupicie-za-31889-zl-w-empiku/",
+      "publishedAt": "2026-12-17T16:18+01:00",
+      "summary": "Na 27 kwietnia zaplanowana została premiera Injustice 3. Bijatyka z superbohaterami od studia NetherRealm trafi na PC, PlayStation 5, Xbox Series, a także Nintendo Switch 2. Konsolowi gracze mogą już składać preordery na pudełkowe wydanie gry, bo takowe pojawiło się właśnie w Empiku. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Injustice-3-preorder-logo-224x224.jpg",
+      "articleSlug": "367c7023d7ef",
+      "articleBody": "Na 27 kwietnia zaplanowana została premiera Injustice 3. Bijatyka z superbohaterami od studia NetherRealm trafi na PC, PlayStation 5, Xbox Series, a także Nintendo Switch 2. Konsolowi gracze mogą już składać preordery na pudełkowe wydanie gry, bo takowe pojawiło się właśnie w Empiku. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Wiedźmin 4 dla Lady Gagi czy Lady Gaga dla Wiedźmina 4? CD Projekt Red wysyła sprzeczne sygnały",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/wiedzmin-4-dla-lady-gagi-czy-lady-gaga-dla-wiedzmina-4-cd-projekt/z43275c",
+      "publishedAt": "2026-12-17T16:17+01:00",
+      "summary": "Czy Aurelia Vanderhoff powstała z myślą o Lady Gadze? Najnowsze wypowiedzi twórców Wiedźmina 4 rzucają nowe światło na kulisy angażu amerykańskiej gwiazdy, ale też budzą pewne wątpliwości.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535220071.jpg",
+      "articleSlug": "ba864e029341",
+      "articleBody": "Czy Aurelia Vanderhoff powstała z myślą o Lady Gadze? Najnowsze wypowiedzi twórców Wiedźmina 4 rzucają nowe światło na kulisy angażu amerykańskiej gwiazdy, ale też budzą pewne wątpliwości."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Niemal wszędzie wyprzedane Final Fantasy VII Revelation Deluxe Edition na Switcha 2 za 519 zł w MediaMarkt",
+      "sourceUrl": "https://lowcygier.pl/preordery/niemal-wszedzie-wyprzedane-final-fantasy-vii-revelation-deluxe-edition-na-switcha-2-za-519-zl-w-mediamarkt/",
+      "publishedAt": "2026-12-17T16:11+01:00",
+      "summary": "Premiera Final Fantasy VII Revelation odbędzie się 8 kwietnia 2027 roku. Preorder gry w wersji Deluxe Edition wyprzedał się już w większości sklepów, ale w MediaMarkt właśnie pojawiło się wydanie na Nintendo Switch 2. Dorwiecie je za 519 zł. Proponujemy pospieszyć się z zakupem, bo kolejny sklep wyprzedał cały swój nakład, a MediaMarkt ma obecnie najniższą cenę. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Preorder-Final-Fantasy-VII-Revelation-Deluxe-Edition-dostepny-od-57999-zl-w-Media-Expert_miniaturka-224x224.jpg",
+      "articleSlug": "ab31ea8b293a",
+      "articleBody": "Premiera Final Fantasy VII Revelation odbędzie się 8 kwietnia 2027 roku. Preorder gry w wersji Deluxe Edition wyprzedał się już w większości sklepów, ale w MediaMarkt właśnie pojawiło się wydanie na Nintendo Switch 2. Dorwiecie je za 519 zł. Proponujemy pospieszyć się z zakupem, bo kolejny sklep wyprzedał cały swój nakład, a MediaMarkt ma obecnie najniższą cenę. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Ma tylko 5 odcinków i jest hitem w top 10. Nowa odsłona lubianego kryminału podbija HBO Max w Polsce",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/ma-tylko-5-odcinkow-i-jest-hitem-w-top-10-nowa-odslona-lubianego/z13274a",
+      "publishedAt": "2026-12-17T16:10+01:00",
+      "summary": "W serwisie HBO Max dostępna jest w całości nowa odsłona detektywistycznej serii Cormoran Strike. Miłośnicy kryminałów mogą zdecydować się już na pięcioodcinkowy maraton.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535206755.jpg",
+      "articleSlug": "9cc5b24b34ef",
+      "articleBody": "W serwisie HBO Max dostępna jest w całości nowa odsłona detektywistycznej serii Cormoran Strike. Miłośnicy kryminałów mogą zdecydować się już na pięcioodcinkowy maraton."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "„Avengers: Doomsday” – recenzja. Prawdziwa zagłada dla Marvela właśnie nadeszła",
+      "sourceUrl": "https://cdaction.pl/kultura/avengers-doomsday-recenzja-prawdziwa-zaglada-dla-marvela-wlasnie-nadeszla/",
+      "publishedAt": "2026-12-17T16:00+01:00",
+      "summary": "Kiedy siedem lat temu wyszłam z sali kinowej, byłam wdzięczna braciom Russo za to, jak piękne zakończenie dali trzeciej fazie Filmowego Uniwersum Marvela. Z niecierpliwością czekałam, co przyniesie przyszłość, ale każda kolejna próba wykrzesania dawnej iskry przeważnie kończyła się porażką. Błyszczały takie postacie jak Spider-Man, Shang-Chi, Deadpool i Wolverine, ale gdzieś z tyłu głowy kiełkowała mi myśl, że wraz z „Końcem gry” zniknęła też dusza tego uniwersum i chyba nie da się jej na nowo ożywić.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/MV5BZjA1MDVhYWEtYzI5Zi00NTlmLWJlNWQtNTZkYTYyNzEyNDM0XkEyXkFqcGc@-1260x644.jpg",
+      "articleSlug": "e2376175c358",
+      "articleBody": "Kiedy siedem lat temu wyszłam z sali kinowej, byłam wdzięczna braciom Russo za to, jak piękne zakończenie dali trzeciej fazie Filmowego Uniwersum Marvela. Z niecierpliwością czekałam, co przyniesie przyszłość, ale każda kolejna próba wykrzesania dawnej iskry przeważnie kończyła się porażką. Błyszczały takie postacie jak Spider-Man, Shang-Chi, Deadpool i Wolverine, ale gdzieś z tyłu głowy kiełkowała mi myśl, że wraz z „Końcem gry” zniknęła też dusza tego uniwersum i chyba nie da się jej na nowo ożywić."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Gracz Path of Exile 2 poświęcił swoją postać, by pomóc innym. Osiągnięcie maksymalnego poziomu doświadczenia zajęło mu jedynie 92 godziny",
+      "sourceUrl": "https://cdaction.pl/newsy/gracz-path-of-exile-2-poswiecil-swoja-postac-by-pomoc-innym-osiagniecie-maksymalnego-poziomu-doswiadczenia-zajelo-mu-jedynie-92-godziny/",
+      "publishedAt": "2026-12-17T16:00+01:00",
+      "summary": "92 godziny wystarczyły, by osiągnąć maksymalny poziom w Path of Exile 2 i poświęcić postać dla dobra całej społeczności.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Zrzut-ekranu-2026-12-17-o-14.58.30-1260x662.jpg",
+      "articleSlug": "ccaa793c5611",
+      "articleBody": "92 godziny wystarczyły, by osiągnąć maksymalny poziom w Path of Exile 2 i poświęcić postać dla dobra całej społeczności."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "GTA 6 na PC już działa, ale Nexus Mods apeluje do graczy. Jest ważne ostrzeżenie",
+      "sourceUrl": "https://www.ppe.pl/news/436930/gta-6-na-pc-juz-dziala-ale-nexus-mods-apeluje-do-graczy-jest-wazne-ostrzezenie.html",
+      "publishedAt": "2026-12-17T16:00+01:00",
+      "summary": "Nexus Mods uruchomiło dedykowaną stronę dla Grand Theft Auto VI, choć pecetowa wersja wciąż nie ma oficjalnej daty premiery.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/ff0ceac0b791c5a753e4/ff0ceac0b791c5a753e4.webp",
+      "articleSlug": "803baaeb380e",
+      "articleBody": "Nexus Mods uruchomiło dedykowaną stronę dla Grand Theft Auto VI, choć pecetowa wersja wciąż nie ma oficjalnej daty premiery."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Elden Ring Tarnished Edition na Nintendo Switch 2 za 229 zł w RTV Euro AGD",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/elden-ring-tarnished-edition-na-nintendo-switch-2-za-229-zl-w-rtv-euro-agd/",
+      "publishedAt": "2026-12-17T15:59+01:00",
+      "summary": "Premiera Elden Ring: Tarnished Edition na Nintendo Switch 2 odbyła się pod koniec sierpnia. Jeśli jeszcze nie zamówiliście swojej kopii, a macie na nią ochotę, możecie skorzystać z oferty sklepu RTV Euro AGD. Pełne wydanie soulslike od FromSoftware kupicie za 229 zł. Niestety w pudełku czeka na was Game Key Card. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/06/elden-ring-tarnished-edition-miniaturka-224x224.jpg",
+      "articleSlug": "87ed554277ee",
+      "articleBody": "Premiera Elden Ring: Tarnished Edition na Nintendo Switch 2 odbyła się pod koniec sierpnia. Jeśli jeszcze nie zamówiliście swojej kopii, a macie na nią ochotę, możecie skorzystać z oferty sklepu RTV Euro AGD. Pełne wydanie soulslike od FromSoftware kupicie za 229 zł. Niestety w pudełku czeka na was Game Key Card. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Stranger Than Heaven otrzymało demo! Możesz już rozpocząć oczekiwaną przygodę, ale jest jeden ważny haczyk",
+      "sourceUrl": "https://www.ppe.pl/news/436937/stranger-than-heaven-otrzymalo-demo-mozesz-juz-rozpoczac-oczekiwana-przygode-ale-jest-jeden-wazny-haczyk.html",
+      "publishedAt": "2026-12-17T15:41+01:00",
+      "summary": "Gracze czekający na Stranger Than Heaven mogą świętować. Produkcja, na którą czekają nie tylko najbardziej zagorzali fani RGG Studio, jest dostępna do sprawdzenia przed oficjalną premierą.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/e6d61e67191ed6d8da71/e6d61e67191ed6d8da71.png",
+      "articleSlug": "f5083ed657fa",
+      "articleBody": "Gracze czekający na Stranger Than Heaven mogą świętować. Produkcja, na którą czekają nie tylko najbardziej zagorzali fani RGG Studio, jest dostępna do sprawdzenia przed oficjalną premierą."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Szalony spin-off Japanese Drift Master na nowym gameplayu. JDM: Phantom Driver zaoferuje supermoce do walki z demonami",
+      "sourceUrl": "https://cdaction.pl/newsy/szalony-spin-off-japanese-drift-master-na-nowym-gameplayu-jdm-phantom-driver-zaoferuje-supermoce-do-walki-z-demonami/",
+      "publishedAt": "2026-12-17T15:30+01:00",
+      "summary": "Nasze auto będzie mogło używać potężnych obszarówek.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/JDM-Ph4ntom-Driver.jpg",
+      "articleSlug": "5dc7c4dfdf23",
+      "articleBody": "Nasze auto będzie mogło używać potężnych obszarówek."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Unia Europejska karze TikToka na 1 900 000 000 euro za sposób, w jaki zaprojektowano aplikację",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/unia-europejska-karze-tiktoka-na-1-900-000-000-euro-za-sposob-w-j/z33275b",
+      "publishedAt": "2026-12-17T15:06+01:00",
+      "summary": "Komisja Europejska nałożyła na TikToka karę w wysokości 1,91 mld euro. Zdaniem unijnych regulatorów konstrukcja aplikacji sprzyja uzależnieniu użytkowników, w szczególności dzieci.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535215894.jpg",
+      "articleSlug": "2e290bb66d09",
+      "articleBody": "Komisja Europejska nałożyła na TikToka karę w wysokości 1,91 mld euro. Zdaniem unijnych regulatorów konstrukcja aplikacji sprzyja uzależnieniu użytkowników, w szczególności dzieci."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Modder zawstydził Bethesdę i naprawił Oblivion Remastered. Odrobina uporu i AI wystarczyły do rozwiązania problemu z optymalizacją",
+      "sourceUrl": "https://cdaction.pl/newsy/modder-zawstydzil-bethesde-i-naprawil-oblivion-remastered-odrobina-uporu-i-ai-wystarczyly-do-rozwiazania-problemu-z-optymalizacja/",
+      "publishedAt": "2026-12-17T15:00+01:00",
+      "summary": "Ech, kiedy oni w końcu zaczną sami naprawiać te błędy?",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Oblivion-Remastered.jpg",
+      "articleSlug": "c915a6fee7cf",
+      "articleBody": "Ech, kiedy oni w końcu zaczną sami naprawiać te błędy?"
+    },
     {
       "sourceName": "PPE",
       "title": "Koreańczycy zmienili zasady gry w branży. Wielki powrót darmowego hitu na sam szczyt",
@@ -122,226 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/3e03227ac77ec4f31ab7/3e03227ac77ec4f31ab7.jpg",
       "articleSlug": "883624033acb",
       "articleBody": "Król gier survivalowych powraca. BlackFrost: The Long Dark 2 szykuje się do premiery."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Apple iPhone 18 Pro 256GB Błękit lodowca za 6089 zł na Allegro",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/apple-iphone-18-pro-256gb-blekit-lodowca-za-6089-zl-na-allegro/",
-      "publishedAt": "2026-12-17T09:48+01:00",
-      "summary": "Jeśli polujecie na smartfon z logo nadgryzionego jabłka w dobrej cenie, możecie skorzystać z oferty serwisu Allegro na Apple iPhone 18 Pro. Model wyposażony w 256GB pamięci wbudowanej, aparat główny Fusion 48 MP oraz 6‑rdzeniowy procesor A20 Pro, kosztuje 6089 zł. Tym razem oferta obejmuje kolor nazwany błękitem lodowca. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/apple-iphone-18-pro-3b-224x224.jpg",
-      "articleSlug": "1eaf369988f1",
-      "articleBody": "Jeśli polujecie na smartfon z logo nadgryzionego jabłka w dobrej cenie, możecie skorzystać z oferty serwisu Allegro na Apple iPhone 18 Pro. Model wyposażony w 256GB pamięci wbudowanej, aparat główny Fusion 48 MP oraz 6‑rdzeniowy procesor A20 Pro, kosztuje 6089 zł. Tym razem oferta obejmuje kolor nazwany błękitem lodowca. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "700 zł rabatu na piękny telefon Apple iPhone 18 Pro w kolorze Błękit Lodowca. Dwa inne kolory też dostępne",
-      "sourceUrl": "https://www.ppe.pl/promocje/tech/smartfony-1/436903/700-zl-rabatu-na-piekny-telefon-apple-iphone-18-pro-w-kolorze-blekit-lodowca-dwa-inne-kolory-tez-dostepne.html",
-      "publishedAt": "2026-12-17T09:41+01:00",
-      "summary": "Na platformie Allegro dochodzi do kolejnych ciekawych obniżek na nowe, tegoroczne modele Apple iPhone.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/7d1a7b115ccddc3b326e/7d1a7b115ccddc3b326e.jpg",
-      "articleSlug": "2dec1177442a",
-      "articleBody": "Na platformie Allegro dochodzi do kolejnych ciekawych obniżek na nowe, tegoroczne modele Apple iPhone."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Powrót Roberta Downeya Jr. nie pomógł? Branża drży o przyszłość Marvela, a widzowie protestują przeciwko DLC w kinach",
-      "sourceUrl": "https://cdaction.pl/kultura/powrot-roberta-downeya-jr-nie-pomogl-branza-drzy-o-przyszlosc-marvela-a-widzowie-protestuja-przeciwko-dlc-w-kinach/",
-      "publishedAt": "2026-12-17T09:30+01:00",
-      "summary": "Dodatkowa scena po napisach tylko z naklejką Muala.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Avengers.jpg",
-      "articleSlug": "ff25f5d400c2",
-      "articleBody": "Dodatkowa scena po napisach tylko z naklejką Muala."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Darmowa wersja Marathona zapowiedziana. Bungie idzie za ciosem po wzroście zainteresowania na Steamie",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/darmowa-wersja-marathona-zapowiedziana-bungie-idzie-za-ciosem-po/z43273e",
-      "publishedAt": "2026-12-17T09:24+01:00",
-      "summary": "Darmowa Edycja Startowa i ewolucyjna aktualizacji to kolejny pomysły Bungie na przyszłość Marathonu.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535195441.jpg",
-      "articleSlug": "f37ddb90dbce",
-      "articleBody": "Darmowa Edycja Startowa i ewolucyjna aktualizacji to kolejny pomysły Bungie na przyszłość Marathonu."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "LEGO Harry Potter Magiczne sklepy na ulicy Śmiertelnego Nokturnu za 249 zł (cena kat. 419,99 zł) w Media Expert",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-harry-potter-magiczne-sklepy-na-ulicy-smiertelnego-nokturnu-za-249-zl-cena-kat-41999-zl-w-media-expert/",
-      "publishedAt": "2026-12-17T09:24+01:00",
-      "summary": "Składający się z 788 elementów zestaw LEGO Harry Potter Magiczne sklepy na ulicy Śmiertelnego Nokturnu, pojawił się w Hicie Dnia sklepu Media Expert. Klocki, z których zbudujecie Sklep z Kociołkami Madame Potage oraz Borgin i Burkes, kosztują 249 złotych, co jednocześnie jest historycznie najniższą ceną. W zestawie otrzymacie też aż 8 minifigurek. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/lego-harry-potter-magiczne-sklepy-na-ulicy-smiertelnego-nokturnu-1b-224x224.jpg",
-      "articleSlug": "9844905bddad",
-      "articleBody": "Składający się z 788 elementów zestaw LEGO Harry Potter Magiczne sklepy na ulicy Śmiertelnego Nokturnu, pojawił się w Hicie Dnia sklepu Media Expert. Klocki, z których zbudujecie Sklep z Kociołkami Madame Potage oraz Borgin i Burkes, kosztują 249 złotych, co jednocześnie jest historycznie najniższą ceną. W zestawie otrzymacie też aż 8 minifigurek. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Zestaw 4 Apple AirTag 2 gen. z UltraWideband za 333 zł w RTV Euro AGD",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/zestaw-4-apple-airtag-2-gen-z-ultrawideband-za-333-zl-w-rtv-euro-agd/",
-      "publishedAt": "2026-12-17T09:07+01:00",
-      "summary": "Zestaw czterech lokalizatorów z logo nadgryzionego jabłka, możecie nabyć w niezłej cenie korzystając z oferty Kalendarza Adwentowego w sklepie RTV Euro AGD. Za Apple AirTag drugiej generacji w ilości 4 sztuk, wyposażonych w głośniejszy głośnik i zwiększony zasięg znajdowania, zapłacicie 333 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/04/Lokalizator-Apple-AirTag-gen.-2-za-109-zl-a-czteropak-za-38999-zl-w-Amazon-PL_miniaturka-224x224.jpg",
-      "articleSlug": "86afe9c7b3c5",
-      "articleBody": "Zestaw czterech lokalizatorów z logo nadgryzionego jabłka, możecie nabyć w niezłej cenie korzystając z oferty Kalendarza Adwentowego w sklepie RTV Euro AGD. Za Apple AirTag drugiej generacji w ilości 4 sztuk, wyposażonych w głośniejszy głośnik i zwiększony zasięg znajdowania, zapłacicie 333 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Polskie Witchfire przejdzie częściowy reset przed premierą 1.0. Wiemy, co zachowacie, a co przepadnie",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/polskie-witchfire-przejdzie-czesciowy-reset-przed-premiera-10-wie/z23273c",
-      "publishedAt": "2026-12-17T09:00+01:00",
-      "summary": "Polskie studio The Astronauts podzieliło się kluczowymi informacjami przed premierą pełnej wersji Witchfire. Dotyczą m.in. częściowego resetu save&apos;ów i wydań konsolowych.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535193221.jpg",
-      "articleSlug": "7fc78cea6722",
-      "articleBody": "Polskie studio The Astronauts podzieliło się kluczowymi informacjami przed premierą pełnej wersji Witchfire. Dotyczą m.in. częściowego resetu save&apos;ów i wydań konsolowych."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Pierwszy rekord w speedrunie GTA 6 już pobity. Hit Rockstara da się ukończyć w mniej niż 24 godziny",
-      "sourceUrl": "https://cdaction.pl/newsy/pierwszy-rekord-w-speedrunie-gta-6-juz-pobity-hit-rockstara-da-sie-ukonczyc-w-mniej-niz-24-godziny/",
-      "publishedAt": "2026-12-17T08:57+01:00",
-      "summary": "Czego się nie robi dla miłości do rekordów.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/gta6-8-1260x709.jpg",
-      "articleSlug": "44b402647c42",
-      "articleBody": "Czego się nie robi dla miłości do rekordów."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "„Diuna: Część trzecia” – recenzja. Mesjasz hollywoodzkiego kina, który nie nawróci wszystkich widzów",
-      "sourceUrl": "https://cdaction.pl/kultura/diuna-czesc-trzecia-recenzja-mesjasz-hollywoodzkiego-kina-ktory-nie-nawroci-wszystkich-widzow/",
-      "publishedAt": "2026-12-17T08:00+01:00",
-      "summary": "To miała być tylko formalność. Przypieczętowanie trylogii, którą można byłoby opisać jako jeden z cudów współczesnego kina blockbusterowego zaraz obok „Władcy Pierścieni”. „Diuna: Część trzecia” miała podążyć złotym szlakiem „Powrotu króla”, a z nieba lada moment powinien spaść deszcz statuetek, wiecznej chwały i glorii, prawda?",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/dune-part-two-timothee-chalamet-zendaya-040825-f5491cd7e5344ae094b8cb48ebd0797d-1260x840.jpg",
-      "articleSlug": "18584d33ffc2",
-      "articleBody": "To miała być tylko formalność. Przypieczętowanie trylogii, którą można byłoby opisać jako jeden z cudów współczesnego kina blockbusterowego zaraz obok „Władcy Pierścieni”. „Diuna: Część trzecia” miała podążyć złotym szlakiem „Powrotu króla”, a z nieba lada moment powinien spaść deszcz statuetek, wiecznej chwały i glorii, prawda?"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Twórcy 007 First Light opowiadają, jak przywrócili Jamesa Bonda do gier",
-      "sourceUrl": "https://www.ppe.pl/news/436831/tworcy-007-first-light-opowiadaja-jak-przywrocili-jamesa-bonda-do-gier.html",
-      "publishedAt": "2026-12-16T20:14+01:00",
-      "summary": "„007 First Light” zadebiutowało 27 maja 2026 roku, a teraz IO Interactive postanowiło opowiedzieć o kulisach powstawania swojej produkcji. Studio opublikowało materiał wideo, w którym przedstawia historię powrotu Jamesa Bonda do świata gier....",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/a6a0aa3ef9bbd3505a8d/a6a0aa3ef9bbd3505a8d.png",
-      "articleSlug": "5b6d547d2cb9",
-      "articleBody": "„007 First Light” zadebiutowało 27 maja 2026 roku, a teraz IO Interactive postanowiło opowiedzieć o kulisach powstawania swojej produkcji. Studio opublikowało materiał wideo, w którym przedstawia historię powrotu Jamesa Bonda do świata gier...."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Preorder The Duskbloods dostępny w Perfect Blue. Pudełko na Nintendo Switch 2 za 259,99 zł!",
-      "sourceUrl": "https://lowcygier.pl/preordery/preorder-the-duskbloods-dostepny-w-perfect-blue-pudelko-na-nintendo-switch-2-za-25999-zl/",
-      "publishedAt": "2026-12-16T19:40+01:00",
-      "summary": "Data premiery The Duskbloods została wyznaczona na początek 2027 roku. Najnowsza gra studia FromSoftware pojawi się na rynku 18 marca jako produkcja ekskluzywna dla konsoli od giganta z Kioto. W ramach przedsprzedaży, w internetowym sklepie Perfect Blue, cena The Duskbloods została ustalona na 259,99 zł. Pamiętajcie, że pudełkowe wydanie na Nintendo Switch 2 oferowane jest w postaci Game-Key Card. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Preorder-The-Duskbloods-dostepny-w-Perfect-Blue.-Pudelko-na-Nintendo-Switch-2-za-25999-zl_miniaturka-224x224.jpg",
-      "articleSlug": "8cd6e9904c85",
-      "articleBody": "Data premiery The Duskbloods została wyznaczona na początek 2027 roku. Najnowsza gra studia FromSoftware pojawi się na rynku 18 marca jako produkcja ekskluzywna dla konsoli od giganta z Kioto. W ramach przedsprzedaży, w internetowym sklepie Perfect Blue, cena The Duskbloods została ustalona na 259,99 zł. Pamiętajcie, że pudełkowe wydanie na Nintendo Switch 2 oferowane jest w postaci Game-Key Card. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "South Park wraca do pierwotnej nazwy! Twórcy żartują z cięć po fuzji Paramount i Skydance",
-      "sourceUrl": "https://www.ppe.pl/news/436835/south-park-wraca-do-pierwotnej-nazwy-tworcy-zartuja-z-ciec-po-fuzji-paramount-i-skydance.html",
-      "publishedAt": "2026-12-16T19:34+01:00",
-      "summary": "„South Park” wróci do swojej pierwotnej nazwy w 30. sezonie, który zadebiutuje w 2027 roku. Informacja została przedstawiona w charakterystycznym dla Matta Stone'a i Treya Parkera stylu. Twórcy wykorzystali okazję, by zakpić z wielkich korpora...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/1d9d4444c6aaceeb80e5/1d9d4444c6aaceeb80e5.jpg",
-      "articleSlug": "bc660bdfd460",
-      "articleBody": "„South Park” wróci do swojej pierwotnej nazwy w 30. sezonie, który zadebiutuje w 2027 roku. Informacja została przedstawiona w charakterystycznym dla Matta Stone'a i Treya Parkera stylu. Twórcy wykorzystali okazję, by zakpić z wielkich korpora..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Trzy sezony i koniec! Superbohaterska produkcja z Disney+ została nieoczekiwanie skasowana",
-      "sourceUrl": "https://www.ppe.pl/news/436829/trzy-sezony-i-koniec-superbohaterska-produkcja-z-disney-zostala-nieoczekiwanie-skasowana.html",
-      "publishedAt": "2026-12-16T19:04+01:00",
-      "summary": "Disney+ nie zamówi kolejnych sezonów „Daredevil: Odrodzenie”. Nadchodząca trzecia odsłona serialu będzie ostatnią, a Charlie Cox, odtwórca roli Matta Murdocka, odniósł się do zakończenia produkcji. Aktor podkreśla, że tym razem twórcy ...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/75724c99765826975ec2/75724c99765826975ec2.jpg",
-      "articleSlug": "2ac9649fa0ad",
-      "articleBody": "Disney+ nie zamówi kolejnych sezonów „Daredevil: Odrodzenie”. Nadchodząca trzecia odsłona serialu będzie ostatnią, a Charlie Cox, odtwórca roli Matta Murdocka, odniósł się do zakończenia produkcji. Aktor podkreśla, że tym razem twórcy ..."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Trzy najładniejsze gry w roku 2026. Sprawdziłem, jak wyglądają na komputerze Level UP",
-      "sourceUrl": "https://cdaction.pl/technologie/trzy-najladniejsze-gry-w-roku-2026-level-up/",
-      "publishedAt": "2026-12-16T18:35+01:00",
-      "summary": "Rok 2026 przyniósł całkiem sporą liczbę gier, które przyciągają wzrok. W pamięci utkwiły mi zaś szczególnie trzy, które cieszą oko dobrą jakością, stylem oprawy czy dbałością o detale. Wszystkie te tytuły sprawdziłem na komputerze Level UP, który znajdziecie w ofercie firmy Komputronik.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/eksport-1260x845.jpg",
-      "articleSlug": "790fc59b29da",
-      "articleBody": "Rok 2026 przyniósł całkiem sporą liczbę gier, które przyciągają wzrok. W pamięci utkwiły mi zaś szczególnie trzy, które cieszą oko dobrą jakością, stylem oprawy czy dbałością o detale. Wszystkie te tytuły sprawdziłem na komputerze Level UP, który znajdziecie w ofercie firmy Komputronik."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Promocja na Nintendo Switch 2 Camera w RTV Euro AGD. Oficjalna kamera już za 112,99 zł!",
-      "sourceUrl": "https://lowcygier.pl/gadzety-dla-graczy/promocja-na-nintendo-switch-2-camera-w-rtv-euro-agd-oficjalna-kamera-juz-za-11299-zl/",
-      "publishedAt": "2026-12-16T18:35+01:00",
-      "summary": "W internetowym sklepie RTV Euro AGD możecie skorzystać ze specjalnej okazji i zakupić tanio Nintendo Switch 2 Camera. Oficjalne akcesorium do najnowszej konsoli od giganta z Kioto dostępne jest w ramach promocji za 112,99 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/04/Preorder-Nintendo-Switch-2-Camera-dostepny-w-Ultima.-Akcesorium-do-konsoli-za-259-zl_miniaturka-224x224.jpg",
-      "articleSlug": "ee6654c4b994",
-      "articleBody": "W internetowym sklepie RTV Euro AGD możecie skorzystać ze specjalnej okazji i zakupić tanio Nintendo Switch 2 Camera. Oficjalne akcesorium do najnowszej konsoli od giganta z Kioto dostępne jest w ramach promocji za 112,99 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Guillermo del Toro przygotował nową wersję Frankensteina. Znamy datę premiery na Netflixie!",
-      "sourceUrl": "https://www.ppe.pl/news/436830/guillermo-del-toro-przygotowal-nowa-wersje-frankensteina-znamy-date-premiery-na-netflixie.html",
-      "publishedAt": "2026-12-16T18:35+01:00",
-      "summary": "Guillermo del Toro szykuje dla widzów kolejną odsłonę swojego „Frankensteina”. Netflix zaprezentuje wersję reżyserską filmu zatytułowaną „Frankenstein: The Reborn Cut”. Produkcja zostanie wzbogacona o niepokazywane wcześniej materiały...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/da32045e44d9a6b20e9e/da32045e44d9a6b20e9e.jpg",
-      "articleSlug": "e1c57127e14b",
-      "articleBody": "Guillermo del Toro szykuje dla widzów kolejną odsłonę swojego „Frankensteina”. Netflix zaprezentuje wersję reżyserską filmu zatytułowaną „Frankenstein: The Reborn Cut”. Produkcja zostanie wzbogacona o niepokazywane wcześniej materiały..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Wiedźmin 4 będzie KASOWYM hitem! CD Projekt RED podwoił wynik w zaledwie 4 dni, a licznik ciągle bije",
-      "sourceUrl": "https://www.ppe.pl/news/436828/wiedzmin-4-bedzie-kasowym-hitem-cd-projekt-red-podwoil-wynik-w-zaledwie-4-dni-a-licznik-ciagle-bije.html",
-      "publishedAt": "2026-12-16T18:11+01:00",
-      "summary": "Zainteresowanie „Wiedźminem 4” błyskawicznie rośnie. CD Projekt RED poinformował, że najnowsza odsłona serii przekroczyła już granicę 2 milionów zapisów na listach życzeń. Szczególnie imponujące jest tempo tego wzrostu – jeszcze 12 ...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/02927e9b44e7a4f39970/02927e9b44e7a4f39970.webp",
-      "articleSlug": "12a3f618779c",
-      "articleBody": "Zainteresowanie „Wiedźminem 4” błyskawicznie rośnie. CD Projekt RED poinformował, że najnowsza odsłona serii przekroczyła już granicę 2 milionów zapisów na listach życzeń. Szczególnie imponujące jest tempo tego wzrostu – jeszcze 12 ..."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Gothic Remake świętuje. Twórcy ujawnili liczbę sprzedanych kopii i zapowiadają, że to nie koniec prac nad grą",
-      "sourceUrl": "https://cdaction.pl/newsy/gothic-remake-swietuje-tworcy-ujawnili-liczbe-sprzedanych-kopii-i-zapowiadaja-ze-to-nie-koniec-prac-nad-gra/",
-      "publishedAt": "2026-12-16T18:00+01:00",
-      "summary": "Wydaje się, że Gothic 2 Remake jest już raczej pewny, ale „jedynka” dostanie jeszcze trochę uwagi developerów.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/gothic-remake-3102.jpg",
-      "articleSlug": "7e13c579f2f7",
-      "articleBody": "Wydaje się, że Gothic 2 Remake jest już raczej pewny, ale „jedynka” dostanie jeszcze trochę uwagi developerów."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Tanie zestawy z grami Ubisoftu. Assassin’s Creed Valhalla + Immortals Fenyx Rising już za 43,48 zł!",
-      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/tanie-zestawy-z-grami-ubisoftu-assassins-creed-valhalla-immortals-fenyx-rising-juz-za-4348-zl/",
-      "publishedAt": "2026-12-16T17:34+01:00",
-      "summary": "Łowcy, jeśli macie już pewne doświadczenie w kupowaniu gier, to wiecie, że w przypadku produkcji studia Ubisoft najlepszym rozwiązaniem jest polowanie na kompletne wydania w wersjach Gold, które zawierając wszystkie istotne dodatki. Biorąc pod uwagę ten fakt oraz dobre promocje w ramach Zimowej Wyprzedaży 2026 w Ubisoft Store, postanowiliśmy stworzyć dla Was specjalne zestawienie. Założenia tego artykułu są bardzo proste – musicie skompletować pakiet gier PC, którego wartość w koszyku Sklepu Ubisoft przekroczy kwotę min. 80 zł. Dzięki temu będziecie mogli wykorzystać specjalny kod rabatowy HOLIDAY i obniżyć cenę całości o dodatkowe -40 zł! W ten sposób za Assassin’s Creed Valhalla – Complete Edition + Immortals Fenyx Rising – Gold Edition zapłacicie jedynie nieco ponad 43 zł, co stanowi rekordowo niską cenę! Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Tanie-zestawy-z-grami-Ubisoftu.-Assassins-Creed-Valhalla-Immortals-Fenyx-Rising-juz-za-4348-zl_miniaturka-224x224.jpg",
-      "articleSlug": "bd2ece07c12d",
-      "articleBody": "Łowcy, jeśli macie już pewne doświadczenie w kupowaniu gier, to wiecie, że w przypadku produkcji studia Ubisoft najlepszym rozwiązaniem jest polowanie na kompletne wydania w wersjach Gold, które zawierając wszystkie istotne dodatki. Biorąc pod uwagę ten fakt oraz dobre promocje w ramach Zimowej Wyprzedaży 2026 w Ubisoft Store, postanowiliśmy stworzyć dla Was specjalne zestawienie. Założenia tego artykułu są bardzo proste – musicie skompletować pakiet gier PC, którego wartość w koszyku Sklepu Ubisoft przekroczy kwotę min. 80 zł. Dzięki temu będziecie mogli wykorzystać specjalny kod rabatowy HOLIDAY i obniżyć cenę całości o dodatkowe -40 zł! W ten sposób za Assassin’s Creed Valhalla – Complete Edition + Immortals Fenyx Rising – Gold Edition zapłacicie jedynie nieco ponad 43 zł, co stanowi rekordowo niską cenę! Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Vampire Survivors dostanie „ostatni dodatek”. Ale to nie tak, jak myślicie",
-      "sourceUrl": "https://cdaction.pl/newsy/vampire-survivors-dostanie-ostatni-dodatek-ale-to-nie-tak-jak-myslicie/",
-      "publishedAt": "2026-12-16T17:30+01:00",
-      "summary": "To może być koniec dla kolejnych nowości w Vampire Survivors… albo i nie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Vampire-Survivors.jpg",
-      "articleSlug": "ae497960c4d4",
-      "articleBody": "To może być koniec dla kolejnych nowości w Vampire Survivors… albo i nie."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -529,5 +529,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "37435646403478fd2aaa40cdd82ec53bd704ff38a6fb07c2bc618e08c42a0a54"
+  "editorialHash": "0ccb8235cefc90c09fb5d5a6051116df54b26acfa1040b7263bb22e5d9f0a924"
 }
