@@ -1,18 +1,227 @@
 {
   "status": "rss-only",
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T17:15+01:00",
+  "updatedAt": "2026-12-17T21:55+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
-    "category": "WIADOMOŚCI",
-    "title": "Donkey Kong Bananza działa na Switchu. Nowa gra Nintendo działa na starszej konsoli",
-    "summary": "Donkey Kong Bananza, jedna z produkcji przygotowanych z myślą o Nintendo Switch 2, została uruchomiona na pierwszym Switchu.",
-    "sourceUrl": "https://www.ppe.pl/news/436932/donkey-kong-bananza-dziala-na-switchu-nowa-gra-nintendo-dziala-na-starszej-konsoli.html",
-    "articleSlug": "e763b5bf6ae8",
-    "imageUrl": "https://pliki.ppe.pl/storage/c20ad97cd557abdc388a/c20ad97cd557abdc388a.jpg"
+    "category": "PROMOCJE",
+    "title": "Koreański horror w Prime Gaming. Gra The Coma 2B: Catacomb za darmo w Amazon Luna!",
+    "summary": "Łowcy, przed Wami trzecia w tym miesiącu rotacja subskrypcji Prime Gaming, która od dłuższego czasu stanowi integralną część usługi Luna Standard. Tym razem do swoich kont możecie dodać zaledwie jedną produkcję na PC za darmo. Nowa odsłona oferty pozwala odebrać The Coma 2B: Catacomb w postaci bezpośredniej aktywacji na platformie Epic Games. Warto podkreślić, że w tym miesiącu otrzymamy łącznie 6 gier PC, w tym jeden klucz do aktywacji na platformie GOG.com! Czytaj więcej »",
+    "sourceUrl": "https://lowcygier.pl/darmowe/koreanski-horror-w-prime-gaming-gra-the-coma-2b-catacomb-za-darmo-w-amazon-luna/",
+    "articleSlug": "e72f7063ca57",
+    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Koreanski-horror-w-Prime-Gaming.-Gra-The-Coma-2B_-Catacomb-za-darmo-w-Amazon-Luna_minturka-224x224.jpg"
   },
   "news": [
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Koreański horror w Prime Gaming. Gra The Coma 2B: Catacomb za darmo w Amazon Luna!",
+      "sourceUrl": "https://lowcygier.pl/darmowe/koreanski-horror-w-prime-gaming-gra-the-coma-2b-catacomb-za-darmo-w-amazon-luna/",
+      "publishedAt": "2026-12-17T21:40+01:00",
+      "summary": "Łowcy, przed Wami trzecia w tym miesiącu rotacja subskrypcji Prime Gaming, która od dłuższego czasu stanowi integralną część usługi Luna Standard. Tym razem do swoich kont możecie dodać zaledwie jedną produkcję na PC za darmo. Nowa odsłona oferty pozwala odebrać The Coma 2B: Catacomb w postaci bezpośredniej aktywacji na platformie Epic Games. Warto podkreślić, że w tym miesiącu otrzymamy łącznie 6 gier PC, w tym jeden klucz do aktywacji na platformie GOG.com! Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Koreanski-horror-w-Prime-Gaming.-Gra-The-Coma-2B_-Catacomb-za-darmo-w-Amazon-Luna_minturka-224x224.jpg",
+      "articleSlug": "e72f7063ca57",
+      "articleBody": "Łowcy, przed Wami trzecia w tym miesiącu rotacja subskrypcji Prime Gaming, która od dłuższego czasu stanowi integralną część usługi Luna Standard. Tym razem do swoich kont możecie dodać zaledwie jedną produkcję na PC za darmo. Nowa odsłona oferty pozwala odebrać The Coma 2B: Catacomb w postaci bezpośredniej aktywacji na platformie Epic Games. Warto podkreślić, że w tym miesiącu otrzymamy łącznie 6 gier PC, w tym jeden klucz do aktywacji na platformie GOG.com! Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Co oglądać w weekend - Netflix, Amazon Prime, SkyShowtime, Canal+, kina",
+      "sourceUrl": "https://www.ppe.pl/publicystyka/436350/co-ogladac-w-weekend-netflix-amazon-prime-skyshowtime-canal-kina.html",
+      "publishedAt": "2026-12-17T21:30+01:00",
+      "summary": "Najciekawiej prezentuje się w tym tygodniu oferta kinowa, bo na duże ekrany zmierzają dwie superprodukcje, o których mówiło się od początku roku. Netflix przygotował niezwykle ciekawie zapowiadający się film animowany, z kolei na Canal+ pojaw...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/ac0674c945d5db8fa61c/ac0674c945d5db8fa61c.jpg",
+      "articleSlug": "a5a28ea1b612",
+      "articleBody": "Najciekawiej prezentuje się w tym tygodniu oferta kinowa, bo na duże ekrany zmierzają dwie superprodukcje, o których mówiło się od początku roku. Netflix przygotował niezwykle ciekawie zapowiadający się film animowany, z kolei na Canal+ pojaw..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Kiedyś wymagało to lat pracy. Znany programista nie ukrywa rozczarowania",
+      "sourceUrl": "https://www.ppe.pl/news/436942/kiedys-wymagalo-to-lat-pracy-znany-programista-nie-ukrywa-rozczarowania.html",
+      "publishedAt": "2026-12-17T21:15+01:00",
+      "summary": "Sztuczna inteligencja coraz mocniej wpływa na branżę gier. Nie chodzi już tylko o duże studia, ale również o scenę homebrew i retrogaming.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/f7704c09577586332e0d/f7704c09577586332e0d.jpg",
+      "articleSlug": "e477f848a60b",
+      "articleBody": "Sztuczna inteligencja coraz mocniej wpływa na branżę gier. Nie chodzi już tylko o duże studia, ale również o scenę homebrew i retrogaming."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Kop dziury, eksploruj i nie tylko. Zestaw czterech gier Steam już za 21 zł od Humble Bundle!",
+      "sourceUrl": "https://lowcygier.pl/bundle/kop-dziury-eksploruj-i-nie-tylko-zestaw-czterech-gier-steam-juz-za-21-zl-od-humble-bundle/",
+      "publishedAt": "2026-12-17T21:15+01:00",
+      "summary": "Łowcy, tego wieczora zespół Humble Bundle przygotował ciekawy zestaw dedykowaną fanom gier niezależnych. W ramach zestawu Humble Dig, Drive and Discover: Indie Adventures Bundle możecie otrzymać 8 tytułów na Steam. Całość oferowana jest w dwóch progach cenowych, a droższy z nich może być Wasz za niecałe 42 zł! Daje nam to niezły przelicznik ok. 5,19 zł za jedną grę PC! Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Kop-dziury-eksploruj-i-nie-tylko.-Zestaw-czterech-gier-Steam-juz-za-21-zl-od-Humble-Bundle_miniaturka-224x224.jpg",
+      "articleSlug": "8707f7a4a1a3",
+      "articleBody": "Łowcy, tego wieczora zespół Humble Bundle przygotował ciekawy zestaw dedykowaną fanom gier niezależnych. W ramach zestawu Humble Dig, Drive and Discover: Indie Adventures Bundle możecie otrzymać 8 tytułów na Steam. Całość oferowana jest w dwóch progach cenowych, a droższy z nich może być Wasz za niecałe 42 zł! Daje nam to niezły przelicznik ok. 5,19 zł za jedną grę PC! Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Sekiro: No defeat (2026) - recenzja 1. odcinka serialu [Crunchyroll]. Wierna adaptacja gry From Software",
+      "sourceUrl": "https://www.ppe.pl/recenzje/436941/sekiro-no-defeat-2026-recenzja-1-odcinka-serialu-crunchyroll-wierna-adaptacja-gry-from-software.html",
+      "publishedAt": "2026-12-17T21:00+01:00",
+      "summary": "Wilk, czy też Okami, jest wiernym shinobi młodego spadkobiercy smoczego rodu, Kuro. Ich kraina, Ashina, stała się niebezpiecznym, niegościnnym miejscem, a sam młody panicz znajduje się w śmiertelnym niebezpieczeństwie ze względu na swoje spadk...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/20482b04b418965fcd54/20482b04b418965fcd54.webp",
+      "articleSlug": "83610ec71aab",
+      "articleBody": "Wilk, czy też Okami, jest wiernym shinobi młodego spadkobiercy smoczego rodu, Kuro. Ich kraina, Ashina, stała się niebezpiecznym, niegościnnym miejscem, a sam młody panicz znajduje się w śmiertelnym niebezpieczeństwie ze względu na swoje spadk..."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Trzymajcie mocno portfele. Zimowa wyprzedaż na Steamie właśnie ruszyła",
+      "sourceUrl": "https://cdaction.pl/newsy/trzymajcie-mocno-portfele-zimowa-wyprzedaz-na-steamie-wlasnie-ruszyla/",
+      "publishedAt": "2026-12-17T20:45+01:00",
+      "summary": "Steam Winter Sale 2026 czas zacząć. A czy warto coś tam kupić?",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/steam-winter-sale-2026-9943.jpg",
+      "articleSlug": "7d8ebe6ef43d",
+      "articleBody": "Steam Winter Sale 2026 czas zacząć. A czy warto coś tam kupić?"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Brak GTA 6 na PC sprawił, że walka o Steam Awards 2026 jest niezwykle zacięta. 3 polskie gry mają szansę na wygraną",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/brak-gta-6-na-pc-sprawil-ze-walka-o-steam-awards-2026-jest-niezwy/z632764",
+      "publishedAt": "2026-12-17T20:43+01:00",
+      "summary": "Rywalizacja o Steam Awards 2026 zapowiada się wyjątkowo smakowicie. Żadna gra nie otrzymała bowiem więcej niż 2 nominacji. Gracze z Polski mogą wesprzeć 3 tytuły rodzimych deweloperów: Wiedźmina 3, The Blood of Dawnwalker i Mouse: PI For Hire.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535236179.jpg",
+      "articleSlug": "61f6787867bf",
+      "articleBody": "Rywalizacja o Steam Awards 2026 zapowiada się wyjątkowo smakowicie. Żadna gra nie otrzymała bowiem więcej niż 2 nominacji. Gracze z Polski mogą wesprzeć 3 tytuły rodzimych deweloperów: Wiedźmina 3, The Blood of Dawnwalker i Mouse: PI For Hire."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Najlepsze gry na PC 2026 roku. Te 10 produkcji pokazuje pełnię możliwości GeForce RTX",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/najlepsze-gry-na-pc-2026-roku-te-10-produkcji-pokazuje-pelnie-moz/z732765",
+      "publishedAt": "2026-12-17T20:36+01:00",
+      "summary": "Path Tracing, DLSS 4.5, Multi Frame Generation i Ray Reconstruction – oto technologie NVIDIA, które zmieniają wygląd i płynność gier na PC. Wybraliśmy najlepsze produkcje 2026, które w pełni wykorzystują możliwości kart GeForce RTX.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535235784.jpg",
+      "articleSlug": "6cff0a6fcbfe",
+      "articleBody": "Path Tracing, DLSS 4.5, Multi Frame Generation i Ray Reconstruction – oto technologie NVIDIA, które zmieniają wygląd i płynność gier na PC. Wybraliśmy najlepsze produkcje 2026, które w pełni wykorzystują możliwości kart GeForce RTX."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "[PRICEBUG?!] Banishers: Ghosts of New Eden + DLC za 14,25 zł (zamiast 42,49 zł) na Steam",
+      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/pricebug-banishers-ghosts-of-new-eden-dlc-za-1425-zl-zamiast-4249-zl-na-steam/",
+      "publishedAt": "2026-12-17T20:33+01:00",
+      "summary": "Łowcy, mamy prawdopodobnie jeden ze słynnych błędów cenowych w ramach Steam Winter Sale 2026. W ramach promocji Banishers: Ghosts of New Eden dostępne jest za 42,49 zł. Jeśli jednak zdecydujecie się na zestaw Banishers: Ghosts of New Eden – Complete Edition, to ostateczna cena za pełną wersję gry + dodatek Wanderer Set DLC spadnie do rekordowych 14,25 zł! Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/08/Banishers_-Ghosts-of-New-Eden-na-PC-tanio-w-Kinguinie.-Tytul-tworcow-Life-is-Strange-za-21-zl_miniaturka-224x224.jpg",
+      "articleSlug": "c60597ff3a34",
+      "articleBody": "Łowcy, mamy prawdopodobnie jeden ze słynnych błędów cenowych w ramach Steam Winter Sale 2026. W ramach promocji Banishers: Ghosts of New Eden dostępne jest za 42,49 zł. Jeśli jednak zdecydujecie się na zestaw Banishers: Ghosts of New Eden – Complete Edition, to ostateczna cena za pełną wersję gry + dodatek Wanderer Set DLC spadnie do rekordowych 14,25 zł! Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Respawn rozprawia się z cheaterami w Apex Legends! Tysiące komputerów i PS4 otrzymały blokady",
+      "sourceUrl": "https://www.ppe.pl/news/436938/respawn-rozprawia-sie-z-cheaterami-w-apex-legends-tysiace-komputerow-i-ps4-otrzymaly-blokady.html",
+      "publishedAt": "2026-12-17T20:30+01:00",
+      "summary": "Studio Respawn Entertainment mocno przykręca śrubę oszustom w Apex Legends. W raporcie z 16 grudnia twórcy ujawnili, że przez ostatnie 30 dni na PC nałożono łącznie 50 703 bany, z czego blisko jedną czwartą (11 849) stanowiły blokady sprzęt...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/7d14fb31522e0642456a/7d14fb31522e0642456a.jpg",
+      "articleSlug": "c3ed0c76aba7",
+      "articleBody": "Studio Respawn Entertainment mocno przykręca śrubę oszustom w Apex Legends. W raporcie z 16 grudnia twórcy ujawnili, że przez ostatnie 30 dni na PC nałożono łącznie 50 703 bany, z czego blisko jedną czwartą (11 849) stanowiły blokady sprzęt..."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Kultowa strategia z lat ’90 dostała multiplayer także na GOG-u. GOG Preservation Program znacznie się powiększył",
+      "sourceUrl": "https://cdaction.pl/newsy/kultowa-strategia-z-lat-90-dostala-multiplayer-takze-na-gog-u-gog-preservation-program-znacznie-sie-powiekszyl/",
+      "publishedAt": "2026-12-17T20:19+01:00",
+      "summary": "Doskonałe wieści!",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/kknd2.jpg",
+      "articleSlug": "c70013f89633",
+      "articleBody": "Doskonałe wieści!"
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Rozpoczęło się głosowanie w ramach Nagród Steam 2026. Wybierz swoją Grę Roku na PC!",
+      "sourceUrl": "https://lowcygier.pl/aktualnosci/rozpoczelo-sie-glosowanie-w-ramach-nagrod-steam-2026-wybierz-swoja-gre-roku-na-pc/",
+      "publishedAt": "2026-12-17T20:16+01:00",
+      "summary": "W sklepie Valve, waz z rozpoczęciem się Zimowej Wyprzedaży, wystartował także ostatni etap plebiscytu Nagród Steam 2029. Od 17 grudnia (godzina 19:00) możecie głosować na najlepsze produkcje tego roku. Ostateczna lista nominacji do Nagród Steam 2026 stanowi zestawienia pięciu produkcji cieszących się największą popularnością w każdej spośród 14 kategorii. Finał głosowanie oraz ogłoszenie zwycięzców nastąpi 2 stycznia 2027, czyli w trakcie Steam Winter Sale 2026. Warto zaznaczyć, że jest to jubileuszowa 10. gala Steam Awards , dlatego w ramach specjalnej kategorii „Galeria sław” możecie wskazać najlepszą grę minionej dekady spośród dziesięciu dostępnych GOTY. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Rozpoczelo-sie-glosowanie-w-ramach-Nagrod-Steam-2026.-Wybierz-swoja-Gre-Roku-na-PC_miniaturka-224x224.jpg",
+      "articleSlug": "e1bf1c3f81c8",
+      "articleBody": "W sklepie Valve, waz z rozpoczęciem się Zimowej Wyprzedaży, wystartował także ostatni etap plebiscytu Nagród Steam 2029. Od 17 grudnia (godzina 19:00) możecie głosować na najlepsze produkcje tego roku. Ostateczna lista nominacji do Nagród Steam 2026 stanowi zestawienia pięciu produkcji cieszących się największą popularnością w każdej spośród 14 kategorii. Finał głosowanie oraz ogłoszenie zwycięzców nastąpi 2 stycznia 2027, czyli w trakcie Steam Winter Sale 2026. Warto zaznaczyć, że jest to jubileuszowa 10. gala Steam Awards , dlatego w ramach specjalnej kategorii „Galeria sław” możecie wskazać najlepszą grę minionej dekady spośród dziesięciu dostępnych GOTY. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "GTA 6 miało być jeszcze większe? Gracze odkrywają kolejne wycięte lokacje",
+      "sourceUrl": "https://www.ppe.pl/news/436944/gta-6-mialo-byc-jeszcze-wieksze-gracze-odkrywaja-kolejne-wyciete-lokacje.html",
+      "publishedAt": "2026-12-17T20:01+01:00",
+      "summary": "Mapa GTA 6 jest największą w historii serii, ale wygląda na to, że Rockstar Games miało jeszcze ambitniejsze plany. Gracze zauważyli kolejne ślady miejsc, które mogły zostać usunięte z finalnej wersji produkcji.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/5ce721f2217ffd439efd/5ce721f2217ffd439efd.webp",
+      "articleSlug": "9feb6a70fc52",
+      "articleBody": "Mapa GTA 6 jest największą w historii serii, ale wygląda na to, że Rockstar Games miało jeszcze ambitniejsze plany. Gracze zauważyli kolejne ślady miejsc, które mogły zostać usunięte z finalnej wersji produkcji."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Titan Quest 2 prezentuje zmiany w nadchodzącej wersji 1.0. Nowe wideo zapowiada koniec polowania na Nemezis",
+      "sourceUrl": "https://cdaction.pl/newsy/titan-quest-2-prezentuje-zmiany-w-nadchodzacej-wersji-1-0-nowe-wideo-zapowiada-koniec-polowania-na-nemezis/",
+      "publishedAt": "2026-12-17T19:30+01:00",
+      "summary": "Nowi wrogowie, umiejętności i pierwsze informacje o zawartości endgame’owej.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/titan-quest-2-5852.jpg",
+      "articleSlug": "c2369381e9b9",
+      "articleBody": "Nowi wrogowie, umiejętności i pierwsze informacje o zawartości endgame’owej."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Steam Winter Sale 2026 - wystartowała wielka Zimowa wyprzedaż gier",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/steam-winter-sale-2026-wystartowala-wielka-zimowa-wyprzedaz-gier/z532763",
+      "publishedAt": "2026-12-17T19:00+01:00",
+      "summary": "Święta Bożego Narodzenia tuż-tuż, więc na Steamie ruszyła Zimowa wyprzedaż gier. To doskonała okazja, by złowić wiele gier w mocno obniżonych cenach.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535229762.jpg",
+      "articleSlug": "c6cd60685ab7",
+      "articleBody": "Święta Bożego Narodzenia tuż-tuż, więc na Steamie ruszyła Zimowa wyprzedaż gier. To doskonała okazja, by złowić wiele gier w mocno obniżonych cenach."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Wystartowała Steam Winter Sale 2026. Wybierz z nami najlepsze promocje Zimowej Wyprzedaży!",
+      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/wystartowala-steam-winter-sale-2026-wybierz-z-nami-najlepsze-promocje-zimowej-wyprzedazy/",
+      "publishedAt": "2026-12-17T19:00+01:00",
+      "summary": "Łowcy, czas na jedno z największych i bez wątpienia najważniejszych wydarzeń w branży gier PC. Punktualnie o godzinie 19:00 rozpoczęła się Steam Winter Sale 2026, a wraz z nią w ofercie sklepu pojawiło się tysiące promocji. Podobnie jak Wigilia bez opłatka, tak serwery Valve nie mogą się obyć bez problemów z obciążeniem. W końcu każdy z użytkowników platformy Gabe’a Newella chce sprawdzić jakich obniżek doczekały się tytuły z listy życzeń. W trakcie Zimowej Wyprzedaży Steam 2026 możecie liczyć na mnóstwo fajnych ofert oraz tytułów w rekordowo niskich cenach! Życzymy udanych łowów 🙂 Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Wystartowala-Steam-Winter-Sale-2026.-Wybierz-z-nami-najlepsze-promocje-Zimowej-Wyprzedazy_miniaturka-224x224.jpg",
+      "articleSlug": "2319f955cf2a",
+      "articleBody": "Łowcy, czas na jedno z największych i bez wątpienia najważniejszych wydarzeń w branży gier PC. Punktualnie o godzinie 19:00 rozpoczęła się Steam Winter Sale 2026, a wraz z nią w ofercie sklepu pojawiło się tysiące promocji. Podobnie jak Wigilia bez opłatka, tak serwery Valve nie mogą się obyć bez problemów z obciążeniem. W końcu każdy z użytkowników platformy Gabe’a Newella chce sprawdzić jakich obniżek doczekały się tytuły z listy życzeń. W trakcie Zimowej Wyprzedaży Steam 2026 możecie liczyć na mnóstwo fajnych ofert oraz tytułów w rekordowo niskich cenach! Życzymy udanych łowów 🙂 Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Google zamyka wyniki po trzeciej stronie. Bez konta zobaczycie tylko 30 linków",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/google-zamyka-wyniki-po-trzeciej-stronie-bez-konta-zobaczycie-tyl/z432762",
+      "publishedAt": "2026-12-17T18:29+01:00",
+      "summary": "Od 16 grudnia Google na komputerach pokazuje niezalogowanym tylko trzy pierwsze strony wyników wyszukiwania. Kto chce zobaczyć czwartą, musi się zalogować i w ten sposób potwierdzić, że jest człowiekiem. Firma potwierdziła zmianę i tłumaczy ją ochroną przed spamem i nadużyciami.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535230023.jpg",
+      "articleSlug": "12538dfd418c",
+      "articleBody": "Od 16 grudnia Google na komputerach pokazuje niezalogowanym tylko trzy pierwsze strony wyników wyszukiwania. Kto chce zobaczyć czwartą, musi się zalogować i w ten sposób potwierdzić, że jest człowiekiem. Firma potwierdziła zmianę i tłumaczy ją ochroną przed spamem i nadużyciami."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Kontynuacja uwielbianej gry survivalowej z otwartym światem podkręci realizm do maksimum. The Long Dark 2 ma okno premiery",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/kontynuacja-uwielbianej-gry-survivalowej-z-otwartym-swiatem-podkr/z332761",
+      "publishedAt": "2026-12-17T18:29+01:00",
+      "summary": "Studio Hinterland nie zamierza iść na kompromisy w kwestii realizmu. W Blackfrost: The Long Dark 2 nawet pozornie banalne czynności mogą zadecydować o naszym życiu lub śmierci.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535228007.jpg",
+      "articleSlug": "b5881672dc39",
+      "articleBody": "Studio Hinterland nie zamierza iść na kompromisy w kwestii realizmu. W Blackfrost: The Long Dark 2 nawet pozornie banalne czynności mogą zadecydować o naszym życiu lub śmierci."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Z głębokiej wody prosto na wielką pustynię. Kolejna gra za darmo w Epic Games Storze",
+      "sourceUrl": "https://cdaction.pl/newsy/z-glebokiej-wody-prosto-na-wielka-pustynie-kolejna-gra-za-darmo-w-epic-games-storze/",
+      "publishedAt": "2026-12-17T17:20+01:00",
+      "summary": "Tym razem trzeba się pospieszyć z odbiorem gry za darmo.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/epic-games-store-4508.jpg",
+      "articleSlug": "514303a1bb6b",
+      "articleBody": "Tym razem trzeba się pospieszyć z odbiorem gry za darmo."
+    },
     {
       "sourceName": "PPE",
       "title": "Donkey Kong Bananza działa na Switchu. Nowa gra Nintendo działa na starszej konsoli",
@@ -133,215 +342,6 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Preorder-Final-Fantasy-VII-Revelation-Deluxe-Edition-dostepny-od-57999-zl-w-Media-Expert_miniaturka-224x224.jpg",
       "articleSlug": "ab31ea8b293a",
       "articleBody": "Premiera Final Fantasy VII Revelation odbędzie się 8 kwietnia 2027 roku. Preorder gry w wersji Deluxe Edition wyprzedał się już w większości sklepów, ale w MediaMarkt właśnie pojawiło się wydanie na Nintendo Switch 2. Dorwiecie je za 519 zł. Proponujemy pospieszyć się z zakupem, bo kolejny sklep wyprzedał cały swój nakład, a MediaMarkt ma obecnie najniższą cenę. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Ma tylko 5 odcinków i jest hitem w top 10. Nowa odsłona lubianego kryminału podbija HBO Max w Polsce",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/ma-tylko-5-odcinkow-i-jest-hitem-w-top-10-nowa-odslona-lubianego/z13274a",
-      "publishedAt": "2026-12-17T16:10+01:00",
-      "summary": "W serwisie HBO Max dostępna jest w całości nowa odsłona detektywistycznej serii Cormoran Strike. Miłośnicy kryminałów mogą zdecydować się już na pięcioodcinkowy maraton.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535206755.jpg",
-      "articleSlug": "9cc5b24b34ef",
-      "articleBody": "W serwisie HBO Max dostępna jest w całości nowa odsłona detektywistycznej serii Cormoran Strike. Miłośnicy kryminałów mogą zdecydować się już na pięcioodcinkowy maraton."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "„Avengers: Doomsday” – recenzja. Prawdziwa zagłada dla Marvela właśnie nadeszła",
-      "sourceUrl": "https://cdaction.pl/kultura/avengers-doomsday-recenzja-prawdziwa-zaglada-dla-marvela-wlasnie-nadeszla/",
-      "publishedAt": "2026-12-17T16:00+01:00",
-      "summary": "Kiedy siedem lat temu wyszłam z sali kinowej, byłam wdzięczna braciom Russo za to, jak piękne zakończenie dali trzeciej fazie Filmowego Uniwersum Marvela. Z niecierpliwością czekałam, co przyniesie przyszłość, ale każda kolejna próba wykrzesania dawnej iskry przeważnie kończyła się porażką. Błyszczały takie postacie jak Spider-Man, Shang-Chi, Deadpool i Wolverine, ale gdzieś z tyłu głowy kiełkowała mi myśl, że wraz z „Końcem gry” zniknęła też dusza tego uniwersum i chyba nie da się jej na nowo ożywić.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/MV5BZjA1MDVhYWEtYzI5Zi00NTlmLWJlNWQtNTZkYTYyNzEyNDM0XkEyXkFqcGc@-1260x644.jpg",
-      "articleSlug": "e2376175c358",
-      "articleBody": "Kiedy siedem lat temu wyszłam z sali kinowej, byłam wdzięczna braciom Russo za to, jak piękne zakończenie dali trzeciej fazie Filmowego Uniwersum Marvela. Z niecierpliwością czekałam, co przyniesie przyszłość, ale każda kolejna próba wykrzesania dawnej iskry przeważnie kończyła się porażką. Błyszczały takie postacie jak Spider-Man, Shang-Chi, Deadpool i Wolverine, ale gdzieś z tyłu głowy kiełkowała mi myśl, że wraz z „Końcem gry” zniknęła też dusza tego uniwersum i chyba nie da się jej na nowo ożywić."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Gracz Path of Exile 2 poświęcił swoją postać, by pomóc innym. Osiągnięcie maksymalnego poziomu doświadczenia zajęło mu jedynie 92 godziny",
-      "sourceUrl": "https://cdaction.pl/newsy/gracz-path-of-exile-2-poswiecil-swoja-postac-by-pomoc-innym-osiagniecie-maksymalnego-poziomu-doswiadczenia-zajelo-mu-jedynie-92-godziny/",
-      "publishedAt": "2026-12-17T16:00+01:00",
-      "summary": "92 godziny wystarczyły, by osiągnąć maksymalny poziom w Path of Exile 2 i poświęcić postać dla dobra całej społeczności.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Zrzut-ekranu-2026-12-17-o-14.58.30-1260x662.jpg",
-      "articleSlug": "ccaa793c5611",
-      "articleBody": "92 godziny wystarczyły, by osiągnąć maksymalny poziom w Path of Exile 2 i poświęcić postać dla dobra całej społeczności."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "GTA 6 na PC już działa, ale Nexus Mods apeluje do graczy. Jest ważne ostrzeżenie",
-      "sourceUrl": "https://www.ppe.pl/news/436930/gta-6-na-pc-juz-dziala-ale-nexus-mods-apeluje-do-graczy-jest-wazne-ostrzezenie.html",
-      "publishedAt": "2026-12-17T16:00+01:00",
-      "summary": "Nexus Mods uruchomiło dedykowaną stronę dla Grand Theft Auto VI, choć pecetowa wersja wciąż nie ma oficjalnej daty premiery.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/ff0ceac0b791c5a753e4/ff0ceac0b791c5a753e4.webp",
-      "articleSlug": "803baaeb380e",
-      "articleBody": "Nexus Mods uruchomiło dedykowaną stronę dla Grand Theft Auto VI, choć pecetowa wersja wciąż nie ma oficjalnej daty premiery."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Elden Ring Tarnished Edition na Nintendo Switch 2 za 229 zł w RTV Euro AGD",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/elden-ring-tarnished-edition-na-nintendo-switch-2-za-229-zl-w-rtv-euro-agd/",
-      "publishedAt": "2026-12-17T15:59+01:00",
-      "summary": "Premiera Elden Ring: Tarnished Edition na Nintendo Switch 2 odbyła się pod koniec sierpnia. Jeśli jeszcze nie zamówiliście swojej kopii, a macie na nią ochotę, możecie skorzystać z oferty sklepu RTV Euro AGD. Pełne wydanie soulslike od FromSoftware kupicie za 229 zł. Niestety w pudełku czeka na was Game Key Card. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/06/elden-ring-tarnished-edition-miniaturka-224x224.jpg",
-      "articleSlug": "87ed554277ee",
-      "articleBody": "Premiera Elden Ring: Tarnished Edition na Nintendo Switch 2 odbyła się pod koniec sierpnia. Jeśli jeszcze nie zamówiliście swojej kopii, a macie na nią ochotę, możecie skorzystać z oferty sklepu RTV Euro AGD. Pełne wydanie soulslike od FromSoftware kupicie za 229 zł. Niestety w pudełku czeka na was Game Key Card. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Stranger Than Heaven otrzymało demo! Możesz już rozpocząć oczekiwaną przygodę, ale jest jeden ważny haczyk",
-      "sourceUrl": "https://www.ppe.pl/news/436937/stranger-than-heaven-otrzymalo-demo-mozesz-juz-rozpoczac-oczekiwana-przygode-ale-jest-jeden-wazny-haczyk.html",
-      "publishedAt": "2026-12-17T15:41+01:00",
-      "summary": "Gracze czekający na Stranger Than Heaven mogą świętować. Produkcja, na którą czekają nie tylko najbardziej zagorzali fani RGG Studio, jest dostępna do sprawdzenia przed oficjalną premierą.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/e6d61e67191ed6d8da71/e6d61e67191ed6d8da71.png",
-      "articleSlug": "f5083ed657fa",
-      "articleBody": "Gracze czekający na Stranger Than Heaven mogą świętować. Produkcja, na którą czekają nie tylko najbardziej zagorzali fani RGG Studio, jest dostępna do sprawdzenia przed oficjalną premierą."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Szalony spin-off Japanese Drift Master na nowym gameplayu. JDM: Phantom Driver zaoferuje supermoce do walki z demonami",
-      "sourceUrl": "https://cdaction.pl/newsy/szalony-spin-off-japanese-drift-master-na-nowym-gameplayu-jdm-phantom-driver-zaoferuje-supermoce-do-walki-z-demonami/",
-      "publishedAt": "2026-12-17T15:30+01:00",
-      "summary": "Nasze auto będzie mogło używać potężnych obszarówek.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/JDM-Ph4ntom-Driver.jpg",
-      "articleSlug": "5dc7c4dfdf23",
-      "articleBody": "Nasze auto będzie mogło używać potężnych obszarówek."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Unia Europejska karze TikToka na 1 900 000 000 euro za sposób, w jaki zaprojektowano aplikację",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/unia-europejska-karze-tiktoka-na-1-900-000-000-euro-za-sposob-w-j/z33275b",
-      "publishedAt": "2026-12-17T15:06+01:00",
-      "summary": "Komisja Europejska nałożyła na TikToka karę w wysokości 1,91 mld euro. Zdaniem unijnych regulatorów konstrukcja aplikacji sprzyja uzależnieniu użytkowników, w szczególności dzieci.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535215894.jpg",
-      "articleSlug": "2e290bb66d09",
-      "articleBody": "Komisja Europejska nałożyła na TikToka karę w wysokości 1,91 mld euro. Zdaniem unijnych regulatorów konstrukcja aplikacji sprzyja uzależnieniu użytkowników, w szczególności dzieci."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Modder zawstydził Bethesdę i naprawił Oblivion Remastered. Odrobina uporu i AI wystarczyły do rozwiązania problemu z optymalizacją",
-      "sourceUrl": "https://cdaction.pl/newsy/modder-zawstydzil-bethesde-i-naprawil-oblivion-remastered-odrobina-uporu-i-ai-wystarczyly-do-rozwiazania-problemu-z-optymalizacja/",
-      "publishedAt": "2026-12-17T15:00+01:00",
-      "summary": "Ech, kiedy oni w końcu zaczną sami naprawiać te błędy?",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Oblivion-Remastered.jpg",
-      "articleSlug": "c915a6fee7cf",
-      "articleBody": "Ech, kiedy oni w końcu zaczną sami naprawiać te błędy?"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Koreańczycy zmienili zasady gry w branży. Wielki powrót darmowego hitu na sam szczyt",
-      "sourceUrl": "https://www.ppe.pl/news/436913/koreanczycy-zmienili-zasady-gry-w-branzy-wielki-powrot-darmowego-hitu-na-sam-szczyt.html",
-      "publishedAt": "2026-12-17T10:31+01:00",
-      "summary": "AION 2 dopiero się rozkręca i tak naprawdę zaczyna swoją podróż. W grze właśnie pojawił się Sezon 2.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/cb9cba382976a0a22222/cb9cba382976a0a22222.jpg",
-      "articleSlug": "378db65525b0",
-      "articleBody": "AION 2 dopiero się rozkręca i tak naprawdę zaczyna swoją podróż. W grze właśnie pojawił się Sezon 2."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Prezydent Ukrainy dostanie swój film. W roli Wołodymyra Zelensky'ego gwiazda Marvela",
-      "sourceUrl": "https://www.ppe.pl/news/436894/prezydent-ukrainy-dostanie-swoj-film-w-roli-wolodymyra-zelensky-ego-gwiazda-marvela.html",
-      "publishedAt": "2026-12-17T10:22+01:00",
-      "summary": "Sebastian Stan zagra Wołodymyra Zełenskiego w filmie biograficznym o ukraińskim prezydencie, a za kamerą stanie Craig Gillespie, z którym aktor współpracował już wielokrotnie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/94df9e75e4e3b2b0235a/94df9e75e4e3b2b0235a.png",
-      "articleSlug": "38a6ab8cce1d",
-      "articleBody": "Sebastian Stan zagra Wołodymyra Zełenskiego w filmie biograficznym o ukraińskim prezydencie, a za kamerą stanie Craig Gillespie, z którym aktor współpracował już wielokrotnie."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "„Jest miejsce dla Wiedźmina 4 i drugiego Dawnwalkera”. Reżyser Wiedźmina 3 zdradza, jak widzi konkurencję polskich RPG",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/jest-miejsce-dla-wiedzmina-4-i-drugiego-dawnwalkera-rezyser-wiedz/z332743",
-      "publishedAt": "2026-12-17T10:17+01:00",
-      "summary": "Wiedźmin 4 i kontynuacja Blood of the Dawnwalker mogą być inspiracją dla siebie nawzajem i innych RPG.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535199128.jpg",
-      "articleSlug": "a057b331998e",
-      "articleBody": "Wiedźmin 4 i kontynuacja Blood of the Dawnwalker mogą być inspiracją dla siebie nawzajem i innych RPG."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "CD Projekt Red tłumaczy się ze swoich wcześniejszych wyborów. Wiedźmin 4 nareszcie stworzy odpowiednią przestrzeń dla tej postaci",
-      "sourceUrl": "https://cdaction.pl/newsy/cd-projekt-red-tlumaczy-sie-ze-swoich-wczesniejszych-wyborow-wiedzmin-4-nareszcie-stworzy-odpowiednia-przestrzen-dla-tej-postaci/",
-      "publishedAt": "2026-12-17T10:16+01:00",
-      "summary": "To był zbyt duży kaliber, jak na możliwości Dzikiego Gonu.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Projekt-bez-nazwy-2026-12-17T101243.967-1260x709.jpg",
-      "articleSlug": "7b0c730422ec",
-      "articleBody": "To był zbyt duży kaliber, jak na możliwości Dzikiego Gonu."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Pudełkowe Marvel’s Wolverine na PS5 za 177,50 zł na Allegro",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-marvels-wolverine-na-ps5-za-17750-zl-na-allegro/",
-      "publishedAt": "2026-12-17T10:14+01:00",
-      "summary": "Ekskluzywna dla konsoli Sony PlayStation 5 przygodówka akcji na licencji, czyli Marvel’s Wolverine, pojawiła się w rewelacyjnej cenie w serwisie aukcyjnym Allegro. Pudełko z grą studia Insomniac Games, kosztuje 177,50 zł. Z oferty skorzystają tym razem użytkownicy usługi Smart!. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/06/Cena-Marvels-Wolverine-na-PS5-spadla-ponizej-289-zl.-Preorder-dostepny-w-Perfect-Blue_miniaturka-224x224.jpg",
-      "articleSlug": "cc938f7a9c9a",
-      "articleBody": "Ekskluzywna dla konsoli Sony PlayStation 5 przygodówka akcji na licencji, czyli Marvel’s Wolverine, pojawiła się w rewelacyjnej cenie w serwisie aukcyjnym Allegro. Pudełko z grą studia Insomniac Games, kosztuje 177,50 zł. Z oferty skorzystają tym razem użytkownicy usługi Smart!. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Dziś na Netflix obejrzysz zwieńczenie jednej z największych kinowych serii akcji. 169 minut adrenaliny polecane przez prawie 90% widzów",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/dzis-na-netflix-obejrzysz-zwienczenie-jednej-z-najwiekszych-kinow/z03273a",
-      "publishedAt": "2026-12-17T10:10+01:00",
-      "summary": "Jeśli w ubiegłym roku przegapiliście w kinach ósmą część przebojowej serii akcji z Tomem Cruise&apos;em, już teraz możecie nadrobić zaległości, zaglądając na Netflixa. W ofercie serwisu znalazło się Mission: Impossible – The Final Reckoning.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535194330.jpg",
-      "articleSlug": "8774bd3c991c",
-      "articleBody": "Jeśli w ubiegłym roku przegapiliście w kinach ósmą część przebojowej serii akcji z Tomem Cruise&apos;em, już teraz możecie nadrobić zaległości, zaglądając na Netflixa. W ofercie serwisu znalazło się Mission: Impossible – The Final Reckoning."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Świąteczny maraton z NVIDIA RTX i Media Expert. Gry i technologie, które zdefiniowały ten rok",
-      "sourceUrl": "https://lowcygier.pl/publicystyka/swiateczny-maraton-z-nvidia-rtx-i-media-expert-gry-i-technologie-ktore-zdefiniowaly-ten-rok/",
-      "publishedAt": "2026-12-17T10:00+01:00",
-      "summary": "Przerwa świąteczno-noworoczna to dla wielu graczy jeden z niewielu momentów w roku, kiedy mogą na spokojnie usiąść przed ekranem i nadrobić zaległości. A trzeba przyznać, że w 2026 roku było w czym wybierać. Minione miesiące zapisały się w historii gamingu nie tylko głośnymi premierami, ale też za sprawą kolejnego wielkiego skoku technologicznego w dziedzinie generowania i wyświetlania grafiki. Wszystkie opisane poniżej produkcje uruchomicie na laptopach i komputerach dostępnych w ofercie sklepu Media Expert. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/GeForce-RTX-gry-Media-Expert-logo-224x224.jpg",
-      "articleSlug": "3dfde2d22f8c",
-      "articleBody": "Przerwa świąteczno-noworoczna to dla wielu graczy jeden z niewielu momentów w roku, kiedy mogą na spokojnie usiąść przed ekranem i nadrobić zaległości. A trzeba przyznać, że w 2026 roku było w czym wybierać. Minione miesiące zapisały się w historii gamingu nie tylko głośnymi premierami, ale też za sprawą kolejnego wielkiego skoku technologicznego w dziedzinie generowania i wyświetlania grafiki. Wszystkie opisane poniżej produkcje uruchomicie na laptopach i komputerach dostępnych w ofercie sklepu Media Expert. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Beta No Rest for the Wicked przedłużona, zanim ruszyła. Godzina startu w Polsce i co trzeba wiedzieć",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/otwarta-beta-no-rest-for-the-wicked-przedluzona-jeszcze-zanim-rus/z132741",
-      "publishedAt": "2026-12-17T09:55+01:00",
-      "summary": "Moon Studios dorzuciło tydzień do otwartej bety No Rest for the Wicked, zanim ta w ogóle wystartowała. Od dziś posiadacze gry na Steamie sprawdzą nowy system rozwoju postaci: bez atrybutów, za to z 24 klasami.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535197893.jpg",
-      "articleSlug": "612eb302371b",
-      "articleBody": "Moon Studios dorzuciło tydzień do otwartej bety No Rest for the Wicked, zanim ta w ogóle wystartowała. Od dziś posiadacze gry na Steamie sprawdzą nowy system rozwoju postaci: bez atrybutów, za to z 24 klasami."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Następca Mass Effecta z sukcesem pomimo słabego demka. Twórcy reagują i ratują grę",
-      "sourceUrl": "https://www.ppe.pl/news/436893/nastepca-mass-effecta-z-sukcesem-pomimo-slabego-demka-tworcy-reaguja-i-ratuja-gre.html",
-      "publishedAt": "2026-12-17T09:55+01:00",
-      "summary": "Twórcy EXODUS ze studia Archetype Entertainment podziękowali graczom za przekroczenie miliona dodań do listy życzeń oraz ponad 650 tysięcy pobrań darmowego dema, które wpadło tuż po gali The Game Awards.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/ae76182a6adeb4600e44/ae76182a6adeb4600e44.jpg",
-      "articleSlug": "b601d104757e",
-      "articleBody": "Twórcy EXODUS ze studia Archetype Entertainment podziękowali graczom za przekroczenie miliona dodań do listy życzeń oraz ponad 650 tysięcy pobrań darmowego dema, które wpadło tuż po gali The Game Awards."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Na ten gameplay czekały miliony graczy. Kontynuacja króla survivalu zachwyca realizmem i grafiką",
-      "sourceUrl": "https://www.ppe.pl/news/436897/na-ten-gameplay-czekaly-miliony-graczy-kontynuacja-krola-survivalu-zachwyca-realizmem-i-grafika.html",
-      "publishedAt": "2026-12-17T09:53+01:00",
-      "summary": "Król gier survivalowych powraca. BlackFrost: The Long Dark 2 szykuje się do premiery.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/3e03227ac77ec4f31ab7/3e03227ac77ec4f31ab7.jpg",
-      "articleSlug": "883624033acb",
-      "articleBody": "Król gier survivalowych powraca. BlackFrost: The Long Dark 2 szykuje się do premiery."
     }
   ],
   "indie": [
@@ -422,7 +422,7 @@
       "note": "Rockstar potwierdza premierę 19 listopada na PS5 i Xbox Series X|S. Akcja przenosi serię do fikcyjnego stanu Leonida.",
       "sourceUrl": "https://www.rockstargames.com/VI",
       "summary": "Vice City, USA. Jason and Lucia have always known the deck is stacked against them. But when an easy score goes wrong, they find themselves on the darkest side of the sunniest place in America, in the middle of a criminal conspiracy stretching across the state of Leonida — forced to rely on each other more than ever if they want to make it out alive.",
-      "imageUrl": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT"
+      "imageUrl": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz"
     },
     {
       "date": "2026-11-24",
@@ -529,5 +529,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "0ccb8235cefc90c09fb5d5a6051116df54b26acfa1040b7263bb22e5d9f0a924"
+  "editorialHash": "9dee4c1dc9e029d35cee62420cfddd8621d941b618dc087fdeb1ac54558f2c86"
 }
