@@ -1,18 +1,161 @@
 {
   "status": "rss-only",
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T19:37+01:00",
+  "updatedAt": "2026-12-18T23:37+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Minęły 2 lata, a znakomita kosmiczna strzelanka wciąż rośnie w siłę. Do Space Marine 2 zmierza sporo nowości, w tym klasa postaci",
-    "summary": "Prace nad kolejnymi aktualizacjami z nową zawartością do Warhammer 40,000: Space Marine 2 trwają. Studio Saber Interactive podsumowuje miniony rok.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/minely-2-lata-a-znakomita-kosmiczna-strzelanka-wciaz-rosnie-w-sil/z53278a",
-    "articleSlug": "8f48f068fd1d",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/535317505.jpg"
+    "title": "Dziś Epic Games Store przygotował coś dla miłośników gotowania. Kolejna darmowa gra do odebrania",
+    "summary": "Epic Games Store oferuje kolejną grę za darmo.",
+    "sourceUrl": "https://cdaction.pl/newsy/dzis-epic-games-store-przygotowal-cos-dla-milosnikow-gotowania-kolejna-darmowa-gra-do-odebrania/",
+    "articleSlug": "91dbf1595051",
+    "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/epic-games-store-4503.jpg"
   },
   "news": [
+    {
+      "sourceName": "CD-Action",
+      "title": "Dziś Epic Games Store przygotował coś dla miłośników gotowania. Kolejna darmowa gra do odebrania",
+      "sourceUrl": "https://cdaction.pl/newsy/dzis-epic-games-store-przygotowal-cos-dla-milosnikow-gotowania-kolejna-darmowa-gra-do-odebrania/",
+      "publishedAt": "2026-12-18T23:01+01:00",
+      "summary": "Epic Games Store oferuje kolejną grę za darmo.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/epic-games-store-4503.jpg",
+      "articleSlug": "91dbf1595051",
+      "articleBody": "Epic Games Store oferuje kolejną grę za darmo."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Promocja na MOUSE: P.I. For Hire w Amazon PL. Pudełko na Nintendo Switch 2 za 139,99 zł!",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/promocja-na-mouse-p-i-for-hire-w-amazon-pl-pudelko-na-nintendo-switch-2-za-13999-zl/",
+      "publishedAt": "2026-12-18T22:54+01:00",
+      "summary": "Łowcy, w ofercie polskiego oddziału sklepu Amazon pojawiła się promocja na MOUSE: P.I. For Hire w wersji na konsolę Nintendo Switch 2. Pudełkowe wydanie produkcji polskiego studia Fumi Games dostępne jest za 139,99 zł. Warto podkreślić, że fizyczna edycja wydana została w postaci standardowego kartridżu, więc na nośniku znajdziecie pełną wersję gry! Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Promocja-na-MOUSE_-P.I.-For-Hire-w-Amazon-PL.-Pudelko-na-Nintendo-Switch-2-za-13999-zl_minaturka-224x224.jpg",
+      "articleSlug": "f34e451996ee",
+      "articleBody": "Łowcy, w ofercie polskiego oddziału sklepu Amazon pojawiła się promocja na MOUSE: P.I. For Hire w wersji na konsolę Nintendo Switch 2. Pudełkowe wydanie produkcji polskiego studia Fumi Games dostępne jest za 139,99 zł. Warto podkreślić, że fizyczna edycja wydana została w postaci standardowego kartridżu, więc na nośniku znajdziecie pełną wersję gry! Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Call of Duty: Modern Warfare 4 do sprawdzenia ZA DARMO! Specjalna promocja",
+      "sourceUrl": "https://www.ppe.pl/news/437045/call-of-duty-modern-warfare-4-do-sprawdzenia-za-darmo-specjalna-promocja.html",
+      "publishedAt": "2026-12-18T22:45+01:00",
+      "summary": "Activision przygotowało świetną niespodziankę dla fanów strzelanek, którzy nie zdecydowali się jeszcze na zakup najnowszego Call of Duty. Z okazji świątecznego okresu wydawca udostępnił Call of Duty: Modern Warfare 4 w ramach darmowego okresu...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/44a91ba60a4d29db9ce1/44a91ba60a4d29db9ce1.jpg",
+      "articleSlug": "e17408d3c7ca",
+      "articleBody": "Activision przygotowało świetną niespodziankę dla fanów strzelanek, którzy nie zdecydowali się jeszcze na zakup najnowszego Call of Duty. Z okazji świątecznego okresu wydawca udostępnił Call of Duty: Modern Warfare 4 w ramach darmowego okresu..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Silver Palace - recenzja gry. Z dużej chmury mały deszcz",
+      "sourceUrl": "https://www.ppe.pl/recenzje/437046/silver-palace-recenzja-gry-z-duzej-chmury-maly-deszcz.html",
+      "publishedAt": "2026-12-18T22:30+01:00",
+      "summary": "Podczas prezentacji w zeszłym roku Silver Palace, gra F2P od młodego chińskiego teamu Silver Studio, będąca RPG-em akcji w konwencji anime, wzbudziła furorę i wręcz niedowierzanie. Tytuł tworzony pierwotnie raczej z myślą o platformach mobiln...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/5491998412d4dc24ade5/5491998412d4dc24ade5.jpg",
+      "articleSlug": "dd1ed5db58cd",
+      "articleBody": "Podczas prezentacji w zeszłym roku Silver Palace, gra F2P od młodego chińskiego teamu Silver Studio, będąca RPG-em akcji w konwencji anime, wzbudziła furorę i wręcz niedowierzanie. Tytuł tworzony pierwotnie raczej z myślą o platformach mobiln..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Zagraj w Palworld za darmo na konsolach Xbox. Aż 13 nowych gier w usłudze Free Play Days!",
+      "sourceUrl": "https://lowcygier.pl/darmowe/zagraj-w-palworld-za-darmo-na-konsolach-xbox-az-13-nowych-gier-w-usludze-free-play-days/",
+      "publishedAt": "2026-12-18T22:29+01:00",
+      "summary": "W ramach kolejnej w tym miesiącu odsłonie Xbox Free Play Days, posiadacze konsol Microsoftu mogą przetestować aż trzynaście nowych produkcji na Xbox One i Xbox Series X|S. Przez najbliższy weekend możecie ograć m.in.: Bloodstained: Ritual of the Night, Call of Duty: Modern Warfare 4 czy też Palworld za darmo. Oferta promocyjna obowiązuje do 20 grudnia, do godziny 8:59. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Zagraj-w-Palworld-za-darmo-na-konsolach-Xbox.-Az-13-nowych-gier-w-usludze-Free-Play-Days_miniaturka-224x224.jpg",
+      "articleSlug": "519d37a46740",
+      "articleBody": "W ramach kolejnej w tym miesiącu odsłonie Xbox Free Play Days, posiadacze konsol Microsoftu mogą przetestować aż trzynaście nowych produkcji na Xbox One i Xbox Series X|S. Przez najbliższy weekend możecie ograć m.in.: Bloodstained: Ritual of the Night, Call of Duty: Modern Warfare 4 czy też Palworld za darmo. Oferta promocyjna obowiązuje do 20 grudnia, do godziny 8:59. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Wiedźmin 4 z zupełnie nowymi potworami! CD Projekt RED chce odmienić polowanie na bestie",
+      "sourceUrl": "https://www.ppe.pl/news/437044/wiedzmin-4-z-zupelnie-nowymi-potworami-cd-projekt-red-chce-odmienic-polowanie-na-bestie.html",
+      "publishedAt": "2026-12-18T22:12+01:00",
+      "summary": "Wiedźmin 4 będzie znacznie większym krokiem naprzód, niż mogłoby się wydawać, a CD Projekt RED nie zamierza ograniczać zmian wyłącznie do nowej bohaterki czy bardziej zaawansowanej oprawy graficznej. Polskie studio chce przebudować jeden z n...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/bf6d77596a2ba93d7e0f/bf6d77596a2ba93d7e0f.jpg",
+      "articleSlug": "aa9a3c4ff6e5",
+      "articleBody": "Wiedźmin 4 będzie znacznie większym krokiem naprzód, niż mogłoby się wydawać, a CD Projekt RED nie zamierza ograniczać zmian wyłącznie do nowej bohaterki czy bardziej zaawansowanej oprawy graficznej. Polskie studio chce przebudować jeden z n..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Zestaw idealny dla posiadaczy Steam Decka. Little Rocket Lab + 6 gier PC za 62 zł w Humble Bundle!",
+      "sourceUrl": "https://lowcygier.pl/bundle/zestaw-idealny-dla-posiadaczy-steam-decka-little-rocket-lab-6-gier-pc-za-62-zl-w-humble-bundle/",
+      "publishedAt": "2026-12-18T21:48+01:00",
+      "summary": "Łowcy, na miłe rozpoczęcie weekendu zespół Humble Bundle przygotował świetny zestaw dla posiadaczy Steam Decka i innych urządzeń przenośnych, a w szczególności dla fanów automatyzacji. W ramach pakietu Humble Handheld Verified Collection Bundle możecie otrzymać 7 tytułów na Steam. Całość oferowana jest w dwóch progach cenowych, a droższy z nich może być Wasz za nieco ponad 62 zł! Daje nam to doskonały przelicznik ok. 8,86 zł za jedną grę PC! Samo Little Rocket Lab dostępne jest aktualnie w historycznie najniższej cenie na Steam za 47,99 zł! Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Zestaw-idealny-dla-posiadaczy-Steam-Decka.-Little-Rocket-Lab-6-gier-PC-za-62-zl-w-Humble-Bundle_miniaturka-224x224.jpg",
+      "articleSlug": "2c3e8f3cbac9",
+      "articleBody": "Łowcy, na miłe rozpoczęcie weekendu zespół Humble Bundle przygotował świetny zestaw dla posiadaczy Steam Decka i innych urządzeń przenośnych, a w szczególności dla fanów automatyzacji. W ramach pakietu Humble Handheld Verified Collection Bundle możecie otrzymać 7 tytułów na Steam. Całość oferowana jest w dwóch progach cenowych, a droższy z nich może być Wasz za nieco ponad 62 zł! Daje nam to doskonały przelicznik ok. 8,86 zł za jedną grę PC! Samo Little Rocket Lab dostępne jest aktualnie w historycznie najniższej cenie na Steam za 47,99 zł! Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Świąteczna promocja na gry na Nintendo Switcha 2 i Switcha 1. Wielkie HITY w znakomitych cenach",
+      "sourceUrl": "https://www.ppe.pl/news/437042/swiateczna-promocja-na-gry-na-nintendo-switcha-2-i-switcha-1-wielkie-hity-w-znakomitych-cenach.html",
+      "publishedAt": "2026-12-18T21:39+01:00",
+      "summary": "Nintendo przygotowało wielką świąteczną wyprzedaż w eShopie. Gracze korzystający z Nintendo Switch 2 i pierwszego Switcha mogą sięgnąć po wiele świetnych produkcji w znacznie niższych cenach.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/bb6748ece3ef0de55e64/bb6748ece3ef0de55e64.jpg",
+      "articleSlug": "5475305faa2b",
+      "articleBody": "Nintendo przygotowało wielką świąteczną wyprzedaż w eShopie. Gracze korzystający z Nintendo Switch 2 i pierwszego Switcha mogą sięgnąć po wiele świetnych produkcji w znacznie niższych cenach."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "TOP 5 gier z najładniejszą grafiką w 2026 roku",
+      "sourceUrl": "https://www.ppe.pl/publicystyka/437004/top-5-gier-z-najladniejsza-grafika-w-2026-roku.html",
+      "publishedAt": "2026-12-18T21:30+01:00",
+      "summary": "Pierwsze Gears of War skończyło w tym roku dwadzieścia lat. W 2006 roku wystarczyło spojrzeć na Marcusa, jego pancerz i zniszczone ulice Sery, żeby zrozumieć powód zakupu Xboxa 360. Dzisiaj ta seria znowu znajduje się w graficznej czołówce, a...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/289f9047865c5aa98e89/289f9047865c5aa98e89.png",
+      "articleSlug": "466c3b3fea57",
+      "articleBody": "Pierwsze Gears of War skończyło w tym roku dwadzieścia lat. W 2006 roku wystarczyło spojrzeć na Marcusa, jego pancerz i zniszczone ulice Sery, żeby zrozumieć powód zakupu Xboxa 360. Dzisiaj ta seria znowu znajduje się w graficznej czołówce, a..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Weekendowe Łowy: JEDNA DARMOWA GRA CODZIENNIE, Gothic Remake z milionem kopii!",
+      "sourceUrl": "https://lowcygier.pl/filmy/weekendowe-lowy-jedna-darmowa-gra-codziennie-gothic-remake-z-milionem-kopii/",
+      "publishedAt": "2026-12-18T20:22+01:00",
+      "summary": "Łowcy, przed Wami przedostatnie w tym miesiącu podsumowanie minionego tygodnia z serii Weekendowe Łowy. Filmowe zestawienie, pozwalające zobaczyć w pigułce najciekawsze okazje ostatnich siedmiu dni, pojawiło się właśnie na platformie YouTube. W naszym materiale zobaczycie najgorętsze promocje, zbliżające się premiery, najciekawsze zestawy z tanimi grami Steam oraz ciekawą informacje dla fanów Gothic Remake . Znajdziecie w nim także omówienie wszystkich dostępnych aktualnie darmówek, czyli najbardziej popularny segment naszych poprzednich filmów. Życzymy udanego weekendu! 🙂 Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Weekendowe-Lowy_-JEDNA-DARMOWA-GRA-CODZIENNIE-Gothic-Remake-z-milionem-kopii_miniaturka-224x224.jpg",
+      "articleSlug": "2d905732997d",
+      "articleBody": "Łowcy, przed Wami przedostatnie w tym miesiącu podsumowanie minionego tygodnia z serii Weekendowe Łowy. Filmowe zestawienie, pozwalające zobaczyć w pigułce najciekawsze okazje ostatnich siedmiu dni, pojawiło się właśnie na platformie YouTube. W naszym materiale zobaczycie najgorętsze promocje, zbliżające się premiery, najciekawsze zestawy z tanimi grami Steam oraz ciekawą informacje dla fanów Gothic Remake . Znajdziecie w nim także omówienie wszystkich dostępnych aktualnie darmówek, czyli najbardziej popularny segment naszych poprzednich filmów. Życzymy udanego weekendu! 🙂 Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Gra za darmo na GOG. To wysoko oceniana strategia fantasy z elementami RPG",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/gra-za-darmo-na-gog-to-wysoko-oceniana-strategia-fantasy-z-elemen/z63278b",
+      "publishedAt": "2026-12-18T20:16+01:00",
+      "summary": "W ramach zimowej wyprzedaży polski serwis GOG.com udostępnia użytkownikom grę za darmo. Na odebranie kolorowego RTS-a Circle Empires jest niewiele czasu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535320812.jpg",
+      "articleSlug": "412db5dc9214",
+      "articleBody": "W ramach zimowej wyprzedaży polski serwis GOG.com udostępnia użytkownikom grę za darmo. Na odebranie kolorowego RTS-a Circle Empires jest niewiele czasu."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Odbierz dodatek do Hitman World of Assassination za darmo na Steam. Czy Sean Bean znów zginie?",
+      "sourceUrl": "https://lowcygier.pl/darmowe/odbierz-dodatek-do-hitman-world-of-assassination-za-darmo-na-steam-czy-sean-bean-znow-zginie/",
+      "publishedAt": "2026-12-18T19:47+01:00",
+      "summary": "Łowcy, w ramach świątecznego prezentu, studio IO Interactive postanowiło rozdać dodatek do gry Hitman World of Assassination za darmo. Wszyscy posiadacze podstawowego wydania produkcji mogą odebrać zestaw The Undying Pack zupełnie bezpłatnie. Rozszerzenie to po raz kolejny przywraca do żywych byłego agenta MI6, który był naszym nieuchwytnym celem w poprzedniej odsłonie. W postać Marka Faby wciela się aktor Sean Bean, więc cały tytuł „Nieśmiertelny” stanowi tutaj dodatkowe, ironiczne nawiązanie do internetowych żartów, które trafnie punktują, że grani przez niego bohaterowie wyjątkowo często giną na ekranie. Czas na przypisanie DLC do swojego konta macie do 19 grudnia, do godziny 19:00. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Odbierz-dodatek-do-Hitman-World-of-Assassination-za-darmo-na-Steam.-Czy-Sean-Bean-znow-zginie__minaturka-scaled-e1797619686236-224x224.jpg",
+      "articleSlug": "8eb2a971d9ee",
+      "articleBody": "Łowcy, w ramach świątecznego prezentu, studio IO Interactive postanowiło rozdać dodatek do gry Hitman World of Assassination za darmo. Wszyscy posiadacze podstawowego wydania produkcji mogą odebrać zestaw The Undying Pack zupełnie bezpłatnie. Rozszerzenie to po raz kolejny przywraca do żywych byłego agenta MI6, który był naszym nieuchwytnym celem w poprzedniej odsłonie. W postać Marka Faby wciela się aktor Sean Bean, więc cały tytuł „Nieśmiertelny” stanowi tutaj dodatkowe, ironiczne nawiązanie do internetowych żartów, które trafnie punktują, że grani przez niego bohaterowie wyjątkowo często giną na ekranie. Czas na przypisanie DLC do swojego konta macie do 19 grudnia, do godziny 19:00. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Lies of P 2 „po cichu” ujawniło swoją prawdziwą tożsamość. Tytuł gry potwierdza inspiracje kultowym dziełem z XIX wieku [Aktualizacja]",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/lies-of-p-2-po-cichu-ujawnilo-swoja-prawdziwa-tozsamosc-tytul-gry/z731b98",
+      "publishedAt": "2026-12-18T19:38+01:00",
+      "summary": "Firma Neowiz chce zarejestrować znak towarowy, który prawdopodobnie jest tytułem sequela hitowego soulslike’a Lies of P.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/527107107.jpg",
+      "articleSlug": "0d209760f165",
+      "articleBody": "Firma Neowiz chce zarejestrować znak towarowy, który prawdopodobnie jest tytułem sequela hitowego soulslike’a Lies of P."
+    },
     {
       "sourceName": "GRY-Online",
       "title": "Minęły 2 lata, a znakomita kosmiczna strzelanka wciąż rośnie w siłę. Do Space Marine 2 zmierza sporo nowości, w tym klasa postaci",
@@ -199,149 +342,6 @@
       "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/the-long-dark-2-1260x709.jpg",
       "articleSlug": "5e1c45d86195",
       "articleBody": "Stylizowana grafika, realistyczne mechaniki."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Co pięć minut wpadałem pod mapę, ale bawiłem się świetnie. Zagrałem w Clutch i mam obawy o jego stan techniczny",
-      "sourceUrl": "https://cdaction.pl/juz-gralismy/co-piec-minut-wpadalem-pod-mape-ale-bawilem-sie-swietnie-zagralem-w-clutch-i-mam-obawy-o-jego-stan-techniczny/",
-      "publishedAt": "2026-12-18T16:13+01:00",
-      "summary": "Czy twórcy Forzy Horizon są w stanie stworzyć konkurencję dla własnej serii? Sprawdziłem to podczas przedpremierowego pokazu Clutch w Londynie, gdzie spędziłem z grą około sześciu godzin. Choć potencjał jest duży, a model jazdy może pozytywnie zaskoczyć, to na tym etapie mocno mnie niepokoi stan techniczny.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Clutch-Key-Art_No-Logo-1260x712.png",
-      "articleSlug": "cfa5094b17cb",
-      "articleBody": "Czy twórcy Forzy Horizon są w stanie stworzyć konkurencję dla własnej serii? Sprawdziłem to podczas przedpremierowego pokazu Clutch w Londynie, gdzie spędziłem z grą około sześciu godzin. Choć potencjał jest duży, a model jazdy może pozytywnie zaskoczyć, to na tym etapie mocno mnie niepokoi stan techniczny."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Gothic 3 Classic z kolejnymi poprawkami. Nowy hotfix usuwa absurdalne błędy i crashe",
-      "sourceUrl": "https://cdaction.pl/newsy/gothic-3-classic-z-kolejnymi-poprawkami-nowy-hotfix-usuwa-absurdalne-bledy-i-crashe/",
-      "publishedAt": "2026-12-18T15:45+01:00",
-      "summary": "Poprawkom nie ma końca.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Gothic-3.jpg",
-      "articleSlug": "adb13fe2f016",
-      "articleBody": "Poprawkom nie ma końca."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "IEM Kraków 2027 z wielką zmianą. Scena 360° w samym sercu Tauron Areny Kraków",
-      "sourceUrl": "https://cdaction.pl/newsy/iem-krakow-2027-z-wielka-zmiana-scena-360-w-samym-sercu-tauron-areny-krakow/",
-      "publishedAt": "2026-12-18T15:19+01:00",
-      "summary": "Po rekordowej pierwszej edycji w Krakowie Intel® Extreme Masters powraca z nową aranżacją areny i czterema dniami rywalizacji przed publicznością.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/iem-2026-2027-1260x840.jpg",
-      "articleSlug": "ff2f518ebcb8",
-      "articleBody": "Po rekordowej pierwszej edycji w Krakowie Intel® Extreme Masters powraca z nową aranżacją areny i czterema dniami rywalizacji przed publicznością."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Poznaliśmy tytuł nowej gry twórców Clair Obscur: Expedition 33? Fani dopatrują się ukrytych poszlak na gali The Game Awards",
-      "sourceUrl": "https://cdaction.pl/newsy/poznalismy-tytul-nowej-gry-tworcow-clair-obscur-expedition-33-fani-dopatruja-sie-ukrytych-poszlak-na-gali-the-game-awards/",
-      "publishedAt": "2026-12-18T14:30+01:00",
-      "summary": "Czyżby… Clair Obscur: Midnight?",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Clair-Obscur.jpg",
-      "articleSlug": "a88f964f13bc",
-      "articleBody": "Czyżby… Clair Obscur: Midnight?"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "5 gier, które łatwo przeoczyć na Steamie, a szkoda. Jedna z nich okazała się moim największym odkryciem 2026 roku - Cyfrowe Podziemia Drenza",
-      "sourceUrl": "https://www.gry-online.pl/opinie/5-niedrogich-perelek-na-swiateczna-wyprzedaz-steam-wsrod-nich-moj/z849f5",
-      "publishedAt": "2026-12-18T14:25+01:00",
-      "summary": "Ten rok był pełen wielkich premier, ale to niepozorna produkcja za 80 zł okazała się moją grą roku. O niej i czterech innych niesłusznie przeoczonych tytułach przeczytacie w grudniowych Cyfrowych Podziemiach!",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535299020.jpg",
-      "articleSlug": "ada060b94f95",
-      "articleBody": "Ten rok był pełen wielkich premier, ale to niepozorna produkcja za 80 zł okazała się moją grą roku. O niej i czterech innych niesłusznie przeoczonych tytułach przeczytacie w grudniowych Cyfrowych Podziemiach!"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Po latach wciskania AI do każdej aplikacji pojawia się odwrotny trend. Photoshop pozwala wyłączyć wszystkie funkcje generatywnej sztucznej inteligencji",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/po-latach-wciskania-ai-do-kazdej-aplikacji-pojawia-sie-odwrotny-t/z632782",
-      "publishedAt": "2026-12-18T14:24+01:00",
-      "summary": "Branża technologiczna zaczyna w ostrożniejszy sposób implementować narzędzia AI do swoich aplikacji. To, co niedawno było obowiązkowe, teraz staje się opcjonalne.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535299863.jpg",
-      "articleSlug": "c111b0d65ea5",
-      "articleBody": "Branża technologiczna zaczyna w ostrożniejszy sposób implementować narzędzia AI do swoich aplikacji. To, co niedawno było obowiązkowe, teraz staje się opcjonalne."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "LEGO Classic Magiczny zestaw z przezroczystymi klockami za 66,49 zł na Allegro",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-classic-magiczny-zestaw-z-przezroczystymi-klockami-za-6649-zl-na-allegro/",
-      "publishedAt": "2026-12-18T14:22+01:00",
-      "summary": "Pudełko LEGO Classic Magiczny zestaw z przezroczystymi klockami, w którym znajdziecie 340 elementów, możliwe jest do kupienia taniej poprzez serwis Allegro. Kosztujący aktualnie 66,49 zł set, pozwoli Wam skonstruować serce, jednorożca, statek kosmiczny, narwala, a nawet smoka. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/10/lego-classic-magiczny-zestaw-z-przezroczystymi-klockami-2b-224x224.jpg",
-      "articleSlug": "77290ab2bed9",
-      "articleBody": "Pudełko LEGO Classic Magiczny zestaw z przezroczystymi klockami, w którym znajdziecie 340 elementów, możliwe jest do kupienia taniej poprzez serwis Allegro. Kosztujący aktualnie 66,49 zł set, pozwoli Wam skonstruować serce, jednorożca, statek kosmiczny, narwala, a nawet smoka. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Epic Games zwraca pieniądze! Gracze dostaną też darmową kopię gry",
-      "sourceUrl": "https://www.ppe.pl/news/437012/epic-games-zwraca-pieniadze-gracze-dostana-tez-darmowa-kopie-gry.html",
-      "publishedAt": "2026-12-18T14:21+01:00",
-      "summary": "Epic Games zaliczyło wpadkę z promocją Palworld. Produkcja zniknęła ze sklepu Epic Games Store po tym, jak firma nie dostarczyła obiecanych przedmiotów kosmetycznych do Fortnite.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/76e06389ec565af214ca/76e06389ec565af214ca.png",
-      "articleSlug": "1842c09c755e",
-      "articleBody": "Epic Games zaliczyło wpadkę z promocją Palworld. Produkcja zniknęła ze sklepu Epic Games Store po tym, jak firma nie dostarczyła obiecanych przedmiotów kosmetycznych do Fortnite."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "„Nie miałbym nic przeciwko temu, gdyby wszystkie odeszły.” Słowa Masayoshiego Yokoyamy o kobiecych fankach Yakuzy wywołały burzę w społeczności",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/nie-mialbym-nic-przeciwko-temu-gdyby-wszystkie-odeszly-slowa-masa/z532781",
-      "publishedAt": "2026-12-18T14:15+01:00",
-      "summary": "Ostatnia wypowiedź szefa RGG Studio może negatywnie wpłynąć na odbiór serii, a powodem wcale nie jest błąd w jej tłumaczeniu. Fani zastanawiają się, dlaczego on w ogóle to powiedział.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535298924.jpg",
-      "articleSlug": "1ba1cbf3ee43",
-      "articleBody": "Ostatnia wypowiedź szefa RGG Studio może negatywnie wpłynąć na odbiór serii, a powodem wcale nie jest błąd w jej tłumaczeniu. Fani zastanawiają się, dlaczego on w ogóle to powiedział."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Persona 3 Reload nadal sprzedaje się jak świeże bułeczki. W pół roku gra znalazła milion nowych fanów",
-      "sourceUrl": "https://www.ppe.pl/news/437018/persona-3-reload-nadal-sprzedaje-sie-jak-swieze-buleczki-w-pol-roku-gra-znalazla-milion-nowych-fanow.html",
-      "publishedAt": "2026-12-18T14:11+01:00",
-      "summary": "Atlus wciąż trzyma nerwy graczy na wodzy i nadal niezbyt chętnie dzieli się szczegółami na temat następnej Persony. Fani znaleźli jednak możliwość umilenia sobie czasu oczekiwania.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/a562c1518801e4c692ff/a562c1518801e4c692ff.jpg",
-      "articleSlug": "90d46493b628",
-      "articleBody": "Atlus wciąż trzyma nerwy graczy na wodzy i nadal niezbyt chętnie dzieli się szczegółami na temat następnej Persony. Fani znaleźli jednak możliwość umilenia sobie czasu oczekiwania."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Dziś na Netflixa trafiła kultowa seria science fiction. Do obejrzenia są aż 4 filmy",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/dzis-na-netflixa-trafila-kultowa-seria-science-fiction-do-obejrze/z532772",
-      "publishedAt": "2026-12-18T14:02+01:00",
-      "summary": "Fani przebojowej serii anime z gatunku science fiction mogą dziś zajrzeć na Netfliksa – gigant streamingu dodał do swojej oferty aż cztery nowe filmy.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535285996.jpg",
-      "articleSlug": "eb5610678200",
-      "articleBody": "Fani przebojowej serii anime z gatunku science fiction mogą dziś zajrzeć na Netfliksa – gigant streamingu dodał do swojej oferty aż cztery nowe filmy."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Steam znów rozdaje gry! Tym razem można zgarnąć aż pięć produkcji",
-      "sourceUrl": "https://www.ppe.pl/news/437013/steam-znow-rozdaje-gry-tym-razem-mozna-zgarnac-az-piec-produkcji.html",
-      "publishedAt": "2026-12-18T14:01+01:00",
-      "summary": "Na Steamie pojawiło się pięć kolejnych darmowych gier. Wszystkie przeszły na model free-to-play, więc można je dodać do swojej biblioteki bez płacenia.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/a18e8fce80201c4ccc3b/a18e8fce80201c4ccc3b.jpg",
-      "articleSlug": "de5275724fed",
-      "articleBody": "Na Steamie pojawiło się pięć kolejnych darmowych gier. Wszystkie przeszły na model free-to-play, więc można je dodać do swojej biblioteki bez płacenia."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Mocna zima na Crunchyroll! „Sekiro: No Defeat” i „Shangri-La Frontier” z polskim lektorem i ponad 40 nowych anime",
-      "sourceUrl": "https://cdaction.pl/kultura/mocna-zima-na-crunchyroll-sekiro-no-defeat-i-shangri-la-frontier-z-polskim-lektorem-i-ponad-40-nowych-anime/",
-      "publishedAt": "2026-12-18T14:00+01:00",
-      "summary": "Nareszcie coś dla fanów anime.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Sekiro.jpg",
-      "articleSlug": "cc932b20d2c3",
-      "articleBody": "Nareszcie coś dla fanów anime."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -529,5 +529,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "9dee4c1dc9e029d35cee62420cfddd8621d941b618dc087fdeb1ac54558f2c86"
+  "editorialHash": "516880536a116e1875a0f3a6ce0388dfa9641cf114b2a90d1f35a4e1de93c98c"
 }
