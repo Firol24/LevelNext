@@ -1,18 +1,73 @@
 {
   "status": "rss-only",
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T01:12+01:00",
+  "updatedAt": "2026-12-18T07:12+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
-    "category": "PROMOCJE",
-    "title": "Wyprzedaż Christmas Sale w Loaded. Gra Ratchet & Clank: Rift Apart (klucz Steam) za 67,99 zł!",
-    "summary": "Łowcy, do zimowego szaleństwa związanego z promocjami dołączył cyfrowy sklep Loaded. W ramach wyprzedaży Christmas Sale w ofercie pojawiło się wiele ciekawych okazji na tanie gry PC. Na szczególne wyróżnienie zasługują tutaj dwie produkcje ściśle związane z markami Sony, gdzie ekskluzywna wcześniej dla konsoli PlayStation 5 gra Ratchet & Clank: Rift Apart w postaci klucza Steam może być Wasza za jedyne 67,99 zł! Czytaj więcej »",
-    "sourceUrl": "https://lowcygier.pl/keyshopy/wyprzedaz-christmas-sale-w-loaded-gra-ratchet-clank-rift-apart-klucz-steam-za-6799-zl/",
-    "articleSlug": "0c0bb9a6652b",
-    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Wyprzedaz-Christmas-Sale-w-Loaded.-Gra-Ratchet-Clank_-Rift-Apart-klucz-Steam-za-6799-zl_minaturka-224x224.jpg"
+    "category": "WIADOMOŚCI",
+    "title": "PS6 z nową i przełomową technologią. Prezes Sony mówi o podejściu",
+    "summary": "Wokół sztucznej inteligencji w świecie PlayStation i potencjalnego nadejścia PS6 (które odbędzie się najwcześniej w 2028 roku) robi się coraz ciekawiej, a szef Sony Hiroki Totoki w rozmowie z analitykiem Yasuo Nakanem pokazuje podejście jednoc...",
+    "sourceUrl": "https://www.ppe.pl/news/436950/ps6-z-nowa-i-przelomowa-technologia-prezes-sony-mowi-o-podejsciu.html",
+    "articleSlug": "faf9db89d88d",
+    "imageUrl": "https://pliki.ppe.pl/storage/6adaa5e7e6cbcd6bb064/6adaa5e7e6cbcd6bb064.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "PS6 z nową i przełomową technologią. Prezes Sony mówi o podejściu",
+      "sourceUrl": "https://www.ppe.pl/news/436950/ps6-z-nowa-i-przelomowa-technologia-prezes-sony-mowi-o-podejsciu.html",
+      "publishedAt": "2026-12-18T06:51+01:00",
+      "summary": "Wokół sztucznej inteligencji w świecie PlayStation i potencjalnego nadejścia PS6 (które odbędzie się najwcześniej w 2028 roku) robi się coraz ciekawiej, a szef Sony Hiroki Totoki w rozmowie z analitykiem Yasuo Nakanem pokazuje podejście jednoc...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/6adaa5e7e6cbcd6bb064/6adaa5e7e6cbcd6bb064.jpg",
+      "articleSlug": "faf9db89d88d",
+      "articleBody": "Wokół sztucznej inteligencji w świecie PlayStation i potencjalnego nadejścia PS6 (które odbędzie się najwcześniej w 2028 roku) robi się coraz ciekawiej, a szef Sony Hiroki Totoki w rozmowie z analitykiem Yasuo Nakanem pokazuje podejście jednoc..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Topowe, polskie show komediowe z premierą na Amazon Prime Video. Idealna produkcja na święta",
+      "sourceUrl": "https://www.ppe.pl/news/436949/topowe-polskie-show-komediowe-z-premiera-na-amazon-prime-video-idealna-produkcja-na-swieta.html",
+      "publishedAt": "2026-12-18T06:23+01:00",
+      "summary": "Na Amazon Prime Video ląduje świąteczna odsłona popularnego komediowego show LOL: Kto Się Śmieje Ostatni: Święta, Święta!, która idealnie wpisuje się w luźny, zimowy nastrój tuż przed świętami.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/04fc375bed7a01330c13/04fc375bed7a01330c13.jpg",
+      "articleSlug": "4cb10a1f7d07",
+      "articleBody": "Na Amazon Prime Video ląduje świąteczna odsłona popularnego komediowego show LOL: Kto Się Śmieje Ostatni: Święta, Święta!, która idealnie wpisuje się w luźny, zimowy nastrój tuż przed świętami."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Sony komentuje PS6. Kiedy data premiery next-gena?",
+      "sourceUrl": "https://www.ppe.pl/news/436948/sony-komentuje-ps6-kiedy-data-premiery-next-gena.html",
+      "publishedAt": "2026-12-18T05:58+01:00",
+      "summary": "Szef Sony Hiroki Totoki wprost studzi emocje wokół premiery PlayStation 6 i daje do zrozumienia, że w najbliższym czasie nie ma co liczyć na nową konsolę.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/d83e9b76e5aee350a779/d83e9b76e5aee350a779.jpg",
+      "articleSlug": "935c3ae98243",
+      "articleBody": "Szef Sony Hiroki Totoki wprost studzi emocje wokół premiery PlayStation 6 i daje do zrozumienia, że w najbliższym czasie nie ma co liczyć na nową konsolę."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Thriller sci-fi z 91% na Rotten Tomatoes właśnie wjechał na HBO Max. To jedna z najciekawszych propozycji na weekend",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/thriller-sci-fi-z-91-na-rotten-tomatoes-wlasnie-wjechal-na-hbo-ma/z332752",
+      "publishedAt": "2026-12-18T05:50+01:00",
+      "summary": "Jeśli szukacie dobrze ocenianego widowiska do obejrzenia w weekend, możecie zajrzeć na HBO Max, gdzie pojawił się chwalony przez widzów i krytyków film Douga Limana z Emily Blunt i Tomem Cruise&apos;em.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535210675.jpg",
+      "articleSlug": "f27d5cc593fd",
+      "articleBody": "Jeśli szukacie dobrze ocenianego widowiska do obejrzenia w weekend, możecie zajrzeć na HBO Max, gdzie pojawił się chwalony przez widzów i krytyków film Douga Limana z Emily Blunt i Tomem Cruise&apos;em."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Rywal Path of Exile 2 szykuje się do mocnego uderzenia. Titan Quest 2 ujawnia swoje ostatnie tajemnice przed wielką premierą",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/rywal-path-of-exile-2-szykuje-sie-do-mocnego-uderzenia-titan-ques/z832766",
+      "publishedAt": "2026-12-18T05:30+01:00",
+      "summary": "Premiera Titan Quest 2 w wersji 1.0 zbliża się wielkimi krokami. Studio Grimlore Games postanowiło więc zaprezentować i omówić atrakcje, które przygotowało na styczeń.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535239747.jpg",
+      "articleSlug": "48bc44a051f0",
+      "articleBody": "Premiera Titan Quest 2 w wersji 1.0 zbliża się wielkimi krokami. Studio Grimlore Games postanowiło więc zaprezentować i omówić atrakcje, które przygotowało na styczeń."
+    },
     {
       "sourceName": "Łowcy Gier",
       "title": "Wyprzedaż Christmas Sale w Loaded. Gra Ratchet & Clank: Rift Apart (klucz Steam) za 67,99 zł!",
@@ -241,7 +296,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -249,7 +304,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
     },
     {
       "title": "Nocturnal 2",
@@ -257,7 +312,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -265,7 +320,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -284,7 +339,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
     },
     {
       "date": "2026-11-16",
@@ -294,7 +349,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -332,7 +387,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -419,5 +474,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "9dee4c1dc9e029d35cee62420cfddd8621d941b618dc087fdeb1ac54558f2c86"
+  "editorialHash": "516880536a116e1875a0f3a6ce0388dfa9641cf114b2a90d1f35a4e1de93c98c"
 }
