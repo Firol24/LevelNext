@@ -1,18 +1,238 @@
 {
   "status": "rss-only",
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T14:37+01:00",
+  "updatedAt": "2026-12-18T19:37+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Poznaliśmy tytuł nowej gry twórców Clair Obscur: Expedition 33? Fani dopatrują się ukrytych poszlak na gali The Game Awards",
-    "summary": "Czyżby… Clair Obscur: Midnight?",
-    "sourceUrl": "https://cdaction.pl/newsy/poznalismy-tytul-nowej-gry-tworcow-clair-obscur-expedition-33-fani-dopatruja-sie-ukrytych-poszlak-na-gali-the-game-awards/",
-    "articleSlug": "a88f964f13bc",
-    "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Clair-Obscur.jpg"
+    "title": "Minęły 2 lata, a znakomita kosmiczna strzelanka wciąż rośnie w siłę. Do Space Marine 2 zmierza sporo nowości, w tym klasa postaci",
+    "summary": "Prace nad kolejnymi aktualizacjami z nową zawartością do Warhammer 40,000: Space Marine 2 trwają. Studio Saber Interactive podsumowuje miniony rok.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/minely-2-lata-a-znakomita-kosmiczna-strzelanka-wciaz-rosnie-w-sil/z53278a",
+    "articleSlug": "8f48f068fd1d",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/535317505.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "Minęły 2 lata, a znakomita kosmiczna strzelanka wciąż rośnie w siłę. Do Space Marine 2 zmierza sporo nowości, w tym klasa postaci",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/minely-2-lata-a-znakomita-kosmiczna-strzelanka-wciaz-rosnie-w-sil/z53278a",
+      "publishedAt": "2026-12-18T19:20+01:00",
+      "summary": "Prace nad kolejnymi aktualizacjami z nową zawartością do Warhammer 40,000: Space Marine 2 trwają. Studio Saber Interactive podsumowuje miniony rok.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535317505.jpg",
+      "articleSlug": "8f48f068fd1d",
+      "articleBody": "Prace nad kolejnymi aktualizacjami z nową zawartością do Warhammer 40,000: Space Marine 2 trwają. Studio Saber Interactive podsumowuje miniony rok."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Fortnite miały połączyć siły z wielką marką, ale doszło do niespodziewanego zwrotu. Współpraca anulowana!",
+      "sourceUrl": "https://www.ppe.pl/news/437040/fortnite-mialy-polaczyc-sily-z-wielka-marka-ale-doszlo-do-niespodziewanego-zwrotu-wspolpraca-anulowana.html",
+      "publishedAt": "2026-12-18T19:13+01:00",
+      "summary": "Fani Fortnite nie doczekają się zapowiedzianej współpracy z Palworld. Epic Games Store niespodziewanie poinformowało o anulowaniu crossovera, który miał wprowadzić do popularnej gry nowy strój oraz emotkę inspirowane produkcją Pocketpair.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/e84fa935ad81702b3a32/e84fa935ad81702b3a32.avif",
+      "articleSlug": "2c641a00a8b4",
+      "articleBody": "Fani Fortnite nie doczekają się zapowiedzianej współpracy z Palworld. Epic Games Store niespodziewanie poinformowało o anulowaniu crossovera, który miał wprowadzić do popularnej gry nowy strój oraz emotkę inspirowane produkcją Pocketpair."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Gra twórców Vampire Survivors za darmo na PC. Dołącz do wampirzej imprezy na Steam!",
+      "sourceUrl": "https://lowcygier.pl/darmowe/gra-tworcow-vampire-survivors-za-darmo-na-pc-dolacz-do-wampirzej-imprezy-na-steam/",
+      "publishedAt": "2026-12-18T19:00+01:00",
+      "summary": "Łowcy, niezależne studio Poncle, czyli twórcy uwielbianego przez graczy Vampire Survivors, przygotowali dla swoich fanów specjalną niespodziankę. Przez najbliższe 48 godzin, wszyscy zainteresowani mogą odebrać grę Vampire Party za darmo na Steam. Produkcja nastawiona na rywalizację kooperacyjną będzie po tym czasie oferowana za 4,10 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Gra-tworcow-Vampire-Survivors-za-darmo-na-PC.-Dolacz-do-wampirzej-imprezy-na-Steam_miniaturka-scaled-e1797616848111-224x224.jpg",
+      "articleSlug": "c5a10c8d9abe",
+      "articleBody": "Łowcy, niezależne studio Poncle, czyli twórcy uwielbianego przez graczy Vampire Survivors, przygotowali dla swoich fanów specjalną niespodziankę. Przez najbliższe 48 godzin, wszyscy zainteresowani mogą odebrać grę Vampire Party za darmo na Steam. Produkcja nastawiona na rywalizację kooperacyjną będzie po tym czasie oferowana za 4,10 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Gracz GTA 6 odkrył sprytny sposób na rejestrację nielegalnych pojazdów. Na własność zachować można nawet czołg",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/gracz-gta-6-odkryl-sprytny-sposob-na-rejestracje-nielegalnych-poj/zd32789",
+      "publishedAt": "2026-12-18T18:46+01:00",
+      "summary": "Kto powiedział, że czołg nie nadaje się do codziennej jazdy po Vice City? Gracze GTA 6 znaleźli zaskakująco prosty sposób na zarejestrowanie maszyny wojskowej.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535315442.jpg",
+      "articleSlug": "1e35ea3d4150",
+      "articleBody": "Kto powiedział, że czołg nie nadaje się do codziennej jazdy po Vice City? Gracze GTA 6 znaleźli zaskakująco prosty sposób na zarejestrowanie maszyny wojskowej."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Remake BioShock bije rekordy popularności. Ponad milion graczy chcę mieć tytuł w swojej bibliotece",
+      "sourceUrl": "https://www.ppe.pl/news/437034/remake-bioshock-bije-rekordy-popularnosci-ponad-milion-graczy-chce-miec-tytul-w-swojej-bibliotece.html",
+      "publishedAt": "2026-12-18T18:40+01:00",
+      "summary": "Fani kultowej serii BioShock najwyraźniej nie mogą doczekać się powrotu do podwodnego Rapture. Lightkeeper poinformowało, że zapowiedziany remake pierwszej odsłony przekroczył milion dodanych do listy życzeń. To imponujący wynik, szczególnie...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/480690ad07261249713e/480690ad07261249713e.jpg",
+      "articleSlug": "acc913c43394",
+      "articleBody": "Fani kultowej serii BioShock najwyraźniej nie mogą doczekać się powrotu do podwodnego Rapture. Lightkeeper poinformowało, że zapowiedziany remake pierwszej odsłony przekroczył milion dodanych do listy życzeń. To imponujący wynik, szczególnie..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Wyprzedaż Christmas Sale w Yuplay. Zrób zakupy za €19.99 i zgarnij zestaw pełen prezentów!",
+      "sourceUrl": "https://lowcygier.pl/keyshopy/wyprzedaz-christmas-sale-w-yuplay-zrob-zakupy-za-e19-99-i-zgarnij-zestaw-pelen-prezentow/",
+      "publishedAt": "2026-12-18T18:22+01:00",
+      "summary": "Łowcy, do świątecznej gorączki promocyjnej dołączył właśnie cyfrowy sklep Yuplay. W ramach oferty Christmas Sale przeceniono setki produkcji na PC, a wybrane pozycje dostępne są w historycznie najniższych cenach. Na szczególne wyróżnieni zasługuje tutaj najnowsze dzieło polskiego studia Techland. Klucz Steam z grą Dying Light: The Beast może być Wasz już za 75 zł. Warto dodać, że każdy zakup za min. €19.99 (ok. 89 zł) gwarantuje zestaw pełen prezentów, który zawiera: kod zniżkowy, kartę podarunkową oraz dodatkową grę Steam za darmo! Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Wyprzedaz-Christmas-Sale-w-Yuplay.-Zrob-zakupy-za-E19.99-i-zgarnij-zestaw-pelen-prezentow_minaturka-224x224.jpg",
+      "articleSlug": "e5d6d1bdf2a7",
+      "articleBody": "Łowcy, do świątecznej gorączki promocyjnej dołączył właśnie cyfrowy sklep Yuplay. W ramach oferty Christmas Sale przeceniono setki produkcji na PC, a wybrane pozycje dostępne są w historycznie najniższych cenach. Na szczególne wyróżnieni zasługuje tutaj najnowsze dzieło polskiego studia Techland. Klucz Steam z grą Dying Light: The Beast może być Wasz już za 75 zł. Warto dodać, że każdy zakup za min. €19.99 (ok. 89 zł) gwarantuje zestaw pełen prezentów, który zawiera: kod zniżkowy, kartę podarunkową oraz dodatkową grę Steam za darmo! Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Where Winds Meet z ważną aktualizacją! Będzie ładniej, ale jest pewien haczyk",
+      "sourceUrl": "https://www.ppe.pl/news/437027/where-winds-meet-z-wazna-aktualizacja-bedzie-ladniej-ale-jest-pewien-haczyk.html",
+      "publishedAt": "2026-12-18T18:15+01:00",
+      "summary": "NetEase Games przygotowuje kolejną dużą aktualizację Where Winds Meet. Już 25 grudnia pecetowa wersja produkcji otrzyma obsługę ray tracingu dla cieni, odbić i oświetlenia.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/55bee25064327848755e/55bee25064327848755e.webp",
+      "articleSlug": "eb548845cb07",
+      "articleBody": "NetEase Games przygotowuje kolejną dużą aktualizację Where Winds Meet. Już 25 grudnia pecetowa wersja produkcji otrzyma obsługę ray tracingu dla cieni, odbić i oświetlenia."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Odbierz grę PlateUp! za darmo na PC. Czas na wspólne gotowanie z Epic Games Store!",
+      "sourceUrl": "https://lowcygier.pl/darmowe/odbierz-gre-plateup-za-darmo-na-pc-czas-na-wspolne-gotowanie-z-epic-games-store/",
+      "publishedAt": "2026-12-18T17:56+01:00",
+      "summary": "Łowcy, czas na trzecią już grę rozdawaną w ramach świątecznego wydarzenia zorganizowanego przez sklepi Epic Games. Dziś do swoich bibliotek możecie dodać PlateUp! za darmo. Produkcja studia It’s happening może się pochwalić prawie 20 000 recenzji na Steam, z czego imponujące 94% to oceny pozytywne. Gracze w swoich opiniach często podkreślają, że PlateUp! to takie lepsze i bardziej rozbudowane Overcooked. Czas na odebranie tytułu macie jedynie do 19 grudnia, do godziny 17:00, kiedy to pojawi się kolejna Tajemnicza Gra 🙂 Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Odbierz-gre-PlateUp-za-darmo-na-PC.-Czas-na-wspolne-gotowanie-z-Epic-Games-Store_miniaturka-224x224.jpg",
+      "articleSlug": "8786dcb7922f",
+      "articleBody": "Łowcy, czas na trzecią już grę rozdawaną w ramach świątecznego wydarzenia zorganizowanego przez sklepi Epic Games. Dziś do swoich bibliotek możecie dodać PlateUp! za darmo. Produkcja studia It’s happening może się pochwalić prawie 20 000 recenzji na Steam, z czego imponujące 94% to oceny pozytywne. Gracze w swoich opiniach często podkreślają, że PlateUp! to takie lepsze i bardziej rozbudowane Overcooked. Czas na odebranie tytułu macie jedynie do 19 grudnia, do godziny 17:00, kiedy to pojawi się kolejna Tajemnicza Gra 🙂 Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Denis Villeneuve zdradza plany na Bond 26. Robert Pattinson jako 007 zaskoczy widzów",
+      "sourceUrl": "https://www.ppe.pl/news/437023/denis-villeneuve-zdradza-plany-na-bond-26-robert-pattinson-jako-007-zaskoczy-widzow.html",
+      "publishedAt": "2026-12-18T17:45+01:00",
+      "summary": "Choć nominowany do Oscara Denis Villeneuve kojarzy się widzom głównie z ciężkim, mrocznym kinem pokroju Sicario, Labiryntu (Prisoners) czy wstrząsającego Pogorzeliska (Incendies), reżyser nie zamierza pozbawiać nowego Jamesa Bonda lekkości.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/f33585c4d480d21f6cef/f33585c4d480d21f6cef.webp",
+      "articleSlug": "c643de341ce4",
+      "articleBody": "Choć nominowany do Oscara Denis Villeneuve kojarzy się widzom głównie z ciężkim, mrocznym kinem pokroju Sicario, Labiryntu (Prisoners) czy wstrząsającego Pogorzeliska (Incendies), reżyser nie zamierza pozbawiać nowego Jamesa Bonda lekkości."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "James Bond powróci w jeszcze lepszym wydaniu. Oficjalnie potwierdzono kontynuację 007: First Light, a twórcy nie skreślają AI",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/james-bond-powroci-w-jeszcze-lepszym-lepszym-wydaniu-oficjalnie-p/zc32788",
+      "publishedAt": "2026-12-18T17:44+01:00",
+      "summary": "Sukces 007: First Light otworzył drogę do kolejnej przygody Jamesa Bonda. Studio IO Interactive zapowiedziało kontynuację i zdradziło, jakie ma podejście do wykorzystania sztucznej inteligencji.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535311764.jpg",
+      "articleSlug": "9619dc6dd007",
+      "articleBody": "Sukces 007: First Light otworzył drogę do kolejnej przygody Jamesa Bonda. Studio IO Interactive zapowiedziało kontynuację i zdradziło, jakie ma podejście do wykorzystania sztucznej inteligencji."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Rusza zimowa wyprzedaż na PS Store. Część graczy może już skorzystać z okazji, ale trzeba się spieszyć",
+      "sourceUrl": "https://www.ppe.pl/news/437033/rusza-zimowa-wyprzedaz-na-ps-store-czesc-graczy-moze-juz-skorzystac-z-okazji-ale-trzeba-sie-spieszyc.html",
+      "publishedAt": "2026-12-18T17:36+01:00",
+      "summary": "Weszliśmy już w okres kupowania prezentów świątecznych, a to oznacza, że nadeszła najwyższa pora na zimowe wyprzedaże. Wyczekiwana promocja startuje również na PlayStation Store, przy czym część graczy ma wcześniejszy dostęp do świetnyc...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/c181217a5ea0f0bf0993/c181217a5ea0f0bf0993.jpg",
+      "articleSlug": "ba0cd3618753",
+      "articleBody": "Weszliśmy już w okres kupowania prezentów świątecznych, a to oznacza, że nadeszła najwyższa pora na zimowe wyprzedaże. Wyczekiwana promocja startuje również na PlayStation Store, przy czym część graczy ma wcześniejszy dostęp do świetnyc..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Nowy zestaw tanich gier PC w Fanatical. Wybrane klucze Steam po €2 (możliwe €1.65)!",
+      "sourceUrl": "https://lowcygier.pl/bundle/nowy-zestaw-tanich-gier-pc-w-fanatical-wybrane-klucze-steam-po-e2-mozliwe-e1-65/",
+      "publishedAt": "2026-12-18T17:23+01:00",
+      "summary": "Łowcy, na udane zakończenie tygodnia, w ofercie cyfrowego sklepu Fanatical pojawił się kolejny zestaw dla fanów tanich gier PC. W ramach pakietu Build Your Own Zenith Bundle (Winter Edition) możecie wybrać maksymalnie 12 produkcji na Steam. Całość oferowana jest w trzech progach cenowych, a najdroższy z nich został wyceniony na nieco ponad 87 zł, co daje nam bardzo dobry przelicznik ok. 7,30 zł za jeden tytuł na PC ! Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Nowy-zestaw-tanich-gier-PC-w-Fanatical.-Wybrane-klucze-Steam-po-E2-mozliwe-E1.65_miniaturka-224x224.jpg",
+      "articleSlug": "27dc7de8a893",
+      "articleBody": "Łowcy, na udane zakończenie tygodnia, w ofercie cyfrowego sklepu Fanatical pojawił się kolejny zestaw dla fanów tanich gier PC. W ramach pakietu Build Your Own Zenith Bundle (Winter Edition) możecie wybrać maksymalnie 12 produkcji na Steam. Całość oferowana jest w trzech progach cenowych, a najdroższy z nich został wyceniony na nieco ponad 87 zł, co daje nam bardzo dobry przelicznik ok. 7,30 zł za jeden tytuł na PC ! Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Steam w końcu pozbył się niepojętego błędu, który uniemożliwiał granie w trybie offline, gdy padł Internet",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/steam-w-koncu-pozbyl-sie-niepojetego-bledu-ktory-uniemozliwial-gr/zb32787",
+      "publishedAt": "2026-12-18T17:19+01:00",
+      "summary": "Aktualizacja Steama wprowadziła przydatną zmianę dla graczy, którzy chcą ukryć swoją aktywność przed światem. Użytkownicy mogą przejść w tryb offline bez dostępu do Internetu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535309902.jpg",
+      "articleSlug": "f5f51ed2bddb",
+      "articleBody": "Aktualizacja Steama wprowadziła przydatną zmianę dla graczy, którzy chcą ukryć swoją aktywność przed światem. Użytkownicy mogą przejść w tryb offline bez dostępu do Internetu."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "GTA 6 opóźnia zdjęcia do 3. sezonu „Strefy gangsterów”? Tom Hardy podobno nie może oderwać się od pada",
+      "sourceUrl": "https://cdaction.pl/newsy/gta-6-opoznia-zdjecia-do-3-sezonu-strefy-gangsterow-tom-hardy-podobno-nie-moze-oderwac-sie-od-pada/",
+      "publishedAt": "2026-12-18T17:00+01:00",
+      "summary": "Najpierw misja, reszta świata poczeka.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/GTA-6-lucia-1260x709.jpg",
+      "articleSlug": "d5f53a83f935",
+      "articleBody": "Najpierw misja, reszta świata poczeka."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "3. gra za darmo na Święta 2026 w Epic Games Store",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/3-gra-za-darmo-na-swieta-2026-w-epic-games-store/za32786",
+      "publishedAt": "2026-12-18T17:00+01:00",
+      "summary": "W Epic Games Store pojawiła się kolejna świąteczna darmówka. Tym razem przez 24 godziny możemy odebrać tytuł, który zdobył serca wielu graczy.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535309216.jpg",
+      "articleSlug": "a0e5b4ee6afc",
+      "articleBody": "W Epic Games Store pojawiła się kolejna świąteczna darmówka. Tym razem przez 24 godziny możemy odebrać tytuł, który zdobył serca wielu graczy."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Promocje w Nintendo eShop. Wyprzedaż gier Koei Tecmo i Level5 z rabatami do -82%",
+      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/promocje-w-nintendo-eshop-wyprzedaz-gier-koei-tecmo-i-level5-z-rabatami-do-82/",
+      "publishedAt": "2026-12-18T16:32+01:00",
+      "summary": "Wystartowała kolejna wyprzedaż w Nintendo eShop, niejako uzupełniając wczorajszą Zimową Wyprzedaż 2026. Tym razem na tapet wzięto gry spod szyldu Koei Tecmo oraz Level5, co oznacza nic innego, jak promocje na serię Dynasty Warriors, Atelier, ale również Fantasy Life i: The Girl Who Steals Time, czy też Inazuma Eleven: Victory Road. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/04/koei-tecmo-eshop-yumia-atelier-miniaturka-cyfra-224x224.jpg",
+      "articleSlug": "a92a9dda962a",
+      "articleBody": "Wystartowała kolejna wyprzedaż w Nintendo eShop, niejako uzupełniając wczorajszą Zimową Wyprzedaż 2026. Tym razem na tapet wzięto gry spod szyldu Koei Tecmo oraz Level5, co oznacza nic innego, jak promocje na serię Dynasty Warriors, Atelier, ale również Fantasy Life i: The Girl Who Steals Time, czy też Inazuma Eleven: Victory Road. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Rozpalanie ognia będzie w tym niezależnym survivalu prawdziwym wyzwaniem. The Long Dark 2 na 20-minutowym gameplayu",
+      "sourceUrl": "https://cdaction.pl/newsy/rozpalanie-ognia-bedzie-w-tym-niezaleznym-survivalu-prawdziwym-wyzwaniem-the-long-dark-2-na-20-minutowym-gameplayu/",
+      "publishedAt": "2026-12-18T16:30+01:00",
+      "summary": "Stylizowana grafika, realistyczne mechaniki.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/the-long-dark-2-1260x709.jpg",
+      "articleSlug": "5e1c45d86195",
+      "articleBody": "Stylizowana grafika, realistyczne mechaniki."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Co pięć minut wpadałem pod mapę, ale bawiłem się świetnie. Zagrałem w Clutch i mam obawy o jego stan techniczny",
+      "sourceUrl": "https://cdaction.pl/juz-gralismy/co-piec-minut-wpadalem-pod-mape-ale-bawilem-sie-swietnie-zagralem-w-clutch-i-mam-obawy-o-jego-stan-techniczny/",
+      "publishedAt": "2026-12-18T16:13+01:00",
+      "summary": "Czy twórcy Forzy Horizon są w stanie stworzyć konkurencję dla własnej serii? Sprawdziłem to podczas przedpremierowego pokazu Clutch w Londynie, gdzie spędziłem z grą około sześciu godzin. Choć potencjał jest duży, a model jazdy może pozytywnie zaskoczyć, to na tym etapie mocno mnie niepokoi stan techniczny.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Clutch-Key-Art_No-Logo-1260x712.png",
+      "articleSlug": "cfa5094b17cb",
+      "articleBody": "Czy twórcy Forzy Horizon są w stanie stworzyć konkurencję dla własnej serii? Sprawdziłem to podczas przedpremierowego pokazu Clutch w Londynie, gdzie spędziłem z grą około sześciu godzin. Choć potencjał jest duży, a model jazdy może pozytywnie zaskoczyć, to na tym etapie mocno mnie niepokoi stan techniczny."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Gothic 3 Classic z kolejnymi poprawkami. Nowy hotfix usuwa absurdalne błędy i crashe",
+      "sourceUrl": "https://cdaction.pl/newsy/gothic-3-classic-z-kolejnymi-poprawkami-nowy-hotfix-usuwa-absurdalne-bledy-i-crashe/",
+      "publishedAt": "2026-12-18T15:45+01:00",
+      "summary": "Poprawkom nie ma końca.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Gothic-3.jpg",
+      "articleSlug": "adb13fe2f016",
+      "articleBody": "Poprawkom nie ma końca."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "IEM Kraków 2027 z wielką zmianą. Scena 360° w samym sercu Tauron Areny Kraków",
+      "sourceUrl": "https://cdaction.pl/newsy/iem-krakow-2027-z-wielka-zmiana-scena-360-w-samym-sercu-tauron-areny-krakow/",
+      "publishedAt": "2026-12-18T15:19+01:00",
+      "summary": "Po rekordowej pierwszej edycji w Krakowie Intel® Extreme Masters powraca z nową aranżacją areny i czterema dniami rywalizacji przed publicznością.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/iem-2026-2027-1260x840.jpg",
+      "articleSlug": "ff2f518ebcb8",
+      "articleBody": "Po rekordowej pierwszej edycji w Krakowie Intel® Extreme Masters powraca z nową aranżacją areny i czterema dniami rywalizacji przed publicznością."
+    },
     {
       "sourceName": "CD-Action",
       "title": "Poznaliśmy tytuł nowej gry twórców Clair Obscur: Expedition 33? Fani dopatrują się ukrytych poszlak na gali The Game Awards",
@@ -122,226 +342,6 @@
       "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Sekiro.jpg",
       "articleSlug": "cc932b20d2c3",
       "articleBody": "Nareszcie coś dla fanów anime."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "It Takes Another Two będzie po polsku! Hazelight Studios potwierdza świetną wiadomość",
-      "sourceUrl": "https://www.ppe.pl/news/437017/it-takes-another-two-bedzie-po-polsku-hazelight-studios-potwierdza-swietna-wiadomosc.html",
-      "publishedAt": "2026-12-18T13:51+01:00",
-      "summary": "Hazelight Studios nie tylko zapowiedziało kontynuację swojego wielkiego hitu – It Takes Another Two, ale też potwierdziło pełną listę lokalizacji, jakie będą dostępne w grze. Do premiery zostało trochę czasu, ale wiemy już, że w najnowsz...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/3497870a760c2f9f6278/3497870a760c2f9f6278.jpg",
-      "articleSlug": "f617350ff3a0",
-      "articleBody": "Hazelight Studios nie tylko zapowiedziało kontynuację swojego wielkiego hitu – It Takes Another Two, ale też potwierdziło pełną listę lokalizacji, jakie będą dostępne w grze. Do premiery zostało trochę czasu, ale wiemy już, że w najnowsz..."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Dwa mocne dema do sprawdzenia tuż przed Świętami. Na liście tegoroczny hit i nowość od twórców Yakuzy",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/dwa-mocne-dema-do-sprawdzenia-tuz-przed-swietami-na-liscie-tegoro/z432780",
-      "publishedAt": "2026-12-18T13:50+01:00",
-      "summary": "Gracze mogą już sprawdzić doceniony powrót serii Ace Combat oraz obiecujący tytuł od twórców japońskiej gangsterskiej serii.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535297358.jpg",
-      "articleSlug": "fe252e172d53",
-      "articleBody": "Gracze mogą już sprawdzić doceniony powrót serii Ace Combat oraz obiecujący tytuł od twórców japońskiej gangsterskiej serii."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Pudełkowe Metroid Prime 4: Beyond na Nintendo Switch za 102 zł w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-metroid-prime-4-beyond-na-nintendo-switch-za-102-zl-w-amazon-pl/",
-      "publishedAt": "2026-12-18T13:46+01:00",
-      "summary": "Na stronie polskiego oddziału sklepu Amazon znajdziecie teraz niezłą ofertę na zakup gry ekskluzywnej dla konsoli Nintendo Switch, jaką jest Metroid Prime 4: Beyond. Produkcja, która pozwoli Wam przeżyć przygodę w skórze Samus Aran, dostępna jest już za 102,08 zł. Okładka z dużym USK w rogu w cenie. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/11/metroid-prime-4-beyond-miniaturka-1-224x224.jpg",
-      "articleSlug": "c089da91d0bd",
-      "articleBody": "Na stronie polskiego oddziału sklepu Amazon znajdziecie teraz niezłą ofertę na zakup gry ekskluzywnej dla konsoli Nintendo Switch, jaką jest Metroid Prime 4: Beyond. Produkcja, która pozwoli Wam przeżyć przygodę w skórze Samus Aran, dostępna jest już za 102,08 zł. Okładka z dużym USK w rogu w cenie. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "GTA 6 bez oficjalnego portu na PC, ale projekt LMB idzie naprzód! 4K, NVIDIA DLSS 5, Reflex 2",
-      "sourceUrl": "https://www.ppe.pl/news/437007/gta-6-bez-oficjalnego-portu-na-pc-ale-projekt-lmb-idzie-naprzod-4k-nvidia-dlss-5-reflex-2.html",
-      "publishedAt": "2026-12-18T13:41+01:00",
-      "summary": "Nieoficjalny projekt LARP More Better, pozwalający uruchamiać GTA 6 na komputerach z Windowsem, otrzymał eksperymentalną wersję 0.7.0. Twórca skupił się przede wszystkim na poprawie wydajności ray tracingu i ograniczeniu zużycia pamięci karty...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/721e971fcc04465c89d9/721e971fcc04465c89d9.webp",
-      "articleSlug": "b0f105742fb3",
-      "articleBody": "Nieoficjalny projekt LARP More Better, pozwalający uruchamiać GTA 6 na komputerach z Windowsem, otrzymał eksperymentalną wersję 0.7.0. Twórca skupił się przede wszystkim na poprawie wydajności ray tracingu i ograniczeniu zużycia pamięci karty..."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Kontroler Yaxo Arcade Arena do Nintendo Switch 2 i 1 za 159 zł (60 zł taniej) w RTV Euro AGD",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/kontroler-yaxo-arcade-arena-do-nintendo-switch-2-i-1-za-159-zl-60-zl-taniej-w-rtv-euro-agd/",
-      "publishedAt": "2026-12-18T13:31+01:00",
-      "summary": "Zamieniający waszego Switcha w maszynę z salonu gier kontroler Yaxo Arcade Arena, pojawił się w promocyjnej cenie w sklepie RTV Euro AGD. Pad, który posiada również praktyczne sloty na 12 kartridży, dzięki czemu zrobicie sobie z konsoli mały, przenośny automat, kosztuje 159 złotych. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/yaxo-arcade-arena-3b-224x224.jpg",
-      "articleSlug": "a06d2b2e6aa7",
-      "articleBody": "Zamieniający waszego Switcha w maszynę z salonu gier kontroler Yaxo Arcade Arena, pojawił się w promocyjnej cenie w sklepie RTV Euro AGD. Pad, który posiada również praktyczne sloty na 12 kartridży, dzięki czemu zrobicie sobie z konsoli mały, przenośny automat, kosztuje 159 złotych. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Czy WoW: Forever jest gotowy na permadeath? Gracze obawiają się, że Blizzard wprowadza tryb hardkorowy zbyt szybko",
-      "sourceUrl": "https://cdaction.pl/newsy/czy-wow-forever-jest-gotowy-na-permadeath-gracze-obawiaja-sie-ze-blizzard-wprowadza-tryb-hardkorowy-zbyt-szybko/",
-      "publishedAt": "2026-12-18T13:15+01:00",
-      "summary": "Gra musi trochę dojrzeć, zanim można będzie jej na tyle zaufać.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/wow-forever-1260x525.webp",
-      "articleSlug": "accb69623e1d",
-      "articleBody": "Gra musi trochę dojrzeć, zanim można będzie jej na tyle zaufać."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Breathedge za darmo ponownie w Fanatical! Sklep przygotował świąteczny prezent",
-      "sourceUrl": "https://lowcygier.pl/darmowe/breathedge-za-darmo-ponownie-w-fanatical-sklep-przygotowal-swiateczny-prezent/",
-      "publishedAt": "2026-12-18T12:45+01:00",
-      "summary": "Świąteczne rozdawnictwo w różnych sklepach cyfrowych trwa, więc Fanatical również postanowił dołączyć do tej zabawy. W ramach kalendarza adwentowego przygotowanego przez GameSpot, możecie odebrać Breathedge za darmo. Tytuł dostępny jest w postaci klucza do aktywowania na platformie Steam. Czas na przypisanie darmówki do swojego konta macie do 19 grudnia do godziny 15:00 lub do wcześniejszego wyczerpania zapasów. Kluczy jest 30 tysięcy. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2024/11/Gra-Breathedge-za-darmo-dostepna-na-PC.-Kolejny-prezent-od-sklepu-Fanatical_miniaturka-224x224.jpg",
-      "articleSlug": "8f227aa19df4",
-      "articleBody": "Świąteczne rozdawnictwo w różnych sklepach cyfrowych trwa, więc Fanatical również postanowił dołączyć do tej zabawy. W ramach kalendarza adwentowego przygotowanego przez GameSpot, możecie odebrać Breathedge za darmo. Tytuł dostępny jest w postaci klucza do aktywowania na platformie Steam. Czas na przypisanie darmówki do swojego konta macie do 19 grudnia do godziny 15:00 lub do wcześniejszego wyczerpania zapasów. Kluczy jest 30 tysięcy. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Kroniki Myrtany 2.0 – Wszystko, co wiemy o nowym wydaniu najlepszego moda do Gothica 2",
-      "sourceUrl": "https://cdaction.pl/newsy/kroniki-myrtany-2-0-wszystko-co-wiemy-o-nowym-wydaniu-najlepszego-moda-do-gothica-2/",
-      "publishedAt": "2026-12-18T12:30+01:00",
-      "summary": "Premiera tuż tuż, a twórcy odważnie dzielą się kolejnymi informacjami na temat moda.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Ritas-Vineyard-1260x709.png",
-      "articleSlug": "56b4418dfbd7",
-      "articleBody": "Premiera tuż tuż, a twórcy odważnie dzielą się kolejnymi informacjami na temat moda."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Słuchawki Marshall Milton z ANC za 549 zł (250 zł taniej) w polskich sklepach",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/sluchawki-marshall-milton-z-anc-za-549-zl-250-zl-taniej-w-polskich-sklepach/",
-      "publishedAt": "2026-12-18T12:09+01:00",
-      "summary": "W Media Expert oraz x-kom możecie kupić teraz taniej Marshall Milton. Słuchawki bezprzewodowe o lekkiej, składanej konstrukcji, wsparciu dla aktywnej redukcji szumów i czasie pracy do nawet 80 godzin, mogą być wasze za 549 złotych. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/marshall-milton-anc-2b-224x224.jpg",
-      "articleSlug": "94f0cbd8da79",
-      "articleBody": "W Media Expert oraz x-kom możecie kupić teraz taniej Marshall Milton. Słuchawki bezprzewodowe o lekkiej, składanej konstrukcji, wsparciu dla aktywnej redukcji szumów i czasie pracy do nawet 80 godzin, mogą być wasze za 549 złotych. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Heroes of Might and Magic: Olden Era z dużą aktualizacją. Smoki, nowe mapy, przebudowane klasy i nie tylko",
-      "sourceUrl": "https://cdaction.pl/newsy/heroes-of-might-and-magic-olden-era-z-duza-aktualizacja-smoki-nowe-mapy-przebudowane-klasy-i-nie-tylko/",
-      "publishedAt": "2026-12-18T12:00+01:00",
-      "summary": "Oto nowości, jakie trafiły do Heroes of Might and Magic: Olden Era w najnowszej aktualizacji.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/07/olden-era-mapa-1260x691.jpg",
-      "articleSlug": "99eaf1c3f0db",
-      "articleBody": "Oto nowości, jakie trafiły do Heroes of Might and Magic: Olden Era w najnowszej aktualizacji."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "PS6 z nową i przełomową technologią. Prezes Sony mówi o podejściu",
-      "sourceUrl": "https://www.ppe.pl/news/436950/ps6-z-nowa-i-przelomowa-technologia-prezes-sony-mowi-o-podejsciu.html",
-      "publishedAt": "2026-12-18T06:51+01:00",
-      "summary": "Wokół sztucznej inteligencji w świecie PlayStation i potencjalnego nadejścia PS6 (które odbędzie się najwcześniej w 2028 roku) robi się coraz ciekawiej, a szef Sony Hiroki Totoki w rozmowie z analitykiem Yasuo Nakanem pokazuje podejście jednoc...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/6adaa5e7e6cbcd6bb064/6adaa5e7e6cbcd6bb064.jpg",
-      "articleSlug": "faf9db89d88d",
-      "articleBody": "Wokół sztucznej inteligencji w świecie PlayStation i potencjalnego nadejścia PS6 (które odbędzie się najwcześniej w 2028 roku) robi się coraz ciekawiej, a szef Sony Hiroki Totoki w rozmowie z analitykiem Yasuo Nakanem pokazuje podejście jednoc..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Topowe, polskie show komediowe z premierą na Amazon Prime Video. Idealna produkcja na święta",
-      "sourceUrl": "https://www.ppe.pl/news/436949/topowe-polskie-show-komediowe-z-premiera-na-amazon-prime-video-idealna-produkcja-na-swieta.html",
-      "publishedAt": "2026-12-18T06:23+01:00",
-      "summary": "Na Amazon Prime Video ląduje świąteczna odsłona popularnego komediowego show LOL: Kto Się Śmieje Ostatni: Święta, Święta!, która idealnie wpisuje się w luźny, zimowy nastrój tuż przed świętami.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/04fc375bed7a01330c13/04fc375bed7a01330c13.jpg",
-      "articleSlug": "4cb10a1f7d07",
-      "articleBody": "Na Amazon Prime Video ląduje świąteczna odsłona popularnego komediowego show LOL: Kto Się Śmieje Ostatni: Święta, Święta!, która idealnie wpisuje się w luźny, zimowy nastrój tuż przed świętami."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Sony komentuje PS6. Kiedy data premiery next-gena?",
-      "sourceUrl": "https://www.ppe.pl/news/436948/sony-komentuje-ps6-kiedy-data-premiery-next-gena.html",
-      "publishedAt": "2026-12-18T05:58+01:00",
-      "summary": "Szef Sony Hiroki Totoki wprost studzi emocje wokół premiery PlayStation 6 i daje do zrozumienia, że w najbliższym czasie nie ma co liczyć na nową konsolę.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/d83e9b76e5aee350a779/d83e9b76e5aee350a779.jpg",
-      "articleSlug": "935c3ae98243",
-      "articleBody": "Szef Sony Hiroki Totoki wprost studzi emocje wokół premiery PlayStation 6 i daje do zrozumienia, że w najbliższym czasie nie ma co liczyć na nową konsolę."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Thriller sci-fi z 91% na Rotten Tomatoes właśnie wjechał na HBO Max. To jedna z najciekawszych propozycji na weekend",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/thriller-sci-fi-z-91-na-rotten-tomatoes-wlasnie-wjechal-na-hbo-ma/z332752",
-      "publishedAt": "2026-12-18T05:50+01:00",
-      "summary": "Jeśli szukacie dobrze ocenianego widowiska do obejrzenia w weekend, możecie zajrzeć na HBO Max, gdzie pojawił się chwalony przez widzów i krytyków film Douga Limana z Emily Blunt i Tomem Cruise&apos;em.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535210675.jpg",
-      "articleSlug": "f27d5cc593fd",
-      "articleBody": "Jeśli szukacie dobrze ocenianego widowiska do obejrzenia w weekend, możecie zajrzeć na HBO Max, gdzie pojawił się chwalony przez widzów i krytyków film Douga Limana z Emily Blunt i Tomem Cruise&apos;em."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Rywal Path of Exile 2 szykuje się do mocnego uderzenia. Titan Quest 2 ujawnia swoje ostatnie tajemnice przed wielką premierą",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/rywal-path-of-exile-2-szykuje-sie-do-mocnego-uderzenia-titan-ques/z832766",
-      "publishedAt": "2026-12-18T05:30+01:00",
-      "summary": "Premiera Titan Quest 2 w wersji 1.0 zbliża się wielkimi krokami. Studio Grimlore Games postanowiło więc zaprezentować i omówić atrakcje, które przygotowało na styczeń.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535239747.jpg",
-      "articleSlug": "48bc44a051f0",
-      "articleBody": "Premiera Titan Quest 2 w wersji 1.0 zbliża się wielkimi krokami. Studio Grimlore Games postanowiło więc zaprezentować i omówić atrakcje, które przygotowało na styczeń."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Wyprzedaż Christmas Sale w Loaded. Gra Ratchet & Clank: Rift Apart (klucz Steam) za 67,99 zł!",
-      "sourceUrl": "https://lowcygier.pl/keyshopy/wyprzedaz-christmas-sale-w-loaded-gra-ratchet-clank-rift-apart-klucz-steam-za-6799-zl/",
-      "publishedAt": "2026-12-17T22:54+01:00",
-      "summary": "Łowcy, do zimowego szaleństwa związanego z promocjami dołączył cyfrowy sklep Loaded. W ramach wyprzedaży Christmas Sale w ofercie pojawiło się wiele ciekawych okazji na tanie gry PC. Na szczególne wyróżnienie zasługują tutaj dwie produkcje ściśle związane z markami Sony, gdzie ekskluzywna wcześniej dla konsoli PlayStation 5 gra Ratchet & Clank: Rift Apart w postaci klucza Steam może być Wasza za jedyne 67,99 zł! Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Wyprzedaz-Christmas-Sale-w-Loaded.-Gra-Ratchet-Clank_-Rift-Apart-klucz-Steam-za-6799-zl_minaturka-224x224.jpg",
-      "articleSlug": "0c0bb9a6652b",
-      "articleBody": "Łowcy, do zimowego szaleństwa związanego z promocjami dołączył cyfrowy sklep Loaded. W ramach wyprzedaży Christmas Sale w ofercie pojawiło się wiele ciekawych okazji na tanie gry PC. Na szczególne wyróżnienie zasługują tutaj dwie produkcje ściśle związane z markami Sony, gdzie ekskluzywna wcześniej dla konsoli PlayStation 5 gra Ratchet & Clank: Rift Apart w postaci klucza Steam może być Wasza za jedyne 67,99 zł! Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Takiego Dark Souls jeszcze nie było. Teraz można grać z pierwszej osoby",
-      "sourceUrl": "https://www.ppe.pl/news/436933/takiego-dark-souls-jeszcze-nie-bylo-teraz-mozna-grac-z-pierwszej-osoby.html",
-      "publishedAt": "2026-12-17T22:53+01:00",
-      "summary": "Fani Dark Souls: Prepare to Die Edition mogą sprawdzić produkcję FromSoftware z zupełnie innej perspektywy.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/e01edea0f2187cd5a522/e01edea0f2187cd5a522.webp",
-      "articleSlug": "88b0141972c8",
-      "articleBody": "Fani Dark Souls: Prepare to Die Edition mogą sprawdzić produkcję FromSoftware z zupełnie innej perspektywy."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Zabójczy gołąb i przyjaciele w Humble Bundle. Zestaw aż 13 gier Steam za jedyne 41,55 zł!",
-      "sourceUrl": "https://lowcygier.pl/bundle/zabojczy-golab-i-przyjaciele-w-humble-bundle-zestaw-az-13-gier-steam-za-jedyne-4155-zl/",
-      "publishedAt": "2026-12-17T22:35+01:00",
-      "summary": "Łowcy, jak dobrze wiecie – co dwa zestawy, to nie jeden! Tym razem zespół Humble Bundle przygotował paczkę skierowaną do amatorów gatunku beat ’em up . W ramach pakietu Humble Beatdown Brigade Bundle możecie otrzymać maksymalnie aż 13 gier PC. Całość dostępna jest w trzech progach cenowych, a zakup najdroższego z nich to wydatek niecałych 42 zł. Daje nam to całkiem bardzo dobry przelicznik ok. 3,20 zł za jeden klucz Steam! Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Zabojczy-golab-i-przyjaciele-w-Humble-Bundle.-Zestaw-az-13-gier-Steam-za-jedyne-4155-zl_miniaturka-224x224.jpg",
-      "articleSlug": "d6bf95f51482",
-      "articleBody": "Łowcy, jak dobrze wiecie – co dwa zestawy, to nie jeden! Tym razem zespół Humble Bundle przygotował paczkę skierowaną do amatorów gatunku beat ’em up . W ramach pakietu Humble Beatdown Brigade Bundle możecie otrzymać maksymalnie aż 13 gier PC. Całość dostępna jest w trzech progach cenowych, a zakup najdroższego z nich to wydatek niecałych 42 zł. Daje nam to całkiem bardzo dobry przelicznik ok. 3,20 zł za jeden klucz Steam! Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Red Dead Redemption 2 w GTA 6. Arthur Morgan przeniósł do gry nawet kultowe dialogi",
-      "sourceUrl": "https://www.ppe.pl/news/436945/red-dead-redemption-2-w-gta-6-arthur-morgan-przeniosl-do-gry-nawet-kultowe-dialogi.html",
-      "publishedAt": "2026-12-17T22:31+01:00",
-      "summary": "Arthur Morgan z Red Dead Redemption 2 pojawił się w świecie GTA 6. Jeden z moderów przygotował wyjątkową modyfikację, która nie ogranicza się do podmiany modelu bohatera.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/7d9b310f9e4da0c5e4da/7d9b310f9e4da0c5e4da.avif",
-      "articleSlug": "e934126cef6e",
-      "articleBody": "Arthur Morgan z Red Dead Redemption 2 pojawił się w świecie GTA 6. Jeden z moderów przygotował wyjątkową modyfikację, która nie ogranicza się do podmiany modelu bohatera."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Need for Speed i Cyberpunk 2077 w przeglądarce! AI pomogło stworzyć nowe gry",
-      "sourceUrl": "https://www.ppe.pl/news/436940/need-for-speed-i-cyberpunk-2077-w-przegladarce-ai-pomoglo-stworzyc-nowe-gry.html",
-      "publishedAt": "2026-12-17T22:05+01:00",
-      "summary": "Sztuczna inteligencja coraz częściej pomaga w tworzeniu gier. Tym razem deweloperzy wykorzystali GPT-6.3 Astra do przygotowania dwóch wyścigowych projektów inspirowanych seriami Need for Speed i Cyberpunk 2077.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/b5fe6e6a85c8e0a98bd4/b5fe6e6a85c8e0a98bd4.webp",
-      "articleSlug": "649e26b09658",
-      "articleBody": "Sztuczna inteligencja coraz częściej pomaga w tworzeniu gier. Tym razem deweloperzy wykorzystali GPT-6.3 Astra do przygotowania dwóch wyścigowych projektów inspirowanych seriami Need for Speed i Cyberpunk 2077."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -529,5 +529,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "516880536a116e1875a0f3a6ce0388dfa9641cf114b2a90d1f35a4e1de93c98c"
+  "editorialHash": "9dee4c1dc9e029d35cee62420cfddd8621d941b618dc087fdeb1ac54558f2c86"
 }
