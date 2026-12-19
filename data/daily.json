@@ -1,18 +1,62 @@
 {
   "status": "rss-only",
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T02:52+01:00",
+  "updatedAt": "2026-12-19T08:25+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Gier jest już za dużo? 2027 może pokazać brutalnie, że nie mamy czasu na wszystkie hity",
-    "summary": "Jeszcze kilka lat temu bardzo łatwo było narzekać na miesiąc bez dużej premiery. Człowiek patrzył w kalendarz, widział dwie gry, z czego jedna kompletnie go nie interesowała, i zaczynał nadrabiać bibliotekę. Dzisiaj mam raczej odwrotny probl...",
-    "sourceUrl": "https://www.ppe.pl/publicystyka/436710/gier-jest-juz-za-duzo-2027-moze-pokazac-brutalnie-ze-nie-mamy-czasu-na-wszystkie-hity.html",
-    "articleSlug": "2b1f2da48efe",
-    "imageUrl": "https://pliki.ppe.pl/storage/d13f0585503242c03167/d13f0585503242c03167.jpg"
+    "title": "Amazon Prime Video z „fenomenalnym filmem” na weekend. 89 procent dziennikarzy poleca hit z Hugh Grantem",
+    "summary": "Amazon Prime Video nawet w weekend nie zwalnia tempa i właśnie wzbogacił swoją bibliotekę o kolejny znakomicie oceniany film. Tym razem platforma przygotowała propozycję dla widzów, którzy zamiast widowiskowych scen akcji i efektów specjalnych...",
+    "sourceUrl": "https://www.ppe.pl/news/437062/amazon-prime-video-z-fenomenalnym-filmem-na-weekend-89-procent-dziennikarzy-poleca-hit-z-hugh-grantem.html",
+    "articleSlug": "9e24e1ea7b99",
+    "imageUrl": "https://pliki.ppe.pl/storage/16dbf7f37ddba3fda9ec/16dbf7f37ddba3fda9ec.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Amazon Prime Video z „fenomenalnym filmem” na weekend. 89 procent dziennikarzy poleca hit z Hugh Grantem",
+      "sourceUrl": "https://www.ppe.pl/news/437062/amazon-prime-video-z-fenomenalnym-filmem-na-weekend-89-procent-dziennikarzy-poleca-hit-z-hugh-grantem.html",
+      "publishedAt": "2026-12-19T08:17+01:00",
+      "summary": "Amazon Prime Video nawet w weekend nie zwalnia tempa i właśnie wzbogacił swoją bibliotekę o kolejny znakomicie oceniany film. Tym razem platforma przygotowała propozycję dla widzów, którzy zamiast widowiskowych scen akcji i efektów specjalnych...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/16dbf7f37ddba3fda9ec/16dbf7f37ddba3fda9ec.jpg",
+      "articleSlug": "9e24e1ea7b99",
+      "articleBody": "Amazon Prime Video nawet w weekend nie zwalnia tempa i właśnie wzbogacił swoją bibliotekę o kolejny znakomicie oceniany film. Tym razem platforma przygotowała propozycję dla widzów, którzy zamiast widowiskowych scen akcji i efektów specjalnych..."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "27 lat temu narodziło się arcydzieło RPG, którego do dziś nikt nie potrafił powtórzyć. Wspominamy Planescape: Torment",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/27-lat-temu-narodzilo-sie-arcydzielo-rpg-ktorego-do-dzis-nikt-nie/z83278d",
+      "publishedAt": "2026-12-19T08:00+01:00",
+      "summary": "Przed laty zdarzały się RPG z większym wpływem na gatunek i rynek. Zdarzały się też głośniejsze. Jak Fallout i Baldur’s Gate. Ale to Planescape: Torment wywierało największe wrażenie na tych, którzy odważyli się po niego sięgnąć.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535335097.jpg",
+      "articleSlug": "9136059873ff",
+      "articleBody": "Przed laty zdarzały się RPG z większym wpływem na gatunek i rynek. Zdarzały się też głośniejsze. Jak Fallout i Baldur’s Gate. Ale to Planescape: Torment wywierało największe wrażenie na tych, którzy odważyli się po niego sięgnąć."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Dziś na Prime Video premiera „wciągającego” thrillera psychologicznego z Hugh Grantem. Poleca go niemal 90% widzów",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/dzis-na-prime-video-premiera-wciagajacego-thrillera-psychologiczn/z83276f",
+      "publishedAt": "2026-12-19T05:50+01:00",
+      "summary": "Od dziś na Prime Video obejrzeć możemy łączącą w sobie thriller, horror i humor produkcję studia A24. Pozytywnie oceniany film z Hugh Grantem w ciekawej roli powinien zainteresować nie tylko fanów aktora.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535288886.jpg",
+      "articleSlug": "c0780e816bda",
+      "articleBody": "Od dziś na Prime Video obejrzeć możemy łączącą w sobie thriller, horror i humor produkcję studia A24. Pozytywnie oceniany film z Hugh Grantem w ciekawej roli powinien zainteresować nie tylko fanów aktora."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "W Wiedźminie 4 potwory z Wiedźmina 3 będą nie do poznania. CD Projekt Red chce, by gracze stali się prawdziwymi łowcami",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/w-wiedzminie-4-potwory-z-wiedzmina-3-beda-nie-do-poznania-cd-proj/z73278c",
+      "publishedAt": "2026-12-19T05:30+01:00",
+      "summary": "CD Projekt Red ma ambitne plany dotyczące bestiariusza i polowania na potwory w Wiedźminie 4.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535325735.jpg",
+      "articleSlug": "16c6ef607ae4",
+      "articleBody": "CD Projekt Red ma ambitne plany dotyczące bestiariusza i polowania na potwory w Wiedźminie 4."
+    },
     {
       "sourceName": "PPE",
       "title": "Gier jest już za dużo? 2027 może pokazać brutalnie, że nie mamy czasu na wszystkie hity",
@@ -252,7 +296,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -260,7 +304,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
     },
     {
       "title": "Nocturnal 2",
@@ -268,7 +312,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
     },
     {
       "title": "Nowhere",
@@ -276,7 +320,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -295,7 +339,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
     },
     {
       "date": "2026-11-16",
@@ -305,7 +349,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -343,7 +387,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -430,5 +474,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "516880536a116e1875a0f3a6ce0388dfa9641cf114b2a90d1f35a4e1de93c98c"
+  "editorialHash": "9dee4c1dc9e029d35cee62420cfddd8621d941b618dc087fdeb1ac54558f2c86"
 }
