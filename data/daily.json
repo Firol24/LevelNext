@@ -1,18 +1,62 @@
 {
   "status": "rss-only",
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T00:26+01:00",
+  "updatedAt": "2026-12-22T06:27+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
-    "category": "PROMOCJE",
-    "title": "Zestaw pełen gier i kuponów w Humble Bundle. Paczka 9 kluczy Steam dostępna za 61,99 zł!",
-    "summary": "Łowcy, ten tydzień zespół Humble Bundle rozpoczyna od paczkę skierowaną do osób zainteresowanych specjalnym zniżkami na zakupy. W ramach pakietu Humble Shoot for Team Rubicon Bundle możecie otrzymać maksymalnie 9 gier PC, 2 dodatki DLC oraz aż 10 kuponów rabatowych. Całość dostępna jest w trzech progach cenowych, a zakup najdroższego z nich to wydatek 61,99 zł. Daje nam to całkiem dobry przelicznik ok. 6,89 zł za jeden klucz Steam! Czytaj więcej »",
-    "sourceUrl": "https://lowcygier.pl/bundle/zestaw-pelen-gier-i-kuponow-w-humble-bundle-paczka-9-kluczy-steam-dostepna-za-6199-zl/",
-    "articleSlug": "d088a22a56d4",
-    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Zestaw-pelen-gier-i-kuponow-w-Humble-Bundle.-Paczka-9-kluczy-Steam-dostepna-za-6199-zl_miniaturka-224x224.jpg"
+    "category": "WIADOMOŚCI",
+    "title": "Najgorsze gry 2026 roku ujawnione. Ekskluzywna produkcja PS5 liderem zestawienia Metacritic",
+    "summary": "2026 rok przyniósł graczom mnóstwo fantastycznych premier, ale nie wszystkie produkcje spełniły oczekiwania. Gdy branża podsumowuje ostatnie dwanaście miesięcy i wybiera największe hity, Metacritic postanowiło przypomnieć również o tytułac...",
+    "sourceUrl": "https://www.ppe.pl/news/437244/najgorsze-gry-2026-roku-ujawnione-ekskluzywna-produkcja-ps5-liderem-zestawienia-metacritic.html",
+    "articleSlug": "6e43521f3e44",
+    "imageUrl": "https://pliki.ppe.pl/storage/998eeb7e8a7fc33b9361/998eeb7e8a7fc33b9361.webp"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Najgorsze gry 2026 roku ujawnione. Ekskluzywna produkcja PS5 liderem zestawienia Metacritic",
+      "sourceUrl": "https://www.ppe.pl/news/437244/najgorsze-gry-2026-roku-ujawnione-ekskluzywna-produkcja-ps5-liderem-zestawienia-metacritic.html",
+      "publishedAt": "2026-12-22T06:15+01:00",
+      "summary": "2026 rok przyniósł graczom mnóstwo fantastycznych premier, ale nie wszystkie produkcje spełniły oczekiwania. Gdy branża podsumowuje ostatnie dwanaście miesięcy i wybiera największe hity, Metacritic postanowiło przypomnieć również o tytułac...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/998eeb7e8a7fc33b9361/998eeb7e8a7fc33b9361.webp",
+      "articleSlug": "6e43521f3e44",
+      "articleBody": "2026 rok przyniósł graczom mnóstwo fantastycznych premier, ale nie wszystkie produkcje spełniły oczekiwania. Gdy branża podsumowuje ostatnie dwanaście miesięcy i wybiera największe hity, Metacritic postanowiło przypomnieć również o tytułac..."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Ma 6 odcinków i za 10 dni wjedzie na Netflix. Ten thriller to jedna z najbardziej obiecujących nadchodzących premier",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/ma-6-odcinkow-i-za-10-dni-wjedzie-na-netflix-ten-thriller-to-jedn/zf327b1",
+      "publishedAt": "2026-12-22T05:50+01:00",
+      "summary": "Netflix rozpocznie 2027 rok od premiery thrillera, na planie którego spotkali się Jamie Dornan i Mackenzie Davis. Nadchodzący miniserial oparto na dobrze ocenianej norweskiej produkcji.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535551791.jpg",
+      "articleSlug": "0046d6da655c",
+      "articleBody": "Netflix rozpocznie 2027 rok od premiery thrillera, na planie którego spotkali się Jamie Dornan i Mackenzie Davis. Nadchodzący miniserial oparto na dobrze ocenianej norweskiej produkcji."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "SkyShowtime z MOCNĄ nowością - pierwszy odcinek za darmo! Samuel L. Jackson w produkcji Taylora Sheridana",
+      "sourceUrl": "https://www.ppe.pl/news/437259/skyshowtime-z-mocna-nowoscia-pierwszy-odcinek-za-darmo-samuel-l-jackson-w-produkcji-taylora-sheridana.html",
+      "publishedAt": "2026-12-22T05:46+01:00",
+      "summary": "Taylor Sheridan nie zwalnia tempa i konsekwentnie rozwija swoją telewizyjną ofertę. Twórca, który od lat dostarcza widzom mocne historie, ponownie przygotował produkcję dla SkyShowtime. Tym razem postawił na gangsterskie klimaty, niebezpieczne i...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/f6f3645b9fd6695c8c9a/f6f3645b9fd6695c8c9a.png",
+      "articleSlug": "69622f8abb20",
+      "articleBody": "Taylor Sheridan nie zwalnia tempa i konsekwentnie rozwija swoją telewizyjną ofertę. Twórca, który od lat dostarcza widzom mocne historie, ponownie przygotował produkcję dla SkyShowtime. Tym razem postawił na gangsterskie klimaty, niebezpieczne i..."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Ponad miesiąc po premierze GTA 6 ukończyło zaledwie 11% graczy. Statystyki pokazują ogromną skalę gry",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/ponad-miesiac-po-premierze-gta-6-ukonczylo-zaledwie-11-graczy-sta/z7327c8",
+      "publishedAt": "2026-12-22T05:30+01:00",
+      "summary": "Ponad miesiąc po premierze GTA 6 zdecydowana większość graczy wciąż nie poznała zakończenia historii Jasona i Lucii.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535577750.jpg",
+      "articleSlug": "c2264e5015e9",
+      "articleBody": "Ponad miesiąc po premierze GTA 6 zdecydowana większość graczy wciąż nie poznała zakończenia historii Jasona i Lucii."
+    },
     {
       "sourceName": "Łowcy Gier",
       "title": "Zestaw pełen gier i kuponów w Humble Bundle. Paczka 9 kluczy Steam dostępna za 61,99 zł!",
