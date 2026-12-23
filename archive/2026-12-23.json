@@ -1,18 +1,238 @@
 {
   "status": "rss-only",
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T08:02+01:00",
+  "updatedAt": "2026-12-23T16:28+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
-    "category": "WIADOMOŚCI",
-    "title": "Po 2 latach numer 1 Prime Video dobiegł końca. Dziś finał jednego z największych serialowych hitów platformy",
-    "summary": "Jeden z największych hitów Prime Video dobiegł końca. Dziś ukazały się ostatnie odcinki tego serialu.",
-    "sourceUrl": "https://www.gry-online.pl/newsroom/po-2-latach-numer-1-prime-video-dobiegl-konca-dzis-final-jednego/z2327f0",
-    "articleSlug": "debf7255a4bb",
-    "imageUrl": "https://www.gry-online.pl/i/h/22/535708864.jpg"
+    "category": "PROMOCJE",
+    "title": "Hades 2 w rekordowo niskiej cenie w Nintendo eShop. Grę studia Supergiant Games kupicie za 70,20 zł!",
+    "summary": "W dzisiejszej aktualizacji Nintendo eShop studio Supergiant Games postanowiło wrzucić niczym gwiazdkowy prezent Hades 2 w historycznie najniższej cenie. Roguelike będący kontynuacją tej cudownej, osadzonej w greckiej mitologii przygody, kosztuje teraz 70,20 zł. Czytaj więcej »",
+    "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/hades-2-w-rekordowo-niskiej-cenie-w-nintendo-eshop-gre-studia-supergiant-games-kupicie-za-7020-zl/",
+    "articleSlug": "2f54bed2bb0f",
+    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2024/05/Niespodziewana-premiera-Hades-II-na-PC-Cena-kontynuacji-hitu-pozytywnie-zaskakuje_miniaturka-224x224.jpg"
   },
   "news": [
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Hades 2 w rekordowo niskiej cenie w Nintendo eShop. Grę studia Supergiant Games kupicie za 70,20 zł!",
+      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/hades-2-w-rekordowo-niskiej-cenie-w-nintendo-eshop-gre-studia-supergiant-games-kupicie-za-7020-zl/",
+      "publishedAt": "2026-12-23T16:26+01:00",
+      "summary": "W dzisiejszej aktualizacji Nintendo eShop studio Supergiant Games postanowiło wrzucić niczym gwiazdkowy prezent Hades 2 w historycznie najniższej cenie. Roguelike będący kontynuacją tej cudownej, osadzonej w greckiej mitologii przygody, kosztuje teraz 70,20 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2024/05/Niespodziewana-premiera-Hades-II-na-PC-Cena-kontynuacji-hitu-pozytywnie-zaskakuje_miniaturka-224x224.jpg",
+      "articleSlug": "2f54bed2bb0f",
+      "articleBody": "W dzisiejszej aktualizacji Nintendo eShop studio Supergiant Games postanowiło wrzucić niczym gwiazdkowy prezent Hades 2 w historycznie najniższej cenie. Roguelike będący kontynuacją tej cudownej, osadzonej w greckiej mitologii przygody, kosztuje teraz 70,20 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Steam rozdaje kolejne gry! Jedna z nich ma aż 90% pozytywnych ocen",
+      "sourceUrl": "https://www.ppe.pl/news/437489/steam-rozdaje-kolejne-gry-jedna-z-nich-ma-az-90-pozytywnych-ocen.html",
+      "publishedAt": "2026-12-23T16:16+01:00",
+      "summary": "Na Steam pojawiły się cztery kolejne produkcje, które można pobrać i uruchomić bez wydawania pieniędzy. Nie chodzi o weekendowe promocje ani ograniczone czasowo rozdawnictwo.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/51475a0a2117bb4ca046/51475a0a2117bb4ca046.webp",
+      "articleSlug": "b2f712edc92e",
+      "articleBody": "Na Steam pojawiły się cztery kolejne produkcje, które można pobrać i uruchomić bez wydawania pieniędzy. Nie chodzi o weekendowe promocje ani ograniczone czasowo rozdawnictwo."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Twórcy świetnego pirackiego survivalu pokazali nowy biom. Ashlands wydawał się „nudny”, więc go dopracowano",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/tworcy-swietnego-pirackiego-survivalu-pokazali-nowy-biom-ashlands/z532808",
+      "publishedAt": "2026-12-23T16:15+01:00",
+      "summary": "Twórcy survivalu Windrose pokazali nowy biom na świeżych grafikach. Wielka aktualizacja ma zadebiutować tej zimy.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535737522.jpg",
+      "articleSlug": "bceab99cf5a3",
+      "articleBody": "Twórcy survivalu Windrose pokazali nowy biom na świeżych grafikach. Wielka aktualizacja ma zadebiutować tej zimy."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Numer 1 HBO Max w Polsce w 2026 roku: znakomity polski serial wyprzedził nawet produkcje ze świata Gry o tron",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/numer-1-hbo-max-w-polsce-w-2026-roku-znakomity-polski-serial-wypr/ze32801",
+      "publishedAt": "2026-12-23T16:10+01:00",
+      "summary": "HBO Max ogłosiło, jakie produkcje były najchętniej oglądane na platformie w Polsce w 2026 roku. Numerem 1 jest oparta na faktach przejmująca polska seria Jana Holoubka.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535726920.jpg",
+      "articleSlug": "31e98862cd27",
+      "articleBody": "HBO Max ogłosiło, jakie produkcje były najchętniej oglądane na platformie w Polsce w 2026 roku. Numerem 1 jest oparta na faktach przejmująca polska seria Jana Holoubka."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "LEGO Speed Champions Lamborghini Revuelto i Huracan STO za 135 zł w Amazon PL",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-speed-champions-lamborghini-revuelto-i-huracan-sto-za-135-zl-w-amazon-pl/",
+      "publishedAt": "2026-12-23T16:09+01:00",
+      "summary": "Zestaw LEGO Speed Champions Lamborghini Revuelto i Huracan STO, z którego zbudujecie dwa pięknie prezentujące się sportowe auta, dostępny jest teraz taniej w polskim Amazonie. Za set składający się z 607 elementów oraz dwóch minifigurek kierowców zapłacicie obecnie już 135 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/01/lego-speed-champions-lamborghini-revuelto-huracan-sto-2b-224x224.jpg",
+      "articleSlug": "583db35095b7",
+      "articleBody": "Zestaw LEGO Speed Champions Lamborghini Revuelto i Huracan STO, z którego zbudujecie dwa pięknie prezentujące się sportowe auta, dostępny jest teraz taniej w polskim Amazonie. Za set składający się z 607 elementów oraz dwóch minifigurek kierowców zapłacicie obecnie już 135 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Dying Light: The Beast kompletnie różni się od pierwotnej wizji Techlandu. „Miało tam być dużo wody”",
+      "sourceUrl": "https://cdaction.pl/newsy/dying-light-the-beast-kompletnie-rozni-sie-od-pierwotnej-wizji-techlandu-mialo-tam-byc-duzo-wody/",
+      "publishedAt": "2026-12-23T16:00+01:00",
+      "summary": "Ciekawe, czy kiedyś zobaczymy jakieś grafiki koncepcyjne z tego projektu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/05/dying-light-1260x739.jpg",
+      "articleSlug": "8027a190d23a",
+      "articleBody": "Ciekawe, czy kiedyś zobaczymy jakieś grafiki koncepcyjne z tego projektu."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Werwulf (2026) - recenzja filmu [UIP]. Najbardziej blackmetalowy film świata",
+      "sourceUrl": "https://www.ppe.pl/recenzje/437356/werwulf-2026-recenzja-filmu-uip-najbardziej-blackmetalowy-film-swiata.html",
+      "publishedAt": "2026-12-23T16:00+01:00",
+      "summary": "Mężczyzna dręczony klątwą lykantropii co miesiąc musi uciekać jak najdalej od domu, aby podczas swojej przemiany w bestię nie zrobić krzywdy swoim bliskim. Kiedy z rozkazu króla, w okolicy pojawia się łowczy, musi dołączyć do polowania na...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/4934900aa7981136f57e/4934900aa7981136f57e.jpg",
+      "articleSlug": "92527ddaac95",
+      "articleBody": "Mężczyzna dręczony klątwą lykantropii co miesiąc musi uciekać jak najdalej od domu, aby podczas swojej przemiany w bestię nie zrobić krzywdy swoim bliskim. Kiedy z rozkazu króla, w okolicy pojawia się łowczy, musi dołączyć do polowania na..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Crunchyroll ujawnił mocną ofertę na początek 2027 roku! Jest rozpiska premier",
+      "sourceUrl": "https://www.ppe.pl/news/437478/crunchyroll-ujawnil-mocna-oferte-na-poczatek-2027-roku-jest-rozpiska-premier.html",
+      "publishedAt": "2026-12-23T15:58+01:00",
+      "summary": "Platforma ujawniła zimowy repertuar, w którym znalazło się ponad 40 nowych i powracających produkcji anime.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/8804e1722c1096c9b52c/8804e1722c1096c9b52c.png",
+      "articleSlug": "85f937752c80",
+      "articleBody": "Platforma ujawniła zimowy repertuar, w którym znalazło się ponad 40 nowych i powracających produkcji anime."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Polska strategia Manor Lords otrzymała ogromną aktualizację. Grzegorz Styczeń robi ważny krok w stronę wersji 1.0",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/polska-strategia-manor-lords-otrzymala-ogromna-aktualizacje-grzeg/z432807",
+      "publishedAt": "2026-12-23T15:49+01:00",
+      "summary": "Grzegorz Styczeń zrobił kolejny krok w stronę premiery pełnej wersji Manor Lords. Polska strategia otrzymała obszerną aktualizację w wersji beta, która gruntownie przebudowuje gospodarkę i dyplomację oraz wprowadza nowy typ osad.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535736956.jpg",
+      "articleSlug": "6594db5d0904",
+      "articleBody": "Grzegorz Styczeń zrobił kolejny krok w stronę premiery pełnej wersji Manor Lords. Polska strategia otrzymała obszerną aktualizację w wersji beta, która gruntownie przebudowuje gospodarkę i dyplomację oraz wprowadza nowy typ osad."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Marathon odzyskuje graczy? Bungie chwali się rekordowym zadowoleniem po dużej aktualizacji",
+      "sourceUrl": "https://www.ppe.pl/news/437472/marathon-odzyskuje-graczy-bungie-chwali-sie-rekordowym-zadowoleniem-po-duzej-aktualizacji.html",
+      "publishedAt": "2026-12-23T15:45+01:00",
+      "summary": "Marathon zaliczyło wyraźny wzrost zadowolenia graczy po aktualizacji Symbioza. Bungie ujawniło, że wewnętrzne pomiary wykazały najwyższe wyniki satysfakcji, przyjemności z rozgrywki i skłonności do polecania produkcji innym.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/e633c0ffba9f585313c0/e633c0ffba9f585313c0.jpg",
+      "articleSlug": "ffb0ddce959f",
+      "articleBody": "Marathon zaliczyło wyraźny wzrost zadowolenia graczy po aktualizacji Symbioza. Bungie ujawniło, że wewnętrzne pomiary wykazały najwyższe wyniki satysfakcji, przyjemności z rozgrywki i skłonności do polecania produkcji innym."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Pudełkowe Gothic 1 Remake na PS5 dostępne za 129,99 zł w Media Expert",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-gothic-1-remake-na-ps5-dostepne-za-12999-zl-w-media-expert/",
+      "publishedAt": "2026-12-23T15:39+01:00",
+      "summary": "Świetna okazja na zakup Gothic 1 Remake, pojawiła się w sklepie Media Expert. Pudełkowe wydanie odświeżonego RPG, opracowanego przez Alkimia Interactive i wydanego przez THQ Nordic, kosztuje teraz 129,99 zł, w wersji na konsole Sony PlayStation 5. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/04/Promocja-na-Gothic-Remake-na-PS5_miniaturka-224x224.jpg",
+      "articleSlug": "24df826996fd",
+      "articleBody": "Świetna okazja na zakup Gothic 1 Remake, pojawiła się w sklepie Media Expert. Pudełkowe wydanie odświeżonego RPG, opracowanego przez Alkimia Interactive i wydanego przez THQ Nordic, kosztuje teraz 129,99 zł, w wersji na konsole Sony PlayStation 5. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Jak nie trafić jelenia w święta? Matrycowe światła Audi Matrix LED",
+      "sourceUrl": "https://www.gry-online.pl/opinie/jak-nie-trafic-jelenia-w-swieta-matrycowe-swiatla-audi-matrix-led/z449fa",
+      "publishedAt": "2026-12-23T15:35+01:00",
+      "summary": "Matrix LED zza kierownicy Audi A5 zachwyca. Pobocza pozostają oświetlone nawet wtedy, gdy przed nami jedzie inne auto, więc i jelenia widać dużo wcześniej :)",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535719694.jpg",
+      "articleSlug": "0444ed48c38a",
+      "articleBody": "Matrix LED zza kierownicy Audi A5 zachwyca. Pobocza pozostają oświetlone nawet wtedy, gdy przed nami jedzie inne auto, więc i jelenia widać dużo wcześniej :)"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nowy Aragorn miał tremę przed wielką rolą w Władca Pierścieni: Polowanie na Golluma. Gandalf dodał mu odwagi",
+      "sourceUrl": "https://www.ppe.pl/news/437479/nowy-aragorn-mial-treme-przed-wielka-rola-w-wladca-pierscieni-polowanie-na-golluma-gandalf-dodal-mu-odwagi.html",
+      "publishedAt": "2026-12-23T15:25+01:00",
+      "summary": "Jamie Dornan ma przed sobą niełatwe zadanie. Aktor wcieli się w Aragorna w filmie Władca Pierścieni: Polowanie na Golluma, przejmując rolę, z którą przez lata kojarzony był Viggo Mortensen.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/6f4e78e3ec0a19d0910d/6f4e78e3ec0a19d0910d.webp",
+      "articleSlug": "f8c6b71af075",
+      "articleBody": "Jamie Dornan ma przed sobą niełatwe zadanie. Aktor wcieli się w Aragorna w filmie Władca Pierścieni: Polowanie na Golluma, przejmując rolę, z którą przez lata kojarzony był Viggo Mortensen."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Pudełkowe Castlevania Belmont’s Curse Midnight Edition na Nintendo Switch za 169,99 zł w Sarugami",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-castlevania-belmonts-curse-midnight-edition-na-nintendo-switch-za-16999-zl-w-sarugami/",
+      "publishedAt": "2026-12-23T15:19+01:00",
+      "summary": "Zawierające cyfrowe dodatki Castlevania: Belmont’s Curse – Midnight Edition, kupicie nieco taniej w sklepie internetowym Sarugami. Pudełko z grą studia Konami, w której pokierujecie losami Rose Belmont, dziewczynę z legendarnego klanu pogromców wampirów, kosztuje 169,99 zł, w wersji na konsole Nintendo Switch. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/castlevania-belmonts-curse-miniaturka-224x224.jpg",
+      "articleSlug": "6401d45bb1c2",
+      "articleBody": "Zawierające cyfrowe dodatki Castlevania: Belmont’s Curse – Midnight Edition, kupicie nieco taniej w sklepie internetowym Sarugami. Pudełko z grą studia Konami, w której pokierujecie losami Rose Belmont, dziewczynę z legendarnego klanu pogromców wampirów, kosztuje 169,99 zł, w wersji na konsole Nintendo Switch. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Z Prime Video niedługo zniknie nieśmiertelna klasyka kina. W tym roku ten zdobywca 3 Oscarów obchodził 50-lecie",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/z-prime-video-niedlugo-zniknie-niesmiertelna-klasyka-kina-w-tym-r/z8327ff",
+      "publishedAt": "2026-12-23T15:02+01:00",
+      "summary": "Prime Video niedługo pożegna się ze zdobywcą 3 Oscarów. Na obejrzenie kultowego filmu zostało niewiele czasu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535720368.jpg",
+      "articleSlug": "0fc75fcb1e74",
+      "articleBody": "Prime Video niedługo pożegna się ze zdobywcą 3 Oscarów. Na obejrzenie kultowego filmu zostało niewiele czasu."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Co dalej z oficjalną karcianką Heroes of Might and Magic? Archon Studio informuje o opóźnieniach",
+      "sourceUrl": "https://cdaction.pl/newsy/co-dalej-z-oficjalna-karcianka-heroes-of-might-and-magic-archon-studio-informuje-o-opoznieniach/",
+      "publishedAt": "2026-12-23T15:00+01:00",
+      "summary": "Na heroesową karciankę będziecie musieli jeszcze chwilę poczekać.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/03/heroeski-karty.jpg",
+      "articleSlug": "4adf264e32b9",
+      "articleBody": "Na heroesową karciankę będziecie musieli jeszcze chwilę poczekać."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "LEGO Minecraft – Dom prosiaczka za 49,23 zł (cena katalogowa 81,99 zł) na Allegro",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-minecraft-dom-prosiaczka-za-4923-zl-cena-katalogowa-8199-zl-na-allegro/",
+      "publishedAt": "2026-12-23T14:40+01:00",
+      "summary": "Promocja na LEGO Minecraft – Dom prosiaczka, 238-elementowy zestaw nawiązujący do gry studia Mojang, dostępna jest teraz w serwisie Allegro. Klocki, które będą cieszyć oko fana cyfrowej piaskownicy i budowania, możecie nabyć za 49,23 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/04/LEGO-Minecraft-Dom-prosiaczka-miniatura-224x224.jpg",
+      "articleSlug": "a829d608856e",
+      "articleBody": "Promocja na LEGO Minecraft – Dom prosiaczka, 238-elementowy zestaw nawiązujący do gry studia Mojang, dostępna jest teraz w serwisie Allegro. Klocki, które będą cieszyć oko fana cyfrowej piaskownicy i budowania, możecie nabyć za 49,23 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Już niedługo zagramy w Dark Messiah of Might & Magic: Community Edition. Twórcy fanowskiego odświeżenia ujawnili datę premiery i wymagania sprzętowe",
+      "sourceUrl": "https://cdaction.pl/newsy/juz-niedlugo-zagramy-w-dark-messiah-of-might-magic-community-edition-tworcy-fanowskiego-odswiezenia-ujawnili-date-premiery-i-wymagania-sprzetowe/",
+      "publishedAt": "2026-12-23T14:15+01:00",
+      "summary": "Wszystko wskazuje na to, że jeszcze w te święta zagramy w fanowskie odświeżenie Dark Messiah of Might & Magic.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Zrzut-ekranu-2026-12-23-o-12.18.40-1260x662.jpg",
+      "articleSlug": "061d4abd84a9",
+      "articleBody": "Wszystko wskazuje na to, że jeszcze w te święta zagramy w fanowskie odświeżenie Dark Messiah of Might & Magic."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Nietypowe Wrota Baldura, wielki hack’n’slash i 55 lat symulacji przetrwania. Te gry obchodzą w grudniu 2026 okrągłe urodziny",
+      "sourceUrl": "https://cdaction.pl/retro/nietypowe-wrota-baldura-wielki-hacknslash-czy-55-lat-symulacji-przetrwania-te-gry-obchodza-w-grudniu-2026-okragle-urodziny/",
+      "publishedAt": "2026-12-23T14:00+01:00",
+      "summary": "Oto lista wszystkich ważnych bądź pamiętnych gier, które obchodzą w grudniu 2026 swe okrągłe rocznice. Przygotujcie się na dłuższą lekturę, bo wiadomo, że pod koniec roku zawsze jest sporo premier…",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/682861-1-1260x703.jpg",
+      "articleSlug": "fc55800821e3",
+      "articleBody": "Oto lista wszystkich ważnych bądź pamiętnych gier, które obchodzą w grudniu 2026 swe okrągłe rocznice. Przygotujcie się na dłuższą lekturę, bo wiadomo, że pod koniec roku zawsze jest sporo premier…"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Szef Rockstara wyjaśnia konstrukcję finału GTA 6. „Musielibyśmy obsłużyć zbyt wiele różnych stanów gry”",
+      "sourceUrl": "https://cdaction.pl/newsy/szef-rockstara-wyjasnia-konstrukcje-finalu-gta-6-musielibysmy-obsluzyc-zbyt-wiele-roznych-stanow-gry/",
+      "publishedAt": "2026-12-23T13:30+01:00",
+      "summary": "Wywiady z twórcami jak zwykle źródłem informacji o grze.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Projekt-bez-nazwy-2026-12-23T121631.645-1260x709.jpg",
+      "articleSlug": "90821b3a98d9",
+      "articleBody": "Wywiady z twórcami jak zwykle źródłem informacji o grze."
+    },
     {
       "sourceName": "GRY-Online",
       "title": "Po 2 latach numer 1 Prime Video dobiegł końca. Dziś finał jednego z największych serialowych hitów platformy",
@@ -122,226 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/8db004dba02fa8c6b193/8db004dba02fa8c6b193.webp",
       "articleSlug": "4d07395e3b67",
       "articleBody": "Capcom postanowił przygotować graczom nietypową niespodziankę na święta i trzeba przyznać, że Japończycy mają naprawdę duże poczucie humoru. Pragmata otrzymała właśnie darmową zawartość, która raczej nie zmieni zasad rozgrywki, ale mo..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Tomb Raider: Legacy of Atlantis wygląda WSPANIALE! Zobaczcie gameplay z Grecji",
-      "sourceUrl": "https://www.ppe.pl/news/437371/tomb-raider-legacy-of-atlantis-wyglada-wspaniale-zobaczcie-gameplay-z-grecji.html",
-      "publishedAt": "2026-12-22T21:46+01:00",
-      "summary": "Już w przyszłym roku Lara Croft powróci i gracze będą mogli sprawdzić oczekiwany Tomb Raider: Legacy of Atlantis. Twórcy przygotowują pełnoprawny remake legendarnej przygody z 1996 roku, a najnowszy materiał pozwala przyjrzeć się jednemu z n...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/2b0b8df9a90860951edd/2b0b8df9a90860951edd.jpg",
-      "articleSlug": "20d4108f5437",
-      "articleBody": "Już w przyszłym roku Lara Croft powróci i gracze będą mogli sprawdzić oczekiwany Tomb Raider: Legacy of Atlantis. Twórcy przygotowują pełnoprawny remake legendarnej przygody z 1996 roku, a najnowszy materiał pozwala przyjrzeć się jednemu z n..."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Promocja na LG OLEDC64LA w RTV Euro AGD. Telewizor OLED 65″ za 6309 zł (możliwe 5888 zł)!",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/promocja-na-lg-oledc64la-w-rtv-euro-agd-telewizor-oled-65-za-6309-zl-mozliwe-5888-zl/",
-      "publishedAt": "2026-12-22T21:43+01:00",
-      "summary": "Łowcy, czas na kolejną ofertę w ramach wyprzedaży „30 zł za każde wydane 300 zł” w internetowym sklepie RTV Euro AGD. Tym razem w świetnej cenie zakupicie telewizor LG z matrycą OLED z najnowszej serii C6. Aby skorzystać z promocji musicie wykorzystać limitowany kod zniżkowy. W podsumowaniu zamówienia cena LG OLEDC64LA o przekątnej 65″, wyposażonego w porty HDMI 2.1 oraz wspierający technologię Dolby Vision i Dolby Atmos, zostanie obniżona do 6309 zł! Jeśli zdecydujecie się zakupić ten sprzęt w 30 ratach 0%, to dwie pierwsze należności zostaną pokryte przez sklep, a Wy zapłacicie rekordowo niskie 5888 zł! Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/10/OLED77C64LA-LG-3b-224x224.jpg",
-      "articleSlug": "a596ced55c95",
-      "articleBody": "Łowcy, czas na kolejną ofertę w ramach wyprzedaży „30 zł za każde wydane 300 zł” w internetowym sklepie RTV Euro AGD. Tym razem w świetnej cenie zakupicie telewizor LG z matrycą OLED z najnowszej serii C6. Aby skorzystać z promocji musicie wykorzystać limitowany kod zniżkowy. W podsumowaniu zamówienia cena LG OLEDC64LA o przekątnej 65″, wyposażonego w porty HDMI 2.1 oraz wspierający technologię Dolby Vision i Dolby Atmos, zostanie obniżona do 6309 zł! Jeśli zdecydujecie się zakupić ten sprzęt w 30 ratach 0%, to dwie pierwsze należności zostaną pokryte przez sklep, a Wy zapłacicie rekordowo niskie 5888 zł! Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Pracownicy Google napisali, że przez AI znacznie mniej osób klika w źródła. Firma usunęła wpis i przeprasza za gafę",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/pracownicy-google-napisali-ze-przez-ai-znacznie-mniej-osob-klika/z5327ed",
-      "publishedAt": "2026-12-22T21:42+01:00",
-      "summary": "Google od ponad roku zapewnia, że łączny ruch z wyszukiwarki na strony jest względnie stabilny. Tymczasem na blogu Google Cloud ukazał się wpis, według którego przez odpowiedzi AI do źródeł zagląda znacznie mniej osób. Tekst już zniknął, a firma przeprasza za „redakcyjne niedopatrzenie”.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535672489.jpg",
-      "articleSlug": "4254ed6e8e0e",
-      "articleBody": "Google od ponad roku zapewnia, że łączny ruch z wyszukiwarki na strony jest względnie stabilny. Tymczasem na blogu Google Cloud ukazał się wpis, według którego przez odpowiedzi AI do źródeł zagląda znacznie mniej osób. Tekst już zniknął, a firma przeprasza za „redakcyjne niedopatrzenie”."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Gothic zamiast nowości. Każdy gracz ma swojego świątecznego Kevina",
-      "sourceUrl": "https://www.ppe.pl/publicystyka/437342/gothic-zamiast-nowosci-kazdy-gracz-ma-swojego-swiatecznego-kevina.html",
-      "publishedAt": "2026-12-22T21:30+01:00",
-      "summary": "Na dysku czekają nowe gry, w bibliotece zalegają te kupione na poprzedniej wyprzedaży, a człowiek wreszcie ma kilka wolnych wieczorów. Idealny moment, żeby nadrobić zaległości. Tyle że po chwili znowu ogląda, jak Bullit daje Bezimiennemu w mo...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/d1803d2524fc97faa3e2/d1803d2524fc97faa3e2.jpg",
-      "articleSlug": "ee97a2960dac",
-      "articleBody": "Na dysku czekają nowe gry, w bibliotece zalegają te kupione na poprzedniej wyprzedaży, a człowiek wreszcie ma kilka wolnych wieczorów. Idealny moment, żeby nadrobić zaległości. Tyle że po chwili znowu ogląda, jak Bullit daje Bezimiennemu w mo..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Gra z najlepszą grafiką 2026 roku wybrana! Specjaliści wydali werdykt",
-      "sourceUrl": "https://www.ppe.pl/news/437377/gra-z-najlepsza-grafika-2026-roku-wybrana-specjalisci-wydali-werdykt.html",
-      "publishedAt": "2026-12-22T21:15+01:00",
-      "summary": "2026 rok przyniósł kilka naprawdę imponujących produkcji, które pokazały, jak wiele można jeszcze wycisnąć ze współczesnych sprzętów. Twórcy coraz śmielej wykorzystują ray tracing, zaawansowane oświetlenie i autorskie silniki, ale sama ...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/7b378c78c360e3ba74ca/7b378c78c360e3ba74ca.png",
-      "articleSlug": "c1246d5431f8",
-      "articleBody": "2026 rok przyniósł kilka naprawdę imponujących produkcji, które pokazały, jak wiele można jeszcze wycisnąć ze współczesnych sprzętów. Twórcy coraz śmielej wykorzystują ray tracing, zaawansowane oświetlenie i autorskie silniki, ale sama ..."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Polskie produkcje zdominowały 2026 rok! Sprawdź TOP 15 najchętniej oglądanych tytułów w HBO Max",
-      "sourceUrl": "https://www.ppe.pl/news/437376/polskie-produkcje-zdominowaly-2026-rok-sprawdz-top-15-najchetniej-ogladanych-tytulow-w-hbo-max.html",
-      "publishedAt": "2026-12-22T18:55+01:00",
-      "summary": "HBO Max dołączyło do grona serwisów, które podsumowały mijający rok. Z najnowszego raportu wynika, że polscy widzowie poświęcali swoją uwagę głównie nowym, wyczekiwanym produkcjom.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/8c13be54aec56c9f842d/8c13be54aec56c9f842d.jpg",
-      "articleSlug": "b43c8eab849f",
-      "articleBody": "HBO Max dołączyło do grona serwisów, które podsumowały mijający rok. Z najnowszego raportu wynika, że polscy widzowie poświęcali swoją uwagę głównie nowym, wyczekiwanym produkcjom."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Odbierz Dungeon Clawler za darmo na PC. Ciekawy indyk z 2026 roku w sklepie Epic Games!",
-      "sourceUrl": "https://lowcygier.pl/darmowe/odbierz-dungeon-clawler-za-darmo-na-pc-ciekawy-indyk-z-2026-roku-w-sklepie-epic-games/",
-      "publishedAt": "2026-12-22T17:23+01:00",
-      "summary": "Łowcy, czas na szóstą produkcję rozdawaną w ramach wydarzenia zorganizowanego przez Epic Games Store. W ramach najnowszej odsłony do swoich kont możecie przypisać Dungeon Clawler za darmo. Dzieło studia Stray Fawn zadebiutowała na rynku 30 kwietnia 2026 roku i od tego momentu może się pochwalić ponad 4000 recenzji na Steam, z czego aż 88% to opinie pozytywne. Tytuł stanowiący ciekawą wariację na temat mechanizmów znanych z maszyn z chwytakiem dostępny będzie zupełnie bezpłatnie jedynie do 23 grudnia, do godziny 17:00, kiedy to pojawi się kolejna Tajemnicza Gra 🙂 Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Odbierz-Dungeon-Clawler-za-darmo-na-PC.-Ciekawy-indyk-z-2026-roku-od-Epic-Games_minaturka1-224x224.jpg",
-      "articleSlug": "bde0c951143b",
-      "articleBody": "Łowcy, czas na szóstą produkcję rozdawaną w ramach wydarzenia zorganizowanego przez Epic Games Store. W ramach najnowszej odsłony do swoich kont możecie przypisać Dungeon Clawler za darmo. Dzieło studia Stray Fawn zadebiutowała na rynku 30 kwietnia 2026 roku i od tego momentu może się pochwalić ponad 4000 recenzji na Steam, z czego aż 88% to opinie pozytywne. Tytuł stanowiący ciekawą wariację na temat mechanizmów znanych z maszyn z chwytakiem dostępny będzie zupełnie bezpłatnie jedynie do 23 grudnia, do godziny 17:00, kiedy to pojawi się kolejna Tajemnicza Gra 🙂 Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Sylvester Stallone o upadku kina akcji: „Arnold Schwarzenegger i ja stworzyliśmy coś, co wcześniej nie istniało, a teraz to właściwie zanikło”",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/sylvester-stallone-o-upadku-kina-akcji-arnold-schwarzenegger-i-ja/z1327da",
-      "publishedAt": "2026-12-22T17:02+01:00",
-      "summary": "Sylvester Stallone wspominając dawne czasy i swoją rywalizację z Arnoldem Schwarzeneggerem przyznał, że razem ukształtowali kino akcji tamtych czasów, po którym dziś nie ma śladu.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535633049.jpg",
-      "articleSlug": "1e21c44b598d",
-      "articleBody": "Sylvester Stallone wspominając dawne czasy i swoją rywalizację z Arnoldem Schwarzeneggerem przyznał, że razem ukształtowali kino akcji tamtych czasów, po którym dziś nie ma śladu."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "7. gra za darmo na Święta 2026 w Epic Games Store",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/7-gra-za-darmo-na-swieta-2026-w-epic-games-store/z7327e6",
-      "publishedAt": "2026-12-22T17:00+01:00",
-      "summary": "Epic Games Store po raz kolejny stawia na wysoko ocenianą produkcję niezależną. Przez najbliższe 24 godziny możemy za darmo zdobyć roguelike’a wyróżniającego się wyjątkowo oryginalnym pomysłem na rozgrywkę.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535654812.jpg",
-      "articleSlug": "43238025cc34",
-      "articleBody": "Epic Games Store po raz kolejny stawia na wysoko ocenianą produkcję niezależną. Przez najbliższe 24 godziny możemy za darmo zdobyć roguelike’a wyróżniającego się wyjątkowo oryginalnym pomysłem na rozgrywkę."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Pudełkowe Alone in the Dark na XSX za 49,99 zł na Allegro",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-alone-in-the-dark-na-xsx-za-4999-zl-na-allegro/",
-      "publishedAt": "2026-12-22T16:27+01:00",
-      "summary": "Opowiedziana na nowo historia dworu Decerto i Edwarda Carnby’ego, czyli Alone in the Dark z 2024 roku, pojawiło się na Allegro w dobrej cenie. Pudełko z grą w wersji na konsole Xbox Series X, może być wasze za jedyne 49,99 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2024/07/alone-in-the-dark-xsx-miniaturka-224x224.jpg",
-      "articleSlug": "729d41b2f9f2",
-      "articleBody": "Opowiedziana na nowo historia dworu Decerto i Edwarda Carnby’ego, czyli Alone in the Dark z 2024 roku, pojawiło się na Allegro w dobrej cenie. Pudełko z grą w wersji na konsole Xbox Series X, może być wasze za jedyne 49,99 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Maleją szanse na szybszą premierę The Elder Scrolls 6: Sentinel. Jason Schreier studzi nadzieje fanów",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/maleja-szanse-na-szybsza-premiere-the-elder-scrolls-6-sentinel-ja/z4327e3",
-      "publishedAt": "2026-12-22T16:11+01:00",
-      "summary": "Uznany branżowy dziennikarz dał fanom jasny sygnał: The Elder Scrolls VI w 2028 roku to tylko życzeniowe myślenie Microsoftu.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535651569.jpg",
-      "articleSlug": "8710a31d9237",
-      "articleBody": "Uznany branżowy dziennikarz dał fanom jasny sygnał: The Elder Scrolls VI w 2028 roku to tylko życzeniowe myślenie Microsoftu."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Zestaw 2 ładowarek Anker USB-C 45W z kablem 1,5m za 89,97 zł w Amazon PL",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/zestaw-2-ladowarek-anker-usb-c-45w-z-kablem-15m-za-8997-zl-w-amazon-pl/",
-      "publishedAt": "2026-12-22T16:10+01:00",
-      "summary": "Dwie ładowarki Anker kupicie taniej w zestawie w polskim oddziale sklepu Amazon. Model o mocy 45W, z kablem USB-C, dzięki czemu świetnie się sprawdzi do ładowania smartfonów, słuchawek, czy też konsoli Nintendo Switch, kosztuje 89,97 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/06/anker-ladowarka-3b-224x224.jpg",
-      "articleSlug": "f29744fd8216",
-      "articleBody": "Dwie ładowarki Anker kupicie taniej w zestawie w polskim oddziale sklepu Amazon. Model o mocy 45W, z kablem USB-C, dzięki czemu świetnie się sprawdzi do ładowania smartfonów, słuchawek, czy też konsoli Nintendo Switch, kosztuje 89,97 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Aż 53% młodych odrzuca treści z AI. Gracze okazują się znacznie bardziej otwarci",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/nie-klamcie-i-trzymajcie-sie-z-dala-od-ai-slopu-nowy-raport-pokaz/z6327e5",
-      "publishedAt": "2026-12-22T15:51+01:00",
-      "summary": "Coraz więcej odbiorców – zwłaszcza młodych – stanowczo odrzuca treści generowane przez sztuczną inteligencję, co daje tradycyjnym mediom i prawdziwym twórcom wyraźną przewagę.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535650684.jpg",
-      "articleSlug": "ea8c61c47c67",
-      "articleBody": "Coraz więcej odbiorców – zwłaszcza młodych – stanowczo odrzuca treści generowane przez sztuczną inteligencję, co daje tradycyjnym mediom i prawdziwym twórcom wyraźną przewagę."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Głośnik Bluetooth Xiaomi Sound Pocket 5W IP67 za 60,99 zł na Allegro",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/glosnik-bluetooth-xiaomi-sound-pocket-5w-ip67-za-6099-zl-na-allegro/",
-      "publishedAt": "2026-12-22T15:43+01:00",
-      "summary": "Niewielkich rozmiarów przenośny głośnik Xiaomi Sound Pocket, jest dostępny w dobrej cenie w serwisie Allegro. Model pracujący do 10 godzin na jednym ładowaniu, posiadający moc 5W oraz stopień ochrony IP67 przez kurzem i zachlapaniem, kosztuje 60,99 zł. Sprzęt ma także wbudowany mikrofon do rozmów. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/xiaomi-sound-pocket-1b-224x224.jpg",
-      "articleSlug": "1523d6e9bec1",
-      "articleBody": "Niewielkich rozmiarów przenośny głośnik Xiaomi Sound Pocket, jest dostępny w dobrej cenie w serwisie Allegro. Model pracujący do 10 godzin na jednym ładowaniu, posiadający moc 5W oraz stopień ochrony IP67 przez kurzem i zachlapaniem, kosztuje 60,99 zł. Sprzęt ma także wbudowany mikrofon do rozmów. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Nie nazwę Blok Ekipy: Alkoholipsy polskim South Parkiem: Kijkiem Prawdy. To gra leniwa jak twórczość Walaszka [RECENZJA]",
-      "sourceUrl": "https://cdaction.pl/recenzje/nie-nazwe-blok-ekipy-alkoholipsy-polskim-south-parkiem-kijkiem-prawdy-to-gra-leniwa-jak-tworczosc-walaszka-recenzja/",
-      "publishedAt": "2026-12-22T13:00+01:00",
-      "summary": "Kiedy w grę wchodzi twórczość Bartosza Walaszka, możemy mieć niemal pewność, że będzie średnio. Czy studio Simplicity Games wykrzesało z siebie więcej niż przysłowiowe 30%?",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Projekt-bez-nazwy-7-1260x710.jpg",
-      "articleSlug": "fbfa75ab44fe",
-      "articleBody": "Kiedy w grę wchodzi twórczość Bartosza Walaszka, możemy mieć niemal pewność, że będzie średnio. Czy studio Simplicity Games wykrzesało z siebie więcej niż przysłowiowe 30%?"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Remake Star Wars: Knights of the Old Republic został napisany od zera. „To wciąż te same postacie, które znacie i lubicie”",
-      "sourceUrl": "https://cdaction.pl/newsy/remake-star-wars-knights-of-the-old-republic-zostal-napisany-od-zera-to-wciaz-te-same-postacie-ktore-znacie-i-lubicie/",
-      "publishedAt": "2026-12-22T13:00+01:00",
-      "summary": "Fani wstrzymują oddech...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/KOTOR-remake-2.jpg",
-      "articleSlug": "5e9f30b922ac",
-      "articleBody": "Fani wstrzymują oddech..."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Studio id Software zrobi kiedyś FPS-a w świecie Fallouta? Szef studia opowiada o możliwościach i nowym Perfect Dark",
-      "sourceUrl": "https://cdaction.pl/newsy/studio-id-software-zrobi-kiedys-fps-a-w-swiecie-fallouta-szef-studia-opowiada-o-mozliwosciach-i-nowym-perfect-dark/",
-      "publishedAt": "2026-12-22T12:15+01:00",
-      "summary": "Twórcy Dooma mają sporo opcji na stole.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Fallout-i-Perfect-Dark.jpg",
-      "articleSlug": "636128d8ba32",
-      "articleBody": "Twórcy Dooma mają sporo opcji na stole."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Zmiany na SOR-ze i mroźna zima. Zobaczcie pełny zwiastun 3. sezonu „The Pitt”",
-      "sourceUrl": "https://cdaction.pl/kultura/zmiany-na-sor-ze-i-mrozna-zima-zobaczcie-pelny-zwiastun-3-sezonu-the-pitt/",
-      "publishedAt": "2026-12-22T11:30+01:00",
-      "summary": "Wielki hit HBO wraca już w styczniu.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/The-Pitt.jpg",
-      "articleSlug": "fe63eea5a612",
-      "articleBody": "Wielki hit HBO wraca już w styczniu."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Wyciekły wczesne projekty rozgrywki Mass Effect: Universe. BioWare szykował nowe zdolności biotyczne",
-      "sourceUrl": "https://cdaction.pl/newsy/wyciekly-wczesne-projekty-rozgrywki-mass-effect-universe-bioware-szykowal-nowe-zdolnosci-biotyczne/",
-      "publishedAt": "2026-12-22T10:45+01:00",
-      "summary": "Fragmentami podzielił się jeden z animatorów studia.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/10/mass-effect.png",
-      "articleSlug": "7fdb2e93142c",
-      "articleBody": "Fragmentami podzielił się jeden z animatorów studia."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "Sprawdziłem GTA 6 na czterech konsolach i mocno się zdziwiłem. To nie PS5 Pro miało najmniej spadków klatek, a zwykłe PS5 rozczarowało mnie najbardziej",
-      "sourceUrl": "https://www.gry-online.pl/opinie/sprawdzilem-gta-6-na-czterech-konsolach-i-mocno-sie-zdziwilem-to/z949f6",
-      "publishedAt": "2026-12-20T09:00+01:00",
-      "summary": "To, że w GTA VI da się grać bez większych problemów na konsolach, nie jest żadną nadzwyczajną informacją. Różnice, jakie między nimi jednak występują, to zupełnie inna rzecz. Sprawdziłem GTA 6 na czterech konsolach i mocno się zdziwiłem. To nie PS5 Pro miało najmniej spadków klatek, a zwykłe PS5 rozczarowało mnie najbardziej został opublikowany przez gry-online.pl 20 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535306254.jpg",
-      "articleSlug": "cae24e98ac92",
-      "articleBody": "To, że w GTA VI da się grać bez większych problemów na konsolach, nie jest żadną nadzwyczajną informacją. Różnice, jakie między nimi jednak występują, to zupełnie inna rzecz. Sprawdziłem GTA 6 na czterech konsolach i mocno się zdziwiłem. To nie PS5 Pro miało najmniej spadków klatek, a zwykłe PS5 rozczarowało mnie najbardziej został opublikowany przez gry-online.pl 20 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
     }
   ],
   "indie": [
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1795114177"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1798029695"
     },
     {
       "title": "Nowhere",
@@ -529,5 +529,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "9dee4c1dc9e029d35cee62420cfddd8621d941b618dc087fdeb1ac54558f2c86"
+  "editorialHash": "0f1a5a1953238e9432d3579936e98011fcf7e81c46d76767dfdaaf5d5510ea11"
 }
