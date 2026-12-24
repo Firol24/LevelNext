@@ -1,18 +1,128 @@
 {
   "status": "rss-only",
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T03:12+01:00",
+  "updatedAt": "2026-12-24T10:48+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "PSX Extreme 352 nadciąga! Numer z Kalendarzem Gracza w szczegółach",
-    "summary": "Redakcja PSX Extreme przedstawia pełne szczegóły dotyczące najnowszego numeru magazynu. Gracze mogą szykować się na kolejny Kalendarz Gracza.",
-    "sourceUrl": "https://www.ppe.pl/news/437502/psx-extreme-352-nadciaga-numer-z-kalendarzem-gracza-w-szczegolach.html",
-    "articleSlug": "6c3af0779d5c",
-    "imageUrl": "https://pliki.ppe.pl/storage/5d1e8b6dc49917882151/5d1e8b6dc49917882151.jpg"
+    "title": "Lucia z GTA 6 w teledysku robi furorę! Zobaczcie to sami",
+    "summary": "Travis Scott postanowił zrobić fanom GTA 6 mały prezent pod choinkę i 23 grudnia wrzucił na YouTube oficjalny teledysk do kawałka „Burn This Shit Down”.",
+    "sourceUrl": "https://www.ppe.pl/news/437524/lucia-z-gta-6-w-teledysku-robi-furore-zobaczcie-to-sami.html",
+    "articleSlug": "cc623d645ad8",
+    "imageUrl": "https://pliki.ppe.pl/storage/83dd7d50ba58052fa1e6/83dd7d50ba58052fa1e6-jpg-1600w.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Lucia z GTA 6 w teledysku robi furorę! Zobaczcie to sami",
+      "sourceUrl": "https://www.ppe.pl/news/437524/lucia-z-gta-6-w-teledysku-robi-furore-zobaczcie-to-sami.html",
+      "publishedAt": "2026-12-24T10:40+01:00",
+      "summary": "Travis Scott postanowił zrobić fanom GTA 6 mały prezent pod choinkę i 23 grudnia wrzucił na YouTube oficjalny teledysk do kawałka „Burn This Shit Down”.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/83dd7d50ba58052fa1e6/83dd7d50ba58052fa1e6-jpg-1600w.jpg",
+      "articleSlug": "cc623d645ad8",
+      "articleBody": "Travis Scott postanowił zrobić fanom GTA 6 mały prezent pod choinkę i 23 grudnia wrzucił na YouTube oficjalny teledysk do kawałka „Burn This Shit Down”."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Ależ to szybko spadło z ceny! Zestaw LEGO z Lionelem Messi za 199 zł zamiast 779 zł",
+      "sourceUrl": "https://www.ppe.pl/promocje/tech/technologie-1/437544/alez-to-szybko-spadlo-z-ceny-zestaw-lego-z-lionelem-messi-za-199-zl-zamiast-779-zl.html",
+      "publishedAt": "2026-12-24T10:26+01:00",
+      "summary": "Osoby będące fanem Leo Messiego mogą zainteresować się bardzo ciekawym zestawem LEGO.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/c9bf8984588a2fe3d790/c9bf8984588a2fe3d790.jpg",
+      "articleSlug": "4e5ca96fa47b",
+      "articleBody": "Osoby będące fanem Leo Messiego mogą zainteresować się bardzo ciekawym zestawem LEGO."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "LEGO Editions Lionel Messi Cieszynka za 199 zł (cena kat. 780 zł) w Media Expert! Taniej nie było",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-editions-lionel-messi-cieszynka-za-199-zl-cena-kat-780-zl-w-media-expert-taniej-nie-bylo/",
+      "publishedAt": "2026-12-24T10:20+01:00",
+      "summary": "W ramach wigilijnego Hitu Dnia w sklepie Media Expert możecie kupić teraz taniej zestaw, który może przypaść do gustu fanom piłki nożnej. Zestaw LEGO Editions Lionel Messi Cieszynka, składający się z 1427 elementów, dostępny tam jest już za 199 zł. Jest to historycznie najniższa cena za wspomniany model. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/07/lego-editions-lionel-messi-cieszynka-2b-224x224.jpg",
+      "articleSlug": "8f0faa432779",
+      "articleBody": "W ramach wigilijnego Hitu Dnia w sklepie Media Expert możecie kupić teraz taniej zestaw, który może przypaść do gustu fanom piłki nożnej. Zestaw LEGO Editions Lionel Messi Cieszynka, składający się z 1427 elementów, dostępny tam jest już za 199 zł. Jest to historycznie najniższa cena za wspomniany model. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Sony nie reagowało i wygrało z graczami. Kilkaset tysięcy podpisów na marne",
+      "sourceUrl": "https://www.ppe.pl/news/437523/sony-nie-reagowalo-i-wygralo-z-graczami-kilkaset-tysiecy-podpisow-na-marne.html",
+      "publishedAt": "2026-12-24T10:13+01:00",
+      "summary": "Petycja w obronie fizycznych gier na PlayStation powoli zbliża się do granicy 400 tysięcy podpisów, ale wszystko wskazuje na to, że walka z wiatrakami powoli wytraca impet - a samo Sony niespecjalnie się nią przejmuje.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/8dc263c110baa12a3d5f/8dc263c110baa12a3d5f.jpg",
+      "articleSlug": "a47e1761ca08",
+      "articleBody": "Petycja w obronie fizycznych gier na PlayStation powoli zbliża się do granicy 400 tysięcy podpisów, ale wszystko wskazuje na to, że walka z wiatrakami powoli wytraca impet - a samo Sony niespecjalnie się nią przejmuje."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Świąteczna okazja na Gothic Remake! Gra na PS5 w pudełku za 129 zł",
+      "sourceUrl": "https://www.ppe.pl/promocje/gry/promocje/437543/swiateczna-okazja-na-gothic-remake-gra-na-ps5-w-pudelku-za-129-zl.html",
+      "publishedAt": "2026-12-24T10:03+01:00",
+      "summary": "Gothic 1 Remake trzyma bardzo mocno swoją cenę, lecz teraz dzięki świątecznej okazji w Media Expert grę kupimy taniej o minimum 80 złotych.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/5b018b6ca9a00ae58bb2/5b018b6ca9a00ae58bb2-jpg-800w.jpg",
+      "articleSlug": "d3484e193870",
+      "articleBody": "Gothic 1 Remake trzyma bardzo mocno swoją cenę, lecz teraz dzięki świątecznej okazji w Media Expert grę kupimy taniej o minimum 80 złotych."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Wydajny komputer Beastcom z RTX 5060 Ti, 32 GB RAM, 1 TB SSD, R7 5700X i Win 11 z rabatem 2400 zł",
+      "sourceUrl": "https://www.ppe.pl/promocje/tech/technologie-1/437542/wydajny-komputer-beastcom-z-rtx-5060-ti-32-gb-ram-1-tb-ssd-r7-5700x-i-win-11-z-rabatem-2400-zl.html",
+      "publishedAt": "2026-12-24T10:02+01:00",
+      "summary": "W sklepie Media Markt nabędziemy po świetnej cenie komputer gamingowy od firmy beastcom.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/ee18b536dbab83c1d443/ee18b536dbab83c1d443.webp",
+      "articleSlug": "65497099bdd7",
+      "articleBody": "W sklepie Media Markt nabędziemy po świetnej cenie komputer gamingowy od firmy beastcom."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Wystarczyło 12 godzin, by teledysk z GTA 6 przebił 2 mln wyświetleń. Klip Travisa Scotta z Manni L. Perez mocno dzieli fanów",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/wystarczylo-12-godzin-by-teledysk-z-gta-6-przebil-2-mln-wyswietle/z232814",
+      "publishedAt": "2026-12-24T09:00+01:00",
+      "summary": "GTA 6 doczekało się własnego aktorskiego teledysku z Lucią dla jednego z kluczowych utworów hitu Rockstar Games.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535798779.jpg",
+      "articleSlug": "f239ecc224ff",
+      "articleBody": "GTA 6 doczekało się własnego aktorskiego teledysku z Lucią dla jednego z kluczowych utworów hitu Rockstar Games."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Ponad 800 tys. pobrań w 15 godzin projektu Vodka. Nieoficjalne porty GTA 6 na PC przetrwały masową czystkę Rockstara",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/masowa-czystka-rockstara-nie-zatrzymala-fanowskich-portow-gta-6-n/z032812",
+      "publishedAt": "2026-12-24T08:31+01:00",
+      "summary": "Rockstar Games nie powstrzymał moderów bawiących się z nieoficjalnym portem GTA 6 na PC.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535796973.jpg",
+      "articleSlug": "46a73e9af854",
+      "articleBody": "Rockstar Games nie powstrzymał moderów bawiących się z nieoficjalnym portem GTA 6 na PC."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "13 lat przed epicką Diuną Denis Villeneuve nakręcił ten „oszałamiający” thriller psychologiczny. Intrygujący film z gwiazdami, który nie daje o sobie zapomnieć",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/13-lat-przed-epicka-diuna-denis-villeneuve-nakrecil-ten-oszalamia/z032551",
+      "publishedAt": "2026-12-24T05:50+01:00",
+      "summary": "W streamingu w ramach abonamentu pojawił się niedawno nieoczywisty thriller Denisa Villeneuve&apos;a. To produkcja, która przypadnie do gustu miłośnikom produkcji psychologicznych i filmów, które zostają z widzem na długo po seansie.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/533925558.jpg",
+      "articleSlug": "b2cc7f80b430",
+      "articleBody": "W streamingu w ramach abonamentu pojawił się niedawno nieoczywisty thriller Denisa Villeneuve&apos;a. To produkcja, która przypadnie do gustu miłośnikom produkcji psychologicznych i filmów, które zostają z widzem na długo po seansie."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Nie zamierza przepraszać za sklonowanie gry przy użyciu AI. Popularny streamer radzi autorowi wziąć się do roboty",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/nie-zamierza-przepraszac-za-sklonowanie-gry-przy-uzyciu-ai-popula/ze32810",
+      "publishedAt": "2026-12-24T05:30+01:00",
+      "summary": "Gra o budowaniu rakiety w swojej piwnicy i wystrzeliwaniu jej z ogródka okazała się zarzewiem konfliktu z generatywną sztuczną inteligencją na pierwszym planie.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535753584.jpg",
+      "articleSlug": "3ae234d9d1ce",
+      "articleBody": "Gra o budowaniu rakiety w swojej piwnicy i wystrzeliwaniu jej z ogródka okazała się zarzewiem konfliktu z generatywną sztuczną inteligencją na pierwszym planie."
+    },
     {
       "sourceName": "PPE",
       "title": "PSX Extreme 352 nadciąga! Numer z Kalendarzem Gracza w szczegółach",
@@ -232,39 +342,6 @@
       "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Exodus-1.jpg",
       "articleSlug": "1279c3ab6e50",
       "articleBody": "Większość osób podążała szlachetną ścieżką w demie."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "Sprawdziłem GTA 6 na czterech konsolach i mocno się zdziwiłem. To nie PS5 Pro miało najmniej spadków klatek, a zwykłe PS5 rozczarowało mnie najbardziej",
-      "sourceUrl": "https://www.gry-online.pl/opinie/sprawdzilem-gta-6-na-czterech-konsolach-i-mocno-sie-zdziwilem-to/z949f6",
-      "publishedAt": "2026-12-20T09:00+01:00",
-      "summary": "To, że w GTA VI da się grać bez większych problemów na konsolach, nie jest żadną nadzwyczajną informacją. Różnice, jakie między nimi jednak występują, to zupełnie inna rzecz. Sprawdziłem GTA 6 na czterech konsolach i mocno się zdziwiłem. To nie PS5 Pro miało najmniej spadków klatek, a zwykłe PS5 rozczarowało mnie najbardziej został opublikowany przez gry-online.pl 20 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535306254.jpg",
-      "articleSlug": "cae24e98ac92",
-      "articleBody": "To, że w GTA VI da się grać bez większych problemów na konsolach, nie jest żadną nadzwyczajną informacją. Różnice, jakie między nimi jednak występują, to zupełnie inna rzecz. Sprawdziłem GTA 6 na czterech konsolach i mocno się zdziwiłem. To nie PS5 Pro miało najmniej spadków klatek, a zwykłe PS5 rozczarowało mnie najbardziej został opublikowany przez gry-online.pl 20 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "5 gier, które łatwo przeoczyć na Steamie, a szkoda. Jedna z nich okazała się moim największym odkryciem 2026 roku - Cyfrowe Podziemia Drenza",
-      "sourceUrl": "https://www.gry-online.pl/opinie/5-niedrogich-perelek-na-swiateczna-wyprzedaz-steam-wsrod-nich-moj/z849f5",
-      "publishedAt": "2026-12-18T14:25+01:00",
-      "summary": "Ten rok był pełen wielkich premier, ale to niepozorna produkcja za 80 zł okazała się moją grą roku. O niej i czterech innych niesłusznie przeoczonych tytułach przeczytacie w grudniowych Cyfrowych Podziemiach! 5 gier, które łatwo przeoczyć na Steamie, a szkoda. Jedna z nich okazała się moim największym odkryciem 2026 roku - Cyfrowe Podziemia Drenza został opublikowany przez gry-online.pl 18 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535299020.jpg",
-      "articleSlug": "ada060b94f95",
-      "articleBody": "Ten rok był pełen wielkich premier, ale to niepozorna produkcja za 80 zł okazała się moją grą roku. O niej i czterech innych niesłusznie przeoczonych tytułach przeczytacie w grudniowych Cyfrowych Podziemiach! 5 gier, które łatwo przeoczyć na Steamie, a szkoda. Jedna z nich okazała się moim największym odkryciem 2026 roku - Cyfrowe Podziemia Drenza został opublikowany przez gry-online.pl 18 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "BioWare już nie istnieje, ale bez jego gry z 2003 roku moglibyśmy nie dostać Mass Effecta i Wiedźmina. KotOR zmienił historię RPG",
-      "sourceUrl": "https://www.gry-online.pl/opinie/23-lata-temu-bioware-zabralo-nas-4000-lat-przed-wydarzenia-z-gwie/z749f4",
-      "publishedAt": "2026-12-17T13:07+01:00",
-      "summary": "Trailer remake’u KotOR-a był chyba jednym z najjaśniejszych punktów gali TGA. Byłby jeszcze jaśniejszy, gdyby nie wyciekł wcześniej, ale i tak zrobił wrażenie. To dobry moment, żeby przypomnieć, co właściwie dała ta gra Gwiezdnym wojnom i gatunkowi RPG. BioWare już nie istnieje, ale bez jego gry z 2003 roku moglibyśmy nie dostać Mass Effecta i Wiedźmina. KotOR zmienił historię RPG został opublikowany przez gry-online.pl 17 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535208161.jpg",
-      "articleSlug": "dbbd9746d649",
-      "articleBody": "Trailer remake’u KotOR-a był chyba jednym z najjaśniejszych punktów gali TGA. Byłby jeszcze jaśniejszy, gdyby nie wyciekł wcześniej, ale i tak zrobił wrażenie. To dobry moment, żeby przypomnieć, co właściwie dała ta gra Gwiezdnym wojnom i gatunkowi RPG. BioWare już nie istnieje, ale bez jego gry z 2003 roku moglibyśmy nie dostać Mass Effecta i Wiedźmina. KotOR zmienił historię RPG został opublikowany przez gry-online.pl 17 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
     }
   ],
   "indie": [
