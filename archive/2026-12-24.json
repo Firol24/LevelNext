@@ -1,18 +1,84 @@
 {
   "status": "rss-only",
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T17:59+01:00",
+  "updatedAt": "2026-12-24T22:55+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Doskonale oceniany erpeg za darmo. Epic Games Store z wigilijnym prezentem",
-    "summary": "Morze, w którym może można utonąć za darmo.",
-    "sourceUrl": "https://cdaction.pl/newsy/doskonale-oceniany-erpeg-za-darmo-epic-games-store-z-wigilijnym-prezentem/",
-    "articleSlug": "5bd433690443",
-    "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/epic-games-store-4508.jpg"
+    "title": "DEBEŚCIAKI 2026: Najlepszy serial animowany",
+    "summary": "Czas na „Najlepszy serial animowany” 2026 roku. Tegoroczne nominacje obejmują bardzo różne światy - od wielkich uniwersów science fiction i fantasy, przez adaptacje mang, aż po autorskie opowieści o nietypowych bohaterach.",
+    "sourceUrl": "https://www.ppe.pl/news/437487/debesciaki-2026-najlepszy-serial-animowany.html",
+    "articleSlug": "2b2f932f58e7",
+    "imageUrl": "https://pliki.ppe.pl/storage/072c7d47f525970d8f62/072c7d47f525970d8f62.webp"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "DEBEŚCIAKI 2026: Najlepszy serial animowany",
+      "sourceUrl": "https://www.ppe.pl/news/437487/debesciaki-2026-najlepszy-serial-animowany.html",
+      "publishedAt": "2026-12-24T22:00+01:00",
+      "summary": "Czas na „Najlepszy serial animowany” 2026 roku. Tegoroczne nominacje obejmują bardzo różne światy - od wielkich uniwersów science fiction i fantasy, przez adaptacje mang, aż po autorskie opowieści o nietypowych bohaterach.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/072c7d47f525970d8f62/072c7d47f525970d8f62.webp",
+      "articleSlug": "2b2f932f58e7",
+      "articleBody": "Czas na „Najlepszy serial animowany” 2026 roku. Tegoroczne nominacje obejmują bardzo różne światy - od wielkich uniwersów science fiction i fantasy, przez adaptacje mang, aż po autorskie opowieści o nietypowych bohaterach."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Co oglądać w święta - Netflix, HBO MAX, Disney+, SkyShowtime, kina",
+      "sourceUrl": "https://www.ppe.pl/publicystyka/437217/co-ogladac-w-swieta-netflix-hbo-max-disney-skyshowtime-kina.html",
+      "publishedAt": "2026-12-24T21:30+01:00",
+      "summary": "Świąteczny tydzień stać będzie pod znakiem głośnej premiery HBO MAX, gdzie pojawi się serial, na który czekały miliony fanów na całym świecie. Kapitulować nie zamierza Netflix, gdzie pojawi się m.in. filmowy hit, będący nieformalną kon...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/cb45d8286e357ae4e213/cb45d8286e357ae4e213.jpg",
+      "articleSlug": "ccb2c69d7f18",
+      "articleBody": "Świąteczny tydzień stać będzie pod znakiem głośnej premiery HBO MAX, gdzie pojawi się serial, na który czekały miliony fanów na całym świecie. Kapitulować nie zamierza Netflix, gdzie pojawi się m.in. filmowy hit, będący nieformalną kon..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Cormoran Strike (2017) - recenzja 5. sezonu serialu [HBO max]. Wartka śmierć",
+      "sourceUrl": "https://www.ppe.pl/recenzje/437510/cormoran-strike-2017-recenzja-5-sezonu-serialu-hbo-max-wartka-smierc.html",
+      "publishedAt": "2026-12-24T21:00+01:00",
+      "summary": "Po złapaniu mordercy buńczucznie obnoszącego się ze swoją zbrodnią w internecie, Strike i Robin zostają poproszeni przez starszą parkę o szlacheckich korzeniach, aby dowiedzieli się, co dzieje się z ich synem, który pewien czas temu dołącz...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/62960971b7eaf1885e98/62960971b7eaf1885e98.jpg",
+      "articleSlug": "f0c5c172d4f5",
+      "articleBody": "Po złapaniu mordercy buńczucznie obnoszącego się ze swoją zbrodnią w internecie, Strike i Robin zostają poproszeni przez starszą parkę o szlacheckich korzeniach, aby dowiedzieli się, co dzieje się z ich synem, który pewien czas temu dołącz..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Kultowy remake podbił rynek! Żadna odsłona nie sprzedawała się tak szybko",
+      "sourceUrl": "https://www.ppe.pl/news/437561/kultowy-remake-podbil-rynek-zadna-odslona-nie-sprzedawala-sie-tak-szybko.html",
+      "publishedAt": "2026-12-24T20:30+01:00",
+      "summary": "Square Enix ma kolejny powód do zadowolenia. Final Fantasy VII Remake przekroczyło barierę 9 milionów sprzedanych egzemplarzy, ustanawiając przy tym rekord całej serii.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/9b2fff6f128ac009e5fd/9b2fff6f128ac009e5fd.webp",
+      "articleSlug": "db6396f5dbdd",
+      "articleBody": "Square Enix ma kolejny powód do zadowolenia. Final Fantasy VII Remake przekroczyło barierę 9 milionów sprzedanych egzemplarzy, ustanawiając przy tym rekord całej serii."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "DEBEŚCIAKI 2026: Najlepsza polska gra",
+      "sourceUrl": "https://www.ppe.pl/news/437348/debesciaki-2026-najlepsza-polska-gra.html",
+      "publishedAt": "2026-12-24T20:00+01:00",
+      "summary": "W kolejnej kategorii Debeściaków 2026 skupiamy się na rodzimym rynku i produkcjach tworzonych przez polskie studia. „Najlepsza polska gra” to zestawienie, w którym znalazły się zarówno duże projekty z międzynarodowymi ambicjami, jak i mniej...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/1fa00143116c8af5b208/1fa00143116c8af5b208.webp",
+      "articleSlug": "ed2354ec56ef",
+      "articleBody": "W kolejnej kategorii Debeściaków 2026 skupiamy się na rodzimym rynku i produkcjach tworzonych przez polskie studia. „Najlepsza polska gra” to zestawienie, w którym znalazły się zarówno duże projekty z międzynarodowymi ambicjami, jak i mniej..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Premiery gier styczeń 2027. W co zagramy na PC, PlayStation, Xbox, Nintendo Switch oraz VR?",
+      "sourceUrl": "https://lowcygier.pl/aktualnosci/premiery-gier-styczen-2027-w-co-zagramy-na-pc-playstation-xbox-nintendo-switch-oraz-vr/",
+      "publishedAt": "2026-12-24T19:00+01:00",
+      "summary": "W styczniu raczej nie należy spodziewać się zbyt wielu mocnych premier gier. W tym okresie rynek dopiero powoli budzi się do życia po przerwie świątecznej, co też często wykorzystują twórcy pomniejszych tytułów. Z tego właśnie powodu nasza pierwsza lista na 2027 r. zawiera wiele intrygujących indyków i produkcji AA. Niemniej, nudno nie będzie! Zapraszamy. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Premiery-Styczen-Stranger-Than-Heaven-logo-224x224.jpg",
+      "articleSlug": "77db430ecc56",
+      "articleBody": "W styczniu raczej nie należy spodziewać się zbyt wielu mocnych premier gier. W tym okresie rynek dopiero powoli budzi się do życia po przerwie świątecznej, co też często wykorzystują twórcy pomniejszych tytułów. Z tego właśnie powodu nasza pierwsza lista na 2027 r. zawiera wiele intrygujących indyków i produkcji AA. Niemniej, nudno nie będzie! Zapraszamy. Czytaj więcej »"
+    },
     {
       "sourceName": "CD-Action",
       "title": "Doskonale oceniany erpeg za darmo. Epic Games Store z wigilijnym prezentem",
@@ -276,72 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/8dc263c110baa12a3d5f/8dc263c110baa12a3d5f.jpg",
       "articleSlug": "a47e1761ca08",
       "articleBody": "Petycja w obronie fizycznych gier na PlayStation powoli zbliża się do granicy 400 tysięcy podpisów, ale wszystko wskazuje na to, że walka z wiatrakami powoli wytraca impet - a samo Sony niespecjalnie się nią przejmuje."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Świąteczna okazja na Gothic Remake! Gra na PS5 w pudełku za 129 zł",
-      "sourceUrl": "https://www.ppe.pl/promocje/gry/promocje/437543/swiateczna-okazja-na-gothic-remake-gra-na-ps5-w-pudelku-za-129-zl.html",
-      "publishedAt": "2026-12-24T10:03+01:00",
-      "summary": "Gothic 1 Remake trzyma bardzo mocno swoją cenę, lecz teraz dzięki świątecznej okazji w Media Expert grę kupimy taniej o minimum 80 złotych.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/5b018b6ca9a00ae58bb2/5b018b6ca9a00ae58bb2-jpg-800w.jpg",
-      "articleSlug": "d3484e193870",
-      "articleBody": "Gothic 1 Remake trzyma bardzo mocno swoją cenę, lecz teraz dzięki świątecznej okazji w Media Expert grę kupimy taniej o minimum 80 złotych."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Wydajny komputer Beastcom z RTX 5060 Ti, 32 GB RAM, 1 TB SSD, R7 5700X i Win 11 z rabatem 2400 zł",
-      "sourceUrl": "https://www.ppe.pl/promocje/tech/technologie-1/437542/wydajny-komputer-beastcom-z-rtx-5060-ti-32-gb-ram-1-tb-ssd-r7-5700x-i-win-11-z-rabatem-2400-zl.html",
-      "publishedAt": "2026-12-24T10:02+01:00",
-      "summary": "W sklepie Media Markt nabędziemy po świetnej cenie komputer gamingowy od firmy beastcom.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/ee18b536dbab83c1d443/ee18b536dbab83c1d443.webp",
-      "articleSlug": "65497099bdd7",
-      "articleBody": "W sklepie Media Markt nabędziemy po świetnej cenie komputer gamingowy od firmy beastcom."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Wystarczyło 12 godzin, by teledysk z GTA 6 przebił 2 mln wyświetleń. Klip Travisa Scotta z Manni L. Perez mocno dzieli fanów",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/wystarczylo-12-godzin-by-teledysk-z-gta-6-przebil-2-mln-wyswietle/z232814",
-      "publishedAt": "2026-12-24T09:00+01:00",
-      "summary": "GTA 6 doczekało się własnego aktorskiego teledysku z Lucią dla jednego z kluczowych utworów hitu Rockstar Games.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535798779.jpg",
-      "articleSlug": "f239ecc224ff",
-      "articleBody": "GTA 6 doczekało się własnego aktorskiego teledysku z Lucią dla jednego z kluczowych utworów hitu Rockstar Games."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Ponad 800 tys. pobrań w 15 godzin projektu Vodka. Nieoficjalne porty GTA 6 na PC przetrwały masową czystkę Rockstara",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/masowa-czystka-rockstara-nie-zatrzymala-fanowskich-portow-gta-6-n/z032812",
-      "publishedAt": "2026-12-24T08:31+01:00",
-      "summary": "Rockstar Games nie powstrzymał moderów bawiących się z nieoficjalnym portem GTA 6 na PC.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535796973.jpg",
-      "articleSlug": "46a73e9af854",
-      "articleBody": "Rockstar Games nie powstrzymał moderów bawiących się z nieoficjalnym portem GTA 6 na PC."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "13 lat przed epicką Diuną Denis Villeneuve nakręcił ten „oszałamiający” thriller psychologiczny. Intrygujący film z gwiazdami, który nie daje o sobie zapomnieć",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/13-lat-przed-epicka-diuna-denis-villeneuve-nakrecil-ten-oszalamia/z032551",
-      "publishedAt": "2026-12-24T05:50+01:00",
-      "summary": "W streamingu w ramach abonamentu pojawił się niedawno nieoczywisty thriller Denisa Villeneuve&apos;a. To produkcja, która przypadnie do gustu miłośnikom produkcji psychologicznych i filmów, które zostają z widzem na długo po seansie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533925558.jpg",
-      "articleSlug": "b2cc7f80b430",
-      "articleBody": "W streamingu w ramach abonamentu pojawił się niedawno nieoczywisty thriller Denisa Villeneuve&apos;a. To produkcja, która przypadnie do gustu miłośnikom produkcji psychologicznych i filmów, które zostają z widzem na długo po seansie."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Nie zamierza przepraszać za sklonowanie gry przy użyciu AI. Popularny streamer radzi autorowi wziąć się do roboty",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/nie-zamierza-przepraszac-za-sklonowanie-gry-przy-uzyciu-ai-popula/ze32810",
-      "publishedAt": "2026-12-24T05:30+01:00",
-      "summary": "Gra o budowaniu rakiety w swojej piwnicy i wystrzeliwaniu jej z ogródka okazała się zarzewiem konfliktu z generatywną sztuczną inteligencją na pierwszym planie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535753584.jpg",
-      "articleSlug": "3ae234d9d1ce",
-      "articleBody": "Gra o budowaniu rakiety w swojej piwnicy i wystrzeliwaniu jej z ogródka okazała się zarzewiem konfliktu z generatywną sztuczną inteligencją na pierwszym planie."
     }
   ],
   "indie": [
