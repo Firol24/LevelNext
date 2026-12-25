@@ -1,18 +1,172 @@
 {
   "status": "rss-only",
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T10:51+01:00",
+  "updatedAt": "2026-12-25T18:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Forza Horizon 6 NAJPOPULARNIEJSZĄ grą 2026 roku na PC! Xbox zgarnia koronę, a wyniki szokują",
-    "summary": "Podczas gdy na konsolach wszystkie rekordy bezlitośnie zgarnęło GTA 6, na pecetach - z oczywistego powodu braku premiery hitu Rockstara na tej platformie - wyścig o tytuł największego przeboju 2026 roku był znacznie bardziej otwarty.",
-    "sourceUrl": "https://www.ppe.pl/news/437568/forza-horizon-6-najpopularniejsza-gra-2026-roku-na-pc-xbox-zgarnia-korone-a-wyniki-szokuja.html",
-    "articleSlug": "d52a1a9b582f",
-    "imageUrl": "https://pliki.ppe.pl/storage/b74ad5bd7f02c63dd570/b74ad5bd7f02c63dd570.jpg"
+    "title": "PS6 coraz bliżej? Sony musi odpowiedzieć na jedno ważne pytanie, zanim pokaże nową konsolę",
+    "summary": "Sony pracuje nad następcą PS5, ale daty ani ceny wciąż nie podaje. Zanim zobaczymy pudło, pada i efektowny zwiastun, firma powinna wyjaśnić graczom rzecz podstawową.",
+    "sourceUrl": "https://www.ppe.pl/publicystyka/437562/ps6-coraz-blizej-sony-musi-odpowiedziec-na-jedno-wazne-pytanie-zanim-pokaze-nowa-konsole.html",
+    "articleSlug": "8f413b5b3c7d",
+    "imageUrl": "https://pliki.ppe.pl/storage/663d8d02aa42a87e98c9/663d8d02aa42a87e98c9.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "PS6 coraz bliżej? Sony musi odpowiedzieć na jedno ważne pytanie, zanim pokaże nową konsolę",
+      "sourceUrl": "https://www.ppe.pl/publicystyka/437562/ps6-coraz-blizej-sony-musi-odpowiedziec-na-jedno-wazne-pytanie-zanim-pokaze-nowa-konsole.html",
+      "publishedAt": "2026-12-25T18:00+01:00",
+      "summary": "Sony pracuje nad następcą PS5, ale daty ani ceny wciąż nie podaje. Zanim zobaczymy pudło, pada i efektowny zwiastun, firma powinna wyjaśnić graczom rzecz podstawową.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/663d8d02aa42a87e98c9/663d8d02aa42a87e98c9.jpg",
+      "articleSlug": "8f413b5b3c7d",
+      "articleBody": "Sony pracuje nad następcą PS5, ale daty ani ceny wciąż nie podaje. Zanim zobaczymy pudło, pada i efektowny zwiastun, firma powinna wyjaśnić graczom rzecz podstawową."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Świetna gra Arkane całkowicie za darmo. Epic Games Store rozdaje doskonale ocenianą produkcję",
+      "sourceUrl": "https://cdaction.pl/newsy/swietna-gra-arkane-calkowicie-za-darmo-epic-games-store-rozdaje-doskonale-oceniana-produkcje/",
+      "publishedAt": "2026-12-25T17:43+01:00",
+      "summary": "Dzień świstaka w latach 60 do odebrania za darmo.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/epic-games-store-4509.jpg",
+      "articleSlug": "05fb61194df4",
+      "articleBody": "Dzień świstaka w latach 60 do odebrania za darmo."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Z Archiwum X powraca z nową historią! Gwiazda serialu nie kryje zachwytu",
+      "sourceUrl": "https://www.ppe.pl/news/437584/z-archiwum-x-powraca-z-nowa-historia-gwiazda-serialu-nie-kryje-zachwytu.html",
+      "publishedAt": "2026-12-25T17:30+01:00",
+      "summary": "Powrót Z Archiwum X budzi coraz większe zainteresowanie, a teraz pojawił się pierwszy pozytywny sygnał od jednej z najważniejszych osób związanych z oryginałem.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/3e2eb787f46cd0a0187a/3e2eb787f46cd0a0187a.jpg",
+      "articleSlug": "3910c00c5fb1",
+      "articleBody": "Powrót Z Archiwum X budzi coraz większe zainteresowanie, a teraz pojawił się pierwszy pozytywny sygnał od jednej z najważniejszych osób związanych z oryginałem."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "10. gra za darmo na Święta 2026 w Epic Games Store",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/10-gra-za-darmo-na-swieta-2026-w-epic-games-store/z732819",
+      "publishedAt": "2026-12-25T17:02+01:00",
+      "summary": "W pierwszy dzień świąt Bożego Narodzenia w Epic Games Store udostępniono za darmo wielokrotnie nagradzaną grę akcji od twórców serii Dishonored.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535914121.jpg",
+      "articleSlug": "efa241bfbd7b",
+      "articleBody": "W pierwszy dzień świąt Bożego Narodzenia w Epic Games Store udostępniono za darmo wielokrotnie nagradzaną grę akcji od twórców serii Dishonored."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Powtórka z rozrywki w Boże Narodzenie? Odbierz Deathloop za darmo na PC w Epic Games Store!",
+      "sourceUrl": "https://lowcygier.pl/darmowe/powtorka-z-rozrywki-w-boze-narodzenie-odbierz-deathloop-za-darmo-na-pc-w-epic-games-store/",
+      "publishedAt": "2026-12-25T17:00+01:00",
+      "summary": "Łowcy, wygląda na to, że Epic Games również wpadło w pętlę czasową! W ramach dziesiątej odsłony świątecznego rozdawnictwa po raz kolejny możecie przypisać do swoich cyfrowych bibliotek Deathloop za darmo. Mowa o pierwszoosobowej grze akcji studia Arkane Lyon, twórców serii Dishonored, w której wcielicie się w skrytobójcę próbującego wydostać się z pętli czasowej na tajemniczej wyspie Blackreef. Jeśli przegapiliście rozdawnictwo z czerwca 2025 roku, macie teraz drugą szansę na jego zgarnięcie! Tym razem na odebranie produkcji macie czas do 26 grudnia, do godziny 17:00. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/06/Odbierz-DEATHLOOP-za-darmo-na-PC.-Sklep-Epic-Games-rozpoczyna-czerwiec-z-przytupem_miniaturka-224x224.jpg",
+      "articleSlug": "fe1938ea7d47",
+      "articleBody": "Łowcy, wygląda na to, że Epic Games również wpadło w pętlę czasową! W ramach dziesiątej odsłony świątecznego rozdawnictwa po raz kolejny możecie przypisać do swoich cyfrowych bibliotek Deathloop za darmo. Mowa o pierwszoosobowej grze akcji studia Arkane Lyon, twórców serii Dishonored, w której wcielicie się w skrytobójcę próbującego wydostać się z pętli czasowej na tajemniczej wyspie Blackreef. Jeśli przegapiliście rozdawnictwo z czerwca 2025 roku, macie teraz drugą szansę na jego zgarnięcie! Tym razem na odebranie produkcji macie czas do 26 grudnia, do godziny 17:00. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "DEBEŚCIAKI 2026: Najlepszy nowy serial zagraniczny",
+      "sourceUrl": "https://www.ppe.pl/news/437519/debesciaki-2026-najlepszy-nowy-serial-zagraniczny.html",
+      "publishedAt": "2026-12-25T17:00+01:00",
+      "summary": "W kategorii Najlepszy nowy serial zagraniczny podczas Debeściaków 2026 rywalizują produkcje, które po raz pierwszy zabierają widzów w nowe historie lub rozwijają mniej znane zakątki popularnych uniwersów.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/9636aa15f73578e41207/9636aa15f73578e41207.webp",
+      "articleSlug": "618f380dac41",
+      "articleBody": "W kategorii Najlepszy nowy serial zagraniczny podczas Debeściaków 2026 rywalizują produkcje, które po raz pierwszy zabierają widzów w nowe historie lub rozwijają mniej znane zakątki popularnych uniwersów."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "PS5 znowu złamane? Nowy jailbreak obejmuje firmware do 14.40",
+      "sourceUrl": "https://www.ppe.pl/news/437579/ps5-znowu-zlamane-nowy-jailbreak-obejmuje-firmware-do-14-40.html",
+      "publishedAt": "2026-12-25T16:30+01:00",
+      "summary": "Na PS5 pojawił się nowy łańcuch exploitów, który pozwala obejść zabezpieczenia konsoli na firmware do wersji 14.40.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/697d30ba9a1e62b5297e/697d30ba9a1e62b5297e.jpg",
+      "articleSlug": "c1c05e547171",
+      "articleBody": "Na PS5 pojawił się nowy łańcuch exploitów, który pozwala obejść zabezpieczenia konsoli na firmware do wersji 14.40."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Bezprzewodowa mysz gamingowa SMX Bonobo V2 Super Lumos za 49,99 zł (70 zł taniej) w x-kom",
+      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/bezprzewodowa-mysz-gamingowa-smx-bonobo-v2-super-lumos-za-4999-zl-70-zl-taniej-w-x-kom/",
+      "publishedAt": "2026-12-25T15:53+01:00",
+      "summary": "Jeśli szukacie bezprzewodowej myszki do grania za mniej niż 50 zł, zajrzyjcie do x-komu. W ramach promocji biały model SMX Bonobo V2 Super Lumos, wyposażony w sensor optyczny o rozdzielczości do 12 000 DPI i sześć przycisków, kupicie za 49,99 zł, dzięki wykorzystaniu kodu zniżkowego. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Bezprzewodowa-mysz-gamingowa-SMX-Bonobo-V2-Super-Lumos-za-4999-zl-70-zl-taniej-w-x-kom_miniaturka-224x224.jpg",
+      "articleSlug": "aa520789cd4d",
+      "articleBody": "Jeśli szukacie bezprzewodowej myszki do grania za mniej niż 50 zł, zajrzyjcie do x-komu. W ramach promocji biały model SMX Bonobo V2 Super Lumos, wyposażony w sensor optyczny o rozdzielczości do 12 000 DPI i sześć przycisków, kupicie za 49,99 zł, dzięki wykorzystaniu kodu zniżkowego. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "GTA 6 na PC działa coraz lepiej, choć Take-Two reaguje. FPS-y podwojone w miesiąc",
+      "sourceUrl": "https://www.ppe.pl/news/437577/gta-6-na-pc-dziala-coraz-lepiej-choc-take-two-reaguje-fps-y-podwojone-w-miesiac.html",
+      "publishedAt": "2026-12-25T15:30+01:00",
+      "summary": "Nieoficjalne porty GTA 6 na PC w niespełna miesiąc mniej więcej podwoiły wydajność.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/59481fe55df1f27e21c1/59481fe55df1f27e21c1.jpg",
+      "articleSlug": "d59b71b3471e",
+      "articleBody": "Nieoficjalne porty GTA 6 na PC w niespełna miesiąc mniej więcej podwoiły wydajność."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Pudełkowe Devil May Cry 5 Special Edition na PS5 za 68,34 zł na Allegro",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-devil-may-cry-5-special-edition-na-ps5-za-6834-zl-na-allegro/",
+      "publishedAt": "2026-12-25T15:26+01:00",
+      "summary": "Na Allegro możecie dorwać jednego z najlepszych slasherów ostatnich lat, w postaci pudełkowego Devil May Cry 5 Special Edition. W tym wydaniu zagracie nie tylko jako Nero, Dante czy u, ale również jako Vergil, zmierzycie się z większymi hordami demonów na poziomie trudności Legendary Dark Knight i podkręcicie tempo walki w trybie Turbo. Wersja fizyczna na PS5 kosztuje tam teraz 68,34 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/07/Promocja-na-Devil-May-Cry-5-Special-Edition-PS5_miniaturka-224x224.jpg",
+      "articleSlug": "3b400ae63ca7",
+      "articleBody": "Na Allegro możecie dorwać jednego z najlepszych slasherów ostatnich lat, w postaci pudełkowego Devil May Cry 5 Special Edition. W tym wydaniu zagracie nie tylko jako Nero, Dante czy u, ale również jako Vergil, zmierzycie się z większymi hordami demonów na poziomie trudności Legendary Dark Knight i podkręcicie tempo walki w trybie Turbo. Wersja fizyczna na PS5 kosztuje tam teraz 68,34 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "LEGO Speed Champions Bolid Audi Revolut F1 Team za 57,49 zł (cena kat. 114,99 zł) w Amazon PL",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-speed-champions-bolid-audi-revolut-f1-team-za-5749-zl-cena-kat-11499-zl-w-amazon-pl/",
+      "publishedAt": "2026-12-25T14:59+01:00",
+      "summary": "Składający się z 216 elementów zestaw LEGO Speed Champions Bolid Audi Revolut F1 Team R26, jest do kupienia taniej w polskim Amazonie. Za klocki, które pozwolą Wam zbudować pojazd rodem z Formuły 1, zapłacicie obecnie 57,49 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/04/lego-speed-champions-bolid-audi-revolut-f1-team-r262b-224x224.jpg",
+      "articleSlug": "d87f579c5641",
+      "articleBody": "Składający się z 216 elementów zestaw LEGO Speed Champions Bolid Audi Revolut F1 Team R26, jest do kupienia taniej w polskim Amazonie. Za klocki, które pozwolą Wam zbudować pojazd rodem z Formuły 1, zapłacicie obecnie 57,49 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Zdalnie sterowany samochód Quadra RC Turbo-R V-Tech z Cyberpunk 2077 za 629 zł (110 zł taniej) w RTV Euro AGD",
+      "sourceUrl": "https://lowcygier.pl/gadzety-dla-graczy/zdalnie-sterowany-samochod-quadra-rc-turbo-r-v-tech-z-cyberpunk-2077-za-629-zl-110-zl-taniej-w-rtv-euro-agd/",
+      "publishedAt": "2026-12-25T14:31+01:00",
+      "summary": "Łowcy, co powiecie na przejażdżkę Quadrą poza Night City? W ramach wyprzedaży w RTV Euro AGD zdalnie sterowana replika kultowego samochodu z Cyberpunka 2077, czyli Quadra Turbo-R V-Tech, może być Wasza za 629 zł. Dołączonym padem 2 w 1 pokierujecie autem, a do tego możecie go też używać do grania na PC, Xboksie i Nintendo Switch. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/11/quadra-turbo-r-v-tech-rc-miniaturka-224x224.jpg",
+      "articleSlug": "8b13f154f876",
+      "articleBody": "Łowcy, co powiecie na przejażdżkę Quadrą poza Night City? W ramach wyprzedaży w RTV Euro AGD zdalnie sterowana replika kultowego samochodu z Cyberpunka 2077, czyli Quadra Turbo-R V-Tech, może być Wasza za 629 zł. Dołączonym padem 2 w 1 pokierujecie autem, a do tego możecie go też używać do grania na PC, Xboksie i Nintendo Switch. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Przed świętami zapolowałem na Rudolfa w Way of the Hunter 2. Ta dobra, ale też trochę niedopracowana kontynuacja [RECENZJA]",
+      "sourceUrl": "https://cdaction.pl/recenzje/przed-swietami-zapolowalem-na-rudolfa-w-way-of-the-hunter-2/",
+      "publishedAt": "2026-12-25T12:00+01:00",
+      "summary": "Gry myśliwskie to nisza – do tego dość specyficzna. Technicznie rzecz ujmując, są to FPS-y. Tyle że strzelamy do zwierząt, a najczęściej i tak kitramy się gdzieś po krzakach i skradamy. Way of the Hunter 2 nie stanowi wyjątku – czy się zaś spodoba fanom poprzedniej odsłony cyklu, to już zupełnie inna kwestia.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/standard-edition-1260x709.png",
+      "articleSlug": "dc43b09ece21",
+      "articleBody": "Gry myśliwskie to nisza – do tego dość specyficzna. Technicznie rzecz ujmując, są to FPS-y. Tyle że strzelamy do zwierząt, a najczęściej i tak kitramy się gdzieś po krzakach i skradamy. Way of the Hunter 2 nie stanowi wyjątku – czy się zaś spodoba fanom poprzedniej odsłony cyklu, to już zupełnie inna kwestia."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Zamiast Geralta chcieli „seksowną elfią dziewczynę”. Lata temu twórcy Wiedźmina zderzyli się z przestarzałym podejściem wydawców do gier",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/zamiast-geralta-chcieli-seksowna-elfia-dziewczyne-lata-temu-tworc/z432726",
+      "publishedAt": "2026-12-25T11:00+01:00",
+      "summary": "Wyobrażacie sobie scenariusz, w którym Wiedźmin nie jest o wiedźminie? Znalezienie wydawcy zainteresowanego historią Geralta było swego czasu wyzwaniem.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535122549.jpg",
+      "articleSlug": "b463cb338351",
+      "articleBody": "Wyobrażacie sobie scenariusz, w którym Wiedźmin nie jest o wiedźminie? Znalezienie wydawcy zainteresowanego historią Geralta było swego czasu wyzwaniem."
+    },
     {
       "sourceName": "PPE",
       "title": "Forza Horizon 6 NAJPOPULARNIEJSZĄ grą 2026 roku na PC! Xbox zgarnia koronę, a wyniki szokują",
@@ -34,6 +188,17 @@
       "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/fable234-1260x709.jpg",
       "articleSlug": "f0a8abf9e7c7",
       "articleBody": "Kto nigdy nie utopił Sima, niech pierwszy kopnie kurczaka."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Jeden z najpopularniejszych seriali Netflixa dobiegł końca. Można już obejrzeć wszystkie odcinki finałowego sezonu",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/jeden-z-najpopularniejszych-seriali-netflixa-dobiegl-konca-mozna/ze325a3",
+      "publishedAt": "2026-12-25T10:32+01:00",
+      "summary": "Z ostatnim sezonem powrócił przebojowy serial Netfliksa. Finałowe odcinki są już dostępne w streamingu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534086205.jpg",
+      "articleSlug": "b5c90e5e0eff",
+      "articleBody": "Z ostatnim sezonem powrócił przebojowy serial Netfliksa. Finałowe odcinki są już dostępne w streamingu."
     },
     {
       "sourceName": "PPE",
@@ -177,171 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/6adaa5e7e6cbcd6bb064/6adaa5e7e6cbcd6bb064.jpg",
       "articleSlug": "cd722e65ee92",
       "articleBody": "Przenośne konsole mogą wkrótce wejść na zupełnie nowy poziom wydajności. W sieci pojawiły się wyniki testów procesorów AMD opartych na architekturze Zen 6, które mają trafić do urządzeń mobilnych."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "No Man’s Sky wraca do wydarzeń sprzed dekady. Można zdobyć przedmioty, których nie chcecie przegapić",
-      "sourceUrl": "https://www.ppe.pl/news/437556/no-man-s-sky-wraca-do-wydarzen-sprzed-dekady-mozna-zdobyc-przedmioty-ktorych-nie-chcecie-przegapic.html",
-      "publishedAt": "2026-12-24T18:00+01:00",
-      "summary": "Nie każdy powrót do starszej zawartości musi oznaczać zwykłą powtórkę. Hello Games ponownie udostępniło ekspedycję „Our Journey Continues”, która zabiera graczy w podróż przez dziesięć lat historii No Man’s Sky.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/6d13a7e17838c1c6f850/6d13a7e17838c1c6f850.webp",
-      "articleSlug": "5fb7ad49a722",
-      "articleBody": "Nie każdy powrót do starszej zawartości musi oznaczać zwykłą powtórkę. Hello Games ponownie udostępniło ekspedycję „Our Journey Continues”, która zabiera graczy w podróż przez dziesięć lat historii No Man’s Sky."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Pudełkowe Resident Evil Village Gold Edition na PS5 za 72,56 zł na Allegro",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-resident-evil-village-gold-edition-na-ps5-za-7256-zl-na-allegro/",
-      "publishedAt": "2026-12-24T13:55+01:00",
-      "summary": "Poprzez serwis Allegro możecie kupić w dobrej cenie Resident Evil Village Gold Edition. Kompletna edycja survival horroru studia Capcom, w którym poznacie dalszą historię Ethana Wintersa, kosztuje 72,56 zł, w wydaniu na konsole PlayStation 5. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2024/06/Resident_Evil_Village_Gold_Edition_PS5_miniatura-224x224.jpg",
-      "articleSlug": "6ebe9e0a4007",
-      "articleBody": "Poprzez serwis Allegro możecie kupić w dobrej cenie Resident Evil Village Gold Edition. Kompletna edycja survival horroru studia Capcom, w którym poznacie dalszą historię Ethana Wintersa, kosztuje 72,56 zł, w wydaniu na konsole PlayStation 5. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Trudno dostępne ANOMALITH Launch Edition na PS5 za 214,89 zł w Empiku",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/trudno-dostepne-anomalith-launch-edition-na-ps5-za-21489-zl-w-empiku/",
-      "publishedAt": "2026-12-24T13:24+01:00",
-      "summary": "Łowcy, ciekawa oferta skierowana do miłośników japońskich produkcji i pudełkowych wydań gier pojawiła się w internetowym sklepie Empik. ANOMALITH, czyli tegoroczna produkcja studia FuRyu, łącząca elementy survival horroru i trzecioosobowej strzelanki, dostępna jest w ramach wydania premierowego za 214,89 zł. Warto zaznaczyć, że fizyczna edycja tytułu nie jest zbyt szeroko dostępna w polskich sklepach. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Trudno-dostepne-ANOMALITH-Launch-Edition-na-PS5-za-21489-zl-w-Empiku_miniaturka-224x224.jpg",
-      "articleSlug": "81ab463aa154",
-      "articleBody": "Łowcy, ciekawa oferta skierowana do miłośników japońskich produkcji i pudełkowych wydań gier pojawiła się w internetowym sklepie Empik. ANOMALITH, czyli tegoroczna produkcja studia FuRyu, łącząca elementy survival horroru i trzecioosobowej strzelanki, dostępna jest w ramach wydania premierowego za 214,89 zł. Warto zaznaczyć, że fizyczna edycja tytułu nie jest zbyt szeroko dostępna w polskich sklepach. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Promocja na obudowy ENDORFY w x-komie! Wybrane modele w cenach od 149 zł",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/promocja-na-obudowy-endorfy-w-x-komie-wybrane-modele-w-cenach-od-149-zl/",
-      "publishedAt": "2026-12-24T12:53+01:00",
-      "summary": "Łowcy, jeśli w najbliższym czasie planujecie złożyć nowy komputer lub odświeżyć wygląd swojej dotychczasowej maszyny, zajrzyjcie do oferty sklepu x-kom. W ramach trwającej promocji taniej zakupicie wybrane obudowy komputerowe polskiej marki ENDORFY. Wśród przecenionych modeli znajdziecie zarówno klasyczne konstrukcje nastawione na dobry przepływ powietrza, jak i efektowne obudowy z panoramicznym przeszkleniem. Ceny z wykorzystaniem dedykowanych kodów rabatowych rozpoczynają się już od 149 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Promocja-na-obudowy-ENDORFY-w-x-komie-Wybrane-modele-w-cenach-od-149-zl_miniaturka-224x224.jpg",
-      "articleSlug": "288866bb9705",
-      "articleBody": "Łowcy, jeśli w najbliższym czasie planujecie złożyć nowy komputer lub odświeżyć wygląd swojej dotychczasowej maszyny, zajrzyjcie do oferty sklepu x-kom. W ramach trwającej promocji taniej zakupicie wybrane obudowy komputerowe polskiej marki ENDORFY. Wśród przecenionych modeli znajdziecie zarówno klasyczne konstrukcje nastawione na dobry przepływ powietrza, jak i efektowne obudowy z panoramicznym przeszkleniem. Ceny z wykorzystaniem dedykowanych kodów rabatowych rozpoczynają się już od 149 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Przegląd klasyki na wyprzedaży w GOG.com! Zestawienie 500 gier PC w cenach od 1,99 zł!",
-      "sourceUrl": "https://lowcygier.pl/promocje-cyfrowe/przeglad-klasyki-na-wyprzedazy-w-gog-com-zestawienie-500-gier-pc-w-cenach-od-199-zl/",
-      "publishedAt": "2026-12-24T12:23+01:00",
-      "summary": "Łowcy, jeśli macie ochotę powrócić do kultowych produkcji sprzed lat lub nadrobić zaległości w klasykach, trwająca wyprzedaż zimowa w GOG.com stanowi ku temu świetną okazję. Przygotowaliśmy dla Was zestawienie 500 przecenionych gier PC, które zadebiutowały najpóźniej w 2013 roku (to już 13 lat!), a ich ceny zaczynają się od zaledwie 1,99 zł. Wśród wybranych przez nas ofert znajdziecie m.in. Baldur’s Gate: Enhanced Edition, Heroes of Might and Magic 3: Complete, The Saboteur czy Vampire: The Masquerade – Bloodlines. Być może w przerwie od świątecznego stołu skusicie się na małą podróż w czasie? Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Przeglad-klasyki-na-wyprzedazy-w-GOG.com-Zestawienie-500-gier-PC-w-cenach-od-199-zl_miniaturka-224x224.jpg",
-      "articleSlug": "47749851128d",
-      "articleBody": "Łowcy, jeśli macie ochotę powrócić do kultowych produkcji sprzed lat lub nadrobić zaległości w klasykach, trwająca wyprzedaż zimowa w GOG.com stanowi ku temu świetną okazję. Przygotowaliśmy dla Was zestawienie 500 przecenionych gier PC, które zadebiutowały najpóźniej w 2013 roku (to już 13 lat!), a ich ceny zaczynają się od zaledwie 1,99 zł. Wśród wybranych przez nas ofert znajdziecie m.in. Baldur’s Gate: Enhanced Edition, Heroes of Might and Magic 3: Complete, The Saboteur czy Vampire: The Masquerade – Bloodlines. Być może w przerwie od świątecznego stołu skusicie się na małą podróż w czasie? Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Zestaw LEGO Icons PlayStation za 537,99 zł (cena katalogowa 689,99 zł) w polskich sklepach",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/zestaw-lego-icons-playstation-za-53799-zl-cena-katalogowa-68999-zl-w-polskich-sklepach/",
-      "publishedAt": "2026-12-24T11:54+01:00",
-      "summary": "Mający swą premierę z początkiem grudnia zestaw LEGO Icons PlayStation, jest dostępny taniej poprzez serwis Allegro. Składający się z 1911 elementów set, z którego zbudujecie pierwszą konsolę firmy Sony, pełną smaczków schowanych wewnątrz, kosztuje 537,99 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/09/lego-playstation-miniaturka-224x224.jpg",
-      "articleSlug": "4722f8b6b88b",
-      "articleBody": "Mający swą premierę z początkiem grudnia zestaw LEGO Icons PlayStation, jest dostępny taniej poprzez serwis Allegro. Składający się z 1911 elementów set, z którego zbudujecie pierwszą konsolę firmy Sony, pełną smaczków schowanych wewnątrz, kosztuje 537,99 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Wystarczyło 12 godzin, by teledysk z GTA 6 przebił 2 mln wyświetleń. Klip Travisa Scotta z Manni L. Perez mocno dzieli fanów",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/wystarczylo-12-godzin-by-teledysk-z-gta-6-przebil-2-mln-wyswietle/z232814",
-      "publishedAt": "2026-12-24T09:00+01:00",
-      "summary": "GTA 6 doczekało się własnego aktorskiego teledysku z Lucią dla jednego z kluczowych utworów hitu Rockstar Games.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535798779.jpg",
-      "articleSlug": "f239ecc224ff",
-      "articleBody": "GTA 6 doczekało się własnego aktorskiego teledysku z Lucią dla jednego z kluczowych utworów hitu Rockstar Games."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Ponad 800 tys. pobrań w 15 godzin projektu Vodka. Nieoficjalne porty GTA 6 na PC przetrwały masową czystkę Rockstara",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/masowa-czystka-rockstara-nie-zatrzymala-fanowskich-portow-gta-6-n/z032812",
-      "publishedAt": "2026-12-24T08:31+01:00",
-      "summary": "Rockstar Games nie powstrzymał moderów bawiących się z nieoficjalnym portem GTA 6 na PC.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535796973.jpg",
-      "articleSlug": "46a73e9af854",
-      "articleBody": "Rockstar Games nie powstrzymał moderów bawiących się z nieoficjalnym portem GTA 6 na PC."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "13 lat przed epicką Diuną Denis Villeneuve nakręcił ten „oszałamiający” thriller psychologiczny. Intrygujący film z gwiazdami, który nie daje o sobie zapomnieć",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/13-lat-przed-epicka-diuna-denis-villeneuve-nakrecil-ten-oszalamia/z032551",
-      "publishedAt": "2026-12-24T05:50+01:00",
-      "summary": "W streamingu w ramach abonamentu pojawił się niedawno nieoczywisty thriller Denisa Villeneuve&apos;a. To produkcja, która przypadnie do gustu miłośnikom produkcji psychologicznych i filmów, które zostają z widzem na długo po seansie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/533925558.jpg",
-      "articleSlug": "b2cc7f80b430",
-      "articleBody": "W streamingu w ramach abonamentu pojawił się niedawno nieoczywisty thriller Denisa Villeneuve&apos;a. To produkcja, która przypadnie do gustu miłośnikom produkcji psychologicznych i filmów, które zostają z widzem na długo po seansie."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Nie zamierza przepraszać za sklonowanie gry przy użyciu AI. Popularny streamer radzi autorowi wziąć się do roboty",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/nie-zamierza-przepraszac-za-sklonowanie-gry-przy-uzyciu-ai-popula/ze32810",
-      "publishedAt": "2026-12-24T05:30+01:00",
-      "summary": "Gra o budowaniu rakiety w swojej piwnicy i wystrzeliwaniu jej z ogródka okazała się zarzewiem konfliktu z generatywną sztuczną inteligencją na pierwszym planie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535753584.jpg",
-      "articleSlug": "3ae234d9d1ce",
-      "articleBody": "Gra o budowaniu rakiety w swojej piwnicy i wystrzeliwaniu jej z ogródka okazała się zarzewiem konfliktu z generatywną sztuczną inteligencją na pierwszym planie."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "8. gra za darmo na Święta 2026 w Epic Games Store",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/8-gra-za-darmo-na-swieta-2026-w-epic-games-store/ze3280a",
-      "publishedAt": "2026-12-23T17:00+01:00",
-      "summary": "Epic Games Store rozdaje kolejną darmową grę. W przeddzień Wigilii w nasze ręce trafia nietypowy roguelike, w którym handel antykami staje się walką o przetrwanie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535741214.jpg",
-      "articleSlug": "3cb1234fecea",
-      "articleBody": "Epic Games Store rozdaje kolejną darmową grę. W przeddzień Wigilii w nasze ręce trafia nietypowy roguelike, w którym handel antykami staje się walką o przetrwanie."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Co dalej z oficjalną karcianką Heroes of Might and Magic? Archon Studio informuje o opóźnieniach",
-      "sourceUrl": "https://cdaction.pl/newsy/co-dalej-z-oficjalna-karcianka-heroes-of-might-and-magic-archon-studio-informuje-o-opoznieniach/",
-      "publishedAt": "2026-12-23T15:00+01:00",
-      "summary": "Na heroesową karciankę będziecie musieli jeszcze chwilę poczekać.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/03/heroeski-karty.jpg",
-      "articleSlug": "4adf264e32b9",
-      "articleBody": "Na heroesową karciankę będziecie musieli jeszcze chwilę poczekać."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Już niedługo zagramy w Dark Messiah of Might & Magic: Community Edition. Twórcy fanowskiego odświeżenia ujawnili datę premiery i wymagania sprzętowe",
-      "sourceUrl": "https://cdaction.pl/newsy/juz-niedlugo-zagramy-w-dark-messiah-of-might-magic-community-edition-tworcy-fanowskiego-odswiezenia-ujawnili-date-premiery-i-wymagania-sprzetowe/",
-      "publishedAt": "2026-12-23T14:15+01:00",
-      "summary": "Wszystko wskazuje na to, że jeszcze w te święta zagramy w fanowskie odświeżenie Dark Messiah of Might & Magic.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Zrzut-ekranu-2026-12-23-o-12.18.40-1260x662.jpg",
-      "articleSlug": "061d4abd84a9",
-      "articleBody": "Wszystko wskazuje na to, że jeszcze w te święta zagramy w fanowskie odświeżenie Dark Messiah of Might & Magic."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Nietypowe Wrota Baldura, wielki hack’n’slash i 55 lat symulacji przetrwania. Te gry obchodzą w grudniu 2026 okrągłe urodziny",
-      "sourceUrl": "https://cdaction.pl/retro/nietypowe-wrota-baldura-wielki-hacknslash-czy-55-lat-symulacji-przetrwania-te-gry-obchodza-w-grudniu-2026-okragle-urodziny/",
-      "publishedAt": "2026-12-23T14:00+01:00",
-      "summary": "Oto lista wszystkich ważnych bądź pamiętnych gier, które obchodzą w grudniu 2026 swe okrągłe rocznice. Przygotujcie się na dłuższą lekturę, bo wiadomo, że pod koniec roku zawsze jest sporo premier…",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/682861-1-1260x703.jpg",
-      "articleSlug": "fc55800821e3",
-      "articleBody": "Oto lista wszystkich ważnych bądź pamiętnych gier, które obchodzą w grudniu 2026 swe okrągłe rocznice. Przygotujcie się na dłuższą lekturę, bo wiadomo, że pod koniec roku zawsze jest sporo premier…"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Szef Rockstara wyjaśnia konstrukcję finału GTA 6. „Musielibyśmy obsłużyć zbyt wiele różnych stanów gry”",
-      "sourceUrl": "https://cdaction.pl/newsy/szef-rockstara-wyjasnia-konstrukcje-finalu-gta-6-musielibysmy-obsluzyc-zbyt-wiele-roznych-stanow-gry/",
-      "publishedAt": "2026-12-23T13:30+01:00",
-      "summary": "Wywiady z twórcami jak zwykle źródłem informacji o grze.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Projekt-bez-nazwy-2026-12-23T121631.645-1260x709.jpg",
-      "articleSlug": "90821b3a98d9",
-      "articleBody": "Wywiady z twórcami jak zwykle źródłem informacji o grze."
     }
   ],
   "indie": [
