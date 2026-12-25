@@ -1,18 +1,139 @@
 {
   "status": "rss-only",
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T03:08+01:00",
+  "updatedAt": "2026-12-25T10:51+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "HBO Max szykuje mocne zakończenie From! Główny aktor zdradził, że finał będzie bardzo krwawy",
-    "summary": "Jeśli liczyliście, że ostatni sezon From pozwoli ulubionym bohaterom bezpiecznie opuścić przeklętą miejscowość, lepiej przygotujcie się na zupełnie inny scenariusz.",
-    "sourceUrl": "https://www.ppe.pl/news/437560/hbo-max-szykuje-mocne-zakonczenie-from-glowny-aktor-zdradzil-ze-final-bedzie-bardzo-krwawy.html",
-    "articleSlug": "3072cde80d5d",
-    "imageUrl": "https://pliki.ppe.pl/storage/9db5576292d6d96b8344/9db5576292d6d96b8344-jpg-800w.jpg"
+    "title": "Forza Horizon 6 NAJPOPULARNIEJSZĄ grą 2026 roku na PC! Xbox zgarnia koronę, a wyniki szokują",
+    "summary": "Podczas gdy na konsolach wszystkie rekordy bezlitośnie zgarnęło GTA 6, na pecetach - z oczywistego powodu braku premiery hitu Rockstara na tej platformie - wyścig o tytuł największego przeboju 2026 roku był znacznie bardziej otwarty.",
+    "sourceUrl": "https://www.ppe.pl/news/437568/forza-horizon-6-najpopularniejsza-gra-2026-roku-na-pc-xbox-zgarnia-korone-a-wyniki-szokuja.html",
+    "articleSlug": "d52a1a9b582f",
+    "imageUrl": "https://pliki.ppe.pl/storage/b74ad5bd7f02c63dd570/b74ad5bd7f02c63dd570.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Forza Horizon 6 NAJPOPULARNIEJSZĄ grą 2026 roku na PC! Xbox zgarnia koronę, a wyniki szokują",
+      "sourceUrl": "https://www.ppe.pl/news/437568/forza-horizon-6-najpopularniejsza-gra-2026-roku-na-pc-xbox-zgarnia-korone-a-wyniki-szokuja.html",
+      "publishedAt": "2026-12-25T10:44+01:00",
+      "summary": "Podczas gdy na konsolach wszystkie rekordy bezlitośnie zgarnęło GTA 6, na pecetach - z oczywistego powodu braku premiery hitu Rockstara na tej platformie - wyścig o tytuł największego przeboju 2026 roku był znacznie bardziej otwarty.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/b74ad5bd7f02c63dd570/b74ad5bd7f02c63dd570.jpg",
+      "articleSlug": "d52a1a9b582f",
+      "articleBody": "Podczas gdy na konsolach wszystkie rekordy bezlitośnie zgarnęło GTA 6, na pecetach - z oczywistego powodu braku premiery hitu Rockstara na tej platformie - wyścig o tytuł największego przeboju 2026 roku był znacznie bardziej otwarty."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Twórcy Fable zadbali o graczy, którzy topili Simów w basenie. Gra pozwoli im być siewcami chaosu",
+      "sourceUrl": "https://cdaction.pl/newsy/tworcy-fable-zadbali-o-graczy-ktorzy-topili-simow-w-basenie-gra-pozwoli-im-byc-siewcami-chaosu/",
+      "publishedAt": "2026-12-25T10:35+01:00",
+      "summary": "Kto nigdy nie utopił Sima, niech pierwszy kopnie kurczaka.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/fable234-1260x709.jpg",
+      "articleSlug": "f0a8abf9e7c7",
+      "articleBody": "Kto nigdy nie utopił Sima, niech pierwszy kopnie kurczaka."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Square Enix oddaje testy gier w ręce AI. Testerzy stracą pracę?",
+      "sourceUrl": "https://www.ppe.pl/news/437575/square-enix-oddaje-testy-gier-w-rece-ai-testerzy-straca-prace.html",
+      "publishedAt": "2026-12-25T10:16+01:00",
+      "summary": "Kup trzy zioła. Zwerbuj wojownika. Znajdź najlepszą broń w mieście i nie korzystaj przy tym z szybkiej podróży.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/03a6f21c0696bea2ff30/03a6f21c0696bea2ff30.webp",
+      "articleSlug": "21c6af4c599a",
+      "articleBody": "Kup trzy zioła. Zwerbuj wojownika. Znajdź najlepszą broń w mieście i nie korzystaj przy tym z szybkiej podróży."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "„Wielu twórców indie czeka bolesna pobudka”. Deweloper, którego gry przyciągnęły ponad 5 mln graczy, ostro o AI",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/wielu-tworcow-indie-czeka-bolesna-pobudka-deweloper-ktorego-gry-p/z132813",
+      "publishedAt": "2026-12-25T10:00+01:00",
+      "summary": "Rozwój sztucznej inteligencji wywołał na platformie X kolejną burzliwą dyskusję o przyszłości twórców niezależnych, w której głos zabrał m.in. Adrian Chmielarz.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535797601.jpg",
+      "articleSlug": "9dbc45e5e267",
+      "articleBody": "Rozwój sztucznej inteligencji wywołał na platformie X kolejną burzliwą dyskusję o przyszłości twórców niezależnych, w której głos zabrał m.in. Adrian Chmielarz."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Gry pudełkowe styczeń 2027 r. Kalendarz premier pudełkowych wydań gier w Polsce",
+      "sourceUrl": "https://lowcygier.pl/preordery/gry-pudelkowe-styczen-2027-r-kalendarz-premier-pudelkowych-wydan-gier-w-polsce/",
+      "publishedAt": "2026-12-25T10:00+01:00",
+      "summary": "Wchodzimy w ostatni rok z pudełkowymi wydaniami gier, zawierającymi płytę, na konsole PlayStation. Wykorzystajmy ten czas jak najlepiej. Przed Wami wpis, zawierający harmonogram styczniowych debiutów fizycznych edycji tytułów na PS5, XSX, a także Nintendo Switch 1 i 2. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Gry-pudelkowe-styczen-2027-r.-Kalendarz-premier-pudelkowych-wydan-gier-w-Polsce_minaturka-224x224.jpg",
+      "articleSlug": "08275b4d606e",
+      "articleBody": "Wchodzimy w ostatni rok z pudełkowymi wydaniami gier, zawierającymi płytę, na konsole PlayStation. Wykorzystajmy ten czas jak najlepiej. Przed Wami wpis, zawierający harmonogram styczniowych debiutów fizycznych edycji tytułów na PS5, XSX, a także Nintendo Switch 1 i 2. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "W 1993 roku we Francji zakopano metalową sowę i opublikowano 11 zagadek. Tysiące osób szukało jej przez ponad 30 lat, aż w 2024 roku ogłoszono rozwiązanie",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/w-1993-roku-we-francji-zakopano-metalowa-sowe-i-opublikowano-11-z/z63257e",
+      "publishedAt": "2026-12-25T10:00+01:00",
+      "summary": "Gra terenowa „Na tropie złotej sowy” do dziś budzi kontrowersje, mimo że minęły 2 lata od jej rozwiązania. Przedwczesna śmierć twórcy gry sprawiła, że wciąż trwają spekulacje dotyczące głównej nagrody.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534005763.jpg",
+      "articleSlug": "39440ddd43ce",
+      "articleBody": "Gra terenowa „Na tropie złotej sowy” do dziś budzi kontrowersje, mimo że minęły 2 lata od jej rozwiązania. Przedwczesna śmierć twórcy gry sprawiła, że wciąż trwają spekulacje dotyczące głównej nagrody."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Riders Republic - recenzja wersji na Nintendo Switcha 2. Ubisoft kończy rok z przytupem",
+      "sourceUrl": "https://www.ppe.pl/recenzje/437189/riders-republic-recenzja-wersji-na-nintendo-switcha-2-ubisoft-konczy-rok-z-przytupem.html",
+      "publishedAt": "2026-12-25T10:00+01:00",
+      "summary": "W 2026 roku Ubisoft dostarczył graczom sporo ciekawych i zróżnicowanych produkcji, ale na sam koniec Francuzi postanowili przypomnieć o jednej ze swoich najpopularniejszych gier sportowych. Riders Republic po pięciu latach od pierwotnej premiery tr...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/c7da64820f6a5b55b31d/c7da64820f6a5b55b31d.avif",
+      "articleSlug": "5a53656d2890",
+      "articleBody": "W 2026 roku Ubisoft dostarczył graczom sporo ciekawych i zróżnicowanych produkcji, ale na sam koniec Francuzi postanowili przypomnieć o jednej ze swoich najpopularniejszych gier sportowych. Riders Republic po pięciu latach od pierwotnej premiery tr..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "PS5 i Xbox Series X radziły sobie gorzej niż w 2025 roku. Czy konsole odchodzą do lamusa?",
+      "sourceUrl": "https://www.ppe.pl/news/437567/ps5-i-xbox-series-x-radzily-sobie-gorzej-niz-w-2025-roku-czy-konsole-odchodza-do-lamusa.html",
+      "publishedAt": "2026-12-25T09:44+01:00",
+      "summary": "Choć rok 2026 przyniósł na konsole prawdziwy wysyp wielkich premier - na czele z absolutnym gigantem, jakim jest GTA 6 - to z globalnych danych rynkowych płyną dla PlayStation i Xboksa dość zaskakujące wnioski.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/ee72cb8ac57c1f58918b/ee72cb8ac57c1f58918b.jpg",
+      "articleSlug": "9027abf58ee6",
+      "articleBody": "Choć rok 2026 przyniósł na konsole prawdziwy wysyp wielkich premier - na czele z absolutnym gigantem, jakim jest GTA 6 - to z globalnych danych rynkowych płyną dla PlayStation i Xboksa dość zaskakujące wnioski."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Epic Games rozdaje prawdziwy hit! Świąteczny prezent dla graczy warty 150 zł",
+      "sourceUrl": "https://www.ppe.pl/news/437573/epic-games-rozdaje-prawdziwy-hit-swiateczny-prezent-dla-graczy-warty-150-zl.html",
+      "publishedAt": "2026-12-25T09:22+01:00",
+      "summary": "Sea of Stars: Sunset Edition można odebrać za darmo w Epic Games Store. Ale czasu jest niewiele, bo świąteczna oferta kończy się dziś - 25 grudnia, o 16:59.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/dd454f14875b5c0e0e75/dd454f14875b5c0e0e75.webp",
+      "articleSlug": "29ef63c5ba3d",
+      "articleBody": "Sea of Stars: Sunset Edition można odebrać za darmo w Epic Games Store. Ale czasu jest niewiele, bo świąteczna oferta kończy się dziś - 25 grudnia, o 16:59."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "CyberŚwięta na GRYOnline.pl wystartowały! 12 dni konkursów, sprzęt, gadżety i gry do wygrania",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/cyberswieta-na-gryonlinepl-wystartowaly-12-dni-konkursow-sprzet-g/z5327e4",
+      "publishedAt": "2026-12-25T09:00+01:00",
+      "summary": "Na GRYOnline.pl właśnie wystartowały CyberŚwięta – tradycyjny świąteczny konkurs z 12 dniami pełnymi atrakcyjnych nagród dla graczy.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535649558.jpg",
+      "articleSlug": "d1914f50b0b7",
+      "articleBody": "Na GRYOnline.pl właśnie wystartowały CyberŚwięta – tradycyjny świąteczny konkurs z 12 dniami pełnymi atrakcyjnych nagród dla graczy."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Za 3 tygodnie na Netflix obejrzysz „pełen napięcia” thriller z Robertem Pattinsonem. To jedna z najważniejszych premier tej zimy",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/25-grudnia-500-za-3-tygodnie-na-netflix-obejrzysz-nowy-thriller-z/z73257f",
+      "publishedAt": "2026-12-25T05:50+01:00",
+      "summary": "Do 2027 roku zostało jeszcze kilka dni, ale Netflix już szykuje propozycję dla miłośników thrillerów i fanów Roberta Pattinsona. Zobaczcie, jak zapowiada się Gra na czas opowiadająca o skoku na bank na Manhattanie.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534009157.jpg",
+      "articleSlug": "737511b498dc",
+      "articleBody": "Do 2027 roku zostało jeszcze kilka dni, ale Netflix już szykuje propozycję dla miłośników thrillerów i fanów Roberta Pattinsona. Zobaczcie, jak zapowiada się Gra na czas opowiadająca o skoku na bank na Manhattanie."
+    },
     {
       "sourceName": "PPE",
       "title": "HBO Max szykuje mocne zakończenie From! Główny aktor zdradził, że finał będzie bardzo krwawy",
@@ -221,50 +342,6 @@
       "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Projekt-bez-nazwy-2026-12-23T121631.645-1260x709.jpg",
       "articleSlug": "90821b3a98d9",
       "articleBody": "Wywiady z twórcami jak zwykle źródłem informacji o grze."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Twórcy Exodusa ujawniają statystyki z wersji demo. Gracze nie mieli serca, by być źli",
-      "sourceUrl": "https://cdaction.pl/newsy/tworcy-exodusa-ujawniaja-statystyki-z-wersji-demo-gracze-nie-mieli-serca-by-byc-zli/",
-      "publishedAt": "2026-12-23T12:45+01:00",
-      "summary": "Większość osób podążała szlachetną ścieżką w demie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Exodus-1.jpg",
-      "articleSlug": "1279c3ab6e50",
-      "articleBody": "Większość osób podążała szlachetną ścieżką w demie."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "Sprawdziłem GTA 6 na czterech konsolach i mocno się zdziwiłem. To nie PS5 Pro miało najmniej spadków klatek, a zwykłe PS5 rozczarowało mnie najbardziej",
-      "sourceUrl": "https://www.gry-online.pl/opinie/sprawdzilem-gta-6-na-czterech-konsolach-i-mocno-sie-zdziwilem-to/z949f6",
-      "publishedAt": "2026-12-20T09:00+01:00",
-      "summary": "To, że w GTA VI da się grać bez większych problemów na konsolach, nie jest żadną nadzwyczajną informacją. Różnice, jakie między nimi jednak występują, to zupełnie inna rzecz. Sprawdziłem GTA 6 na czterech konsolach i mocno się zdziwiłem. To nie PS5 Pro miało najmniej spadków klatek, a zwykłe PS5 rozczarowało mnie najbardziej został opublikowany przez gry-online.pl 20 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535306254.jpg",
-      "articleSlug": "cae24e98ac92",
-      "articleBody": "To, że w GTA VI da się grać bez większych problemów na konsolach, nie jest żadną nadzwyczajną informacją. Różnice, jakie między nimi jednak występują, to zupełnie inna rzecz. Sprawdziłem GTA 6 na czterech konsolach i mocno się zdziwiłem. To nie PS5 Pro miało najmniej spadków klatek, a zwykłe PS5 rozczarowało mnie najbardziej został opublikowany przez gry-online.pl 20 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "5 gier, które łatwo przeoczyć na Steamie, a szkoda. Jedna z nich okazała się moim największym odkryciem 2026 roku - Cyfrowe Podziemia Drenza",
-      "sourceUrl": "https://www.gry-online.pl/opinie/5-niedrogich-perelek-na-swiateczna-wyprzedaz-steam-wsrod-nich-moj/z849f5",
-      "publishedAt": "2026-12-18T14:25+01:00",
-      "summary": "Ten rok był pełen wielkich premier, ale to niepozorna produkcja za 80 zł okazała się moją grą roku. O niej i czterech innych niesłusznie przeoczonych tytułach przeczytacie w grudniowych Cyfrowych Podziemiach! 5 gier, które łatwo przeoczyć na Steamie, a szkoda. Jedna z nich okazała się moim największym odkryciem 2026 roku - Cyfrowe Podziemia Drenza został opublikowany przez gry-online.pl 18 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535299020.jpg",
-      "articleSlug": "ada060b94f95",
-      "articleBody": "Ten rok był pełen wielkich premier, ale to niepozorna produkcja za 80 zł okazała się moją grą roku. O niej i czterech innych niesłusznie przeoczonych tytułach przeczytacie w grudniowych Cyfrowych Podziemiach! 5 gier, które łatwo przeoczyć na Steamie, a szkoda. Jedna z nich okazała się moim największym odkryciem 2026 roku - Cyfrowe Podziemia Drenza został opublikowany przez gry-online.pl 18 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "BioWare już nie istnieje, ale bez jego gry z 2003 roku moglibyśmy nie dostać Mass Effecta i Wiedźmina. KotOR zmienił historię RPG",
-      "sourceUrl": "https://www.gry-online.pl/opinie/23-lata-temu-bioware-zabralo-nas-4000-lat-przed-wydarzenia-z-gwie/z749f4",
-      "publishedAt": "2026-12-17T13:07+01:00",
-      "summary": "Trailer remake’u KotOR-a był chyba jednym z najjaśniejszych punktów gali TGA. Byłby jeszcze jaśniejszy, gdyby nie wyciekł wcześniej, ale i tak zrobił wrażenie. To dobry moment, żeby przypomnieć, co właściwie dała ta gra Gwiezdnym wojnom i gatunkowi RPG. BioWare już nie istnieje, ale bez jego gry z 2003 roku moglibyśmy nie dostać Mass Effecta i Wiedźmina. KotOR zmienił historię RPG został opublikowany przez gry-online.pl 17 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535208161.jpg",
-      "articleSlug": "dbbd9746d649",
-      "articleBody": "Trailer remake’u KotOR-a był chyba jednym z najjaśniejszych punktów gali TGA. Byłby jeszcze jaśniejszy, gdyby nie wyciekł wcześniej, ale i tak zrobił wrażenie. To dobry moment, żeby przypomnieć, co właściwie dała ta gra Gwiezdnym wojnom i gatunkowi RPG. BioWare już nie istnieje, ale bez jego gry z 2003 roku moglibyśmy nie dostać Mass Effecta i Wiedźmina. KotOR zmienił historię RPG został opublikowany przez gry-online.pl 17 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
     }
   ],
   "indie": [
@@ -274,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -282,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
     },
     {
       "title": "Nocturnal 2",
@@ -290,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1798029695"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1798029695"
     },
     {
       "title": "Nowhere",
@@ -298,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -317,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
     },
     {
       "date": "2026-11-16",
@@ -327,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -365,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -452,5 +529,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "a8ad97382c357225c0ad2f72baa631415c4b7a340c053e89c589adf61ce58331"
+  "editorialHash": "0f1a5a1953238e9432d3579936e98011fcf7e81c46d76767dfdaaf5d5510ea11"
 }
