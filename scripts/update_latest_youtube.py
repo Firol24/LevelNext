@@ -98,7 +98,7 @@ def main():
     if local(root.tag) != "feed":
         return keep_previous(previous, "Unexpected YouTube feed response.")
     feed_channel = next((node.text for node in root if local(node.tag) == "channelId"), None)
-    if feed_channel and feed_channel != CHANNEL_ID:
+    if feed_channel and feed_channel.strip() not in {CHANNEL_ID, CHANNEL_ID[2:]}:
         raise RuntimeError("YouTube feed belongs to a different channel.")
 
     for candidate in root:
