@@ -1,18 +1,95 @@
 {
   "status": "rss-only",
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T17:00+01:00",
+  "updatedAt": "2026-12-26T21:01+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "PS5 z nowym jailbreakiem! Sony ma poważny problem",
-    "summary": "Scena modyfikacji PlayStation 5 doczekała się kolejnej aktualizacji. ElNino Autoloader w wersji 1.0.4 rozszerza deklarowaną kompatybilność jailbreaku o firmware 14.42, czyli jedną z najnowszych wersji oprogramowania konsoli Sony.",
-    "sourceUrl": "https://www.ppe.pl/news/437700/ps5-z-nowym-jailbreakiem-sony-ma-powazny-problem.html",
-    "articleSlug": "f6bbf917b351",
-    "imageUrl": "https://pliki.ppe.pl/storage/697d30ba9a1e62b5297e/697d30ba9a1e62b5297e.jpg"
+    "title": "J.K. Rowling oceniła Harry'ego Pottera od HBO! Pisarka nie szczędziła słów",
+    "summary": "Wygląda na to, że nowy serial Harry Potter od HBO zaliczył wyjątkowo udany start - i to nie tylko w oczach krytyków, ale przede wszystkim samej J.K. Rowling.",
+    "sourceUrl": "https://www.ppe.pl/news/437706/j-k-rowling-ocenila-harry-ego-pottera-od-hbo-pisarka-nie-szczedzila-slow.html",
+    "articleSlug": "6d4acfc49025",
+    "imageUrl": "https://pliki.ppe.pl/storage/3ae740bf18ab48491282/3ae740bf18ab48491282.webp"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "J.K. Rowling oceniła Harry'ego Pottera od HBO! Pisarka nie szczędziła słów",
+      "sourceUrl": "https://www.ppe.pl/news/437706/j-k-rowling-ocenila-harry-ego-pottera-od-hbo-pisarka-nie-szczedzila-slow.html",
+      "publishedAt": "2026-12-26T20:14+01:00",
+      "summary": "Wygląda na to, że nowy serial Harry Potter od HBO zaliczył wyjątkowo udany start - i to nie tylko w oczach krytyków, ale przede wszystkim samej J.K. Rowling.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/3ae740bf18ab48491282/3ae740bf18ab48491282.webp",
+      "articleSlug": "6d4acfc49025",
+      "articleBody": "Wygląda na to, że nowy serial Harry Potter od HBO zaliczył wyjątkowo udany start - i to nie tylko w oczach krytyków, ale przede wszystkim samej J.K. Rowling."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "GTA 6 to \"Grand Death Auto\". Gracze zarzucają pobłażliwe podejście do \"gry dekady\"",
+      "sourceUrl": "https://www.ppe.pl/news/437705/gta-6-to-grand-death-auto-gracze-zarzucaja-poblazliwe-podejscie-do-gry-dekady.html",
+      "publishedAt": "2026-12-26T19:13+01:00",
+      "summary": "Temat moralnej paniki wokół Grand Theft Auto wraca w grudniu 2026 roku w zupełnie nowej odsłonie - nie jako kolejna afera w telewizji śniadaniowej, lecz jako materiał do rozbioru w sieciowych esejach i na forach.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/7a4b0c5a86c925045b29/7a4b0c5a86c925045b29-jpg-1200w.jpg",
+      "articleSlug": "101f4e7a58cc",
+      "articleBody": "Temat moralnej paniki wokół Grand Theft Auto wraca w grudniu 2026 roku w zupełnie nowej odsłonie - nie jako kolejna afera w telewizji śniadaniowej, lecz jako materiał do rozbioru w sieciowych esejach i na forach."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "DEBEŚCIAKI 2026: Najlepsza gra strategiczna/symulator",
+      "sourceUrl": "https://www.ppe.pl/news/437387/debesciaki-2026-najlepsza-gra-strategiczna-symulator.html",
+      "publishedAt": "2026-12-26T19:00+01:00",
+      "summary": "W kategorii „Najlepsza gra strategiczna/symulator” plebiscytu Debeściaki 2026 spotykają się produkcje wymagające planowania, zarządzania zasobami i przeróżne symulatory. To był całkiem dobry rok dla takich gier, również na konsolach.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/1dda090fcc5938ab4b6b/1dda090fcc5938ab4b6b.webp",
+      "articleSlug": "3bfee8adc408",
+      "articleBody": "W kategorii „Najlepsza gra strategiczna/symulator” plebiscytu Debeściaki 2026 spotykają się produkcje wymagające planowania, zarządzania zasobami i przeróżne symulatory. To był całkiem dobry rok dla takich gier, również na konsolach."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Mafia 2 działa teraz w przeglądarce! Efekt może zaskoczyć graczy - 1080p i 60 FPS",
+      "sourceUrl": "https://www.ppe.pl/news/437703/mafia-2-dziala-teraz-w-przegladarce-efekt-moze-zaskoczyc-graczy-1080p-i-60-fps.html",
+      "publishedAt": "2026-12-26T18:30+01:00",
+      "summary": "Empire Bay można odwiedzić bez uruchamiania tradycyjnej wersji gry.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/1ef6776eba9303745150/1ef6776eba9303745150.jpg",
+      "articleSlug": "1d91e185a5cc",
+      "articleBody": "Empire Bay można odwiedzić bez uruchamiania tradycyjnej wersji gry."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Powrót do Hogwartu. Harry Potter wraca i ma szansę naprawić to, czego zabrakło filmom",
+      "sourceUrl": "https://www.ppe.pl/publicystyka/437585/powrot-do-hogwartu-harry-potter-wraca-i-ma-szanse-naprawic-to-czego-zabraklo-filmom.html",
+      "publishedAt": "2026-12-26T18:00+01:00",
+      "summary": "Od wczoraj na HBO Max Harry Potter znów mieszka w komórce pod schodami.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/6481b3e6e27ad68063a6/6481b3e6e27ad68063a6.jpg",
+      "articleSlug": "a4f73a0a3fb0",
+      "articleBody": "Od wczoraj na HBO Max Harry Potter znów mieszka w komórce pod schodami."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "11. gra za darmo na Święta 2026 w Epic Games Store",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/11-gra-za-darmo-na-swieta-2026-w-epic-games-store/z23281d",
+      "publishedAt": "2026-12-26T17:00+01:00",
+      "summary": "Epic Games Store przygotowało kolejną darmową grę. Tym razem do odebrania jest nietuzinkowa produkcja, która może pochwalić się bardzo pozytywnymi recenzjami.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/536000415.jpg",
+      "articleSlug": "b2c96f7e6d6a",
+      "articleBody": "Epic Games Store przygotowało kolejną darmową grę. Tym razem do odebrania jest nietuzinkowa produkcja, która może pochwalić się bardzo pozytywnymi recenzjami."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Muzyczny bunt w Epic Games Store! Wysoko oceniane UNBEATABLE za darmo na PC",
+      "sourceUrl": "https://lowcygier.pl/darmowe/muzyczny-bunt-w-epic-games-store-wysoko-oceniane-unbeatable-za-darmo-na-pc/",
+      "publishedAt": "2026-12-26T17:00+01:00",
+      "summary": "Łowcy, po wczorajszym powrocie na wyspę Blackreef przyszedł czas na nieco inne klimaty. W ramach jedenastej odsłony świątecznego rozdawnictwa Epic Games Store możecie przypisać do swoich cyfrowych bibliotek UNBEATABLE za darmo. Mowa o wydanej w grudniu ubiegłego roku, ciepło przyjętej przez graczy rytmicznej grze przygodowej studia D-CELL GAMES. W trakcie zabawy traficie do świata, w którym muzyka jest nielegalna, a wcielając się w młodą wokalistkę o imieniu Beat, wraz z jej zespołem sprzeciwicie się panującemu porządkowi. Na szczególną uwagę zasługuje tutaj bardzo przyjemna, ręcznie rysowana oprawa graficzna inspirowana anime. Na odebranie produkcji macie czas do 27 grudnia, do godziny 17:00. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Muzyczny-bunt-w-Epic-Games-Store-Wysoko-oceniane-UNBEATABLE-za-darmo-na-PC_miniaturka-224x224.jpg",
+      "articleSlug": "fd82d74cc1da",
+      "articleBody": "Łowcy, po wczorajszym powrocie na wyspę Blackreef przyszedł czas na nieco inne klimaty. W ramach jedenastej odsłony świątecznego rozdawnictwa Epic Games Store możecie przypisać do swoich cyfrowych bibliotek UNBEATABLE za darmo. Mowa o wydanej w grudniu ubiegłego roku, ciepło przyjętej przez graczy rytmicznej grze przygodowej studia D-CELL GAMES. W trakcie zabawy traficie do świata, w którym muzyka jest nielegalna, a wcielając się w młodą wokalistkę o imieniu Beat, wraz z jej zespołem sprzeciwicie się panującemu porządkowi. Na szczególną uwagę zasługuje tutaj bardzo przyjemna, ręcznie rysowana oprawa graficzna inspirowana anime. Na odebranie produkcji macie czas do 27 grudnia, do godziny 17:00. Czytaj więcej »"
+    },
     {
       "sourceName": "PPE",
       "title": "PS5 z nowym jailbreakiem! Sony ma poważny problem",
@@ -265,83 +342,6 @@
       "imageUrl": "https://pliki.ppe.pl/storage/89108424e6e4e4d5531c/89108424e6e4e4d5531c.webp",
       "articleSlug": "2b8a77ded917",
       "articleBody": "Tegoroczna Wigilia nie okazała się wesoła dla fanów seriali, szczególnie tych od Apple TV. W przededniu Bożego Narodzenia włodarze serwisu zdecydowali się anulować kilka swoich oryginalnych produkcji."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "DEBEŚCIAKI 2026: Najlepszy film zagraniczny",
-      "sourceUrl": "https://www.ppe.pl/news/437518/debesciaki-2026-najlepszy-film-zagraniczny.html",
-      "publishedAt": "2026-12-25T15:00+01:00",
-      "summary": "W kategorii Najlepszy film zagraniczny podczas Debeściaków 2026 znalazły się produkcje, które reprezentują różne oblicza współczesnego kina - od wielkich widowisk science fiction i superbohaterskich hitów po ekranizacje popularnych historii.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/e64f6f0700fcb231bd63/e64f6f0700fcb231bd63.webp",
-      "articleSlug": "ebfb33f1bd6d",
-      "articleBody": "W kategorii Najlepszy film zagraniczny podczas Debeściaków 2026 znalazły się produkcje, które reprezentują różne oblicza współczesnego kina - od wielkich widowisk science fiction i superbohaterskich hitów po ekranizacje popularnych historii."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Twórcy The Last of Us potwierdzają: robimy takie gry jak GTA 6 od dawna",
-      "sourceUrl": "https://www.ppe.pl/news/437583/tworcy-the-last-of-us-potwierdzaja-robimy-takie-gry-jak-gta-6-od-dawna.html",
-      "publishedAt": "2026-12-25T14:46+01:00",
-      "summary": "Kiedy GTA 6 zgarnia osiem statuetek na The Game Awards (w tym oczywiście Grę Roku), a gracze zachwycają się chemią między Jasonem i Lucią, nietrudno o dyskusję, kto tak naprawdę wyznacza dziś standardy filmowej narracji w grach.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/7d24c98d984ee97c573a/7d24c98d984ee97c573a.gif",
-      "articleSlug": "ad4780ba0b6e",
-      "articleBody": "Kiedy GTA 6 zgarnia osiem statuetek na The Game Awards (w tym oczywiście Grę Roku), a gracze zachwycają się chemią między Jasonem i Lucią, nietrudno o dyskusję, kto tak naprawdę wyznacza dziś standardy filmowej narracji w grach."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Nintendo ma problem jak Sony? Kolejny kultowy hit ląduje na PC",
-      "sourceUrl": "https://www.ppe.pl/news/437578/nintendo-ma-problem-jak-sony-kolejny-kultowy-hit-laduje-na-pc.html",
-      "publishedAt": "2026-12-25T14:30+01:00",
-      "summary": "The Legend of Zelda: A Link to the Past doczekało się nieoficjalnego, natywnego portu na PC.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/8790f0a3fafb32abea4c/8790f0a3fafb32abea4c.jpg",
-      "articleSlug": "7119faae10d6",
-      "articleBody": "The Legend of Zelda: A Link to the Past doczekało się nieoficjalnego, natywnego portu na PC."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Crimson Desert trafi na Nintendo Switch 2 prędzej niż później. Szef Pearl Abyss zdradził termin premiery",
-      "sourceUrl": "https://www.ppe.pl/news/437599/crimson-desert-trafi-na-nintendo-switch-2-predzej-niz-pozniej-szef-pearl-abyss-zdradzil-termin-premiery.html",
-      "publishedAt": "2026-12-25T14:15+01:00",
-      "summary": "Najwyraźniej do premiery Crimson Desert na Nintendo Switcha 2 nie zostało wiele czasu. Prezes Pearl Abyss zapowiedział szybki debiut portu.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/b58db6c183b2db66b299/b58db6c183b2db66b299.jpg",
-      "articleSlug": "4b4345de22ee",
-      "articleBody": "Najwyraźniej do premiery Crimson Desert na Nintendo Switcha 2 nie zostało wiele czasu. Prezes Pearl Abyss zapowiedział szybki debiut portu."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Dmuchawa wielofunkcyjna Silver Monkey z 5 końcówkami za 139,89 zł (60 zł taniej) w x-kom",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/dmuchawa-wielofunkcyjna-silver-monkey-z-5-koncowkami-za-13989-zl-60-zl-taniej-w-x-kom/",
-      "publishedAt": "2026-12-25T13:58+01:00",
-      "summary": "Jeśli szukacie poręcznego sposobu na czyszczenie komputera, klawiatury czy trudno dostępnych zakamarków biurka, warto rzucić okiem na aktualną promocję w x-komie. Znajdziecie tam teraz dmuchawę wielofunkcyjną Silver Monkey o mocy 35 W, z regulacją siły nadmuchu, akumulatorem 4000 mAh oraz pięcioma wymiennymi końcówkami. Wykorzystując kod zniżkowy, kupicie ją już za 139,89 zł zamiast 199,99 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/04/silver-monkey-dmuchawa-wielofunkcyjna-1b-224x224.jpg",
-      "articleSlug": "42288828ee8f",
-      "articleBody": "Jeśli szukacie poręcznego sposobu na czyszczenie komputera, klawiatury czy trudno dostępnych zakamarków biurka, warto rzucić okiem na aktualną promocję w x-komie. Znajdziecie tam teraz dmuchawę wielofunkcyjną Silver Monkey o mocy 35 W, z regulacją siły nadmuchu, akumulatorem 4000 mAh oraz pięcioma wymiennymi końcówkami. Wykorzystując kod zniżkowy, kupicie ją już za 139,89 zł zamiast 199,99 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Pomysł na sylwestra? Promocje na gry imprezowe w Empiku! Wybrane okazje już od 8,69 zł",
-      "sourceUrl": "https://lowcygier.pl/gry-planszowe/pomysl-na-sylwestra-promocje-na-gry-imprezowe-w-empiku-wybrane-okazje-juz-od-869-zl/",
-      "publishedAt": "2026-12-25T13:31+01:00",
-      "summary": "Choć święta Bożego Narodzenia trwają w najlepsze, część z Was zapewne zastanawia się już, jak spędzić sylwestrowy wieczór. Jeśli planujecie spotkanie w gronie znajomych, warto zajrzeć do oferty Empiku. W internetowym sklepie taniej zakupicie rozmaite gry planszowe, karciane i towarzyskie, które świetnie sprawdzą się podczas domówki. Ceny wybranych przez nas tytułów zaczynają się już od 8,69 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Pomysl-na-sylwestra_-Promocje-na-gry-imprezowe-w-Empiku-Wybrane-okazje-juz-od-869-zl_miniaturka-224x224.jpg",
-      "articleSlug": "19b849bcbd38",
-      "articleBody": "Choć święta Bożego Narodzenia trwają w najlepsze, część z Was zapewne zastanawia się już, jak spędzić sylwestrowy wieczór. Jeśli planujecie spotkanie w gronie znajomych, warto zajrzeć do oferty Empiku. W internetowym sklepie taniej zakupicie rozmaite gry planszowe, karciane i towarzyskie, które świetnie sprawdzą się podczas domówki. Ceny wybranych przez nas tytułów zaczynają się już od 8,69 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Koci prezent na święta w Epic Games na Android i iOS! Mobilne Calico do odebrania za darmo",
-      "sourceUrl": "https://lowcygier.pl/darmowe/koci-prezent-na-swieta-w-epic-games-na-android-i-ios-mobilne-calico-do-odebrania-za-darmo/",
-      "publishedAt": "2026-12-25T12:58+01:00",
-      "summary": "Łowcy, świąteczne rozdawnictwo w Epic Games Store nie ominęło również posiadaczy smartfonów! Tym razem coś dla miłośników kotów i relaksujących produkcji. Właściciele urządzeń z systemami Android i iOS mogą odebrać mobilną wersję Calico za darmo. W dziele studia Peachy Keen Games przyjdzie Wam poprowadzić własną kocią kawiarnię, zadbać o jej wystrój oraz zaprzyjaźnić się z mieszkańcami magicznej krainy. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Koci-prezent-na-wigilie-w-Epic-Games-na-Android-i-iOS-Mobilne-Calico-do-odebrania-za-darmo_miniaturka-224x224.jpg",
-      "articleSlug": "49af198e0858",
-      "articleBody": "Łowcy, świąteczne rozdawnictwo w Epic Games Store nie ominęło również posiadaczy smartfonów! Tym razem coś dla miłośników kotów i relaksujących produkcji. Właściciele urządzeń z systemami Android i iOS mogą odebrać mobilną wersję Calico za darmo. W dziele studia Peachy Keen Games przyjdzie Wam poprowadzić własną kocią kawiarnię, zadbać o jej wystrój oraz zaprzyjaźnić się z mieszkańcami magicznej krainy. Czytaj więcej »"
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1798029695"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1798029695"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -529,5 +529,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "0f1a5a1953238e9432d3579936e98011fcf7e81c46d76767dfdaaf5d5510ea11"
+  "editorialHash": "a8ad97382c357225c0ad2f72baa631415c4b7a340c053e89c589adf61ce58331"
 }
