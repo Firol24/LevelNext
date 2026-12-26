@@ -1,18 +1,106 @@
 {
   "status": "rss-only",
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T03:44+01:00",
+  "updatedAt": "2026-12-26T10:24+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Świąteczne żniwa na Apple TV. Serwis porzucił kilka świetnych seriali",
-    "summary": "Tegoroczna Wigilia nie okazała się wesoła dla fanów seriali, szczególnie tych od Apple TV. W przededniu Bożego Narodzenia włodarze serwisu zdecydowali się anulować kilka swoich oryginalnych produkcji.",
-    "sourceUrl": "https://www.ppe.pl/news/437600/swiateczne-zniwa-na-apple-tv-serwis-porzucil-kilka-swietnych-seriali.html",
-    "articleSlug": "2b8a77ded917",
-    "imageUrl": "https://pliki.ppe.pl/storage/89108424e6e4e4d5531c/89108424e6e4e4d5531c.webp"
+    "title": "To, co brzmi jak science fiction z powieści „Diuna”, faktycznie opracowują niemieccy naukowcy: łazik, który „pływa” po piasku",
+    "summary": "Naukowcy pracują nad łazikiem marsjańskim wyposażonym w koła o nietypowym kształcie. Ich ruch odwzorowuje sposób, w jaki porusza się scynk aptekarski, czyli gatunek pustynnej jaszczurki.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/to-co-brzmi-jak-science-fiction-z-powiesci-diuna-faktycznie-oprac/z03263b",
+    "articleSlug": "dea34fc5ec55",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/534523870.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "To, co brzmi jak science fiction z powieści „Diuna”, faktycznie opracowują niemieccy naukowcy: łazik, który „pływa” po piasku",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/to-co-brzmi-jak-science-fiction-z-powiesci-diuna-faktycznie-oprac/z03263b",
+      "publishedAt": "2026-12-26T10:00+01:00",
+      "summary": "Naukowcy pracują nad łazikiem marsjańskim wyposażonym w koła o nietypowym kształcie. Ich ruch odwzorowuje sposób, w jaki porusza się scynk aptekarski, czyli gatunek pustynnej jaszczurki.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534523870.jpg",
+      "articleSlug": "dea34fc5ec55",
+      "articleBody": "Naukowcy pracują nad łazikiem marsjańskim wyposażonym w koła o nietypowym kształcie. Ich ruch odwzorowuje sposób, w jaki porusza się scynk aptekarski, czyli gatunek pustynnej jaszczurki."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Ceny z kosmosu. Czy niedobory pamięci skończą się w połowie 2027 roku?",
+      "sourceUrl": "https://www.ppe.pl/publicystyka/437661/ceny-z-kosmosu-czy-niedobory-pamieci-skoncza-sie-w-polowie-2027-roku.html",
+      "publishedAt": "2026-12-26T10:00+01:00",
+      "summary": "PlayStation 5 za prawie cztery tysiące złotych? W sześć lat po debiucie? Gdybym napisał taki scenariusz w 2020 roku nikt by w to nie uwierzył. Niestety, kończący się 2026 przyniósł wysokie ceny sprzętów gamingowych. Szał kosztów dotarł d...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/5833161d0bd9bd8e4336/5833161d0bd9bd8e4336.jpg",
+      "articleSlug": "7e6a284cb8c8",
+      "articleBody": "PlayStation 5 za prawie cztery tysiące złotych? W sześć lat po debiucie? Gdybym napisał taki scenariusz w 2020 roku nikt by w to nie uwierzył. Niestety, kończący się 2026 przyniósł wysokie ceny sprzętów gamingowych. Szał kosztów dotarł d..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "HBO Max ma nowy hit? Nowy serial o Harrym Potterze lepszy od filmów",
+      "sourceUrl": "https://www.ppe.pl/news/437649/hbo-max-ma-nowy-hit-nowy-serial-o-harrym-potterze-lepszy-od-filmow.html",
+      "publishedAt": "2026-12-26T09:45+01:00",
+      "summary": "Czy HBO Max udało się ponownie zaczarować widzów historią młodego czarodzieja? Pierwsze recenzje serialu Harry Potter i Kamień Filozoficzny napawają optymizmem.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/02778aef762d32f4c338/02778aef762d32f4c338.jpg",
+      "articleSlug": "8925e3a89e75",
+      "articleBody": "Czy HBO Max udało się ponownie zaczarować widzów historią młodego czarodzieja? Pierwsze recenzje serialu Harry Potter i Kamień Filozoficzny napawają optymizmem."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "GTA 6 z NIESAMOWITYMI planami. Take-Two zaskakuje",
+      "sourceUrl": "https://www.ppe.pl/news/437645/gta-6-z-niesamowitymi-planami-take-two-zaskakuje.html",
+      "publishedAt": "2026-12-26T09:16+01:00",
+      "summary": "Take-Two Interactive - firma-matka Rockstara - wykonało właśnie bardzo wymowny ruch prawny, który momentalnie rozpalił wyobraźnię fanów GTA 6 i sceny roleplayowej.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/c092c99ccd232ab1394f/c092c99ccd232ab1394f.avif",
+      "articleSlug": "84d1bbc63ade",
+      "articleBody": "Take-Two Interactive - firma-matka Rockstara - wykonało właśnie bardzo wymowny ruch prawny, który momentalnie rozpalił wyobraźnię fanów GTA 6 i sceny roleplayowej."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Rok pełen platyn. Oto gry, z których wycisnąłem 100% w 2026 roku",
+      "sourceUrl": "https://www.ppe.pl/publicystyka/437547/rok-pelen-platyn-oto-gry-z-ktorych-wycisnalem-100-w-2026-roku.html",
+      "publishedAt": "2026-12-26T09:00+01:00",
+      "summary": "Rok 2026 właśnie powoli przechodzi do historii i jeśli miałbym go podsumować z perspektywy gracza siedzącego wieczorami z padem w dłoni, to bez wahania powiem jedno: to był absolutnie fantastyczny sezon na łowienie platyn.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/4bd69cf9e22e8a5dbbc9/4bd69cf9e22e8a5dbbc9.webp",
+      "articleSlug": "3626440de358",
+      "articleBody": "Rok 2026 właśnie powoli przechodzi do historii i jeśli miałbym go podsumować z perspektywy gracza siedzącego wieczorami z padem w dłoni, to bez wahania powiem jedno: to był absolutnie fantastyczny sezon na łowienie platyn."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Epic Games rozdaje PRAWDZIWY HIT wart 250 zł za darmo! Zostały ostatnie godziny na odbiór",
+      "sourceUrl": "https://www.ppe.pl/news/437646/epic-games-rozdaje-prawdziwy-hit-wart-250-zl-za-darmo-zostaly-ostatnie-godziny-na-odbior.html",
+      "publishedAt": "2026-12-26T08:53+01:00",
+      "summary": "Epic Games Store przygotował na święta mocny prezent dla graczy pecetowych. Darmową grą udostępnioną 25 grudnia 2026 roku zostało Deathloop - ceniona strzelanka pierwszoosobowa od studia Arkane Lyon, wydana przez Bethesda Softworks.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/dd454f14875b5c0e0e75/dd454f14875b5c0e0e75.webp",
+      "articleSlug": "3e1392f085f1",
+      "articleBody": "Epic Games Store przygotował na święta mocny prezent dla graczy pecetowych. Darmową grą udostępnioną 25 grudnia 2026 roku zostało Deathloop - ceniona strzelanka pierwszoosobowa od studia Arkane Lyon, wydana przez Bethesda Softworks."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Miał być okropny, a i tak rozszedł się w setkach tysięcy kopii. Fenomen gry Maluch Racer z 2003 roku",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/mial-byc-okropny-a-i-tak-rozszedl-sie-w-setkach-tysiecy-kopii-fen/zf32811",
+      "publishedAt": "2026-12-26T08:00+01:00",
+      "summary": "Cokolowiek by mówić, Maluch Racer zdecydowanie nie należy do grona najbardziej udanych tytułów wyprodukowanych nad Wisłą. Z różnych powodów to wiekopomne dzieło ma jednak na koncie iście spektakularny sukces.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535796376.jpg",
+      "articleSlug": "0b6f263ee24a",
+      "articleBody": "Cokolowiek by mówić, Maluch Racer zdecydowanie nie należy do grona najbardziej udanych tytułów wyprodukowanych nad Wisłą. Z różnych powodów to wiekopomne dzieło ma jednak na koncie iście spektakularny sukces."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Za 6 dni obejrzysz na Netflix największy kinowy hit 2026 roku. To widowisko z 2,3 mld w box office",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/za-6-dni-obejrzysz-na-netflix-na-netflix-spider-man-calkiem-nowy/z0325e1",
+      "publishedAt": "2026-12-26T05:50+01:00",
+      "summary": "Już za niespełna tydzień subskrybenci Netflixa będą mogli obejrzeć jeden z najbardziej kasowych hitów w historii. Chwalone przez odbiorców widowisko z Tomem Hollandem zadebiutuje w serwisie 1 stycznia.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/534349122.jpg",
+      "articleSlug": "1012dcadf30e",
+      "articleBody": "Już za niespełna tydzień subskrybenci Netflixa będą mogli obejrzeć jeden z najbardziej kasowych hitów w historii. Chwalone przez odbiorców widowisko z Tomem Hollandem zadebiutuje w serwisie 1 stycznia."
+    },
     {
       "sourceName": "PPE",
       "title": "Świąteczne żniwa na Apple TV. Serwis porzucił kilka świetnych seriali",
@@ -179,6 +267,17 @@
       "articleBody": "Gra o budowaniu rakiety w swojej piwnicy i wystrzeliwaniu jej z ogródka okazała się zarzewiem konfliktu z generatywną sztuczną inteligencją na pierwszym planie."
     },
     {
+      "sourceName": "GRY-Online / Publicystyka",
+      "title": "Wróciłem do Killzone'a po 22 latach i moja nostalgia szybko ustąpiła rozczarowaniu. Sony powinno wskrzesić tę serię, ale nie w takiej formie",
+      "sourceUrl": "https://www.gry-online.pl/opinie/wrocilem-do-killzonea-po-22-latach-i-moja-nostalgia-szybko-ustapi/z549fb",
+      "publishedAt": "2026-12-23T16:33+01:00",
+      "summary": "Po latach wróciłem do pierwszego Killzone&apos;a, by zrewidować wspomnienia w kontekście pojawiających się plotek o powrocie serii. Kilkanaście godzin spędzonych na Vekcie przyniosło mi jeden wniosek. Odświeżenie tej gry nic nie da. Ona potrzebuje restartu. Wróciłem do Killzone&apos;a po 22 latach i moja nostalgia szybko ustąpiła rozczarowaniu. Sony powinno wskrzesić tę serię, ale nie w takiej formie został opublikowany przez gry-online.pl 23 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
+      "category": "PUBLICYSTYKA",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535736925.jpg",
+      "articleSlug": "dbc1a4ac58e3",
+      "articleBody": "Po latach wróciłem do pierwszego Killzone&apos;a, by zrewidować wspomnienia w kontekście pojawiających się plotek o powrocie serii. Kilkanaście godzin spędzonych na Vekcie przyniosło mi jeden wniosek. Odświeżenie tej gry nic nie da. Ona potrzebuje restartu. Wróciłem do Killzone&apos;a po 22 latach i moja nostalgia szybko ustąpiła rozczarowaniu. Sony powinno wskrzesić tę serię, ale nie w takiej formie został opublikowany przez gry-online.pl 23 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
+    },
+    {
       "sourceName": "CD-Action",
       "title": "Co dalej z oficjalną karcianką Heroes of Might and Magic? Archon Studio informuje o opóźnieniach",
       "sourceUrl": "https://cdaction.pl/newsy/co-dalej-z-oficjalna-karcianka-heroes-of-might-and-magic-archon-studio-informuje-o-opoznieniach/",
@@ -243,28 +342,6 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/535306254.jpg",
       "articleSlug": "cae24e98ac92",
       "articleBody": "To, że w GTA VI da się grać bez większych problemów na konsolach, nie jest żadną nadzwyczajną informacją. Różnice, jakie między nimi jednak występują, to zupełnie inna rzecz. Sprawdziłem GTA 6 na czterech konsolach i mocno się zdziwiłem. To nie PS5 Pro miało najmniej spadków klatek, a zwykłe PS5 rozczarowało mnie najbardziej został opublikowany przez gry-online.pl 20 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "5 gier, które łatwo przeoczyć na Steamie, a szkoda. Jedna z nich okazała się moim największym odkryciem 2026 roku - Cyfrowe Podziemia Drenza",
-      "sourceUrl": "https://www.gry-online.pl/opinie/5-niedrogich-perelek-na-swiateczna-wyprzedaz-steam-wsrod-nich-moj/z849f5",
-      "publishedAt": "2026-12-18T14:25+01:00",
-      "summary": "Ten rok był pełen wielkich premier, ale to niepozorna produkcja za 80 zł okazała się moją grą roku. O niej i czterech innych niesłusznie przeoczonych tytułach przeczytacie w grudniowych Cyfrowych Podziemiach! 5 gier, które łatwo przeoczyć na Steamie, a szkoda. Jedna z nich okazała się moim największym odkryciem 2026 roku - Cyfrowe Podziemia Drenza został opublikowany przez gry-online.pl 18 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535299020.jpg",
-      "articleSlug": "ada060b94f95",
-      "articleBody": "Ten rok był pełen wielkich premier, ale to niepozorna produkcja za 80 zł okazała się moją grą roku. O niej i czterech innych niesłusznie przeoczonych tytułach przeczytacie w grudniowych Cyfrowych Podziemiach! 5 gier, które łatwo przeoczyć na Steamie, a szkoda. Jedna z nich okazała się moim największym odkryciem 2026 roku - Cyfrowe Podziemia Drenza został opublikowany przez gry-online.pl 18 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "BioWare już nie istnieje, ale bez jego gry z 2003 roku moglibyśmy nie dostać Mass Effecta i Wiedźmina. KotOR zmienił historię RPG",
-      "sourceUrl": "https://www.gry-online.pl/opinie/23-lata-temu-bioware-zabralo-nas-4000-lat-przed-wydarzenia-z-gwie/z749f4",
-      "publishedAt": "2026-12-17T13:07+01:00",
-      "summary": "Trailer remake’u KotOR-a był chyba jednym z najjaśniejszych punktów gali TGA. Byłby jeszcze jaśniejszy, gdyby nie wyciekł wcześniej, ale i tak zrobił wrażenie. To dobry moment, żeby przypomnieć, co właściwie dała ta gra Gwiezdnym wojnom i gatunkowi RPG. BioWare już nie istnieje, ale bez jego gry z 2003 roku moglibyśmy nie dostać Mass Effecta i Wiedźmina. KotOR zmienił historię RPG został opublikowany przez gry-online.pl 17 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535208161.jpg",
-      "articleSlug": "dbbd9746d649",
-      "articleBody": "Trailer remake’u KotOR-a był chyba jednym z najjaśniejszych punktów gali TGA. Byłby jeszcze jaśniejszy, gdyby nie wyciekł wcześniej, ale i tak zrobił wrażenie. To dobry moment, żeby przypomnieć, co właściwie dała ta gra Gwiezdnym wojnom i gatunkowi RPG. BioWare już nie istnieje, ale bez jego gry z 2003 roku moglibyśmy nie dostać Mass Effecta i Wiedźmina. KotOR zmienił historię RPG został opublikowany przez gry-online.pl 17 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
     }
   ],
   "indie": [
