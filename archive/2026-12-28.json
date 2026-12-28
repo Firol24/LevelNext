@@ -1,18 +1,238 @@
 {
   "status": "rss-only",
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T05:40+01:00",
+  "updatedAt": "2026-12-28T14:53+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
-    "category": "WIADOMOŚCI",
-    "title": "Granie w gry to strata czasu. Aktor głównej postaci z GTA 6 wywołał szum",
-    "summary": "Nawet ludzie, którzy spędzili lata na planie największego hitu w historii rozrywki, potrafią patrzeć na nasze hobby z zupełnie innego bieguną.",
-    "sourceUrl": "https://www.ppe.pl/news/437802/granie-w-gry-to-strata-czasu-aktor-glownej-postaci-z-gta-6-wywolal-szum.html",
-    "articleSlug": "ac1883c4d68e",
-    "imageUrl": "https://pliki.ppe.pl/storage/9e46de292c5dd458bdd9/9e46de292c5dd458bdd9.webp"
+    "category": "PROMOCJE",
+    "title": "Głośnik bezprzewodowy Soundcore Motion 100 20W IPX7 za 99 zł w RTV Euro AGD",
+    "summary": "W RTV Euro AGD macie możliwość kupienia taniej Soundcore Motion 100. Głośnik bezprzewodowy o mocy 20W, ze stopniem ochrony przed zachlapaniem IPX7 i czasem pracy do 12 godzin na jednym ładowaniu, kosztuje 99 złotych. Sprzęt możecie sparować z drugim głośnikiem dzięki True Wireless Stereo. Czytaj więcej »",
+    "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/glosnik-bezprzewodowy-soundcore-motion-100-20w-ipx7-za-99-zl-w-rtv-euro-agd/",
+    "articleSlug": "b1199e61e4fa",
+    "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/soundcore-motion-100-1b-224x224.jpg"
   },
   "news": [
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Głośnik bezprzewodowy Soundcore Motion 100 20W IPX7 za 99 zł w RTV Euro AGD",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/glosnik-bezprzewodowy-soundcore-motion-100-20w-ipx7-za-99-zl-w-rtv-euro-agd/",
+      "publishedAt": "2026-12-28T14:51+01:00",
+      "summary": "W RTV Euro AGD macie możliwość kupienia taniej Soundcore Motion 100. Głośnik bezprzewodowy o mocy 20W, ze stopniem ochrony przed zachlapaniem IPX7 i czasem pracy do 12 godzin na jednym ładowaniu, kosztuje 99 złotych. Sprzęt możecie sparować z drugim głośnikiem dzięki True Wireless Stereo. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/soundcore-motion-100-1b-224x224.jpg",
+      "articleSlug": "b1199e61e4fa",
+      "articleBody": "W RTV Euro AGD macie możliwość kupienia taniej Soundcore Motion 100. Głośnik bezprzewodowy o mocy 20W, ze stopniem ochrony przed zachlapaniem IPX7 i czasem pracy do 12 godzin na jednym ładowaniu, kosztuje 99 złotych. Sprzęt możecie sparować z drugim głośnikiem dzięki True Wireless Stereo. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Nowa frakcja karze niegrzecznych graczy w 2. sezonie Escape from Tarkov",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/nowa-frakcja-karze-niegrzecznych-graczy-w-2-sezonie-escape-from-t/z23282c",
+      "publishedAt": "2026-12-28T14:41+01:00",
+      "summary": "Sezon 2 przyniósł duże zmiany w Escape from Tarkov, w tym pojawienie się na mapie sił ONZ.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/536164892.jpg",
+      "articleSlug": "567649ed290d",
+      "articleBody": "Sezon 2 przyniósł duże zmiany w Escape from Tarkov, w tym pojawienie się na mapie sił ONZ."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Star Wars nie oferuje nic nowego? Dave Filoni odpowiada krytykom wprost",
+      "sourceUrl": "https://www.ppe.pl/news/437852/star-wars-nie-oferuje-nic-nowego-dave-filoni-odpowiada-krytykom-wprost.html",
+      "publishedAt": "2026-12-28T14:41+01:00",
+      "summary": "Dave Filoni ma dość zarzutów, że w Star Wars kręci się w kółko wokół tych samych postaci.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/5fa9c1f1cf7648a2a40d/5fa9c1f1cf7648a2a40d.jpg",
+      "articleSlug": "fb3d89fc7794",
+      "articleBody": "Dave Filoni ma dość zarzutów, że w Star Wars kręci się w kółko wokół tych samych postaci."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "PlayStation sugeruje, by wyrzucać pudełka po PS5. Gracze jednak zwracają uwagę, że zwrot konsoli wymaga oryginalnego opakowania",
+      "sourceUrl": "https://cdaction.pl/newsy/playstation-sugeruje-by-wyrzucac-pudelka-po-ps5-gracze-jednak-zwracaja-uwage-ze-zwrot-konsoli-wymaga-oryginalnego-opakowania/",
+      "publishedAt": "2026-12-28T14:30+01:00",
+      "summary": "Kolejna dziwaczna wtopa „niebieskich”.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/04/PlayStation-5.jpeg",
+      "articleSlug": "e045f245b80f",
+      "articleBody": "Kolejna dziwaczna wtopa „niebieskich”."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Netflix zamówił 2. sezon tegorocznego hitu. Twórczynie Ciała dziękują widzom za wsparcie",
+      "sourceUrl": "https://www.ppe.pl/news/437863/netflix-zamowil-2-sezon-tegorocznego-hitu-tworczynie-ciala-dziekuja-widzom-za-wsparcie.html",
+      "publishedAt": "2026-12-28T14:29+01:00",
+      "summary": "Netflix zamówił drugi sezon serialu „Ciało”, horroru stworzonego przez Quinn Shephard. Produkcja zdobyła widownię mimo kontrowersji i petycji domagającej się jej skasowania — w drugim tygodniu emisji liczba minut oglądania w USA wzrosła n...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/014eda1e26bdb1a1afc8/014eda1e26bdb1a1afc8.jpg",
+      "articleSlug": "4749598c3d62",
+      "articleBody": "Netflix zamówił drugi sezon serialu „Ciało”, horroru stworzonego przez Quinn Shephard. Produkcja zdobyła widownię mimo kontrowersji i petycji domagającej się jej skasowania — w drugim tygodniu emisji liczba minut oglądania w USA wzrosła n..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "PM Studios przekonało partnerów, aby porzucili Game-Key Cards. Gracze będą zadowoleni",
+      "sourceUrl": "https://www.ppe.pl/news/437855/pm-studios-przekonalo-partnerow-aby-porzucili-game-key-cards-gracze-beda-zadowoleni.html",
+      "publishedAt": "2026-12-28T14:26+01:00",
+      "summary": "Karty Game-Key Card na Switchu 2 od początku budzą złość graczy, bo w pudełku nie ma właściwie gry, tylko klucz / licencja do jej pobrania.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/77100648381da325ac1f/77100648381da325ac1f.webp",
+      "articleSlug": "c2ad3840cbdb",
+      "articleBody": "Karty Game-Key Card na Switchu 2 od początku budzą złość graczy, bo w pudełku nie ma właściwie gry, tylko klucz / licencja do jej pobrania."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "LEGO Wednesday Plecak Wednesday za 99,90 zł (cena katalogowa 169,99 zł) w al.to",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-wednesday-plecak-wednesday-za-9990-zl-cena-katalogowa-16999-zl-w-al-to/",
+      "publishedAt": "2026-12-28T14:18+01:00",
+      "summary": "Korzystając z oferty Gorącego Strzału sklepu al.to, zaoszczędzicie trochę na zakupie LEGO Wednesday – Plecak Wednesday. Liczący 401 elementów zestaw, z którego zbudujecie tornister ze schowkiem, w środku którego znajdziecie także pokój protagonistki dzielony w serialu z Enid, kosztuje tylko 99,90 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/lego-wednesday-plecak-wednesday-1b-224x224.jpg",
+      "articleSlug": "ee3dea2403b6",
+      "articleBody": "Korzystając z oferty Gorącego Strzału sklepu al.to, zaoszczędzicie trochę na zakupie LEGO Wednesday – Plecak Wednesday. Liczący 401 elementów zestaw, z którego zbudujecie tornister ze schowkiem, w środku którego znajdziecie także pokój protagonistki dzielony w serialu z Enid, kosztuje tylko 99,90 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Netflix pokazał zwiastun 2. sezonu polskiego HITU! Uwielbiany thriller zadebiutuje już za kilka tygodni",
+      "sourceUrl": "https://www.ppe.pl/news/437847/netflix-pokazal-zwiastun-2-sezonu-polskiego-hitu-uwielbiany-thriller-zadebiutuje-juz-za-kilka-tygodni.html",
+      "publishedAt": "2026-12-28T14:16+01:00",
+      "summary": "Oskar zostanie wciągnięty w przemyt, a jego lojalność wystawiona na próbę. Netflix zapowiedział, że drugi sezon serialu „Idź przodem, bracie” zadebiutuje 17 lutego.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/d53b8b42f91cc9ec20bb/d53b8b42f91cc9ec20bb.jpg",
+      "articleSlug": "e66104ecd512",
+      "articleBody": "Oskar zostanie wciągnięty w przemyt, a jego lojalność wystawiona na próbę. Netflix zapowiedział, że drugi sezon serialu „Idź przodem, bracie” zadebiutuje 17 lutego."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Twórca Devil May Cry szykuje wielki powrót! Hideaki Itsuno pracuje nad zupełnie nową grą akcji",
+      "sourceUrl": "https://www.ppe.pl/news/437848/tworca-devil-may-cry-szykuje-wielki-powrot-hideaki-itsuno-pracuje-nad-zupelnie-nowa-gra-akcji.html",
+      "publishedAt": "2026-12-28T14:06+01:00",
+      "summary": "Hideaki Itsuno wreszcie powiedział coś konkretnego o swojej nowej grze.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/1f678cb5125f13d9cc21/1f678cb5125f13d9cc21.webp",
+      "articleSlug": "59136e03be2d",
+      "articleBody": "Hideaki Itsuno wreszcie powiedział coś konkretnego o swojej nowej grze."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Doja Cat zwyzywała Square Enix, bo utraciła konto w Final Fantasy XIV. Teraz za to przeprasza",
+      "sourceUrl": "https://cdaction.pl/newsy/doja-cat-zwyzywala-square-enix-bo-utracila-konto-w-final-fantasy-xiv-teraz-za-to-przeprasza/",
+      "publishedAt": "2026-12-28T13:45+01:00",
+      "summary": "I dlatego warto uważać, na jakich stronach podajemy dane do logowania, bo możemy skończyć jak Doja Cat.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Doja-Cat-1260x716.jpg",
+      "articleSlug": "8cab4fc50ae4",
+      "articleBody": "I dlatego warto uważać, na jakich stronach podajemy dane do logowania, bo możemy skończyć jak Doja Cat."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "The Crew Motorfest na Nintendo Switch 2 za 129,89 zł w Empiku",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/the-crew-motorfest-na-nintendo-switch-2-za-12989-zl-w-empiku/",
+      "publishedAt": "2026-12-28T13:37+01:00",
+      "summary": "Pudełkowe wydanie The Crew Motorfest, możecie kupić teraz taniej w Empiku. Wydanie gry wyścigowej studia Ubisoft, przeznaczone na konsole Nintendo Switch 2, umieszczone na Game Key Card, kosztuje obecnie 129,89 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/the-crew-motorfest-miniaturka-224x224.jpg",
+      "articleSlug": "2376f339d84a",
+      "articleBody": "Pudełkowe wydanie The Crew Motorfest, możecie kupić teraz taniej w Empiku. Wydanie gry wyścigowej studia Ubisoft, przeznaczone na konsole Nintendo Switch 2, umieszczone na Game Key Card, kosztuje obecnie 129,89 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Film o Lando Calrissianie jednak powstanie? Jakimś cudem Donald Glover może powrócić",
+      "sourceUrl": "https://cdaction.pl/kultura/film-o-lando-calrissianie-jednak-powstanie-jakims-cudem-donald-glover-moze-powrocic/",
+      "publishedAt": "2026-12-28T13:00+01:00",
+      "summary": "Lucasfilm ponownie sięga po projekt?",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/glover-lando-calrissian.jpg",
+      "articleSlug": "0c094704005e",
+      "articleBody": "Lucasfilm ponownie sięga po projekt?"
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "LEGO Creator 3w1 Gramofon z kwiatami za 87,49 zł w Amazon PL. Historycznie najniższa cena za zestaw",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-creator-3w1-gramofon-z-kwiatami-za-8749-zl-w-amazon-pl-historycznie-najnizsza-cena-za-zestaw/",
+      "publishedAt": "2026-12-28T13:00+01:00",
+      "summary": "Składający się z 366 elementów zestaw LEGO Creator 3w1 – Gramofon z kwiatami, możliwy jest do kupienia taniej w polskim oddziale sklepu Amazon. Klocki, które pozwolą Wam zbudować ozdobiony bukietem sprzęt grający w postaci gramofonu, radia lub klasycznego mikrofonu, kosztują 87,49 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/06/lego-creator-3w1-gramofon-z-kwiatami-1b-224x224.jpg",
+      "articleSlug": "ca28af1a8dbd",
+      "articleBody": "Składający się z 366 elementów zestaw LEGO Creator 3w1 – Gramofon z kwiatami, możliwy jest do kupienia taniej w polskim oddziale sklepu Amazon. Klocki, które pozwolą Wam zbudować ozdobiony bukietem sprzęt grający w postaci gramofonu, radia lub klasycznego mikrofonu, kosztują 87,49 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Nadciąga następca FiveM w GTA 6? Rockstar może stawiać na roleplay",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/nadciaga-nastepca-fivem-w-gta-6-rockstar-moze-stawiac-na-roleplay/z13282b",
+      "publishedAt": "2026-12-28T12:54+01:00",
+      "summary": "Rockstar Games zarejestrowało nazwę projektu, który wprowadzi najpewniej rozgrywki RP do trybu sieciowego GTA 6.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/536158450.jpg",
+      "articleSlug": "86e18a85ca05",
+      "articleBody": "Rockstar Games zarejestrowało nazwę projektu, który wprowadzi najpewniej rozgrywki RP do trybu sieciowego GTA 6."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Pudełkowe Splatoon 3 na Nintendo Switch za 179,99 zł w RTV Euro AGD",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-splatoon-3-na-nintendo-switch-za-17999-zl-w-rtv-euro-agd/",
+      "publishedAt": "2026-12-28T12:41+01:00",
+      "summary": "Splatoon 3, będące trzecią odsłoną shootera TPP wydanego ekskluzywnie na konsolę Nintendo Switch, możecie kupić nieco taniej w RTV Euro AGD. Sklep oferuje produkcję, w której ruszycie do boju zamalowując przeciwników i obszar kolorowym atramentem, używając do tego szerokiego wachlarza broni i umiejętności, za 179,99 zł. Warto wspomnieć, że gra otrzymała darmowy upgrade do wydania Nintendo Switch 2. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2024/02/splatoon-3-nintendo-switch-miniaturka-224x224.jpg",
+      "articleSlug": "77e1fb80ecd0",
+      "articleBody": "Splatoon 3, będące trzecią odsłoną shootera TPP wydanego ekskluzywnie na konsolę Nintendo Switch, możecie kupić nieco taniej w RTV Euro AGD. Sklep oferuje produkcję, w której ruszycie do boju zamalowując przeciwników i obszar kolorowym atramentem, używając do tego szerokiego wachlarza broni i umiejętności, za 179,99 zł. Warto wspomnieć, że gra otrzymała darmowy upgrade do wydania Nintendo Switch 2. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Padł największy piracki port GTA 6 na PC. Działania Rockstara dały szybki efekt",
+      "sourceUrl": "https://cdaction.pl/newsy/padl-najwiekszy-piracki-port-gta-6-na-pc-dzialania-rockstara-daly-szybki-efekt/",
+      "publishedAt": "2026-12-28T12:15+01:00",
+      "summary": "Twórca projektu VODKA przekazał informacje o zakończeniu prac.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Zrzut-ekranu-2026-09-2-o-09.00.50-1260x662.jpeg",
+      "articleSlug": "5da1eed66a92",
+      "articleBody": "Twórca projektu VODKA przekazał informacje o zakończeniu prac."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Pendrive 64 GB do 50 zł. SanDisk Ultra Slider USB-C czy ADATA UV240?",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/pendrive-64-gb-do-50-zl-sandisk-ultra-slider-usb-c-czy-adata-uv24/z732828",
+      "publishedAt": "2026-12-28T12:08+01:00",
+      "summary": "SanDisk Ultra Slider 64 GB kosztuje 49 zł. Ma złącze USB 3.2 Type-C, można podpiąć go do smartfona. ADATA UV240 jest nieco tańsza, ale ma złącze USB 2.0 typu A.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/536155549.jpg",
+      "articleSlug": "b97f2f2536a4",
+      "articleBody": "SanDisk Ultra Slider 64 GB kosztuje 49 zł. Ma złącze USB 3.2 Type-C, można podpiąć go do smartfona. ADATA UV240 jest nieco tańsza, ale ma złącze USB 2.0 typu A."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "10 modów do Gothica, na które najbardziej czekam i dlaczego",
+      "sourceUrl": "https://cdaction.pl/teksty/10-modow-do-gothica-na-ktore-najbardziej-czekam-i-dlaczego/",
+      "publishedAt": "2026-12-28T12:00+01:00",
+      "summary": "Mamy rok 2026, 25 lat od premiery pierwszego Gothica, 24 lata od drugiego, a jednocześnie marka żyje i ma się dobrze. Jasne, można tutaj wspominać o udanym Gothic Remake, ale przez lata całość podtrzymywana była przez mody, na czele z Kronikami Myrtany. Zaskakuje jednak to, ile tych projektów jest ciągle zapowiadanych i faktycznie produkowanych. Dzisiaj opowiem wam o 10 modach, które mnie najbardziej interesują.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/TOP-10-MODOW-1260x709.jpg",
+      "articleSlug": "46589fe9b1fc",
+      "articleBody": "Mamy rok 2026, 25 lat od premiery pierwszego Gothica, 24 lata od drugiego, a jednocześnie marka żyje i ma się dobrze. Jasne, można tutaj wspominać o udanym Gothic Remake, ale przez lata całość podtrzymywana była przez mody, na czele z Kronikami Myrtany. Zaskakuje jednak to, ile tych projektów jest ciągle zapowiadanych i faktycznie produkowanych. Dzisiaj opowiem wam o 10 modach, które mnie najbardziej interesują."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Final Fantasy VII Revelation rozwiąże zagadkę z zakończenia oryginalnego hitu Square Enix",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/final-fantasy-vii-revelation-rozwiaze-zagadke-z-zakonczenia-orygi/z832829",
+      "publishedAt": "2026-12-28T11:50+01:00",
+      "summary": "Zakończenie Final Fantasy VII Revelation rozwiąże „pewną tajemnicę” oryginalnej gry. Twórca nie zdradził jednak, o jaką konkretnie chodzi.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/536154590.jpg",
+      "articleSlug": "8a2b7cfbb2d1",
+      "articleBody": "Zakończenie Final Fantasy VII Revelation rozwiąże „pewną tajemnicę” oryginalnej gry. Twórca nie zdradził jednak, o jaką konkretnie chodzi."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Świat Dragon Age narodził się dzięki mapom rysowanym na serwetkach. Twórca uniwersum wspominał, że lore przeszło wiele zmian",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/swiat-dragon-age-narodzil-sie-dzieki-mapom-rysowanym-na-serwetkac/z4327b6",
+      "publishedAt": "2026-12-28T11:00+01:00",
+      "summary": "Jak powstało uniwersum Smoczej Sagi? David Gaider przedstawił początki pierwszego Dragon Age&apos;a – oraz wyzwania, z jakimi mierzy się początkujący twórca.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535553758.jpg",
+      "articleSlug": "1df3149254c3",
+      "articleBody": "Jak powstało uniwersum Smoczej Sagi? David Gaider przedstawił początki pierwszego Dragon Age&apos;a – oraz wyzwania, z jakimi mierzy się początkujący twórca."
+    },
     {
       "sourceName": "PPE",
       "title": "Granie w gry to strata czasu. Aktor głównej postaci z GTA 6 wywołał szum",
@@ -122,105 +342,6 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/08/metal-gear-solid-master-collection-vol-2-miniaturka-224x224.jpg",
       "articleSlug": "27eaaa3204f3",
       "articleBody": "Na stronie sklepu internetowego Perfect Blue pojawiła się ciekawa oferta dla miłośników kultowej serii skradanek od Konami. Metal Gear Solid Master Collection Vol. 2 pozwoli Wam powrócić do Metal Gear Solid 4: Guns of the Patriots, Metal Gear Solid: Peace Walker w wersji HD oraz Metal Gear: Ghost Babel. Pudełkowe wydanie Day One Edition na konsolę PlayStation 5 kosztuje obecnie 139,99 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Za 3 tygodnie na Netflix obejrzysz „pełen napięcia” thriller z Robertem Pattinsonem. To jedna z najważniejszych premier tej zimy",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/25-grudnia-500-za-3-tygodnie-na-netflix-obejrzysz-nowy-thriller-z/z73257f",
-      "publishedAt": "2026-12-25T05:50+01:00",
-      "summary": "Do 2027 roku zostało jeszcze kilka dni, ale Netflix już szykuje propozycję dla miłośników thrillerów i fanów Roberta Pattinsona. Zobaczcie, jak zapowiada się Gra na czas opowiadająca o skoku na bank na Manhattanie.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/534009157.jpg",
-      "articleSlug": "737511b498dc",
-      "articleBody": "Do 2027 roku zostało jeszcze kilka dni, ale Netflix już szykuje propozycję dla miłośników thrillerów i fanów Roberta Pattinsona. Zobaczcie, jak zapowiada się Gra na czas opowiadająca o skoku na bank na Manhattanie."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "Wróciłem do Killzone'a po 22 latach i moja nostalgia szybko ustąpiła rozczarowaniu. Sony powinno wskrzesić tę serię, ale nie w takiej formie",
-      "sourceUrl": "https://www.gry-online.pl/opinie/wrocilem-do-killzonea-po-22-latach-i-moja-nostalgia-szybko-ustapi/z549fb",
-      "publishedAt": "2026-12-23T16:33+01:00",
-      "summary": "Po latach wróciłem do pierwszego Killzone&apos;a, by zrewidować wspomnienia w kontekście pojawiających się plotek o powrocie serii. Kilkanaście godzin spędzonych na Vekcie przyniosło mi jeden wniosek. Odświeżenie tej gry nic nie da. Ona potrzebuje restartu. Wróciłem do Killzone&apos;a po 22 latach i moja nostalgia szybko ustąpiła rozczarowaniu. Sony powinno wskrzesić tę serię, ale nie w takiej formie został opublikowany przez gry-online.pl 23 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535736925.jpg",
-      "articleSlug": "dbc1a4ac58e3",
-      "articleBody": "Po latach wróciłem do pierwszego Killzone&apos;a, by zrewidować wspomnienia w kontekście pojawiających się plotek o powrocie serii. Kilkanaście godzin spędzonych na Vekcie przyniosło mi jeden wniosek. Odświeżenie tej gry nic nie da. Ona potrzebuje restartu. Wróciłem do Killzone&apos;a po 22 latach i moja nostalgia szybko ustąpiła rozczarowaniu. Sony powinno wskrzesić tę serię, ale nie w takiej formie został opublikowany przez gry-online.pl 23 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Co dalej z oficjalną karcianką Heroes of Might and Magic? Archon Studio informuje o opóźnieniach",
-      "sourceUrl": "https://cdaction.pl/newsy/co-dalej-z-oficjalna-karcianka-heroes-of-might-and-magic-archon-studio-informuje-o-opoznieniach/",
-      "publishedAt": "2026-12-23T15:00+01:00",
-      "summary": "Na heroesową karciankę będziecie musieli jeszcze chwilę poczekać.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/03/heroeski-karty.jpg",
-      "articleSlug": "4adf264e32b9",
-      "articleBody": "Na heroesową karciankę będziecie musieli jeszcze chwilę poczekać."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Już niedługo zagramy w Dark Messiah of Might & Magic: Community Edition. Twórcy fanowskiego odświeżenia ujawnili datę premiery i wymagania sprzętowe",
-      "sourceUrl": "https://cdaction.pl/newsy/juz-niedlugo-zagramy-w-dark-messiah-of-might-magic-community-edition-tworcy-fanowskiego-odswiezenia-ujawnili-date-premiery-i-wymagania-sprzetowe/",
-      "publishedAt": "2026-12-23T14:15+01:00",
-      "summary": "Wszystko wskazuje na to, że jeszcze w te święta zagramy w fanowskie odświeżenie Dark Messiah of Might & Magic.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Zrzut-ekranu-2026-12-23-o-12.18.40-1260x662.jpg",
-      "articleSlug": "061d4abd84a9",
-      "articleBody": "Wszystko wskazuje na to, że jeszcze w te święta zagramy w fanowskie odświeżenie Dark Messiah of Might & Magic."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Nietypowe Wrota Baldura, wielki hack’n’slash i 55 lat symulacji przetrwania. Te gry obchodzą w grudniu 2026 okrągłe urodziny",
-      "sourceUrl": "https://cdaction.pl/retro/nietypowe-wrota-baldura-wielki-hacknslash-czy-55-lat-symulacji-przetrwania-te-gry-obchodza-w-grudniu-2026-okragle-urodziny/",
-      "publishedAt": "2026-12-23T14:00+01:00",
-      "summary": "Oto lista wszystkich ważnych bądź pamiętnych gier, które obchodzą w grudniu 2026 swe okrągłe rocznice. Przygotujcie się na dłuższą lekturę, bo wiadomo, że pod koniec roku zawsze jest sporo premier…",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/682861-1-1260x703.jpg",
-      "articleSlug": "fc55800821e3",
-      "articleBody": "Oto lista wszystkich ważnych bądź pamiętnych gier, które obchodzą w grudniu 2026 swe okrągłe rocznice. Przygotujcie się na dłuższą lekturę, bo wiadomo, że pod koniec roku zawsze jest sporo premier…"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Szef Rockstara wyjaśnia konstrukcję finału GTA 6. „Musielibyśmy obsłużyć zbyt wiele różnych stanów gry”",
-      "sourceUrl": "https://cdaction.pl/newsy/szef-rockstara-wyjasnia-konstrukcje-finalu-gta-6-musielibysmy-obsluzyc-zbyt-wiele-roznych-stanow-gry/",
-      "publishedAt": "2026-12-23T13:30+01:00",
-      "summary": "Wywiady z twórcami jak zwykle źródłem informacji o grze.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Projekt-bez-nazwy-2026-12-23T121631.645-1260x709.jpg",
-      "articleSlug": "90821b3a98d9",
-      "articleBody": "Wywiady z twórcami jak zwykle źródłem informacji o grze."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "Sprawdziłem GTA 6 na czterech konsolach i mocno się zdziwiłem. To nie PS5 Pro miało najmniej spadków klatek, a zwykłe PS5 rozczarowało mnie najbardziej",
-      "sourceUrl": "https://www.gry-online.pl/opinie/sprawdzilem-gta-6-na-czterech-konsolach-i-mocno-sie-zdziwilem-to/z949f6",
-      "publishedAt": "2026-12-20T09:00+01:00",
-      "summary": "To, że w GTA VI da się grać bez większych problemów na konsolach, nie jest żadną nadzwyczajną informacją. Różnice, jakie między nimi jednak występują, to zupełnie inna rzecz. Sprawdziłem GTA 6 na czterech konsolach i mocno się zdziwiłem. To nie PS5 Pro miało najmniej spadków klatek, a zwykłe PS5 rozczarowało mnie najbardziej został opublikowany przez gry-online.pl 20 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535306254.jpg",
-      "articleSlug": "cae24e98ac92",
-      "articleBody": "To, że w GTA VI da się grać bez większych problemów na konsolach, nie jest żadną nadzwyczajną informacją. Różnice, jakie między nimi jednak występują, to zupełnie inna rzecz. Sprawdziłem GTA 6 na czterech konsolach i mocno się zdziwiłem. To nie PS5 Pro miało najmniej spadków klatek, a zwykłe PS5 rozczarowało mnie najbardziej został opublikowany przez gry-online.pl 20 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "5 gier, które łatwo przeoczyć na Steamie, a szkoda. Jedna z nich okazała się moim największym odkryciem 2026 roku - Cyfrowe Podziemia Drenza",
-      "sourceUrl": "https://www.gry-online.pl/opinie/5-niedrogich-perelek-na-swiateczna-wyprzedaz-steam-wsrod-nich-moj/z849f5",
-      "publishedAt": "2026-12-18T14:25+01:00",
-      "summary": "Ten rok był pełen wielkich premier, ale to niepozorna produkcja za 80 zł okazała się moją grą roku. O niej i czterech innych niesłusznie przeoczonych tytułach przeczytacie w grudniowych Cyfrowych Podziemiach! 5 gier, które łatwo przeoczyć na Steamie, a szkoda. Jedna z nich okazała się moim największym odkryciem 2026 roku - Cyfrowe Podziemia Drenza został opublikowany przez gry-online.pl 18 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535299020.jpg",
-      "articleSlug": "ada060b94f95",
-      "articleBody": "Ten rok był pełen wielkich premier, ale to niepozorna produkcja za 80 zł okazała się moją grą roku. O niej i czterech innych niesłusznie przeoczonych tytułach przeczytacie w grudniowych Cyfrowych Podziemiach! 5 gier, które łatwo przeoczyć na Steamie, a szkoda. Jedna z nich okazała się moim największym odkryciem 2026 roku - Cyfrowe Podziemia Drenza został opublikowany przez gry-online.pl 18 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "BioWare już nie istnieje, ale bez jego gry z 2003 roku moglibyśmy nie dostać Mass Effecta i Wiedźmina. KotOR zmienił historię RPG",
-      "sourceUrl": "https://www.gry-online.pl/opinie/23-lata-temu-bioware-zabralo-nas-4000-lat-przed-wydarzenia-z-gwie/z749f4",
-      "publishedAt": "2026-12-17T13:07+01:00",
-      "summary": "Trailer remake’u KotOR-a był chyba jednym z najjaśniejszych punktów gali TGA. Byłby jeszcze jaśniejszy, gdyby nie wyciekł wcześniej, ale i tak zrobił wrażenie. To dobry moment, żeby przypomnieć, co właściwie dała ta gra Gwiezdnym wojnom i gatunkowi RPG. BioWare już nie istnieje, ale bez jego gry z 2003 roku moglibyśmy nie dostać Mass Effecta i Wiedźmina. KotOR zmienił historię RPG został opublikowany przez gry-online.pl 17 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535208161.jpg",
-      "articleSlug": "dbbd9746d649",
-      "articleBody": "Trailer remake’u KotOR-a był chyba jednym z najjaśniejszych punktów gali TGA. Byłby jeszcze jaśniejszy, gdyby nie wyciekł wcześniej, ale i tak zrobił wrażenie. To dobry moment, żeby przypomnieć, co właściwie dała ta gra Gwiezdnym wojnom i gatunkowi RPG. BioWare już nie istnieje, ale bez jego gry z 2003 roku moglibyśmy nie dostać Mass Effecta i Wiedźmina. KotOR zmienił historię RPG został opublikowany przez gry-online.pl 17 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
     }
   ],
   "indie": [
@@ -230,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -238,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
     },
     {
       "title": "Nocturnal 2",
@@ -246,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1798029695"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1798029695"
     },
     {
       "title": "Nowhere",
@@ -254,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -273,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
     },
     {
       "date": "2026-11-16",
@@ -283,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -321,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -408,5 +529,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "0f1a5a1953238e9432d3579936e98011fcf7e81c46d76767dfdaaf5d5510ea11"
+  "editorialHash": "a8ad97382c357225c0ad2f72baa631415c4b7a340c053e89c589adf61ce58331"
 }
