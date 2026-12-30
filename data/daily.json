@@ -1,18 +1,238 @@
 {
   "status": "rss-only",
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T11:16+01:00",
+  "updatedAt": "2026-12-30T19:15+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Dlatego twórcy odchodzą od pudełek? Styczniowa premiera już w sklepach do kupienia",
-    "summary": "Premiera Stranger Than Heaven - jednej z największych i najbardziej polaryzujących styczniowych produkcji 2027 roku od studia Ryu Ga Gotoku - oficjalnie zaplanowana jest na 15 stycznia.",
-    "sourceUrl": "https://www.ppe.pl/news/438049/dlatego-tworcy-odchodza-od-pudelek-styczniowa-premiera-juz-w-sklepach-do-kupienia.html",
-    "articleSlug": "be587f2fecaa",
-    "imageUrl": "https://pliki.ppe.pl/storage/1ef57a30d8cc6beb0ea1/1ef57a30d8cc6beb0ea1-jpg-800w.jpg"
+    "title": "Jeden niepozorny przedmiot zapowiada ważny wątek 2. sezonu Harry’ego Pottera? Ta teoria ma sens!",
+    "summary": "W debiutanckim odcinku serialu HBO „Harry Potter i Kamień Filozoficzny” pokazano niewielkie lusterko w pokoju Hermiony. To pozornie zwyczajny rekwizyt może nawiązywać do wydarzeń z „Komnaty Tajemnic”, w których wiedza Hermiony pomaga Harry...",
+    "sourceUrl": "https://www.ppe.pl/news/438089/jeden-niepozorny-przedmiot-zapowiada-wazny-watek-2-sezonu-harry-ego-pottera-ta-teoria-ma-sens.html",
+    "articleSlug": "59ad3cf4209d",
+    "imageUrl": "https://pliki.ppe.pl/storage/02778aef762d32f4c338/02778aef762d32f4c338.jpg"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Jeden niepozorny przedmiot zapowiada ważny wątek 2. sezonu Harry’ego Pottera? Ta teoria ma sens!",
+      "sourceUrl": "https://www.ppe.pl/news/438089/jeden-niepozorny-przedmiot-zapowiada-wazny-watek-2-sezonu-harry-ego-pottera-ta-teoria-ma-sens.html",
+      "publishedAt": "2026-12-30T19:02+01:00",
+      "summary": "W debiutanckim odcinku serialu HBO „Harry Potter i Kamień Filozoficzny” pokazano niewielkie lusterko w pokoju Hermiony. To pozornie zwyczajny rekwizyt może nawiązywać do wydarzeń z „Komnaty Tajemnic”, w których wiedza Hermiony pomaga Harry...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/02778aef762d32f4c338/02778aef762d32f4c338.jpg",
+      "articleSlug": "59ad3cf4209d",
+      "articleBody": "W debiutanckim odcinku serialu HBO „Harry Potter i Kamień Filozoficzny” pokazano niewielkie lusterko w pokoju Hermiony. To pozornie zwyczajny rekwizyt może nawiązywać do wydarzeń z „Komnaty Tajemnic”, w których wiedza Hermiony pomaga Harry..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Serialowy Harry Potter nie zapomina o KLUCZOWYCH elementach książek J.K. Rowling. „To bardzo ważne”",
+      "sourceUrl": "https://www.ppe.pl/news/438095/serialowy-harry-potter-nie-zapomina-o-kluczowych-elementach-ksiazek-j-k-rowling-to-bardzo-wazne.html",
+      "publishedAt": "2026-12-30T18:46+01:00",
+      "summary": "Andy Greenwald, producent konsultujący serial HBO „Harry Potter i Kamień Filozoficzny”, mówi, że twórcy chcą mocno zaakcentować wartości obecne w książkach J.K. Rowling: magię, zachwyt, lekkość, życzliwość i sprzeciw wobec bullyingu....",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/9bb485b43bd98d8dc6fb/9bb485b43bd98d8dc6fb.jpg",
+      "articleSlug": "8c0192ae2cbb",
+      "articleBody": "Andy Greenwald, producent konsultujący serial HBO „Harry Potter i Kamień Filozoficzny”, mówi, że twórcy chcą mocno zaakcentować wartości obecne w książkach J.K. Rowling: magię, zachwyt, lekkość, życzliwość i sprzeciw wobec bullyingu...."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Gracze wydali w święta na Steamie najwięcej na dwie darmowe gry. Counter-Strike 2 i Path of Exile 2 zarobiły szacunkowo ponad 390 mln zł",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/gracze-wydali-w-swieta-na-steamie-najwiecej-na-dwie-darmowe-gry-c/zc32869",
+      "publishedAt": "2026-12-30T18:45+01:00",
+      "summary": "Na Steamie trwa zimowa wyprzedaż, ale w świątecznym tygodniu najlepiej zarabiały dwie gry, za które nie trzeba płacić. Według szacunków Alinea Analytics Counter-Strike 2 przyniósł ponad 61 mln dolarów, a Path of Exile 2 ponad 32 mln. Razem to ponad 93 mln dolarów, czyli ok. 391 mln zł. W Polsce też prowadzą te dwa tytuły.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/536352325.jpg",
+      "articleSlug": "adac964a6fab",
+      "articleBody": "Na Steamie trwa zimowa wyprzedaż, ale w świątecznym tygodniu najlepiej zarabiały dwie gry, za które nie trzeba płacić. Według szacunków Alinea Analytics Counter-Strike 2 przyniósł ponad 61 mln dolarów, a Path of Exile 2 ponad 32 mln. Razem to ponad 93 mln dolarów, czyli ok. 391 mln zł. W Polsce też prowadzą te dwa tytuły."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Promocja na konsolę Nintendo Switch 2 w sklepie Empik. Model z wymienną baterią za 2088,89 zł!",
+      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/promocja-na-konsole-nintendo-switch-2-w-sklepie-empik-model-z-wymienna-bateria-za-208889-zl/",
+      "publishedAt": "2026-12-30T18:35+01:00",
+      "summary": "Do oferty internetowego sklepu Empik powróciła promocja na Nintendo Switch 2. Model z możliwością wymiany baterii dostępny jest za 2088,89 zł. Oznacza to, że odświeżony wariant z łatwym dostępem do akumulatorów oferowany jest w tej samej cenie do „klasyczna” wersja konsoli od giganta z Kioto. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Promocja-na-konsole-Nintendo-Switch-2-w-sklepie-Empik.-Model-z-wymienna-bateria-za-208889-zl_miniaturka-224x224.jpg",
+      "articleSlug": "2740d2eb47a4",
+      "articleBody": "Do oferty internetowego sklepu Empik powróciła promocja na Nintendo Switch 2. Model z możliwością wymiany baterii dostępny jest za 2088,89 zł. Oznacza to, że odświeżony wariant z łatwym dostępem do akumulatorów oferowany jest w tej samej cenie do „klasyczna” wersja konsoli od giganta z Kioto. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "PS Plus na styczeń 2027: Sony ujawniło 4 gry. Jedna z nich to samodzielny dodatek do Ghost of Yotei",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/ps-plus-na-styczen-2027-sony-ujawnilo-4-gry-jedna-z-nich-to-samod/zb32868",
+      "publishedAt": "2026-12-30T18:33+01:00",
+      "summary": "W styczniu 2027 roku Sony zaoferuje użytkownikom PS Plusa 4 pozycje. Zestawienie otwierają Ghost of Yotei: Legends i Kena: Bridge of Spirits.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/536351582.jpg",
+      "articleSlug": "a593d8a3c1cd",
+      "articleBody": "W styczniu 2027 roku Sony zaoferuje użytkownikom PS Plusa 4 pozycje. Zestawienie otwierają Ghost of Yotei: Legends i Kena: Bridge of Spirits."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Mortal Kombat 3 już nadciąga? Aktor ma dobre wieści na temat prac i zapowiada ważne ogłoszenie",
+      "sourceUrl": "https://www.ppe.pl/news/438088/mortal-kombat-3-juz-nadciaga-aktor-ma-dobre-wiesci-na-temat-prac-i-zapowiada-wazne-ogloszenie.html",
+      "publishedAt": "2026-12-30T18:30+01:00",
+      "summary": "Wydany w tym roku Mortal Kombat 2 okazał się na tyle udaną adaptacją kultowej bijatyki, że potwierdzenie, iż powstaje następna część, wydaje się kwestią czasu. I wygląda na to, że prace już powoli ruszają.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/ceedc2d2d4274d47222f/ceedc2d2d4274d47222f.jpg",
+      "articleSlug": "82cb46998e84",
+      "articleBody": "Wydany w tym roku Mortal Kombat 2 okazał się na tyle udaną adaptacją kultowej bijatyki, że potwierdzenie, iż powstaje następna część, wydaje się kwestią czasu. I wygląda na to, że prace już powoli ruszają."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Disney+ ma prawdziwy HIT! Ten serial poleca 100% krytyków i 96% widzów",
+      "sourceUrl": "https://www.ppe.pl/news/438084/disney-ma-prawdziwy-hit-ten-serial-poleca-100-krytykow-i-96-widzow.html",
+      "publishedAt": "2026-12-30T18:15+01:00",
+      "summary": "Rok 2026 w serialach fantasy należał nie tylko do Śródziemia.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/b9c6f7f18c1e2e6e1943/b9c6f7f18c1e2e6e1943.jpg",
+      "articleSlug": "bb648dcb06b0",
+      "articleBody": "Rok 2026 w serialach fantasy należał nie tylko do Śródziemia."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nostalgia za latami 90. to za mało? Nowy Słoneczny patrol podzielił krytyków",
+      "sourceUrl": "https://www.ppe.pl/news/438087/nostalgia-za-latami-90-to-za-malo-nowy-sloneczny-patrol-podzielil-krytykow.html",
+      "publishedAt": "2026-12-30T18:01+01:00",
+      "summary": "Nowa wersja „Słonecznego patrolu” z gwiazdą „Arrow”, Stephenem Amellem, zebrała skrajnie różne pierwsze recenzje. Serial ma obecnie 50 proc. pozytywnych ocen na Rotten Tomatoes, a krytycy spierają się, czy produkcja oferuje coś więcej n...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/e26c83d1ecf1937f6e8b/e26c83d1ecf1937f6e8b.jpg",
+      "articleSlug": "a297c4d77f31",
+      "articleBody": "Nowa wersja „Słonecznego patrolu” z gwiazdą „Arrow”, Stephenem Amellem, zebrała skrajnie różne pierwsze recenzje. Serial ma obecnie 50 proc. pozytywnych ocen na Rotten Tomatoes, a krytycy spierają się, czy produkcja oferuje coś więcej n..."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Nie tak wyobrażaliśmy sobie przyszłość gier wideo. 9 najbardziej szkodliwych trendów, które przybrały na sile w 2026 roku",
+      "sourceUrl": "https://www.gry-online.pl/opinie/nie-tak-wyobrazalismy-sobie-przyszlosc-gier-wideo-9-najbardziej-s/z849fe",
+      "publishedAt": "2026-12-30T17:56+01:00",
+      "summary": "2026 rok przyniósł gamingowi znacznie większe kontrowersje i negatywne zjawiska niż tylko słabe, rozczarowujące gry. Oto nasza lista tych najbardziej dyskusyjnych, niepokojących wydarzeń, które kierują naszą ulubioną branżę w bardzo złym kierunku.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/536333857.jpg",
+      "articleSlug": "4f35a3de4c57",
+      "articleBody": "2026 rok przyniósł gamingowi znacznie większe kontrowersje i negatywne zjawiska niż tylko słabe, rozczarowujące gry. Oto nasza lista tych najbardziej dyskusyjnych, niepokojących wydarzeń, które kierują naszą ulubioną branżę w bardzo złym kierunku."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Styczeń 2027 w ofercie PlayStation Plus Essential. Kena i urocze Roty w usłudze PS+ na nowy rok!",
+      "sourceUrl": "https://lowcygier.pl/subskrypcje/styczen-2027-w-ofercie-playstation-plus-essential-kena-i-urocze-roty-w-usludze-ps-na-nowy-rok/",
+      "publishedAt": "2026-12-30T17:53+01:00",
+      "summary": "Na oficjalnym blogu dedykowanemu konsolom Sony pojawiła się pełna lista tytułów, które dołączą do abonamentu PS+ w nadchodzącym miesiącu. Od następnego wtorku (5 stycznia) aktywni subskrybenci PlayStation Plus otrzymają cztery kolejne produkcje na PS4 i PS5. Wśród oferowanych tytułów znajdziecie Ghost of Yōtei Legends, Kena: Bridge of Spirits oraz Tails of Iron 2: Whiskers of Winter. Przypominamy, że styczniowa oferta PS+ dotyczy także droższych wariantów abonamentu – Extra oraz Premium. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Styczen-2027-w-ofercie-PlayStation-Plus-Essential.-Kena-i-urocze-Roty-w-ofercie-PS-na-nowy-rok_minaturka-224x224.jpg",
+      "articleSlug": "bb276b8e620e",
+      "articleBody": "Na oficjalnym blogu dedykowanemu konsolom Sony pojawiła się pełna lista tytułów, które dołączą do abonamentu PS+ w nadchodzącym miesiącu. Od następnego wtorku (5 stycznia) aktywni subskrybenci PlayStation Plus otrzymają cztery kolejne produkcje na PS4 i PS5. Wśród oferowanych tytułów znajdziecie Ghost of Yōtei Legends, Kena: Bridge of Spirits oraz Tails of Iron 2: Whiskers of Winter. Przypominamy, że styczniowa oferta PS+ dotyczy także droższych wariantów abonamentu – Extra oraz Premium. Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Rosyjscy gracze Metro 2039 mają duży problem. Władza uznała twórców postapokaliptycznego FPS-a za organizację „niepożądaną”",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/rosyjscy-gracze-metro-2039-maja-duzy-problem-wladza-uznala-tworco/za32867",
+      "publishedAt": "2026-12-30T17:48+01:00",
+      "summary": "Rosyjskie władze uznały twórców serii Metro za organizację „niepożądaną”. W rezultacie nawet zakup Metro 2039 może narazić tamtejszych graczy na odpowiedzialność karną.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/536348849.jpg",
+      "articleSlug": "ef470c477fd1",
+      "articleBody": "Rosyjskie władze uznały twórców serii Metro za organizację „niepożądaną”. W rezultacie nawet zakup Metro 2039 może narazić tamtejszych graczy na odpowiedzialność karną."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Ostatnia szansa na dodatek do Dave the Diver za darmo. Zmierz się z legendarną Godzillą!",
+      "sourceUrl": "https://lowcygier.pl/darmowe/ostatnia-szansa-na-dodatek-do-dave-the-diver-za-darmo-zmierz-sie-z-legendarna-godzilla/",
+      "publishedAt": "2026-12-30T17:10+01:00",
+      "summary": "Łowcy, dodatek do Dave the Diver za darmo na PC i konsolach udostępniono ponad dwa lata temu z okazji 70-lecia obecności Godzilli w popkulturze. Niestety DLC z Królem Potworów wkrótce zniknie z cyfrowej dystrybucji. Dodatek Dave the Diver – Godzilla Content Pack za darmo możecie odbierać na PC oraz konsolach PlayStation 4, PlayStation 5 i Nintendo Switch. Rozszerzenie pozwalające stoczyć walkę z legendarnym Kaijū, znanego z filmu „Ebirah – potwór z głębin” (1966), dostępne będzie bezpłatnie do 31 grudnia 2026 roku. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/06/Godzilla-powraca.-Odbierz-dodatek-do-Dave-the-Diver-za-darmo-i-zmierz-sie-z-legendarnym-Kaiju_minaturka-1-224x224.jpg",
+      "articleSlug": "1538a9013f95",
+      "articleBody": "Łowcy, dodatek do Dave the Diver za darmo na PC i konsolach udostępniono ponad dwa lata temu z okazji 70-lecia obecności Godzilli w popkulturze. Niestety DLC z Królem Potworów wkrótce zniknie z cyfrowej dystrybucji. Dodatek Dave the Diver – Godzilla Content Pack za darmo możecie odbierać na PC oraz konsolach PlayStation 4, PlayStation 5 i Nintendo Switch. Rozszerzenie pozwalające stoczyć walkę z legendarnym Kaijū, znanego z filmu „Ebirah – potwór z głębin” (1966), dostępne będzie bezpłatnie do 31 grudnia 2026 roku. Czytaj więcej »"
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Odbierz grę Another Crab’s Treasure za darmo. Kraby, skarby i uroczy souls-like w Epic Games!",
+      "sourceUrl": "https://lowcygier.pl/darmowe/odbierz-gre-another-crabs-treasure-za-darmo-kraby-skarby-i-uroczy-souls-like-w-epic-games/",
+      "publishedAt": "2026-12-30T17:01+01:00",
+      "summary": "Czas na kolejny tytuł rozdawany w ramach wydarzenia zorganizowanego przez sklep Epic Games. W ramach dzisjeszje odsłony do swoich kont możecie przypisać Another Crab’s Treasure za darmo. Dzieło niezależnego studia Aggro Crab zadebiutowała na rynku 25 kwietnia 2024 roku i od tego momentu zebrała już ponad 17 000 recenzji na Steam, z czego imponujące 93% to opinie pozytywne. Produkcja stanowiąca ciekawą wariację na temat gatunku souls-like dostępna będzie zupełnie bezpłatnie jedynie do 31 grudnia, do godziny 17:00, kiedy to pojawi się kolejna Tajemnicza Gra 🙂 Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Odbierz-gre-Another-Crabs-Treasure-za-darmo.-Kraby-skarby-i-uroczy-souls-like-w-Epic-Games_miniaturka-224x224.jpg",
+      "articleSlug": "6a1b23dc8c7a",
+      "articleBody": "Czas na kolejny tytuł rozdawany w ramach wydarzenia zorganizowanego przez sklep Epic Games. W ramach dzisjeszje odsłony do swoich kont możecie przypisać Another Crab’s Treasure za darmo. Dzieło niezależnego studia Aggro Crab zadebiutowała na rynku 25 kwietnia 2024 roku i od tego momentu zebrała już ponad 17 000 recenzji na Steam, z czego imponujące 93% to opinie pozytywne. Produkcja stanowiąca ciekawą wariację na temat gatunku souls-like dostępna będzie zupełnie bezpłatnie jedynie do 31 grudnia, do godziny 17:00, kiedy to pojawi się kolejna Tajemnicza Gra 🙂 Czytaj więcej »"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "15. gra za darmo na Święta 2026 w Epic Games Store",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/15-gra-za-darmo-na-swieta-2026-w-epic-games-store/z932866",
+      "publishedAt": "2026-12-30T17:00+01:00",
+      "summary": "Przedostatni dzień 2026 roku przyniósł kolejną darmową grę w Epic Games Store. Tym razem powody do zadowolenia mają miłośnicy nietuzinkowych soulslike’ów.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/536346015.jpg",
+      "articleSlug": "7ae0270e105f",
+      "articleBody": "Przedostatni dzień 2026 roku przyniósł kolejną darmową grę w Epic Games Store. Tym razem powody do zadowolenia mają miłośnicy nietuzinkowych soulslike’ów."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Figurki amiibo taniej w Perfect Blue. Księżniczka Peach oraz Luigi po 49,99 zł",
+      "sourceUrl": "https://lowcygier.pl/gadzety-dla-graczy/figurki-amiibo-taniej-w-perfect-blue-ksiezniczka-peach-oraz-luigi-po-4999-zl/",
+      "publishedAt": "2026-12-30T16:22+01:00",
+      "summary": "Dla kolekcjonerów figurek amiibo też coś mamy! W sklepie Perfect Blue dorwiecie teraz Księżniczkę Peach oraz Luigiego już po 49,99 zł. Kilka innych figurek także dostępnych jest taniej. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Amiibo-promocja-Peach-Luigi-logo-224x224.jpg",
+      "articleSlug": "af78585e8abf",
+      "articleBody": "Dla kolekcjonerów figurek amiibo też coś mamy! W sklepie Perfect Blue dorwiecie teraz Księżniczkę Peach oraz Luigiego już po 49,99 zł. Kilka innych figurek także dostępnych jest taniej. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Wiemy, jakie gry zarobiły w tym roku najwięcej na Steamie. Valve opublikowało listę tytułów, które odniosły największy sukces na jego platformie",
+      "sourceUrl": "https://cdaction.pl/newsy/wiemy-jakie-gry-zarobily-w-tym-roku-najwiecej-na-steamie-valve-opublikowalo-liste-tytulow-ktore-odniosly-najwiekszy-sukces-na-jego-platformie/",
+      "publishedAt": "2026-12-30T16:00+01:00",
+      "summary": "Oto 100 najlepszych produktów pod względem przychodu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/steam-logooo1-1260x710.jpg",
+      "articleSlug": "c25fb8c0f783",
+      "articleBody": "Oto 100 najlepszych produktów pod względem przychodu."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Co się stało z System Shockiem 3? Warren Spector wreszcie opowiedział o kulisach produkcji",
+      "sourceUrl": "https://cdaction.pl/newsy/co-sie-stalo-z-system-shockiem-3-warren-spector-wreszcie-opowiedzial-o-kulisach-produkcji/",
+      "publishedAt": "2026-12-30T15:15+01:00",
+      "summary": "Ostatni raz o trzeciej odsłonie kultowej serii słyszeliśmy... w 2022 roku.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/systemshock3-1260x945.jpg",
+      "articleSlug": "df6a05103492",
+      "articleBody": "Ostatni raz o trzeciej odsłonie kultowej serii słyszeliśmy... w 2022 roku."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "GTA 6 mogło sprzedać się już w ponad 65 milionach kopii. Około połowa graczy na konsolach gra teraz w dzieło Rockstara",
+      "sourceUrl": "https://cdaction.pl/newsy/gta-6-moglo-sprzedac-sie-juz-w-ponad-65-milionach-kopii-okolo-polowa-graczy-na-konsolach-gra-teraz-w-dzielo-rockstara/",
+      "publishedAt": "2026-12-30T14:30+01:00",
+      "summary": "Szóste Grand Theft Auto pochłonęło graczy.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/11/Jason_and_Lucia_14.jpg",
+      "articleSlug": "51470c3694ec",
+      "articleBody": "Szóste Grand Theft Auto pochłonęło graczy."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Polski survival sci-fi z milionem sprzedanych kopii! Twórcy StarRupture świętują wielki sukces gry",
+      "sourceUrl": "https://cdaction.pl/newsy/polski-survival-sci-fi-z-milionem-sprzedanych-kopii-tworcy-starrupture-swietuja-wielki-sukces-gry/",
+      "publishedAt": "2026-12-30T13:45+01:00",
+      "summary": "Miła wiadomość na koniec roku.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/StarRupture.jpg",
+      "articleSlug": "138b4ec68326",
+      "articleBody": "Miła wiadomość na koniec roku."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Diablo 3 zaprasza na wyjątkowego sylwestra! Do gry powraca wydarzenie Ciemność nad Tristram",
+      "sourceUrl": "https://cdaction.pl/newsy/diablo-3-zaprasza-na-wyjatkowego-sylwestra-do-gry-powraca-wydarzenie-ciemnosc-nad-tristram/",
+      "publishedAt": "2026-12-30T13:00+01:00",
+      "summary": "Tym razem jednak przy okazji świętujemy też 30-lecie serii.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Diablo-3-Ciemnosc-nad-Tristram.jpg",
+      "articleSlug": "c9687e03fd53",
+      "articleBody": "Tym razem jednak przy okazji świętujemy też 30-lecie serii."
+    },
     {
       "sourceName": "PPE",
       "title": "Dlatego twórcy odchodzą od pudełek? Styczniowa premiera już w sklepach do kupienia",
@@ -122,226 +342,6 @@
       "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Mount-Blade-2.jpg",
       "articleSlug": "f357b6495742",
       "articleBody": "Warner Bros. miało Realm of Thrones na oku już od dłuższego czasu i teraz dokonało celnego strzału, żądając usunięcia modyfikacji."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Tani laptop gamingowy z RTX 5050, 1600p 180 Hz + Win 11 i R5 240 od 3825 zł",
-      "sourceUrl": "https://www.ppe.pl/promocje/tech/laptopy/438055/tani-laptop-gamingowy-z-rtx-5050-1600p-180-hz-win-11-i-r5-240-od-3825-zl.html",
-      "publishedAt": "2026-12-30T09:59+01:00",
-      "summary": "Taniej o prawie tysiąc złotych w sklepie internetowym RTV Euro AGD nabędziemy laptopa gamingowego firmy HyperX OMEN.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/6a593f0aa8fa8b18bf96/6a593f0aa8fa8b18bf96.webp",
-      "articleSlug": "c8f6b9e241c8",
-      "articleBody": "Taniej o prawie tysiąc złotych w sklepie internetowym RTV Euro AGD nabędziemy laptopa gamingowego firmy HyperX OMEN."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Promocja na doładowanie do Xbox Store. Giftcard 200 PLN za 183,80 zł w Kinguinie!",
-      "sourceUrl": "https://lowcygier.pl/keyshopy/promocja-na-doladowanie-do-xbox-store-giftcard-200-pln-za-18380-zl-w-kinguinie/",
-      "publishedAt": "2026-12-30T09:54+01:00",
-      "summary": "W klepie Kinguin, wykorzystując limitowany kod zniżkowy, możecie zakupić taniej kartę podarunkową do Xbox Store. Doładowanie o wartości 200 PLN, które może Wam posłużyć do zakupu gier, abonamentu Xbox Game Pass, aplikacji, czy też sprzętu dorwiecie za 183,80 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2023/12/Doladowanie-200-PLN-do-Xbox-Store_miniaturka-224x224.jpg",
-      "articleSlug": "b015c4c5a3f2",
-      "articleBody": "W klepie Kinguin, wykorzystując limitowany kod zniżkowy, możecie zakupić taniej kartę podarunkową do Xbox Store. Doładowanie o wartości 200 PLN, które może Wam posłużyć do zakupu gier, abonamentu Xbox Game Pass, aplikacji, czy też sprzętu dorwiecie za 183,80 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "„Biorę na siebie 70% winy”. Warren Spector tłumaczy, dlaczego System Shock 3 nie powstał",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/biore-na-siebie-70-winy-warren-spector-tlumaczy-dlaczego-system-s/z932857",
-      "publishedAt": "2026-12-30T09:46+01:00",
-      "summary": "Warren Spector uważa, że to on w większości odpowiada za losy System Shocka 3. Zbyt uparcie dążył do zrealizowania własnej wizji gry, a z czasem pojawiły się także problemy finansowe.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/536319946.jpg",
-      "articleSlug": "fb0541777dc8",
-      "articleBody": "Warren Spector uważa, że to on w większości odpowiada za losy System Shocka 3. Zbyt uparcie dążył do zrealizowania własnej wizji gry, a z czasem pojawiły się także problemy finansowe."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Gracze nie czekają już na oficjalne remastery. World in Conflict i Medal of Honor zyskują drugie życie",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/gracze-nie-czekaja-juz-na-oficjalne-remastery-world-in-conflict-i/z332851",
-      "publishedAt": "2026-12-30T09:30+01:00",
-      "summary": "Fani coraz śmielej odświeżają klasyczne gry komputerowe. Dzięki narzędziom sztucznej inteligencji skala niektórych przedsięwzięć zaczyna wykraczać daleko poza możliwości tradycyjnych modyfikacji.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/536316702.jpg",
-      "articleSlug": "52ae560f5f66",
-      "articleBody": "Fani coraz śmielej odświeżają klasyczne gry komputerowe. Dzięki narzędziom sztucznej inteligencji skala niektórych przedsięwzięć zaczyna wykraczać daleko poza możliwości tradycyjnych modyfikacji."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Koniec z usuwaniem gier przed każdą premierą. Sprawdzamy, co potrafi nowy Samsung 9100 PRO",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/koniec-z-usuwaniem-gier-przed-kazda-premiera-sprawdzamy-co-potraf/z732855",
-      "publishedAt": "2026-12-30T09:26+01:00",
-      "summary": "Gry zajmujące ponad 100 GB już nikogo nie dziwią, a miejsca na dysku ubywa w zastraszającym tempie. Samsung 9100 PRO może być odpowiedzią na ten problem – oferuje nawet 8 TB pojemności i zawrotną prędkość działania.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/536318785.jpg",
-      "articleSlug": "6d4f5cca7797",
-      "articleBody": "Gry zajmujące ponad 100 GB już nikogo nie dziwią, a miejsca na dysku ubywa w zastraszającym tempie. Samsung 9100 PRO może być odpowiedzią na ten problem – oferuje nawet 8 TB pojemności i zawrotną prędkość działania."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Filmowy Elden Ring ma mieć klimat jak u Lyncha i Boscha. Reżyser oswajał obsadę, grając na PlayStation",
-      "sourceUrl": "https://cdaction.pl/newsy/filmowy-elden-ring-ma-miec-klimat-jak-u-lyncha-i-boscha-rezyser-oswajal-obsade-grajac-na-playstation/",
-      "publishedAt": "2026-12-30T09:23+01:00",
-      "summary": "Podobno był też pieczony kurczak.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/04/Elden-Ring.jpeg",
-      "articleSlug": "ad2773570e0b",
-      "articleBody": "Podobno był też pieczony kurczak."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Konsola Nintendo Switch 2 + Switch Sports Resort + 3 miesiące NSO za 2149 zł w Morele",
-      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/konsola-nintendo-switch-2-switch-sports-resort-3-miesiace-nso-za-2149-zl-w-morele/",
-      "publishedAt": "2026-12-30T09:23+01:00",
-      "summary": "W sklepie Morele pojawił się kod rabatowy, który obniża cenę specjalnego wydania konsoli Nintendo Switch 2 z grą Switch Sports Resort i trzema miesiącami Nintendo Switch Online w zestawie. Za taki pakiet zapłacicie teraz 2149 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Nintendo-Switch-2-Sports-Resort-logo-224x224.jpg",
-      "articleSlug": "67a15c417be6",
-      "articleBody": "W sklepie Morele pojawił się kod rabatowy, który obniża cenę specjalnego wydania konsoli Nintendo Switch 2 z grą Switch Sports Resort i trzema miesiącami Nintendo Switch Online w zestawie. Za taki pakiet zapłacicie teraz 2149 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Joker z Florydy chciał od Rockstara 10 mln dolarów. Dostał coś zupełnie innego",
-      "sourceUrl": "https://cdaction.pl/newsy/joker-z-florydy-chcial-od-rockstara-10-mln-dolarow-dostal-cos-zupelnie-innego/",
-      "publishedAt": "2026-12-30T08:52+01:00",
-      "summary": "Facet z Florydy ma na koncie kolejny sukces.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/gta6-6-1260x709.jpg",
-      "articleSlug": "4af2cfe011d3",
-      "articleBody": "Facet z Florydy ma na koncie kolejny sukces."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Gothic 3 Classic na PS5 w pudełku za 99,99 zł w Media Markt i na Allegro",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/gothic-3-classic-na-ps5-w-pudelku-za-9999-zl-w-media-markt-i-na-allegro/",
-      "publishedAt": "2026-12-30T08:52+01:00",
-      "summary": "Wydany w listopadzie, tuż po GTA VI, Gothic 3 Classic doczekał się małej obniżki ceny. Trzecią odsłonę serii przygód Bezimiennego dorwiecie za 99,99 zł w sklepie Media Markt oraz na Allegro. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/10/gothic-3-classic-miniatura-224x224.jpg",
-      "articleSlug": "fbb734faaa14",
-      "articleBody": "Wydany w listopadzie, tuż po GTA VI, Gothic 3 Classic doczekał się małej obniżki ceny. Trzecią odsłonę serii przygód Bezimiennego dorwiecie za 99,99 zł w sklepie Media Markt oraz na Allegro. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Jumanji: Wielka ucieczka (2026) - recenzja filmu [UIP). Gra wciąż trwa, ale pomysłów jakby coraz mniej",
-      "sourceUrl": "https://www.ppe.pl/recenzje/437867/jumanji-wielka-ucieczka-2026-recenzja-filmu-uip-gra-wciaz-trwa-ale-pomyslow-jakby-coraz-mniej.html",
-      "publishedAt": "2026-12-29T21:00+01:00",
-      "summary": "Odświeżone „Jumanji” z 2017 roku całkiem zgrabnie przeniosło kultową historię z lat 90. w realia XXI wieku. Planszówkę zastąpiła gra komputerowa, a bohaterowie zamiast rzucać kostką, trafiali do wirtualnego świata. Pomysł okazał się ...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/a87a02616e7a40856362/a87a02616e7a40856362.jpg",
-      "articleSlug": "2e409688a6c6",
-      "articleBody": "Odświeżone „Jumanji” z 2017 roku całkiem zgrabnie przeniosło kultową historię z lat 90. w realia XXI wieku. Planszówkę zastąpiła gra komputerowa, a bohaterowie zamiast rzucać kostką, trafiali do wirtualnego świata. Pomysł okazał się ..."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "LEGO Harry Potter Zamek Hogwart od 1437,59 zł (cena katalogowa 2049,99 zł) w polskich sklepach",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-harry-potter-zamek-hogwart-od-143759-zl-cena-katalogowa-204999-zl-w-polskich-sklepach/",
-      "publishedAt": "2026-12-29T20:04+01:00",
-      "summary": "Łowcy, jeśli w Waszej kolekcji LEGO wciąż brakuje Szkoły Magii i Czarodziejstwa, zajrzyjcie do Media Expert. Ogromny, składający się z 6020 elementów zestaw LEGO Harry Potter Zamek Hogwart może być Wasz za 1437,59 zł, czyli o ponad 612 zł taniej od ceny katalogowej. Na Allegro ten sam zestaw znajdziecie za 1469,99 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2025/11/lego-harry-potter-zamek-hogwart-1b-224x224.jpg",
-      "articleSlug": "40e547367b89",
-      "articleBody": "Łowcy, jeśli w Waszej kolekcji LEGO wciąż brakuje Szkoły Magii i Czarodziejstwa, zajrzyjcie do Media Expert. Ogromny, składający się z 6020 elementów zestaw LEGO Harry Potter Zamek Hogwart może być Wasz za 1437,59 zł, czyli o ponad 612 zł taniej od ceny katalogowej. Na Allegro ten sam zestaw znajdziecie za 1469,99 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "5. sezon serialu Bridgertonowie z datą premiery. Teaser zapowiada romans dwóch bohaterek",
-      "sourceUrl": "https://www.ppe.pl/news/437989/5-sezon-serialu-bridgertonowie-z-data-premiery-teaser-zapowiada-romans-dwoch-bohaterek.html",
-      "publishedAt": "2026-12-29T20:02+01:00",
-      "summary": "Netflix podał datę premiery piątego sezonu „Bridgertonów” i opublikował teaser na YouTube. Wszystkie osiem odcinków trafi do serwisu 13 maja 2027 roku. W centrum nowej historii znajdzie się relacja Franceski Stirling i Michaeli Stirling.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/b303e4d6c276e4bd7e83/b303e4d6c276e4bd7e83.jpg",
-      "articleSlug": "3456424e407e",
-      "articleBody": "Netflix podał datę premiery piątego sezonu „Bridgertonów” i opublikował teaser na YouTube. Wszystkie osiem odcinków trafi do serwisu 13 maja 2027 roku. W centrum nowej historii znajdzie się relacja Franceski Stirling i Michaeli Stirling."
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Francesca Eastwood opublikowała ostatnie zdjęcie ojca. „Nie żegnaliśmy się, tylko mówiliśmy: do zobaczenia”",
-      "sourceUrl": "https://www.ppe.pl/news/437994/francesca-eastwood-opublikowala-ostatnie-zdjecie-ojca-nie-zegnalismy-sie-tylko-mowilismy-do-zobaczenia.html",
-      "publishedAt": "2026-12-29T19:44+01:00",
-      "summary": "Francesca Eastwood podzieliła się fotografią Clinta Eastwooda, którą zrobiła aparatem na kliszę podarowanym jej przez ojca.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/6d9110c6ecac1eb9b83a/6d9110c6ecac1eb9b83a.jpg",
-      "articleSlug": "6483e2be3c12",
-      "articleBody": "Francesca Eastwood podzieliła się fotografią Clinta Eastwooda, którą zrobiła aparatem na kliszę podarowanym jej przez ojca."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Ostatnia gra PC w Prime Gaming w tym roku. Odbierz Construction Simulator 3 za darmo w Amazon Luna!",
-      "sourceUrl": "https://lowcygier.pl/darmowe/ostatnia-gra-pc-w-prime-gaming-w-tym-roku-odbierz-construction-simulator-3-za-darmo-w-amazon-luna/",
-      "publishedAt": "2026-12-29T19:32+01:00",
-      "summary": "Łowcy, Amazon kończy rok na placu budowy! W ostatniej odsłonie grudniowej oferty Prime Gaming możecie odebrać Construction Simulator 3 w wersji Pocket Edition na PC. Tym razem do Waszych rąk trafi klucz do aktywacji na GOG.com. Do odebrania gry wystarczy aktywna subskrypcja Amazon Prime, a na zgarnięcie kodu macie czas do 1 lutego 2027 roku. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Ostatnia-gra-PC-w-Prime-Gaming-w-tym-roku.-Odbierz-Construction-Simulator-3-za-darmo-w-Amazon-Luna_miniaturka-224x224.jpg",
-      "articleSlug": "398d3f487d99",
-      "articleBody": "Łowcy, Amazon kończy rok na placu budowy! W ostatniej odsłonie grudniowej oferty Prime Gaming możecie odebrać Construction Simulator 3 w wersji Pocket Edition na PC. Tym razem do Waszych rąk trafi klucz do aktywacji na GOG.com. Do odebrania gry wystarczy aktywna subskrypcja Amazon Prime, a na zgarnięcie kodu macie czas do 1 lutego 2027 roku. Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Przed GTA 3 Rockstar rozważało stworzenie... GTA 2.5 z akcją osadzoną w Miami",
-      "sourceUrl": "https://www.ppe.pl/news/437988/przed-gta-3-rockstar-rozwazalo-stworzenie-gta-2-5-z-akcja-osadzona-w-miami.html",
-      "publishedAt": "2026-12-29T19:30+01:00",
-      "summary": "Zanim seria „Grand Theft Auto” przeszła do trójwymiaru, twórcy „GTA 2” zaczęli pracę nad kolejną grą z widokiem izometrycznym. Projekt, roboczo określany jako „GTA 2.5”, miał rozgrywać się w satyrycznej wersji Miami, ale został p...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/4170401703d67da516a8/4170401703d67da516a8.webp",
-      "articleSlug": "7e725be5b7d2",
-      "articleBody": "Zanim seria „Grand Theft Auto” przeszła do trójwymiaru, twórcy „GTA 2” zaczęli pracę nad kolejną grą z widokiem izometrycznym. Projekt, roboczo określany jako „GTA 2.5”, miał rozgrywać się w satyrycznej wersji Miami, ale został p..."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Zimowa paczka z hitami na Steam w Fanatical! Wybierz dwie gry i zapłać 66 zł za mocne tytuły",
-      "sourceUrl": "https://lowcygier.pl/bundle/zimowa-paczka-z-hitami-na-steam-w-fanatical-wybierz-dwie-gry-i-zaplac-66-zl-za-mocne-tytuly/",
-      "publishedAt": "2026-12-29T19:02+01:00",
-      "summary": "Łowcy, zespół Fanatical przygotował dla Was kolejną zimową paczkę z grami PC. W ramach Build Your Own Winter Superstars Collection (2026) możecie skompletować własny zestaw spośród 27 pozycji, w tym DEATHLOOP i Ghostwire: Tokyo w edycjach Deluxe, a także EVERSPACE 2 oraz Sengoku Dynasty. Do wyboru macie trzy progi cenowe. Dwie gry kupicie za 66,44 zł, a jeśli skusicie się na pięć, za całość zapłacicie ok. 149,60 zł. To daje 29,92 zł za jeden, duży tytuł PC! Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Zimowa-paczka-z-hitami-na-Steam-w-Fanatical.-Wybierz-dwie-gry-i-zaplac-66-zl-za-znane-tytuly_miniaturka-224x224.jpg",
-      "articleSlug": "90c1e86c85f3",
-      "articleBody": "Łowcy, zespół Fanatical przygotował dla Was kolejną zimową paczkę z grami PC. W ramach Build Your Own Winter Superstars Collection (2026) możecie skompletować własny zestaw spośród 27 pozycji, w tym DEATHLOOP i Ghostwire: Tokyo w edycjach Deluxe, a także EVERSPACE 2 oraz Sengoku Dynasty. Do wyboru macie trzy progi cenowe. Dwie gry kupicie za 66,44 zł, a jeśli skusicie się na pięć, za całość zapłacicie ok. 149,60 zł. To daje 29,92 zł za jeden, duży tytuł PC! Czytaj więcej »"
-    },
-    {
-      "sourceName": "PPE",
-      "title": "Xbox chwali wyjątkowy charakter swoich studiów. Po zwolnieniach i zamknięciach słowa wybrzmiewają inaczej",
-      "sourceUrl": "https://www.ppe.pl/news/437987/xbox-chwali-wyjatkowy-charakter-swoich-studiow-po-zwolnieniach-i-zamknieciach-slowa-wybrzmiewaja-inaczej.html",
-      "publishedAt": "2026-12-29T19:02+01:00",
-      "summary": "W nowym artykule Xbox opowiada o odmiennych historiach i kulturach swoich zespołów, w tym Mojang, Blizzarda, id Software, Infinity Ward, Playground Games i Rare. Publikacja ukazała się po kolejnych reorganizacjach, zwolnieniach i zmianach właścici...",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://pliki.ppe.pl/storage/f51c59c9c9c5abd510fa/f51c59c9c9c5abd510fa.jpg",
-      "articleSlug": "f583953c1d4b",
-      "articleBody": "W nowym artykule Xbox opowiada o odmiennych historiach i kulturach swoich zespołów, w tym Mojang, Blizzarda, id Software, Infinity Ward, Playground Games i Rare. Publikacja ukazała się po kolejnych reorganizacjach, zwolnieniach i zmianach właścici..."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Pudełkowe Alone in the Dark na PS5 za 74 zł na Allegro",
-      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-alone-in-the-dark-na-ps5-za-74-zl-na-allegro/",
-      "publishedAt": "2026-12-29T18:29+01:00",
-      "summary": "Odświeżone wydanie kultowego survival horroru Alone in the Dark możecie obecnie kupić w dobrej cenie na Allegro. Produkcja studia Pieces Interactive pozwala wcielić się w Edwarda Carnby’ego lub Emily Hartwood, którzy próbują rozwikłać tajemnicę posiadłości Derceto. Pudełkowe wydanie gry na PlayStation 5 kosztuje obecnie 74 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2024/06/alone-in-the-dark-ps5-miniaturka-1-224x224.jpg",
-      "articleSlug": "d911c41406a7",
-      "articleBody": "Odświeżone wydanie kultowego survival horroru Alone in the Dark możecie obecnie kupić w dobrej cenie na Allegro. Produkcja studia Pieces Interactive pozwala wcielić się w Edwarda Carnby’ego lub Emily Hartwood, którzy próbują rozwikłać tajemnicę posiadłości Derceto. Pudełkowe wydanie gry na PlayStation 5 kosztuje obecnie 74 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Mass Effect i Dragon Age wracają do Fanatical! Aż 24 e-booki ze światów BioWare już za 56 zł",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/mass-effect-i-dragon-age-wracaja-do-fanatical-az-24-e-booki-ze-swiatow-bioware-juz-za-56-zl/",
-      "publishedAt": "2026-12-29T18:01+01:00",
-      "summary": "Łowcy, jeśli umknęła Wam książkowa paczka dla fanów Mass Effect i Dragon Age, to teraz ponownie możecie ją dorwać w Fanatical. Do 1 stycznia macie czas, by skompletować własny zestaw komiksów, artbooków i przewodników po światach BioWare. Wśród dostępnych tytułów znajdziecie m.in. oba tomy The World of Thedas oraz rozszerzony artbook trylogii Mass Effect. Dwie wybrane pozycje kupicie za 9,53 zł, a komplet 24 tytułów za 56,52 zł. Całość dostępna jest po angielsku w formacie PDF bez DRM. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/03/Zestaw-dla-fanow-serii-Mass-Effect-i-Dragon-Age.-Az-24-ksiazki-3000-stron-za-50-zl-w-Fanatical_miniaturka-224x224.jpg",
-      "articleSlug": "96f176164e13",
-      "articleBody": "Łowcy, jeśli umknęła Wam książkowa paczka dla fanów Mass Effect i Dragon Age, to teraz ponownie możecie ją dorwać w Fanatical. Do 1 stycznia macie czas, by skompletować własny zestaw komiksów, artbooków i przewodników po światach BioWare. Wśród dostępnych tytułów znajdziecie m.in. oba tomy The World of Thedas oraz rozszerzony artbook trylogii Mass Effect. Dwie wybrane pozycje kupicie za 9,53 zł, a komplet 24 tytułów za 56,52 zł. Całość dostępna jest po angielsku w formacie PDF bez DRM. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "GTA 6 z wojnami gangów i systemem Nemesis. Ogromny mod miał powstać w tydzień dzięki AI",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/gta-6-z-wojnami-gangow-i-systemem-nemesis-ogromny-mod-mial-powsta/z632845",
-      "publishedAt": "2026-12-29T13:40+01:00",
-      "summary": "Gracz „stworzył” rozbudowaną modyfikację do GTA 6, która wprowadza wojny gangów, zlecenia płatnego zabójcy oraz system rywalizacji obejmujący nawet 10 tysięcy postaci niezależnych. Projekt miał powstać w zaledwie tydzień przy wykorzystaniu sztucznej inteligencji.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/536245924.jpg",
-      "articleSlug": "275d3762cd2d",
-      "articleBody": "Gracz „stworzył” rozbudowaną modyfikację do GTA 6, która wprowadza wojny gangów, zlecenia płatnego zabójcy oraz system rywalizacji obejmujący nawet 10 tysięcy postaci niezależnych. Projekt miał powstać w zaledwie tydzień przy wykorzystaniu sztucznej inteligencji."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1798029695"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1798029695"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -529,5 +529,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "a8ad97382c357225c0ad2f72baa631415c4b7a340c053e89c589adf61ce58331"
+  "editorialHash": "0f1a5a1953238e9432d3579936e98011fcf7e81c46d76767dfdaaf5d5510ea11"
 }
