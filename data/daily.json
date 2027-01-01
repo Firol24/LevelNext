@@ -1,18 +1,194 @@
 {
   "status": "rss-only",
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T11:39+01:00",
+  "updatedAt": "2027-01-01T19:42+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Czerwona dioda śmierci w Steam Frame? Kolejni gracze zgłaszają awarie sprzętu Valve",
-    "summary": "Czy Valve ma powody do niepokoju? Na Reddicie przybywa zgłoszeń od właścicieli Steam Frame, których gogle z niewyjaśnionych przyczyn przestają się ładować.",
-    "sourceUrl": "https://www.ppe.pl/news/438163/czerwona-dioda-smierci-w-steam-frame-kolejni-gracze-zglaszaja-awarie-sprzetu-valve.html",
-    "articleSlug": "80510a1e5c91",
-    "imageUrl": "https://pliki.ppe.pl/storage/545e3ceb51ee3a9ca047/545e3ceb51ee3a9ca047.png"
+    "title": "Fanowski remake Obliviona ma w końcu datę premiery. Skyblivion wyjdzie dokładnie 21 lat po oryginale",
+    "summary": "W sylwestra twórcy Skybliviona podali dokładny dzień premiery. Wolontariusze przeprojektowali od podstaw dwa miasta, podwoili liczbę układów mapy za wrotami Otchłani i przywrócili tworzenie własnych zaklęć. Mod będzie darmowy, ale bez dwóch starszych gier nie zagracie.",
+    "sourceUrl": "https://www.gry-online.pl/newsroom/fanowski-remake-obliviona-ma-w-koncu-date-premiery-skyblivion-wyj/zb32886",
+    "articleSlug": "f0428036edbc",
+    "imageUrl": "https://www.gry-online.pl/i/h/22/536524627.jpg"
   },
   "news": [
+    {
+      "sourceName": "GRY-Online",
+      "title": "Fanowski remake Obliviona ma w końcu datę premiery. Skyblivion wyjdzie dokładnie 21 lat po oryginale",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/fanowski-remake-obliviona-ma-w-koncu-date-premiery-skyblivion-wyj/zb32886",
+      "publishedAt": "2027-01-01T18:37+01:00",
+      "summary": "W sylwestra twórcy Skybliviona podali dokładny dzień premiery. Wolontariusze przeprojektowali od podstaw dwa miasta, podwoili liczbę układów mapy za wrotami Otchłani i przywrócili tworzenie własnych zaklęć. Mod będzie darmowy, ale bez dwóch starszych gier nie zagracie.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/536524627.jpg",
+      "articleSlug": "f0428036edbc",
+      "articleBody": "W sylwestra twórcy Skybliviona podali dokładny dzień premiery. Wolontariusze przeprojektowali od podstaw dwa miasta, podwoili liczbę układów mapy za wrotami Otchłani i przywrócili tworzenie własnych zaklęć. Mod będzie darmowy, ale bez dwóch starszych gier nie zagracie."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "5 nowych gier za darmo na Steam. Pierwsze prezenty na dobry początek roku",
+      "sourceUrl": "https://www.ppe.pl/news/438174/5-nowych-gier-za-darmo-na-steam-pierwsze-prezenty-na-dobry-poczatek-roku.html",
+      "publishedAt": "2027-01-01T18:30+01:00",
+      "summary": "Jeżeli w noworoczny poranek szukacie czegoś do ogrania, a po świątecznych wyprzedażach wolicie już oszczędzić swój portfel, to warto zajrzeć na Steama.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/51475a0a2117bb4ca046/51475a0a2117bb4ca046.webp",
+      "articleSlug": "53d4f466c4d0",
+      "articleBody": "Jeżeli w noworoczny poranek szukacie czegoś do ogrania, a po świątecznych wyprzedażach wolicie już oszczędzić swój portfel, to warto zajrzeć na Steama."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "DEBEŚCIAKI 2026: Gra Roku 2026!",
+      "sourceUrl": "https://www.ppe.pl/news/437485/debesciaki-2026-gra-roku-2026.html",
+      "publishedAt": "2027-01-01T18:00+01:00",
+      "summary": "Przed nami najważniejsza kategoria plebiscytu Debeściaki 2026! Wybieramy Grę Roku, czyli produkcję, która jest według Was najlepszym tytułem 2026 roku. Wybór zapewne dla części będzie prosty, ale trzeba dodać, że był to naprawdę bardzo mo...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/c8750cd5717faef33ae1/c8750cd5717faef33ae1.webp",
+      "articleSlug": "35ad6dcc1129",
+      "articleBody": "Przed nami najważniejsza kategoria plebiscytu Debeściaki 2026! Wybieramy Grę Roku, czyli produkcję, która jest według Was najlepszym tytułem 2026 roku. Wybór zapewne dla części będzie prosty, ale trzeba dodać, że był to naprawdę bardzo mo..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Pudełkowe Monopoly na Xbox Series X i Xbox One już za 44,90 zł w Bluegames",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-monopoly-na-xbox-series-x-i-xbox-one-juz-za-4490-zl-w-bluegames/",
+      "publishedAt": "2027-01-01T17:53+01:00",
+      "summary": "W sklepie internetowym Bluegames możecie kupić tanio pudełkowe wydanie Monopoly na konsole Xbox Series X i Xbox One. W wydaniu z 2024 roku kupujecie nieruchomości, negocjujecie z rywalami i pobieracie czynsz na planszy, która przybrała formę trójwymiarowego miasta. W jednej partii może wziąć udział do sześciu osób, zarówno lokalnie, jak i przez internet. Jeśli gracie na jednej konsoli, wystarczy jeden pad, który możecie przekazywać sobie po każdej turze. Za adaptację klasycznej planszówki od Ubisoftu zapłacicie 44,90 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2027/01/Pudelkowe-Monopoly-na-Xbox-Series-X-i-Xbox-One-juz-za-4490-zl-w-Bluegames_miniaturka-224x224.jpg",
+      "articleSlug": "c7bcef71c7c1",
+      "articleBody": "W sklepie internetowym Bluegames możecie kupić tanio pudełkowe wydanie Monopoly na konsole Xbox Series X i Xbox One. W wydaniu z 2024 roku kupujecie nieruchomości, negocjujecie z rywalami i pobieracie czynsz na planszy, która przybrała formę trójwymiarowego miasta. W jednej partii może wziąć udział do sześciu osób, zarówno lokalnie, jak i przez internet. Jeśli gracie na jednej konsoli, wystarczy jeden pad, który możecie przekazywać sobie po każdej turze. Za adaptację klasycznej planszówki od Ubisoftu zapłacicie 44,90 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Niespodziewany hit ostatnich tygodni dostanie sequel? Twórca Queen’s Domain jednoznacznie ucina spekulacje",
+      "sourceUrl": "https://cdaction.pl/newsy/niespodziewany-hit-ostatnich-tygodni-dostanie-sequel-tworca-queens-domain-jednoznacznie-ucina-spekulacje/",
+      "publishedAt": "2027-01-01T17:30+01:00",
+      "summary": "A co ma z tym wspólnego Resident Evil?",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2027/01/queens-domain-9932.jpg",
+      "articleSlug": "16c48b4f908d",
+      "articleBody": "A co ma z tym wspólnego Resident Evil?"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Daniel Radcliffe ocenił nowego Harry’ego Pottera. Takich słów nikt się nie spodziewał",
+      "sourceUrl": "https://www.ppe.pl/news/438176/daniel-radcliffe-ocenil-nowego-harry-ego-pottera-takich-slow-nikt-sie-nie-spodziewal.html",
+      "publishedAt": "2027-01-01T17:30+01:00",
+      "summary": "Od premiery serialowego Harry’ego Pottera minął już tydzień, a widzowie wciąż porównują nowych odtwórców głównych ról z ich filmowymi poprzednikami.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/9b79ca74fb6d1d2dfc62/9b79ca74fb6d1d2dfc62.jpg",
+      "articleSlug": "67d624507f49",
+      "articleBody": "Od premiery serialowego Harry’ego Pottera minął już tydzień, a widzowie wciąż porównują nowych odtwórców głównych ról z ich filmowymi poprzednikami."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "LEGO Speed Champions Bolid F1 McLaren Team już za 68,99 zł (cena kat. 114,99 zł) w polskich sklepach",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-speed-champions-bolid-f1-mclaren-team-juz-za-6899-zl-cena-kat-11499-zl-w-polskich-sklepach/",
+      "publishedAt": "2027-01-01T17:23+01:00",
+      "summary": "Dobra okazja dla fanów Formuły 1 oraz zawrotnych prędkości w każdym wieku, jest teraz do zgarnięcia w Media Expert oraz polskim Amazonie. Zestaw LEGO Speed Champions – Bolid F1 McLaren Team MCL38, na który składa się 269 elementów oraz minifigurka kierowcy dostępny jest we wspomnianych sklepach już od 68,99 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Promocja-na-LEGO-77251-Speed-Champions-Bolid-F1-McLaren-Team-MCL38_miniaturka-224x224.jpg",
+      "articleSlug": "f5fb74da3e17",
+      "articleBody": "Dobra okazja dla fanów Formuły 1 oraz zawrotnych prędkości w każdym wieku, jest teraz do zgarnięcia w Media Expert oraz polskim Amazonie. Zestaw LEGO Speed Champions – Bolid F1 McLaren Team MCL38, na który składa się 269 elementów oraz minifigurka kierowcy dostępny jest we wspomnianych sklepach już od 68,99 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nintendo ma kilka asów w rękawie. Na co mogą szykować się fani Switcha 2 w 2027 roku?",
+      "sourceUrl": "https://www.ppe.pl/publicystyka/437188/nintendo-ma-kilka-asow-w-rekawie-na-co-moga-szykowac-sie-fani-switcha-2-w-2027-roku.html",
+      "publishedAt": "2027-01-01T17:00+01:00",
+      "summary": "Nintendo od kilku lat realizuje prosty, ale niezwykle skuteczny plan: systematycznie dostarcza graczom nowe, ekskluzywne produkcje, które zachęcają do sięgania po konsole japońskiej korporacji. W 2026 roku ta strategia ponownie przyniosła świetne...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/bdda4211c7179d4397ef/bdda4211c7179d4397ef.png",
+      "articleSlug": "5fab72182693",
+      "articleBody": "Nintendo od kilku lat realizuje prosty, ale niezwykle skuteczny plan: systematycznie dostarcza graczom nowe, ekskluzywne produkcje, które zachęcają do sięgania po konsole japońskiej korporacji. W 2026 roku ta strategia ponownie przyniosła świetne..."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Pudełkowe Blacksad: Under the Skin Limited Edition na PS4/PS5 za jedyne 16,99 zł na Allegro",
+      "sourceUrl": "https://lowcygier.pl/promocje-pudelkowe/pudelkowe-blacksad-under-the-skin-limited-edition-na-ps4-ps5-za-jedyne-1699-zl-na-allegro/",
+      "publishedAt": "2027-01-01T16:54+01:00",
+      "summary": "Na Allegro możecie kupić pudełkowe Blacksad: Under the Skin Limited Edition w wersji na PlayStation 4. W tej detektywistycznej przygodówce studia Pendulo Studios wcielicie się w Johna Blacksada, który w Nowym Jorku lat 50. bada zaginięcie obiecującego boksera po śmierci właściciela klubu. Tytuł ten kupicie już za jedyne 16,99 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2027/01/Pudelkowe-Blacksad_-Under-the-Skin-Limited-Edition-na-PS4PS5-za-jedyne-1699-zl-na-Allegro_miniaturka-224x224.jpg",
+      "articleSlug": "ceb3730c2ee9",
+      "articleBody": "Na Allegro możecie kupić pudełkowe Blacksad: Under the Skin Limited Edition w wersji na PlayStation 4. W tej detektywistycznej przygodówce studia Pendulo Studios wcielicie się w Johna Blacksada, który w Nowym Jorku lat 50. bada zaginięcie obiecującego boksera po śmierci właściciela klubu. Tytuł ten kupicie już za jedyne 16,99 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Wiedźmin 3 z darmową kooperacją dla 4 graczy! Tak możecie przejść całą kampanię",
+      "sourceUrl": "https://www.ppe.pl/news/438175/wiedzmin-3-z-darmowa-kooperacja-dla-4-graczy-tak-mozecie-przejsc-cala-kampanie.html",
+      "publishedAt": "2027-01-01T16:30+01:00",
+      "summary": "Jeżeli szukaliście dobrego pretekstu, aby po raz kolejny odwiedzić Velen, Novigrad i Skellige, to właśnie otrzymaliście całkiem konkretny argument.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/a9d76cea2cc08ec65ea3/a9d76cea2cc08ec65ea3.webp",
+      "articleSlug": "5fdec741064a",
+      "articleBody": "Jeżeli szukaliście dobrego pretekstu, aby po raz kolejny odwiedzić Velen, Novigrad i Skellige, to właśnie otrzymaliście całkiem konkretny argument."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "77-calowy telewizor LG OLED evo C6 (4K, 165 Hz) od 8112 zł (możliwe 7112 zł) w polskich sklepach",
+      "sourceUrl": "https://lowcygier.pl/sprzet-gamingowy/77-calowy-telewizor-lg-oled-evo-c6-4k-165-hz-od-8112-zl-mozliwe-7112-zl-w-polskich-sklepach/",
+      "publishedAt": "2027-01-01T16:26+01:00",
+      "summary": "W RTV Euro AGD, Media Expert i MediaMarkt możecie teraz kupić taniej 77-calowy telewizor LG OLED77C64LA. Model z ekranem OLED evo 4K, obsługą Dolby Vision i czterema złączami HDMI 2.1 oferuje odświeżanie do 165 Hz w trybie VRR. Jeżeli dorzucicie do koszyka jeden z produktów wymienionych poniżej, wartość zamówienia przekroczy 9000 zł, a rabat w akcji „ 50 zł za 500 zł ” wyniesie 900 zł. Najtaniej zestaw kupicie w RTV Euro AGD za 8111,99 zł. Po zarejestrowaniu zakupu w Strefie LG do 28 lutego możecie otrzymać 1000 zł zwrotu, co obniży końcowy koszt do 7111,99 zł. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2027/01/77-calowy-telewizor-LG-OLED-evo-C6-4K-165-Hz-od-8112-zl-mozliwe-7112-zl-w-polskich-sklepach_miniaturka-224x224.jpg",
+      "articleSlug": "60d912d89419",
+      "articleBody": "W RTV Euro AGD, Media Expert i MediaMarkt możecie teraz kupić taniej 77-calowy telewizor LG OLED77C64LA. Model z ekranem OLED evo 4K, obsługą Dolby Vision i czterema złączami HDMI 2.1 oferuje odświeżanie do 165 Hz w trybie VRR. Jeżeli dorzucicie do koszyka jeden z produktów wymienionych poniżej, wartość zamówienia przekroczy 9000 zł, a rabat w akcji „ 50 zł za 500 zł ” wyniesie 900 zł. Najtaniej zestaw kupicie w RTV Euro AGD za 8111,99 zł. Po zarejestrowaniu zakupu w Strefie LG do 28 lutego możecie otrzymać 1000 zł zwrotu, co obniży końcowy koszt do 7111,99 zł. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "Szpile: Tim Sweeney, AI i hipokryzja",
+      "sourceUrl": "https://cdaction.pl/szpile/szpile-tim-sweeney-ai-i-hipokryzja/",
+      "publishedAt": "2027-01-01T16:00+01:00",
+      "summary": "Twoja cotygodniowa dawka przekąsu.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2025/09/81fc73e9-c2ec-4dfe-9dfc-841092262678.jpg",
+      "articleSlug": "92aac04fa4fe",
+      "articleBody": "Twoja cotygodniowa dawka przekąsu."
+    },
+    {
+      "sourceName": "Łowcy Gier",
+      "title": "Bezprzewodowa mysz TECKNET TK-MS029 z boczną rolką za 89,99 zł w Amazon PL",
+      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/bezprzewodowa-mysz-tecknet-tk-ms029-z-boczna-rolka-za-8999-zl-w-amazon-pl/",
+      "publishedAt": "2027-01-01T15:55+01:00",
+      "summary": "W polskim oddziale sklepu Amazon możecie kupić bezprzewodową mysz TECKNET TK-MS029 w dobrej cenie. Model wyróżnia się dodatkową rolką pod kciukiem, która pozwala przewijać w poziomie szerokie arkusze i strony internetowe. Sprzęt ma ciche przyciski główne, sześć poziomów czułości do 4800 DPI oraz wbudowany akumulator ładowany przez USB-C. Dzięki dwóm kanałom Bluetooth i odbiornikowi USB 2,4 GHz możecie przełączać się między maksymalnie trzema urządzeniami. Za tego przyzwoitego gryzonia zapłacicie 89,99 zł. Dostępnych jest kilka wersji kolorystycznych. Czytaj więcej »",
+      "category": "PROMOCJE",
+      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2027/01/Bezprzewodowa-mysz-TECKNET-TK-MS029-z-boczna-rolka-za-8999-zl-w-Amazon-PL_miniaturka-224x224.jpg",
+      "articleSlug": "68d00b483f6f",
+      "articleBody": "W polskim oddziale sklepu Amazon możecie kupić bezprzewodową mysz TECKNET TK-MS029 w dobrej cenie. Model wyróżnia się dodatkową rolką pod kciukiem, która pozwala przewijać w poziomie szerokie arkusze i strony internetowe. Sprzęt ma ciche przyciski główne, sześć poziomów czułości do 4800 DPI oraz wbudowany akumulator ładowany przez USB-C. Dzięki dwóm kanałom Bluetooth i odbiornikowi USB 2,4 GHz możecie przełączać się między maksymalnie trzema urządzeniami. Za tego przyzwoitego gryzonia zapłacicie 89,99 zł. Dostępnych jest kilka wersji kolorystycznych. Czytaj więcej »"
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "To mogła być gra RPG na miarę Baldur’s Gate, ale absolutnie nic w niej nie wyszło",
+      "sourceUrl": "https://cdaction.pl/teksty/to-mogla-byc-gra-rpg-na-miare-baldurs-gate-ale-absolutnie-nic-w-niej-nie-wyszlo/",
+      "publishedAt": "2027-01-01T14:00+01:00",
+      "summary": "RPG z rzutem izometrycznym cieszyły się na przełomie wieków taką popularnością, że nawet mniej udane pozycje tego typu po latach wciąż mają swoich fanów. Jak wielkim rozczarowaniem musiało więc okazać się Pool of Radiance: Ruins of Myth Drannor, skoro zniknęło w odmętach historii na ponad dwie dekady?",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/page_bg_raw-1-1260x710.jpg",
+      "articleSlug": "8ee9aa653eb9",
+      "articleBody": "RPG z rzutem izometrycznym cieszyły się na przełomie wieków taką popularnością, że nawet mniej udane pozycje tego typu po latach wciąż mają swoich fanów. Jak wielkim rozczarowaniem musiało więc okazać się Pool of Radiance: Ruins of Myth Drannor, skoro zniknęło w odmętach historii na ponad dwie dekady?"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Gry stycznia 2027. Gangsterska saga obejmująca 50 lat, kosmiczne RPG i słoneczne Tropico 7",
+      "sourceUrl": "https://www.gry-online.pl/opinie/gry-stycznia-2027-gangsterska-saga-obejmujaca-50-lat-kosmiczne-rp/z949ff",
+      "publishedAt": "2027-01-01T13:30+01:00",
+      "summary": "Jakie gry zadebiutują w styczniu 2027 roku? Stranger Than Heaven, Titan Quest 2, Tropico 7, Until Dawn 2 i wiele innych ciekawych premier!",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/536342523.jpg",
+      "articleSlug": "93ebe1e3e509",
+      "articleBody": "Jakie gry zadebiutują w styczniu 2027 roku? Stranger Than Heaven, Titan Quest 2, Tropico 7, Until Dawn 2 i wiele innych ciekawych premier!"
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Dziś na Netflix wjeżdża jeden z największych filmów ubiegłego roku: hit z 2,5 mln dolarów w box office polecany przez 97% widzów na Rotten Tomatoes",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/dzis-na-netflix-wjezdza-jeden-z-najwiekszych-filmow-ubieglego-rok/z632881",
+      "publishedAt": "2027-01-01T12:30+01:00",
+      "summary": "Netflix ma dziś świetną propozycję dla fanów produkcji superbohaterskich i Toma Hollanda. W serwisie można już obejrzeć jeden z najbardziej dochodowych filmów 2026 roku, czyli Spider-Mana: Całkiem nowy dzień.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/536420450.jpg",
+      "articleSlug": "88cb09ec5c98",
+      "articleBody": "Netflix ma dziś świetną propozycję dla fanów produkcji superbohaterskich i Toma Hollanda. W serwisie można już obejrzeć jeden z najbardziej dochodowych filmów 2026 roku, czyli Spider-Mana: Całkiem nowy dzień."
+    },
     {
       "sourceName": "PPE",
       "title": "Czerwona dioda śmierci w Steam Frame? Kolejni gracze zgłaszają awarie sprzętu Valve",
@@ -166,182 +342,6 @@
       "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Przystawka-lepsza-niz-danie-glowne_-Mobilne-Mark-of-the-Deep-za-darmo-w-Epic-Games_minaturka-224x224.jpg",
       "articleSlug": "cd1759bce3fb",
       "articleBody": "Czas na ostatnią w tym roku darmówkę przygotowaną przez zespół Epic Games. Osoby korzystające z urządzeń opartych o systemy iOS i Android mogą odebrać mobilną wersję Mark of the Deep za darmo. Produkcja studia Mad Mimic, mogąca się pochwalić znacznie lepszymi ocenami niż finałowa Tajemnicza Gra na PC, dostępna jest dla każdego posiadacza aplikacji EGS. Kolejny zestaw mobilnych darmówek pojawi się w Epic Games Store już 7 stycznia, punktualnie o godzinie 17:00. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Miały być finałowe fajerwerki, a jest… Gra PAYDAY 3 za darmo na PC od Epic Games!",
-      "sourceUrl": "https://lowcygier.pl/darmowe/mialy-byc-finalowe-fajerwerki-a-jest-gra-payday-3-za-darmo-na-pc-od-epic-games/",
-      "publishedAt": "2026-12-31T17:00+01:00",
-      "summary": "Łowcy, czujecie się rozczarowani? Śledząc komentarze pod poprzednimi wpisami, łatwo zauważyć, że tegoroczne rozdawnictwo sklepu Epic Games to według wielu z Was po prostu… niewypał. Jeśli jednak wyznajecie bliską naszym sercom zasadę, że za darmo to i ocet słodki, to czeka na Was finałowa darmówka. W ramach ostatniej w tym roku rotacji do swoich kont możecie dodać PAYDAY 3 za darmo na PC. Tytuł wraca do standardowego harmonogramu i będzie dostępny zupełnie bezpłatnie do 7 stycznia 2027 roku. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/Mialy-byc-finalowe-fajerwerki-a-jest.-Gra-PAYDAY-3-za-darmo-na-PC-od-Epic-Games_miniaturka-224x224.jpg",
-      "articleSlug": "2b30d8dc4cfa",
-      "articleBody": "Łowcy, czujecie się rozczarowani? Śledząc komentarze pod poprzednimi wpisami, łatwo zauważyć, że tegoroczne rozdawnictwo sklepu Epic Games to według wielu z Was po prostu… niewypał. Jeśli jednak wyznajecie bliską naszym sercom zasadę, że za darmo to i ocet słodki, to czeka na Was finałowa darmówka. W ramach ostatniej w tym roku rotacji do swoich kont możecie dodać PAYDAY 3 za darmo na PC. Tytuł wraca do standardowego harmonogramu i będzie dostępny zupełnie bezpłatnie do 7 stycznia 2027 roku. Czytaj więcej »"
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "LEGO Technic Monster Jam Sparkle Smash z napędem za 69 zł (cena kat. 125 zł) w Media Expert",
-      "sourceUrl": "https://lowcygier.pl/nie-tylko-gramy/lego-technic-monster-jam-sparkle-smash-z-napedem-za-69-zl-cena-kat-125-zl-w-media-expert/",
-      "publishedAt": "2026-12-31T12:26+01:00",
-      "summary": "Liczący sobie 243 elementy zestaw LEGO 42220 Technic Monster Jam Sparkle Smash możecie teraz zakupić za 69 zł w sklepie Media Expert. Model został wyposażony w napęd typu pull-back. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/LEGO-Technic-Monster-Jam-Sparkle-Smash-logo-224x224.jpg",
-      "articleSlug": "956026dc93c0",
-      "articleBody": "Liczący sobie 243 elementy zestaw LEGO 42220 Technic Monster Jam Sparkle Smash możecie teraz zakupić za 69 zł w sklepie Media Expert. Model został wyposażony w napęd typu pull-back. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "AI Elona Muska miała uczyć się od konkurencji. Inżynierów SpaceX przyłapano na potajemnym wykorzystywaniu Claude’a",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/ai-elona-muska-miala-uczyc-sie-od-konkurencji-inzynierow-spacex-p/za3287f",
-      "publishedAt": "2026-12-31T12:15+01:00",
-      "summary": "Inżynierowie trenujący Groka mieli wbrew regulaminowi korzystać z odpowiedzi Claude&apos;a. Dostęp tymczasowo odcięto, a na doniesienia zareagował Elon Musk.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/536414911.jpg",
-      "articleSlug": "ab83cdb7d429",
-      "articleBody": "Inżynierowie trenujący Groka mieli wbrew regulaminowi korzystać z odpowiedzi Claude&apos;a. Dostęp tymczasowo odcięto, a na doniesienia zareagował Elon Musk."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Numer 1 Netflixa w Polsce: polskie sci-fi potrzebowało tylko 1 dnia, by podbić top 10",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/numer-1-netflixa-w-polsce-polskie-sci-fi-potrzebowalo-tylko-1-dni/z832874",
-      "publishedAt": "2026-12-31T12:00+01:00",
-      "summary": "Na Netflixie pojawiło się tegoroczne widowisko z elementami sci-fi i polskimi gwiazdami w obsadzie. Subskrybentów z naszego kraju nie trzeba było długo namawiać na seans filmu Czas, który nie nadszedł.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/536407727.jpg",
-      "articleSlug": "4e2b8cb80cf6",
-      "articleBody": "Na Netflixie pojawiło się tegoroczne widowisko z elementami sci-fi i polskimi gwiazdami w obsadzie. Subskrybentów z naszego kraju nie trzeba było długo namawiać na seans filmu Czas, który nie nadszedł."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Wybraliśmy najlepszą grę 2026 roku! GOTY Redakcji Łowców Gier i GG.deals",
-      "sourceUrl": "https://lowcygier.pl/publicystyka/wybralismy-najlepsza-gre-2026-roku-goty-redakcji-lowcow-gier-i-gg-deals/",
-      "publishedAt": "2026-12-31T11:55+01:00",
-      "summary": "Przed świętami przeprowadziliśmy w Redakcji wybory GOTY 2026. Teraz chcemy się z Wami podzielić wynikami. Choć zwycięzca raczej nikogo nie zaskoczy (kolejne miejsca już bardziej), w tym roku pojedynek okazał się nad wyraz wyrównany, a laureat pokonał drugi tytuł na liście o zaledwie jeden punkt! Świetnym wynikiem może pochwalić się też zdobywca trzeciego miejsca na podium. To tylko pokazuje, jak mocne pod kątem premier były minione miesiące. Zapraszamy do lektury! Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2026/12/GOTY-2026-lowcygier-logo-224x224.jpg",
-      "articleSlug": "9eaf97a8a48d",
-      "articleBody": "Przed świętami przeprowadziliśmy w Redakcji wybory GOTY 2026. Teraz chcemy się z Wami podzielić wynikami. Choć zwycięzca raczej nikogo nie zaskoczy (kolejne miejsca już bardziej), w tym roku pojedynek okazał się nad wyraz wyrównany, a laureat pokonał drugi tytuł na liście o zaledwie jeden punkt! Świetnym wynikiem może pochwalić się też zdobywca trzeciego miejsca na podium. To tylko pokazuje, jak mocne pod kątem premier były minione miesiące. Zapraszamy do lektury! Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Polskie bobry mają za sobą udany rok. Twórcy Timberborn podsumowują 2026 r. i wersję 1.0",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/polskie-bobry-maja-za-soba-udany-rok-tworcy-timberborn-podsumowuj/z83287d",
-      "publishedAt": "2026-12-31T11:41+01:00",
-      "summary": "Twórcy polskiej strategii ekonomicznej Timberborn podsumowali ostatnie 12 miesięcy gry. Był to bardzo udany okres w rozwoju tej produkcji.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/536413271.jpg",
-      "articleSlug": "3d0efc2f68f3",
-      "articleBody": "Twórcy polskiej strategii ekonomicznej Timberborn podsumowali ostatnie 12 miesięcy gry. Był to bardzo udany okres w rozwoju tej produkcji."
-    },
-    {
-      "sourceName": "Łowcy Gier",
-      "title": "Promocja na Fire Emblem Three Houses w Instant Gaming. Grę na Switcha dorwiecie za 181 zł",
-      "sourceUrl": "https://lowcygier.pl/keyshopy/promocja-na-fire-emblem-three-houses-w-instant-gaming-gre-na-switcha-dorwiecie-za-181-zl/",
-      "publishedAt": "2026-12-31T11:18+01:00",
-      "summary": "Promocje na Fire Emblem Three Houses w Nintendo eShop pojawiają się bardzo rzadko. Ostatni raz cena gry obniżona została w… czerwcu 2025 r. Teraz jednak pojawiła się szansa, by dorwać taktyczne RPG nieco taniej! W Instant Gaming klucz aktywacyjny dorwiecie już za niecałe 181 zł. Czytaj więcej »",
-      "category": "PROMOCJE",
-      "imageUrl": "https://lowcygier.pl/wp-content/uploads/2023/11/Fire-Emblem-Three-Houses_miniaturka-224x224.jpg",
-      "articleSlug": "bbfc40285261",
-      "articleBody": "Promocje na Fire Emblem Three Houses w Nintendo eShop pojawiają się bardzo rzadko. Ostatni raz cena gry obniżona została w… czerwcu 2025 r. Teraz jednak pojawiła się szansa, by dorwać taktyczne RPG nieco taniej! W Instant Gaming klucz aktywacyjny dorwiecie już za niecałe 181 zł. Czytaj więcej »"
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Japończycy mają już specjalne słowo na utratę pracy przez AI. Zostało słowem 2026 roku",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/japonczycy-maja-juz-specjalne-slowo-na-utrate-pracy-przez-ai-zost/z73287c",
-      "publishedAt": "2026-12-31T11:10+01:00",
-      "summary": "Japońscy eksperci wybrali nowe słowo, które może trafić do słowników. Padło na „gyurareru”, czyli termin opisujący utratę pracy lub zadań na rzecz AI wbrew własnej woli.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/536410995.jpg",
-      "articleSlug": "a64e592fc021",
-      "articleBody": "Japońscy eksperci wybrali nowe słowo, które może trafić do słowników. Padło na „gyurareru”, czyli termin opisujący utratę pracy lub zadań na rzecz AI wbrew własnej woli."
-    },
-    {
-      "sourceName": "GRY-Online",
-      "title": "Twórcy ETS 2 nieco odpuścili z realizmem. Darmowa brytyjska aktualizacja pozwoli zwiedzić niedostępne miejsca",
-      "sourceUrl": "https://www.gry-online.pl/newsroom/tworcy-ets-2-nieco-odpuscili-z-realizmem-darmowa-brytyjska-aktual/z63287b",
-      "publishedAt": "2026-12-31T10:46+01:00",
-      "summary": "Studio SCS Software podzieliło się nowymi informacjami i screenami z wyczekiwanej aktualizacji UK Rework do gry Euro Truck Simulator 2.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/536409968.jpg",
-      "articleSlug": "afb8a3315454",
-      "articleBody": "Studio SCS Software podzieliło się nowymi informacjami i screenami z wyczekiwanej aktualizacji UK Rework do gry Euro Truck Simulator 2."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Były szef PlayStation chwali Clair Obscur: Expedition 33 za przemyślaną skalę projektu. „Trudno jest dojść do końca tych gier na 80 godzin”",
-      "sourceUrl": "https://cdaction.pl/newsy/byly-szef-playstation-chwali-clair-obscur-expedition-33-za-przemyslana-skale-projektu-trudno-jest-dojsc-do-konca-tych-gier-na-80-godzin/",
-      "publishedAt": "2026-12-30T12:15+01:00",
-      "summary": "Shawn Layden liczy na powrót średniobudżetowego segmentu branży gier, czego przykładem ma być Clair Obscur: Expedition 33.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Clair-Obscur-Expedition-33-1260x686.jpg",
-      "articleSlug": "744906989dea",
-      "articleBody": "Shawn Layden liczy na powrót średniobudżetowego segmentu branży gier, czego przykładem ma być Clair Obscur: Expedition 33."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "10 najlepszych filmów 2026 roku. Wybór redakcji cdaction.pl",
-      "sourceUrl": "https://cdaction.pl/kultura/10-najlepszych-filmow-2026-roku-wybor-redakcji-cdaction-pl/",
-      "publishedAt": "2026-12-30T12:00+01:00",
-      "summary": "Redakcja CD-Action zagłosowała na najlepsze filmy 2026 roku. Oto nasze top 10!",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Projekt-bez-nazwy-1-1260x708.png",
-      "articleSlug": "7f3eef660961",
-      "articleBody": "Redakcja CD-Action zagłosowała na najlepsze filmy 2026 roku. Oto nasze top 10!"
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Heroes 3 z RTX lepsze od remake’u? Fanowski patch przenosi grafikę gry na zupełnie nowy poziom",
-      "sourceUrl": "https://cdaction.pl/newsy/heroes-3-z-rtx-lepsze-od-remakeu-fanowski-patch-przenosi-grafike-gry-na-zupelnie-nowy-poziom/",
-      "publishedAt": "2026-12-30T11:30+01:00",
-      "summary": "Polepszenie grafiki, ale z zachowaniem starych elementów.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/12/Heroes-3-RTX.jpg",
-      "articleSlug": "cc992a1146a1",
-      "articleBody": "Polepszenie grafiki, ale z zachowaniem starych elementów."
-    },
-    {
-      "sourceName": "CD-Action",
-      "title": "Filmowy Elden Ring ma mieć klimat jak u Lyncha i Boscha. Reżyser oswajał obsadę, grając na PlayStation",
-      "sourceUrl": "https://cdaction.pl/newsy/filmowy-elden-ring-ma-miec-klimat-jak-u-lyncha-i-boscha-rezyser-oswajal-obsade-grajac-na-playstation/",
-      "publishedAt": "2026-12-30T09:23+01:00",
-      "summary": "Podobno był też pieczony kurczak.",
-      "category": "WIADOMOŚCI",
-      "imageUrl": "https://cdaction.pl/wp-content/uploads/2026/04/Elden-Ring.jpeg",
-      "articleSlug": "ad2773570e0b",
-      "articleBody": "Podobno był też pieczony kurczak."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "Wróciłem do Killzone'a po 22 latach i moja nostalgia szybko ustąpiła rozczarowaniu. Sony powinno wskrzesić tę serię, ale nie w takiej formie",
-      "sourceUrl": "https://www.gry-online.pl/opinie/wrocilem-do-killzonea-po-22-latach-i-moja-nostalgia-szybko-ustapi/z549fb",
-      "publishedAt": "2026-12-23T16:33+01:00",
-      "summary": "Po latach wróciłem do pierwszego Killzone&apos;a, by zrewidować wspomnienia w kontekście pojawiających się plotek o powrocie serii. Kilkanaście godzin spędzonych na Vekcie przyniosło mi jeden wniosek. Odświeżenie tej gry nic nie da. Ona potrzebuje restartu. Wróciłem do Killzone&apos;a po 22 latach i moja nostalgia szybko ustąpiła rozczarowaniu. Sony powinno wskrzesić tę serię, ale nie w takiej formie został opublikowany przez gry-online.pl 23 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535736925.jpg",
-      "articleSlug": "dbc1a4ac58e3",
-      "articleBody": "Po latach wróciłem do pierwszego Killzone&apos;a, by zrewidować wspomnienia w kontekście pojawiających się plotek o powrocie serii. Kilkanaście godzin spędzonych na Vekcie przyniosło mi jeden wniosek. Odświeżenie tej gry nic nie da. Ona potrzebuje restartu. Wróciłem do Killzone&apos;a po 22 latach i moja nostalgia szybko ustąpiła rozczarowaniu. Sony powinno wskrzesić tę serię, ale nie w takiej formie został opublikowany przez gry-online.pl 23 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "Sprawdziłem GTA 6 na czterech konsolach i mocno się zdziwiłem. To nie PS5 Pro miało najmniej spadków klatek, a zwykłe PS5 rozczarowało mnie najbardziej",
-      "sourceUrl": "https://www.gry-online.pl/opinie/sprawdzilem-gta-6-na-czterech-konsolach-i-mocno-sie-zdziwilem-to/z949f6",
-      "publishedAt": "2026-12-20T09:00+01:00",
-      "summary": "To, że w GTA VI da się grać bez większych problemów na konsolach, nie jest żadną nadzwyczajną informacją. Różnice, jakie między nimi jednak występują, to zupełnie inna rzecz. Sprawdziłem GTA 6 na czterech konsolach i mocno się zdziwiłem. To nie PS5 Pro miało najmniej spadków klatek, a zwykłe PS5 rozczarowało mnie najbardziej został opublikowany przez gry-online.pl 20 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535306254.jpg",
-      "articleSlug": "cae24e98ac92",
-      "articleBody": "To, że w GTA VI da się grać bez większych problemów na konsolach, nie jest żadną nadzwyczajną informacją. Różnice, jakie między nimi jednak występują, to zupełnie inna rzecz. Sprawdziłem GTA 6 na czterech konsolach i mocno się zdziwiłem. To nie PS5 Pro miało najmniej spadków klatek, a zwykłe PS5 rozczarowało mnie najbardziej został opublikowany przez gry-online.pl 20 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "5 gier, które łatwo przeoczyć na Steamie, a szkoda. Jedna z nich okazała się moim największym odkryciem 2026 roku - Cyfrowe Podziemia Drenza",
-      "sourceUrl": "https://www.gry-online.pl/opinie/5-niedrogich-perelek-na-swiateczna-wyprzedaz-steam-wsrod-nich-moj/z849f5",
-      "publishedAt": "2026-12-18T14:25+01:00",
-      "summary": "Ten rok był pełen wielkich premier, ale to niepozorna produkcja za 80 zł okazała się moją grą roku. O niej i czterech innych niesłusznie przeoczonych tytułach przeczytacie w grudniowych Cyfrowych Podziemiach! 5 gier, które łatwo przeoczyć na Steamie, a szkoda. Jedna z nich okazała się moim największym odkryciem 2026 roku - Cyfrowe Podziemia Drenza został opublikowany przez gry-online.pl 18 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535299020.jpg",
-      "articleSlug": "ada060b94f95",
-      "articleBody": "Ten rok był pełen wielkich premier, ale to niepozorna produkcja za 80 zł okazała się moją grą roku. O niej i czterech innych niesłusznie przeoczonych tytułach przeczytacie w grudniowych Cyfrowych Podziemiach! 5 gier, które łatwo przeoczyć na Steamie, a szkoda. Jedna z nich okazała się moim największym odkryciem 2026 roku - Cyfrowe Podziemia Drenza został opublikowany przez gry-online.pl 18 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
     }
   ],
   "indie": [
@@ -351,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -359,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
     },
     {
       "title": "Nocturnal 2",
@@ -367,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1798029695"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1798029695"
     },
     {
       "title": "Nowhere",
@@ -375,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -394,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
     },
     {
       "date": "2026-11-16",
@@ -404,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -442,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -529,5 +529,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "0f1a5a1953238e9432d3579936e98011fcf7e81c46d76767dfdaaf5d5510ea11"
+  "editorialHash": "a8ad97382c357225c0ad2f72baa631415c4b7a340c053e89c589adf61ce58331"
 }
