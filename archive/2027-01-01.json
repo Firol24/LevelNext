@@ -1,18 +1,106 @@
 {
   "status": "rss-only",
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T03:25+01:00",
+  "updatedAt": "2027-01-01T11:39+01:00",
   "headline": "Wiadomości ze świata gier",
   "editorNote": "Zbieramy wiadomości z różnych stron i opisujemy je własnymi słowami. Pełny tekst przeczytasz u autora - link znajdziesz pod każdym wpisem.",
   "lead": {
     "category": "WIADOMOŚCI",
-    "title": "Szczęśliwego Nowego Roku! Niech 2027 będzie najlepszym levelem Waszego życia!",
-    "summary": "Kolejny rok za nami! Jedni zdążyli wyczyścić swoją kupkę wstydu, inni… cóż, przynajmniej kupili kolejne gry na wyprzedażach. I tego się trzymajmy!",
-    "sourceUrl": "https://www.ppe.pl/news/438136/szczesliwego-nowego-roku-niech-2027-bedzie-najlepszym-levelem-waszego-zycia.html",
-    "articleSlug": "a14e4411cadb",
-    "imageUrl": "https://pliki.ppe.pl/storage/e4c3853ed116928d06d8/e4c3853ed116928d06d8.jpg"
+    "title": "Czerwona dioda śmierci w Steam Frame? Kolejni gracze zgłaszają awarie sprzętu Valve",
+    "summary": "Czy Valve ma powody do niepokoju? Na Reddicie przybywa zgłoszeń od właścicieli Steam Frame, których gogle z niewyjaśnionych przyczyn przestają się ładować.",
+    "sourceUrl": "https://www.ppe.pl/news/438163/czerwona-dioda-smierci-w-steam-frame-kolejni-gracze-zglaszaja-awarie-sprzetu-valve.html",
+    "articleSlug": "80510a1e5c91",
+    "imageUrl": "https://pliki.ppe.pl/storage/545e3ceb51ee3a9ca047/545e3ceb51ee3a9ca047.png"
   },
   "news": [
+    {
+      "sourceName": "PPE",
+      "title": "Czerwona dioda śmierci w Steam Frame? Kolejni gracze zgłaszają awarie sprzętu Valve",
+      "sourceUrl": "https://www.ppe.pl/news/438163/czerwona-dioda-smierci-w-steam-frame-kolejni-gracze-zglaszaja-awarie-sprzetu-valve.html",
+      "publishedAt": "2027-01-01T11:30+01:00",
+      "summary": "Czy Valve ma powody do niepokoju? Na Reddicie przybywa zgłoszeń od właścicieli Steam Frame, których gogle z niewyjaśnionych przyczyn przestają się ładować.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/545e3ceb51ee3a9ca047/545e3ceb51ee3a9ca047.png",
+      "articleSlug": "80510a1e5c91",
+      "articleBody": "Czy Valve ma powody do niepokoju? Na Reddicie przybywa zgłoszeń od właścicieli Steam Frame, których gogle z niewyjaśnionych przyczyn przestają się ładować."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Nintendo rozpoczyna nowy rok od promocji! Wielkie HITY w znacznie niższych cenach",
+      "sourceUrl": "https://www.ppe.pl/news/438177/nintendo-rozpoczyna-nowy-rok-od-promocji-wielkie-hity-w-znacznie-nizszych-cenach.html",
+      "publishedAt": "2027-01-01T11:00+01:00",
+      "summary": "Jeżeli pod choinką znaleźliście Nintendo Switcha 2, to Japończycy mają dla Was kilka ciekawych propozycji na rozbudowanie cyfrowej biblioteki gier.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/617db5266cc1638a76d3/617db5266cc1638a76d3.png",
+      "articleSlug": "6f9337407727",
+      "articleBody": "Jeżeli pod choinką znaleźliście Nintendo Switcha 2, to Japończycy mają dla Was kilka ciekawych propozycji na rozbudowanie cyfrowej biblioteki gier."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Ponad 6 lat od premiery PS5 i wciąż ten sam problem. DualSense zawodzą graczy",
+      "sourceUrl": "https://www.ppe.pl/news/438164/ponad-6-lat-od-premiery-ps5-i-wciaz-ten-sam-problem-dualsense-zawodza-graczy.html",
+      "publishedAt": "2027-01-01T10:30+01:00",
+      "summary": "Ile kontrolerów do PlayStation 5 zdążyliście już wymienić od premiery konsoli? Podejrzewam, że część z Was na samą myśl o dryfujących analogach ma ochotę odłożyć pada.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/b776e403bf8ded474153/b776e403bf8ded474153.png",
+      "articleSlug": "0118d7d80707",
+      "articleBody": "Ile kontrolerów do PlayStation 5 zdążyliście już wymienić od premiery konsoli? Podejrzewam, że część z Was na samą myśl o dryfujących analogach ma ochotę odłożyć pada."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Koniec mody na wielkie ekrany w samochodach? Genesis pokazuje, że luksus to nie wyświetlacze, a fizyczne przyciski i pokrętła",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/koniec-mody-na-wielkie-ekrany-w-samochodach-genesis-pokazuje-ze-l/z232715",
+      "publishedAt": "2027-01-01T10:00+01:00",
+      "summary": "Podczas gdy BMW i Mercedes-Benz umieszczają w swoich samochodach coraz większe ekrany, koreański Genesis obrał inny kierunek. Producent zaprezentował odświeżoną wersję modelu G90, w której postawił na fizyczne przyciski, pokrętła, klasycznie wyglądające zegary i chowany ekran systemu multimedialnego.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/535111405.jpg",
+      "articleSlug": "445e75af4184",
+      "articleBody": "Podczas gdy BMW i Mercedes-Benz umieszczają w swoich samochodach coraz większe ekrany, koreański Genesis obrał inny kierunek. Producent zaprezentował odświeżoną wersję modelu G90, w której postawił na fizyczne przyciski, pokrętła, klasycznie wyglądające zegary i chowany ekran systemu multimedialnego."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "DEBEŚCIAKI 2026: Najlepsza gra RPG/RPG-akcji",
+      "sourceUrl": "https://www.ppe.pl/news/437465/debesciaki-2026-najlepsza-gra-rpg-rpg-akcji.html",
+      "publishedAt": "2027-01-01T10:00+01:00",
+      "summary": "Czas na kategorię „Najlepsza gra RPG/RPG-akcji”, czyli jedną z najpopularniejszych w naszym plebiscycie. Tegoroczne nominacje obejmują zarówno klasyczne japońskie RPG-i, jak i rozbudowane gry akcji z elementami soulslike oraz produkcje stawiaj�...",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/edb79ef1dff4f3afd20a/edb79ef1dff4f3afd20a.webp",
+      "articleSlug": "693d3498f7dd",
+      "articleBody": "Czas na kategorię „Najlepsza gra RPG/RPG-akcji”, czyli jedną z najpopularniejszych w naszym plebiscycie. Tegoroczne nominacje obejmują zarówno klasyczne japońskie RPG-i, jak i rozbudowane gry akcji z elementami soulslike oraz produkcje stawiaj�..."
+    },
+    {
+      "sourceName": "PPE",
+      "title": "Takich westernów już się nie kręci. 5 niezapomnianych filmów z legendą Hollywood",
+      "sourceUrl": "https://www.ppe.pl/news/438165/takich-westernow-juz-sie-nie-kreci-5-niezapomnianych-filmow-z-legenda-hollywood.html",
+      "publishedAt": "2027-01-01T09:30+01:00",
+      "summary": "Trudno wyobrazić sobie historię westernów bez Clinta Eastwooda.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://pliki.ppe.pl/storage/3a88204157f66c98c239/3a88204157f66c98c239.webp",
+      "articleSlug": "7f7cdba0573f",
+      "articleBody": "Trudno wyobrazić sobie historię westernów bez Clinta Eastwooda."
+    },
+    {
+      "sourceName": "CD-Action",
+      "title": "PS Plus Essential w styczniu: soulsowe szczury i potężne duchy lasu",
+      "sourceUrl": "https://cdaction.pl/newsy/ps-plus-essential-w-styczniu-soulsowe-szczury-i-potezne-duchy-lasu/",
+      "publishedAt": "2027-01-01T08:15+01:00",
+      "summary": "Sony ujawniło pierwszą w tym roku partię gier dla abonentów PS Plusa Essential.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://cdaction.pl/wp-content/uploads/2027/01/kena-bridge-of-spirits-7743.jpg",
+      "articleSlug": "29b1ecdcbcf1",
+      "articleBody": "Sony ujawniło pierwszą w tym roku partię gier dla abonentów PS Plusa Essential."
+    },
+    {
+      "sourceName": "GRY-Online",
+      "title": "Dziś najważniejsza premiera Netflixa w tym tygodniu: 6-odcinkowy thriller psychologiczny z gwiazdą nowego Władcy Pierścieni będzie hitem",
+      "sourceUrl": "https://www.gry-online.pl/newsroom/dzis-najwazniejsza-premiera-netflixa-w-tym-tygodniu-6-odcinkowy-t/z93287e",
+      "publishedAt": "2027-01-01T05:50+01:00",
+      "summary": "Netflix rozpoczyna 2027 rok od mocnej nowości. Już dziś w serwisie obejrzymy obiecujący serialowy thriller psychologiczny, w którym w podwójnej roli wystąpił Jamie Dornan.",
+      "category": "WIADOMOŚCI",
+      "imageUrl": "https://www.gry-online.pl/i/h/22/536417054.jpg",
+      "articleSlug": "72437741bddb",
+      "articleBody": "Netflix rozpoczyna 2027 rok od mocnej nowości. Już dziś w serwisie obejrzymy obiecujący serialowy thriller psychologiczny, w którym w podwójnej roli wystąpił Jamie Dornan."
+    },
     {
       "sourceName": "PPE",
       "title": "Szczęśliwego Nowego Roku! Niech 2027 będzie najlepszym levelem Waszego życia!",
@@ -254,17 +342,6 @@
       "imageUrl": "https://www.gry-online.pl/i/h/22/535299020.jpg",
       "articleSlug": "ada060b94f95",
       "articleBody": "Ten rok był pełen wielkich premier, ale to niepozorna produkcja za 80 zł okazała się moją grą roku. O niej i czterech innych niesłusznie przeoczonych tytułach przeczytacie w grudniowych Cyfrowych Podziemiach! 5 gier, które łatwo przeoczyć na Steamie, a szkoda. Jedna z nich okazała się moim największym odkryciem 2026 roku - Cyfrowe Podziemia Drenza został opublikowany przez gry-online.pl 18 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
-    },
-    {
-      "sourceName": "GRY-Online / Publicystyka",
-      "title": "BioWare już nie istnieje, ale bez jego gry z 2003 roku moglibyśmy nie dostać Mass Effecta i Wiedźmina. KotOR zmienił historię RPG",
-      "sourceUrl": "https://www.gry-online.pl/opinie/23-lata-temu-bioware-zabralo-nas-4000-lat-przed-wydarzenia-z-gwie/z749f4",
-      "publishedAt": "2026-12-17T13:07+01:00",
-      "summary": "Trailer remake’u KotOR-a był chyba jednym z najjaśniejszych punktów gali TGA. Byłby jeszcze jaśniejszy, gdyby nie wyciekł wcześniej, ale i tak zrobił wrażenie. To dobry moment, żeby przypomnieć, co właściwie dała ta gra Gwiezdnym wojnom i gatunkowi RPG. BioWare już nie istnieje, ale bez jego gry z 2003 roku moglibyśmy nie dostać Mass Effecta i Wiedźmina. KotOR zmienił historię RPG został opublikowany przez gry-online.pl 17 grudnia 2026. Zobacz zasady korzystania z naszych treści .",
-      "category": "PUBLICYSTYKA",
-      "imageUrl": "https://www.gry-online.pl/i/h/22/535208161.jpg",
-      "articleSlug": "dbbd9746d649",
-      "articleBody": "Trailer remake’u KotOR-a był chyba jednym z najjaśniejszych punktów gali TGA. Byłby jeszcze jaśniejszy, gdyby nie wyciekł wcześniej, ale i tak zrobił wrażenie. To dobry moment, żeby przypomnieć, co właściwie dała ta gra Gwiezdnym wojnom i gatunkowi RPG. BioWare już nie istnieje, ale bez jego gry z 2003 roku moglibyśmy nie dostać Mass Effecta i Wiedźmina. KotOR zmienił historię RPG został opublikowany przez gry-online.pl 17 grudnia 2026. Zobacz zasady korzystania z naszych treści ."
     }
   ],
   "indie": [
@@ -274,7 +351,7 @@
       "platform": "PC (Steam)",
       "summary": "You wake up as a House. Your bones are pipes and tunnels. Your organs are a labyrinth of caves. The House Before is a narrative body horror adventure where you play as a monstrous structure filled with strange creatures.",
       "sourceUrl": "https://store.steampowered.com/app/1779750/The_House_Before/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779750/2f6d7b71d3147ba57762fbc3f7368ccd6f2448dc/capsule_616x353.jpg?t=1793707714"
     },
     {
       "title": "ANOMALITH",
@@ -282,7 +359,7 @@
       "platform": "PC (Steam)",
       "summary": "Survival horror z perspektywą trzeciej osoby, osadzony w Japonii i zanurzony w estetyce lat 80. oraz liminalnych przestrzeniach. Bohaterka wyrusza szukać zaginionej przyjaciółki w strefach pełnych anomalii.",
       "sourceUrl": "https://store.steampowered.com/app/4017880/ANOMALITH/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017880/c3b8c4a0e37e27a688d460293630ba264554f674/capsule_616x353.jpg?t=1796694869"
     },
     {
       "title": "Nocturnal 2",
@@ -290,7 +367,7 @@
       "platform": "PC (Steam)",
       "summary": "Nastrojowa, ręcznie rysowana przygodowa metroidvania. Z płonącym mieczem przemierzamy mroczne, połączone ze sobą dzielnice zapomnianego miasta Ytash i odkrywamy jego sekrety.",
       "sourceUrl": "https://store.steampowered.com/app/2847780/Nocturnal_2/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1798029695"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847780/0934c87190001ea1d2db39b3ac462a0822a8899f/capsule_616x353.jpg?t=1798029695"
     },
     {
       "title": "Nowhere",
@@ -298,7 +375,7 @@
       "platform": "PC (Steam)",
       "summary": "Detektywistyczny horror inspirowany nordyckim folklorem. Poszukiwanie czworga zaginionych turystów prowadzi przez zamgloną norweską dolinę, opuszczone gospodarstwa i miejsca dawnych rytuałów. Steam nie podaje obecnie daty premiery.",
       "sourceUrl": "https://store.steampowered.com/app/2743260/Nowhere/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2743260/b7fdb3d908b78c992fe7332c7c84e73d3473f615/capsule_616x353.jpg?t=1797282026"
     },
     {
       "title": "The Road of Dust and Sorrow",
@@ -317,7 +394,7 @@
       "status": "confirmed",
       "note": "Deweloper Visuwyg i wydawca Hyperstrange zapowiedzieli premierę na 13 listopada. Retro FPS w klaustrofobicznym horrorze science fiction, z estetyką późnej ery PS1.",
       "sourceUrl": "https://store.steampowered.com/app/3810510/DERELIKT/",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1797520193"
     },
     {
       "date": "2026-11-16",
@@ -327,7 +404,7 @@
       "note": "Surrealistyczna, komediowa gra o wyprawie przez las pełen pułapek i złośliwych drzew. Steam pokazuje 16 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/4171850/Trees_Hate_You/",
       "summary": "Hike through the worst forest full of the most horrible trees. Do not trust them. The trees will trick you. They will bully you. They will hurt you. If only you could find an axe...",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171850/e91e9662ad67f01a965b1ea764629bd63cba7c32/capsule_616x353.jpg?t=1794837394"
     },
     {
       "date": "2026-11-19",
@@ -365,7 +442,7 @@
       "note": "Psychologiczny horror, w którym bohaterka musi przekonać matkę, że naprawdę jest jej córką. Steam wyświetla 27 listopada jako planowaną datę premiery.",
       "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
       "summary": "is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ea66a13c0190bd352a594e958dfdde2fd4a6f3dc/capsule_616x353.jpg?t=1795801195"
     },
     {
       "date": "2026-12-01",
@@ -452,5 +529,5 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGI2MjA2NmMtMTg4Mi00YTllLThjNDMtMzJlZWE1Y2Q1ODk5XkEyXkFqcGc%40._V1_.jpg"
   },
   "editorialUpdatedAt": "2026-11-13",
-  "editorialHash": "a8ad97382c357225c0ad2f72baa631415c4b7a340c053e89c589adf61ce58331"
+  "editorialHash": "0f1a5a1953238e9432d3579936e98011fcf7e81c46d76767dfdaaf5d5510ea11"
 }
